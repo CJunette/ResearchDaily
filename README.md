@@ -101,7 +101,7 @@ node sites/research-daily/scripts/preview-worker.mjs 4173
 
 构建产物写入 `sites/research-daily/dist/`，其中包含 Worker 入口、站点资源和 D1 migration。`dist/` 是可再生成的发布产物，不需要手工编辑。
 
-正式数据库迁移以 `sites/research-daily/drizzle/` 的 SQL 和 `meta/_journal.json` 为准。Sites 打包工具将它们放入 `dist/.openai/drizzle/` 后应用；旧的 `migrations/` 文件仅保留作历史参考，不能替代该发布路径。
+当前 Worker 构建使用 `sites/research-daily/migrations/0000_feedback.sql` 作为 D1 迁移输入，并把它复制到 `dist/migrations/`；`.openai/hosting.json` 与 `worker/index.js` 同为构建输入。`dist/` 是可再生成的发布产物，不手工编辑。
 
 ## 阅读偏好学习
 

@@ -2,15 +2,19 @@
 
 本文是接手 ResearchDaily 日常早报工作的 Agent 的操作说明。目标不是产出“论文链接列表”，而是交付一份可追溯、已全文核验、不会重复推荐的中文学术早报，并维护其网页归档与反馈闭环。
 
+## 双 Agent 模式
+
+当前默认采用 Antigravity 与 Codex 的顺序交接，详细状态机和文件契约见 [ANTIGRAVITY_CODEX_HANDOFF.md](ANTIGRAVITY_CODEX_HANDOFF.md)。Antigravity 负责发现、初筛、全文审阅、总结和冷读，并交付 `content_ready` 内容包；Codex 负责最终选择、网页卡片组织、归档导出、构建、上线和反馈回流。Antigravity 不执行 `generate --commit`、`export-site` 或改写网页产物；Codex 不在没有具体缺口时重做文献搜索或科学审阅。
+
 ## 1. 当前职责与交付物
 
-每个自动运行日（`Europe/London` 时区的周一至周六 07:30）产出当日 edition；周日不补发。手动运行可以使用用户指定日期，但不得未经明确要求重写既有 edition。
+Antigravity 在每个自动运行日（`Europe/London` 时区的周一至周六 07:00 或 07:15）准备内容包；Codex 在 08:15 仅处理状态为 `content_ready` 的当日交接单。周日不补发。手动运行可以使用用户指定日期，但不得未经明确要求重写既有 edition。
 
 一份合格 edition 的交付链如下：
 
 ```text
-目录/媒体发现 → 初筛并持久化 → 全文阅读与结构化审阅
-→ 预览和冷读 → 提交去重账本 → 导出日期归档 → 构建/验证/发布站点
+Antigravity：目录/媒体发现 → 初筛并持久化 → 全文阅读与结构化审阅 → 内容预览和冷读 → `content_ready` 内容包
+Codex：最终去重选择 → 网页卡片组织 → 日期归档 → 构建/验证 → 发布站点 → 反馈回流
 ```
 
 正式早报有五栏、最多 8 项：
@@ -119,7 +123,7 @@ primary_sources: 实际核验的第一手 URL，或明确哪些未独立核验
 
 不得借用底层论文 DOI/arXiv，不得虚构实验、引用、阅读量或测量结果，也不得因媒体名气/热度放宽质量门槛。
 
-### D. 生成、冷读、提交与归档
+### D. 生成、冷读、提交与归档（Codex 阶段）
 
 先预览，后提交：
 
@@ -141,7 +145,7 @@ python3 scripts/research_daily.py export-site --date YYYY-MM-DD
 
 `export-site` 会写入 `sites/research-daily/site/archive/YYYY-MM-DD/index.html` 并刷新 archive 首页。既有日期是不可变版本：只有用户明确要求修订/补充时，才先做快照并使用 `--replace`。经用户明确授权的“未完成阅读笔记”可以用 `--supplements` 加入同一渲染模板，但它们必须醒目显示 pending，且不计入正式名额、推荐账本或全文审阅。
 
-### E. 网页构建和发布
+### E. 网页构建和发布（Codex 阶段）
 
 导出后执行：
 
@@ -150,7 +154,7 @@ node sites/research-daily/scripts/build-worker.mjs
 node sites/research-daily/scripts/validate-worker.mjs
 ```
 
-发布前确认新日期 archive 存在、历史 archive 未变化、每张卡片有稳定 ID 和反馈 hook、栏目计数正确。只编辑 `sites/research-daily/site/`、`worker/`、`drizzle/` 等源码；`sites/research-daily/dist/` 是构建产物，不手改。数据库迁移以 `drizzle/` 和 `drizzle/meta/_journal.json` 为准，旧 `migrations/` 仅供历史参考。
+发布前确认新日期 archive 存在、历史 archive 未变化、每张卡片有稳定 ID 和反馈 hook、栏目计数正确。只编辑 `sites/research-daily/site/`、`worker/`、`.openai/hosting.json` 和 `migrations/0000_feedback.sql` 等实际构建输入；`sites/research-daily/dist/` 是构建产物，不手改。当前 `build-worker.mjs` 将这些输入复制和打包到 `dist/`。
 
 网站反馈是开放文本。每期先读原文，再分别记录可用信号（兴趣、反感、问题、方法/领域倾向、解释深度和证据担忧）及不确定性；一条意见可能同时包含多种甚至冲突信号。用户当期明确需求优先于已学习的偏好；不要从一次喜欢、沉默、或助手回答中学习长期偏好。
 
@@ -189,7 +193,7 @@ node sites/research-daily/scripts/validate-worker.mjs
 | 全文审阅输入样例 | `data/reviews/` |
 | 本地早报输出 | `briefs/YYYY-MM-DD.md` |
 | 网页源码与归档 | `sites/research-daily/site/` |
-| Worker 与正式 D1 迁移 | `sites/research-daily/worker/`、`sites/research-daily/drizzle/` |
+| Worker 与当前 D1 迁移输入 | `sites/research-daily/worker/`、`sites/research-daily/migrations/0000_feedback.sql` |
 | 测试 | `tests/` |
 
 完成脚本或规则改动后，运行：
