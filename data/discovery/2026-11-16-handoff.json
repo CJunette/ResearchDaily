@@ -1,0 +1,224 @@
+{
+  "sources": [
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "url": "https://uist.acm.org/2026/awards/",
+      "cursor": "Awards titles enumerated; continue non-award proceedings and unfinished full texts",
+      "complete": false,
+      "notes": "Continue six deferred independent directions plus six previously unscreened full-paper award entries. Full program requires JS and ACM proceedings listing403. Awards are discovery leads only. Actual DOI/title reconciliation required before review. Doki and ArtScape completed; fabrication/gaze/teeth replacement access failures and remaining titles retained.\n2026-11-16: reread all 18 full-paper award titles (6 best +12 honorable); reuse prior dedup/access decisions. Micro-Edits and HueRistic completed; OmniTex author project lacks full manuscript, remaining titles pending. This covers awards only, not all UIST. Conference-first two of three core."
+    },
+    {
+      "source_key": "rss:2026:catalog-sample",
+      "url": "https://roboticsproceedings.org/rss22/",
+      "cursor": "p009 full review completed; continue remaining p001–p013 sample and later catalog",
+      "complete": false,
+      "notes": "Root accessible this run. p007 canonical DOI metadata and arXiv full text reviewed. July13 edition used for independent robotics coverage within180-day fallback. Previous p060 TACTIC retained.\n2026-11-16: reactivated previously noted p009 UMI-Underwater from unfinished queue. Corrected full author Long Yin Chung using official and author manuscript. July13 edition disclosed; two full robotics learning mechanisms differ from prior whole-arm tactile control."
+    },
+    {
+      "source_key": "nmi:2026-11-16:homepage-robotics-lane",
+      "url": "https://www.nature.com/natmachintell/",
+      "cursor": "Latest six titles sampled; remaining journal listing and earlier deferred papers remain",
+      "complete": false,
+      "notes": "AI/robotics heavyweight lane. Kept TeCoBot critical-SI blocker unchanged. 180-day fallback Minute-scale training author manuscript fully read incl supplements; final publisher version subscription preview."
+    },
+    {
+      "source_key": "ncomms:2026:optical-focus-fallback",
+      "url": "https://www.nature.com/ncomms/",
+      "cursor": "Two focus imaging papers inspected; other updates remain",
+      "complete": false,
+      "notes": "Active optical_sensing_2026w47 authorized supplemental title/subject queries. Low-leakage broadband CMOS main full review completed; high-resolution polarization-hyperspectral main read but central reconstruction/train-split appendix unavailable via2routes, no full review. First publication dates July22/Aug25 disclosed."
+    },
+    {
+      "source_key": "natsensors:2026-11-16:homepage-research",
+      "url": "https://www.nature.com/natsensors/",
+      "cursor": "Continue beyond homepage sample and unchanged institutional blockers",
+      "complete": false,
+      "notes": "Sampled actual research separately from News/Views. Existing implant-muscle incomplete notes and olfaction access state reused; no automatic Gemini/browser-history import."
+    },
+    {
+      "source_key": "natphoton:2026-11-16:homepage-research6",
+      "url": "https://www.nature.com/nphoton/",
+      "cursor": "Beyond six displayed latest research titles remains",
+      "complete": false,
+      "notes": "Rotating optical journal primary source; six title scopes inspected, no automatic field-wide exclusion. Older graphene-CMOS primary work checked for novelty boundary."
+    },
+    {
+      "source_key": "specialist:2026:optical-muscle-focus",
+      "url": "https://ras.papercept.net/conferences/conferences/ICRA26/program/ICRA26_ContentListWeb_5.html",
+      "cursor": "ICRA optical muscle paper blocked; further unserved specialist candidates pending",
+      "complete": false,
+      "notes": "ICRA26 ThI1I.306 DOI10.1109/ICRA57385.2026.11696457 identified with complete authors, IEEE and author lab routes no readable full text. Sensors26(13)4172 full review quality6.8 excluded. Earlier unserved Advanced Intelligent Systems8(2)2026 first-online2025-09-02 selected as explicit thematic revisit; no pretending recent."
+    },
+    {
+      "source_key": "imwut:2026:10-3:sensing-interaction-sample",
+      "url": "https://doi.org/10.1145/3832045",
+      "cursor": "Other issue entries and full texts unscreened",
+      "complete": false,
+      "notes": "Specialist publication catalog route; actual journal-article type retained. AirPalm canonical identity verified; two full-text routes failed. MuscleSense title/metadata lead remains unfinished, not scientifically rejected."
+    },
+    {
+      "source_key": "cvpr:2026:multispectral-focus-fallback",
+      "url": "https://openaccess.thecvf.com/CVPR2026?day=all",
+      "cursor": "Continue beyond sampled focus item and earlier saved first8 scope",
+      "complete": false,
+      "notes": "Active-focus query found Cogo et al., official CVF title and accepted author v2 verified; June2026 edition is fallback. End-to-end color correction main full review; supplementary compute not used."
+    },
+    {
+      "source_key": "scienceadvances:2026-09-25:enceladus-other",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13614379/",
+      "cursor": "Independent astronomy candidate completed; issue not exhausted",
+      "complete": false,
+      "notes": "Other-field rotation from recent archaeology/chemistry to planetary science; NatureNov11 news served only as lead to Sep25 original Science Advances research. Full original main incl all methods read; freezing/fragmentation causal mechanism kept as inference."
+    },
+    {
+      "source_key": "arxiv:cs.AI:2026-11-16:first50",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "cursor": "First50 of164 new listings title-screened; remaining114 titles and other feeds remain",
+      "complete": false,
+      "notes": "Rolling30-day2026-10-17–2026-11-16; no need90-day widening once eligibleNov13v1found. IBMARL newest suitable lead read fully at main-text level; ModHarness next lead deferred, no priority retry. No arXiv endorsement claim. Focus-related additional leads2611.16802/2611.14496 screened as earlier metadata leads only."
+    },
+    {
+      "source_key": "media:jiqizhixin:2026-11-16:new-list",
+      "url": "https://www.jiqizhixin.com/",
+      "cursor": "Login/JS-only full articles remain unread",
+      "complete": false,
+      "notes": "Official homepage browsed for optional frontier; robot paper reporting is lead only, no media scientific recommendation."
+    },
+    {
+      "source_key": "media:qbitai:2026-11-16:new-list",
+      "url": "https://www.qbitai.com/",
+      "cursor": "Headline sample only; full articles not reviewed",
+      "complete": false,
+      "notes": "Official latest list visited; mostly product/business headlines in inspected scope. No claim entire outlet lacks substantive articles."
+    },
+    {
+      "source_key": "media:aiera:2026-11-16:new-list",
+      "url": "https://aiera.com.cn/",
+      "cursor": "VisibleSep30andolder list; other article access remains",
+      "complete": false,
+      "notes": "Official list browsed; displayed items outside30-daywindow, within90fallback but no qualifying full original article read; no media recommendation."
+    }
+  ],
+  "decisions": [
+    {
+      "paper_id": "p_78b6ed9582e760de",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "constrained_film_microediting",
+      "status": "shortlist",
+      "reason": "Full review quality7.7 completed; independent temporal interaction question.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_8149ea39762b1da1",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "live_video_physical_lighting_design",
+      "status": "shortlist",
+      "reason": "Full author technical article read, quality7.3; lighting prediction/exploration distinct from editing time.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_6468b3c4413068bc",
+      "source_key": "rss:2026:catalog-sample",
+      "topic": "land_to_underwater_grasp_affordance_transfer",
+      "status": "shortlist",
+      "reason": "Reactivate previously unfinished catalog p009; full review7.2, extra goal supervision explicitly qualified.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_f068b0952224e0cf",
+      "source_key": "nmi:2026-11-16:homepage-robotics-lane",
+      "topic": "vectorized_microrobot_local_navigation",
+      "status": "shortlist",
+      "reason": "Full author main and supplemental review8.0; direct AI/robotics heavyweight lane.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_6b0aeecc32f8d99e",
+      "source_key": "ncomms:2026:optical-focus-fallback",
+      "topic": "low_leakage_broadband_cmos_imager",
+      "status": "shortlist",
+      "reason": "Full main review7.7; direct sensing heavyweight lane, active-focus confirmed. Supplement-only claims excluded.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_0289785dbebebe6e",
+      "source_key": "ncomms:2026:optical-focus-fallback",
+      "topic": "polarization_hyperspectral_reconstruction",
+      "status": "access_blocked",
+      "reason": "Main read but central PSRNet training split/reconstruction supplement inaccessible through Springer and PMC/EuropePMC lawful routes; replacement. No complete review or scientific rejection.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_8b50b2149250f16d",
+      "source_key": "specialist:2026:optical-muscle-focus",
+      "topic": "multi_distance_optical_muscle_classification",
+      "status": "reject",
+      "reason": "Genuine main full review6.8: no independent muscle/depth reference, unequal-channel depth attribution, limited robustness. Scientific threshold rejection.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_0b25b900cb0e262c",
+      "source_key": "specialist:2026:optical-muscle-focus",
+      "topic": "contact_loss_optical_force_myography",
+      "status": "shortlist",
+      "reason": "Full main7.4; optical surface bulging force mapped to gestures/camera motion. Explicit older thematic revisit, first online2025-09-02.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_44f034735bf74db6",
+      "source_key": "specialist:2026:optical-muscle-focus",
+      "topic": "grasp_specific_lightmyography",
+      "status": "access_blocked",
+      "reason": "Official ICRA+Crossref identity confirmed; IEEE inaccessible and author lab list has no located copy. Two legitimate routes then replace.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_4105781517e5cd9d",
+      "source_key": "specialist:2026:optical-muscle-focus",
+      "topic": "integrated_computational_spectrometer",
+      "status": "defer",
+      "reason": "Existing unserved spectral candidate metadata reconsidered for temporary focus. Full review unfinished; required counts and distinct mechanism coverage now fulfilled with other accessible work. No retry barrier or rejection.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_9647e020f0f8083e",
+      "source_key": "imwut:2026:10-3:sensing-interaction-sample",
+      "topic": "phone_back_airflow_haptics",
+      "status": "access_blocked",
+      "reason": "ACM inaccessible; CityU lawful author PDF remote reader failed. No PDF saved, no full review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_3687680d6a293ab6",
+      "source_key": "cvpr:2026:multispectral-focus-fallback",
+      "topic": "multispectral_end_to_end_mobile_color_correction",
+      "status": "shortlist",
+      "reason": "Full accepted author main7.6; multispectral signal ablation, simulated vs real data boundary explicit.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_ab7d49cf534f53d7",
+      "source_key": "scienceadvances:2026-09-25:enceladus-other",
+      "topic": "enceladus_ice_grain_freezing_fractionation",
+      "status": "shortlist",
+      "reason": "Independent other-field main full review8.0; observed salt heterogeneity distinguished from proposed vent mechanism. Temporary focus excluded.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_69ca59f40cdb74c4",
+      "source_key": "arxiv:cs.AI:2026-11-16:first50",
+      "topic": "cooperative_imitation_bootstrap",
+      "status": "shortlist",
+      "reason": "Newest suitable inspectedNov13v1; full main7.5, unreviewed, single-human simulation and critic-count confounds disclosed.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_b66d658d8995d48b",
+      "source_key": "arxiv:cs.AI:2026-11-16:first50",
+      "topic": "learnable_agent_harness",
+      "status": "defer",
+      "reason": "Next newest lead in bounded feed sample; full review unfinished after one optional slot filled. Priority-only deferral, no retry date.",
+      "retry_after": null
+    }
+  ]
+}

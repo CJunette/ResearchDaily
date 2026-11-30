@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_b7b95f7b5d1d193f",
+  "full_text_read": true,
+  "full_text_url": "https://www.nature.com/articles/s41586-026-11265-1",
+  "access_method": "institutional",
+  "read_at": "2026-11-12T12:00:18.982595+00:00",
+  "plain_language_takeaway": "仙人掌耐旱不等于能扛住更强的极端干旱；把干旱的强度和持续时间加入模型后，研究预测更多物种会大幅失去适宜生境，但这还不是实际灭绝率。",
+  "problem": "只看长期平均温度和降雨，可能漏掉极端缺水造成的生态限制；这种遗漏会怎样改变仙人掌未来分布预测？",
+  "method": "整合648,316条分布记录，清理、空间分组并做五折交叉验证；最终993种至少有一个模型达标。比较加入或不加入干旱变量的MaxEnt模型，并改变气候情景、0/100/500公里扩散范围、空间稀疏化、外推限制及二值化阈值，预测2071–2100年的适宜面积。",
+  "contributions": [
+    "把干旱事件的累计缺水与持续时间明确纳入大规模物种分布预测。",
+    "扩展仙人掌物种覆盖，并系统检查模型选择对生境损失分布的影响。"
+  ],
+  "delta": "2022年Nature Plants研究已对408种仙人掌预测气候风险，并指出扩散假设重要；本文扩大到993种达标物种，加入极端干旱层，并在同一建模流程中比较有无这些变量。不是首次发现仙人掌受气候变化威胁。",
+  "evidence": "90.9%的物种×稀疏化组合中，含干旱变量模型的BIC最低；这不是91%的预测准确率。Table1在100公里扩散、低排放情景下，预测损失至少25%适宜面积的物种比例为55%对26%。但两组达标物种分母为975和787，不能当作完全相同物种的配对因果效应。主文及扩展检验支持极端干旱信息会实质改变预测。",
+  "limitations": "相关分布模型没有直接模拟存活、繁殖或种间作用，也未观测未来灭绝。许多稀有种因数据不足缺席；约25公里干旱输入重采样至1公里，并未因此增加真实空间信息。扩散假设影响很大；Table2的94%仅指排除残差后的方差份额。原始精确分布记录需申请，完整独立复现有门槛。",
+  "why_read": "2026-11-11发表于Nature。适合观察一种常见的建模风险：平均条件拟合尚可，却可能漏掉真正限制物种生存的极端事件。全文已通过用户授权的既有机构浏览器会话核验，供后续早报排名使用。",
+  "sections_to_read": "Table1先核对情景与物种分母；Fig.2看损失分布；Methods看干旱定义、空间分组和外推；Discussion及Table2看限制。",
+  "reading_minutes": 6,
+  "quality_score": 7.8,
+  "relevance_score": 7.1,
+  "innovation_score": 7.7,
+  "reviewer_notes": "topic: climate_extremes_biodiversity\npeer_review_status: peer_reviewed\nversion: published Nature version of record, 2026-11-11. User explicitly authorized existing institutional/publisher browser session in reply to pending question; authorization used for this paper only. Browser visibly confirmed institutional full access. All main text, results, discussion, limitations, Methods and data/code availability read through native Chrome accessibility plus sequential screenshots to recover truncated paragraphs. Main Tables1–2, Extended Data Fig4 and Extended Data Tables1–2 inspected directly; other extended-data captions inspected. Supplementary spreadsheets are underlying data, not an unread narrative appendix; no raw-data reanalysis claimed. Primary neighbor verified at https://www.nature.com/articles/s41477-022-01130-0 (2022): 408 species and modeled exposure, not measured extinction. Crossref verified complete21 authors/title/date/type, update-to absent on 2026-11-12; no correction/retraction notice seen at publisher. OpenAlex DOI lookup 404, citation metric unavailable rather than zero. Table1 is not a matched cohort (975 vs787), 90.9% compares three drought configurations against one baseline, and 94% variance figure excludes substantial residual variance. No PDF downloaded or retained; no Gemini history imported. Review is eligible for a future edition, not inserted into today’s immutable publication."
+}

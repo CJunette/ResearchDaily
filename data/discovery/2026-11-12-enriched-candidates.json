@@ -1,0 +1,108 @@
+[
+  {
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://doi.org/10.1145/3830398.3830556",
+    "source_name": "UIST 2026 official awards/catalog sample",
+    "track": "hci_ubicomp_sensing",
+    "title": "Declarative Dragging",
+    "authors": [
+      "Joshua Horowitz",
+      "Andrew Blinn",
+      "Jeffrey Heer"
+    ],
+    "doi": "10.1145/3830398.3830556",
+    "citations": 0,
+    "citation_source": "OpenAlex",
+    "citation_checked_at": "2026-11-12",
+    "is_retracted": false
+  },
+  {
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://doi.org/10.1145/3830398.3830486",
+    "source_name": "UIST 2026 official awards/catalog sample",
+    "track": "hci_ubicomp_sensing",
+    "title": "Sonic Stage: Automatically Generating Interactive Spatial Soundscapes to Facilitate Dialogue Video Comprehension for Blind Viewers",
+    "authors": [
+      "Shuchang Xu",
+      "Xiaofu Jin",
+      "Gaurav Jain",
+      "Wenshuo Zhang",
+      "Huamin Qu",
+      "Brian A. Smith",
+      "Yukang Yan"
+    ],
+    "doi": "10.1145/3830398.3830486",
+    "citations": 0,
+    "citation_source": "OpenAlex",
+    "citation_checked_at": "2026-11-12",
+    "is_retracted": false
+  },
+  {
+    "title": "Bureaucratic incentives shaped effectiveness of the one-child policy in China",
+    "authors": [
+      "Lingsheng Meng",
+      "Hanmo Yang",
+      "Grant Miller",
+      "Hongbin Li"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature",
+    "work_type": "journal-article",
+    "source_name": "Official catalog sample; incomplete unreviewed author lists require enrichment",
+    "track": "broad_impact",
+    "source_url": "https://doi.org/10.1038/s41586-026-11232-w",
+    "publication_date": "2026-11-11",
+    "doi": "10.1038/s41586-026-11232-w"
+  },
+  {
+    "title": "Electric vehicle battery materials supply disruptions can be mitigated with chemistry changes and recycling",
+    "authors": [
+      "Jason O’Connor",
+      "Karan Bhuwalka",
+      "Jeremy J. Michalek",
+      "Elsa A. Olivetti",
+      "Abigail Randall",
+      "Richard Roth",
+      "Kate S. Whitefoot"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature Communications",
+    "work_type": "journal-article",
+    "source_name": "Official catalog sample; incomplete unreviewed author lists require enrichment",
+    "track": "serendipity",
+    "source_url": "https://doi.org/10.1038/s41467-026-79046-y",
+    "publication_date": "2026-11-10",
+    "doi": "10.1038/s41467-026-79046-y",
+    "citations": 0,
+    "citation_source": "OpenAlex",
+    "citation_checked_at": "2026-11-12",
+    "is_retracted": false
+  },
+  {
+    "title": "Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison",
+    "authors": [
+      "David Snyder",
+      "Apurva Badithela",
+      "Nikolai Matni",
+      "George J. Pappas",
+      "Anirudha Majumdar",
+      "Masha Itkina",
+      "Haruki Nishimura"
+    ],
+    "publication_year": 2026,
+    "venue": "Robotics: Science and Systems 2026",
+    "work_type": "proceedings-article",
+    "source_name": "RSS 2026 official proceedings; DOI 10.15607/RSS.2026.XXII.076",
+    "track": "robotics_hri",
+    "source_url": "https://www.roboticsproceedings.org/rss22/p076.html",
+    "publication_date": "2026-07-13",
+    "citations": 12,
+    "citation_source": "OpenAlex",
+    "citation_checked_at": "2026-11-12",
+    "is_retracted": false
+  }
+]

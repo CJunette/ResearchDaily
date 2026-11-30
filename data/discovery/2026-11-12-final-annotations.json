@@ -1,0 +1,13 @@
+{
+  "sources": [],
+  "decisions": [
+    {
+      "paper_id": "p_9f862968e475e4da",
+      "source_key": "arxiv:cs.HC:2026-11-11:page1-sample",
+      "topic": "human_llm_evaluation",
+      "status": "defer",
+      "reason": "Optional AI frontier candidate not fully reviewed; no scientific review or recommendation recorded. Reconsider novelty and early-idea/application fit on retry.",
+      "retry_after": "2026-11-13"
+    }
+  ]
+}

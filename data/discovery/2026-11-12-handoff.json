@@ -1,0 +1,209 @@
+{
+  "sources": [
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "url": "https://uist.acm.org/2026/awards/",
+      "cursor": "Continue unscreened entries beyond recorded sampled IDs",
+      "complete": false,
+      "notes": "12 full-paper award entries sampled; remaining program entries not enumerated; sample includes interaction authoring, accessibility, fabrication, AI authoring and sensing"
+    },
+    {
+      "source_key": "nature:2026-11-11:homepage-research",
+      "url": "https://www.nature.com/",
+      "cursor": "Continue unscreened entries beyond recorded sampled IDs",
+      "complete": false,
+      "notes": "5 latest research entries sampled, separate from news/research briefings; chemistry entry not screened; rotation social science, biology, ecology"
+    },
+    {
+      "source_key": "ncomms:2026-11-12:homepage-sample",
+      "url": "https://www.nature.com/ncomms/",
+      "cursor": "Continue unscreened entries beyond recorded sampled IDs",
+      "complete": false,
+      "notes": "4 entries sampled across physical science and supply-chain modeling; remaining homepage subjects not fully screened"
+    },
+    {
+      "source_key": "rss:2026:catalog-sample",
+      "url": "https://www.roboticsproceedings.org/rss22/",
+      "cursor": "Continue unscreened entries beyond recorded sampled IDs",
+      "complete": false,
+      "notes": "2 independent directions sampled: policy evaluation and contact control; July 2026 edition used as 180-day fallback, not newly published"
+    },
+    {
+      "source_key": "arxiv:cs.HC:2026-11-11:page1-sample",
+      "url": "https://arxiv.org/list/cs.HC/recent",
+      "cursor": "Continue unscreened entries beyond recorded sampled IDs",
+      "complete": false,
+      "notes": "Page 1 entries inspected; one working paper prioritized; page 2 onward remain; no arXiv endorsement implied"
+    }
+  ],
+  "decisions": [
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "interaction_authoring",
+      "status": "shortlist",
+      "reason": "不同交互/无障碍问题，进入全文核验",
+      "paper_id": "p_00bb78d360df7b47"
+    },
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "accessible_video",
+      "status": "shortlist",
+      "reason": "不同交互/无障碍问题，进入全文核验",
+      "paper_id": "p_aeaaa26d7c3450a9"
+    },
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "textile_fabrication",
+      "status": "defer",
+      "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估",
+      "paper_id": "p_ccef6437fc86664a"
+    },
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "electronics_fabrication",
+      "status": "defer",
+      "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估",
+      "paper_id": "p_f02ea1c2451bcf07"
+    },
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "visual_effect_authoring",
+      "status": "defer",
+      "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估",
+      "paper_id": "p_08077a100dedfa5d"
+    },
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "parametric_editing",
+      "status": "defer",
+      "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估",
+      "paper_id": "p_f4a852abb00bb3d2"
+    },
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "urban_art",
+      "status": "defer",
+      "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估",
+      "paper_id": "p_89e2ba155cb0e927"
+    },
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "citation_inspection",
+      "status": "defer",
+      "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估",
+      "paper_id": "p_b11e0ebf7f439814"
+    },
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "creative_exploration",
+      "status": "defer",
+      "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估",
+      "paper_id": "p_723ee941bbc0f5f7"
+    },
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "gaze_sensing",
+      "status": "defer",
+      "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估",
+      "paper_id": "p_f10335749911cbea"
+    },
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "object_agents",
+      "status": "defer",
+      "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估",
+      "paper_id": "p_b7e8e84aed194015"
+    },
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "mechanical_sensing",
+      "status": "defer",
+      "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估",
+      "paper_id": "p_1b5e3f2fe6baf712"
+    },
+    {
+      "source_key": "nature:2026-11-11:homepage-research",
+      "topic": "bureaucratic_fertility",
+      "status": "shortlist",
+      "reason": "独立方向，进入全文核验",
+      "paper_id": "p_e80c8a90630c97fc"
+    },
+    {
+      "source_key": "nature:2026-11-11:homepage-research",
+      "topic": "drought_ecology",
+      "status": "defer",
+      "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑",
+      "paper_id": "p_b7b95f7b5d1d193f"
+    },
+    {
+      "source_key": "nature:2026-11-11:homepage-research",
+      "topic": "dna_replication",
+      "status": "defer",
+      "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑",
+      "paper_id": "p_cf1af4af9f752908"
+    },
+    {
+      "source_key": "nature:2026-11-11:homepage-research",
+      "topic": "obesity_definition",
+      "status": "defer",
+      "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑",
+      "paper_id": "p_09cc4248dd944c9a"
+    },
+    {
+      "source_key": "nature:2026-11-11:homepage-research",
+      "topic": "synaptic_splicing",
+      "status": "defer",
+      "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑",
+      "paper_id": "p_66e7d1a1807681fa"
+    },
+    {
+      "source_key": "ncomms:2026-11-12:homepage-sample",
+      "topic": "battery_supply_risk",
+      "status": "shortlist",
+      "reason": "独立方向，进入全文核验",
+      "paper_id": "p_4061ad68ef08b6a5"
+    },
+    {
+      "source_key": "ncomms:2026-11-12:homepage-sample",
+      "topic": "high_pressure_chemistry",
+      "status": "defer",
+      "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑",
+      "paper_id": "p_e7b3017eb5a60a74"
+    },
+    {
+      "source_key": "ncomms:2026-11-12:homepage-sample",
+      "topic": "neuromorphic_hardware",
+      "status": "defer",
+      "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑",
+      "paper_id": "p_f8cf7506ce91fb2c"
+    },
+    {
+      "source_key": "ncomms:2026-11-12:homepage-sample",
+      "topic": "quantum_optics",
+      "status": "defer",
+      "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑",
+      "paper_id": "p_c2e3b68be2a914b0"
+    },
+    {
+      "source_key": "rss:2026:catalog-sample",
+      "topic": "robot_policy_evaluation",
+      "status": "shortlist",
+      "reason": "进入全文核验；RSS采用180天回溯，July 2026会议，预印本更早",
+      "paper_id": "p_6485decc06defc1d"
+    },
+    {
+      "source_key": "rss:2026:catalog-sample",
+      "topic": "whole_arm_control",
+      "status": "defer",
+      "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑",
+      "paper_id": "p_997ebc7c8b605585"
+    },
+    {
+      "source_key": "arxiv:cs.HC:2026-11-11:page1-sample",
+      "topic": "human_evaluation_drift",
+      "status": "shortlist",
+      "reason": "独立方向，进入全文核验",
+      "paper_id": "p_9f862968e475e4da"
+    }
+  ]
+}

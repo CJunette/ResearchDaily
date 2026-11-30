@@ -1,0 +1,112 @@
+{
+  "DOI": "10.1145/3830398.3830553",
+  "title": [
+    "TransfHAR: Self-Supervised Wrist Representations for On-Demand Activity Recognition"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0009-0007-1731-8786",
+      "authenticated-orcid": false,
+      "given": "Aidan",
+      "family": "Bradshaw",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Computer Science, Northwestern University, Evanston, Illinois, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7868-4754",
+      "authenticated-orcid": false,
+      "given": "Riku",
+      "family": "Arakawa",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Human-Computer Interaction Institute, Carnegie Mellon University, Pittsburgh, Pennsylvania, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-9279-5386",
+      "authenticated-orcid": false,
+      "given": "Xin",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Google, Seattle, Washington, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2497-0530",
+      "authenticated-orcid": false,
+      "given": "Karan",
+      "family": "Ahuja",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Computer Science, Northwestern University, Evanston, Illinois, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        2
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "type": "proceedings-article",
+  "is-referenced-by-count": 0,
+  "update-to": null,
+  "relation": {}
+}

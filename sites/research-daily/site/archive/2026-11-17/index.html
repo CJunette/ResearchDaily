@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research Daily · 2026-11-17</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700;900&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../styles.css"><style>.paper-section.ai-frontier{--accent:#126871}</style></head>
+<body><header class="masthead"><a class="brand" href="../"><span class="brand-mark">RD</span><span><strong>RESEARCH DAILY</strong><small>FULL-TEXT REVIEWED</small></span></a><div class="issue"><a class="archive-link" href="../">综合目录</a>&nbsp;&nbsp;·&nbsp;&nbsp;2026-11-17</div></header>
+<main><section class="hero archive-hero"><div class="hero-copy"><p class="eyebrow">PERMANENT DAILY EDITION</p><h1>2026-11-17<br><em>学术早报</em></h1><p class="dek">共 10 篇，建议阅读 60 分钟。此页面按日期永久保存，后续早报不会覆盖本期内容。</p><div class="hero-actions"><a class="primary" href="#core">开始阅读 <span>↓</span></a><a class="ghost archive-button" href="../">查看全部日期</a></div></div><aside class="reading-map"><div class="map-head"><span>ARCHIVED EDITION</span><strong>60<span>MIN</span></strong></div><p class="archive-count">10 篇全文核验论文<br>推荐记录已写入永久去重账本</p></aside></section>
+<section class="priority"><div class="priority-label"><span>IF YOU ONLY READ TWO</span><b>只读两篇</b></div><a href="#paper-p_6deb51658e9aa9a7"><span>01</span><strong>同一颗相机芯片一边拍清手术部位，一边看到微弱的近红外荧光，不必为看荧光关暗手术灯；已做小规模患者成像，还没证明能减少复发或再次手术。</strong><i>7 min ↗</i></a><a href="#paper-p_7b7beb1eb8330258"><span>02</span><strong>做长任务的AI不必等系统替它总结历史：它可以像改文件一样，自己删除、重排和保留下一轮要看的内容。强模型在一些任务上更省计算，但小模型未必能直接用好。</strong><i>7 min ↗</i></a></section><section class="paper-section core" id="core"><header class="section-head"><div><span class="section-no">01</span><p>PRIMARY SIGNAL</p></div><h2>核心兴趣</h2><p>已收录 3 篇 / 目标 3–4 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_a9d667afca3b8d7c">
+          <div class="paper-index">01</div>
+          <div class="paper-main">
+            <div class="meta"><span>UIST 2026 · 2026</span><span>6 MIN</span><span>Crossref DOI cited-by 引用 0 · 2026-11-17</span></div>
+            <h3>TransfHAR: Self-Supervised Wrist Representations for On-Demand Activity Recognition</h3>
+            <p class="authors">Aidan Bradshaw、Riku Arakawa、Xin Liu、Karan Ahuja</p>
+            
+            <div class="plain"><small>说人话</small><p>先让手表从大量普通动作中学会辨认运动规律，用户再演示少量新动作，就能教它识别自己的活动；细小而相似的动作仍容易混淆。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>手表原有标签往往不包含用户真正想记录的动作。如何让用户临时增加活动类别，又不为每个类别从头训练整套模型？</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>整理公共手腕运动数据，统一采样率与坐标，隐藏部分信号后训练模型补回；固定已训练的表示模型，用户只训练很小的分类层。Apple Watch本地运行采集、适配和识别。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>检验粗粒度手腕预训练向未见细粒度任务的迁移，而非发明新的传感器或自监督原理。</p></li><li><span>02</span><p>实现可由用户定义活动的手表流程，并在离线数据与摘下重戴后的跨会话数据上评价。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>LSM-2等已有传感器预训练，既有系统也允许少样本定制；本文组合公共手腕表示、冻结模型和手表本地线性适配，把活动集合交给用户。10人各选7类，每类5个标注窗口达到86.7%平衡准确率，每类训练一段1分钟记录达到90.4%。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>个人实验按整段会话划分训练／测试，摘下重戴后轮换验证，避免相邻重叠窗口跨训练测试。架构匹配比较支持预训练有效；三个公开任务全训练集条件较既有监督基线平均约高6.2个百分点。该优势不能解释为5次示范就超过全部监督基线；公共任务的5样本效果明显低于个人7分类实验。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>10名大学参与者的短时实验，无长期漂移、临床或全天运行验证。每1.3秒刷新，23.8毫秒仅是窗口备齐后的推理；不能叫23.8毫秒动作识别延迟。21.4M参数模型约40.8MB、8.83GFLOPs／窗口，未测续航。搓乳液、滚屏等相似腕动仍难分；也未和所有同期自监督骨干公平比较。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>一个可借鉴的传感系统分工：把通用运动表示的昂贵训练放在前面，个人适配只修改最后小层。也展示如何用跨会话测试和不同基线区分表示收益与模型容量收益。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图4—5训练与使用流程，表3架构匹配比较，第6.2节数据划分，图8／11个人效果和失败；附录A—C。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1145/3830398.3830553" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2608.15861v2" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>一个可借鉴的传感系统分工：把通用运动表示的昂贵训练放在前面，个人适配只修改最后小层。也展示如何用跨会话测试和不同基线区分表示收益与模型容量收益。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_fb4641a4bc3b92ad">
+          <div class="paper-index">02</div>
+          <div class="paper-main">
+            <div class="meta"><span>UIST 2026 · 2026</span><span>6 MIN</span><span>Crossref DOI cited-by; not publisher views 引用 0 · 2026-11-17</span></div>
+            <h3>AdaptaFace: Adversarial Assistance for Inclusive Facial Gesture Interaction</h3>
+            <p class="authors">Siyu Zhang、Yelu Gu、Xiaoyun Xu、Kirsten Cater、Oussama Metatla</p>
+            
+            <div class="plain"><small>说人话</small><p>用户只需做自己做得到的面部动作，软件稍微改一下摄像头画面，帮助原有识别器读懂指令；目前对配套识别器有效，换一个识别器就弱得多。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>手部操作困难的人不一定能做出识别软件要求的标准表情。除了让人反复练习或为每个人重训模型，能否在摄像头输入处完成适配？</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>先登记个人做得到的动作及目标指令；运行时匹配动作，再用小幅像素扰动把图像推向目标面部动作单元。识别器参数不变。访谈12人形成设计原则，16名运动障碍参与者比较原识别器与整套辅助系统，并做跨数据／识别器分析。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>将已有对抗输入优化用于无障碍适配，并提供四种动作登记与目标匹配模式。</p></li><li><span>02</span><p>呈现真实目标用户的操作效果，同时明确跨识别器迁移和组件归因的限制。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>输入扰动及固定模型再利用已有技术；这里的新意是把它接在个人可行动作与既有图像识别接口之间。任务内动作完成比例从59.7%升至90.5%，但比较包含模板匹配、目标分配和扰动整个流程，不能把30.8个百分点都归给扰动。若应用本就允许直接发送命令，模板匹配直连可能更简单。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>16人被试内设计，计划512任务块／2,560次动作；顺序平衡。完成时间16.6降到13.4秒，SUS47.3到70.8。完成率比例为描述统计，完整任务块完成用GEE检验；TLX5.61到4.21是描述比较。在线生成扰动与评价共用OpenFace；换到独立识别器时，增强Top-1仅0.3022到0.3475，远小于同识别器的改善。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>无组件消融或直接命令映射比较；没有验证长期疲劳、光照姿态变化和日常误触。16人中5人参与过形成性访谈；会话仅30—60分钟。远程浏览器使用者不等于全部运算在手机，本实验由带RTX3060的笔记本运算，帧延迟低于80毫秒。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>一个清楚的交互设计问题：怎样保留用户舒适的动作，又兼容不能修改的识别系统。可借鉴输入端适配，也可练习判断整套系统收益与单项算法收益的区别。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图1系统逻辑，第4.3节为何不直接触发命令，表4—7用户效果与迁移边界；附录A/B解释匹配和统计。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1145/3830398.3830708" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2610.19977v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>一个清楚的交互设计问题：怎样保留用户舒适的动作，又兼容不能修改的识别系统。可借鉴输入端适配，也可练习判断整套系统收益与单项算法收益的区别。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_7a34272ae6a01d4f">
+          <div class="paper-index">03</div>
+          <div class="paper-main">
+            <div class="meta"><span>UIST 2026 · 2026</span><span>5 MIN</span><span>Crossref DOI cited-by; not publisher views 引用 0 · 2026-11-17</span></div>
+            <h3>Camera-Free Object Discovery and Interaction with GazeTags</h3>
+            <p class="authors">Vimal Mollyn、Chris Harrison</p>
+            
+            <div class="plain"><small>说人话</small><p>眼镜向前发一束红外光，物品上的小标签就报出身份；不用拍摄房间，但只能知道头朝哪里，不能精确知道眼睛盯着谁。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>持续拍摄并识别眼前物品耗电，也会记录旁人和私密空间。能否用便宜、少维护的标签，持续提供头朝向范围内的物品身份与状态？</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>头戴设备定期发出窄角红外唤醒信号；物品标签低占空比监听，返回身份和可选传感器读数。用随机重发及载波侦听减少多个标签同时回复的冲突。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把已有头向红外选物路线做成低成本、可返回状态的低功耗标签系统。</p></li><li><span>02</span><p>分别测量发射方向、标签接收方向及多标签往返通信可靠性。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>HOBS、InSight已用头戴红外选择贴标物品；本文增量在标签成本、监听功耗和多标签回复协议，而非首次无相机选物。10K采购量下材料约2.20美元，电流测量推算最长约1.4年寿命；没有持续一年部署实验。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>两组方向扫描各8,670次，另测2—6个标签、4/6/8米，每组合100次。最多5个标签时4和6米平均检出率均99.75%，8米96%；6个标签时分别92%、77%、41%。指标是3.5秒内收到全部标签回复，不是用户注视识别准确率。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>必须预先贴标并保持视线无遮挡；只转眼不转头会漏检。通常每3秒唤醒，不能当即时精细选择。未做人类任务收益或室外可靠性实验；标签寿命是容量估算。固定身份码不能防重放，图像隐私改善不代表状态隐私已解决。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>适合思考环境感知的取舍：用环境改造和较粗的头朝向，换取持续运行的低计算成本。具体技术收益与交互收益分开看。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图5通信时序、表1成本、图8—9方向与多标签结果，以及第3.4节前作比较和第7节限制。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2611.02599" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2611.02599v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>适合思考环境感知的取舍：用环境改造和较粗的头朝向，换取持续运行的低计算成本。具体技术收益与交互收益分开看。</p></aside>
+        </article></section><section class="paper-section adjacent" id="adjacent"><header class="section-head"><div><span class="section-no">02</span><p>ADJACENT FIELD</p></div><h2>邻近领域</h2><p>已收录 3 篇 / 目标 2–3 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_023bbe6ad3f12b76">
+          <div class="paper-index">04</div>
+          <div class="paper-main">
+            <div class="meta"><span>RSS 2026 · 2026</span><span>6 MIN</span><span>Crossref DOI cited-by 引用 0 · 2026-11-17</span></div>
+            <h3>Memory Retrieval in Visuomotor Policies for Long-Horizon Robot Control</h3>
+            <p class="authors">Rutav Shah、Yisu Li、Femi Bello、Yuke Zhu、Roberto Martín-Martín</p>
+            
+            <div class="plain"><small>说人话</small><p>机器人做家务时，不只要看眼前，还得记得刚才放了几个东西、东西原来在哪。让它一边学动作、一边回答有关过去的问题，再只取少量相关记忆，能减少长任务中的失误。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>把整段历史都交给机器人，既可能记住无关线索，也可能让早期错误持续影响后续动作。怎样学会在需要时找回真正有用的过去？</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>从示范视频分阶段生成文字记录和记忆问答，用问答与动作模仿共同训练同一模型；保存历史图像和动作的表示，每次只取最相关的8项。问答用于训练，执行时直接产生动作。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>用任务相关视频问答约束记忆检索，而非只把视觉语言模型的文字摘要当成全部记忆。</p></li><li><span>02</span><p>将共同训练与稀疏检索分开消融，覆盖位置、关系、计数和事件时间等记忆要求。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>注意力检索、视觉语言知识蒸馏和稀疏注意力都有前例。本文的新组合，是让同一检索模块同时服务过去事件问答与低层动作，再限制每次读取的历史。模拟四任务平均成功率41%，压缩场景记忆基线34%，普通Transformer22%；并非每个任务都第一。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>模拟每任务50次，真实五任务各20次，后者平均55%对普通Transformer的36%。模拟去掉问答后31%，支持问答的增益；稀疏检索相对全注意力另有9个百分点提升。附录给出逐任务模型、20–30k问答和训练细节；动作分布漂移0.06对0.07只是诊断，不能独立证明因果机制。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>真实对比仅普通Transformer，样本少且没有充分置信区间；每个任务分别训练，不能理解成通用家务机器人。全部历史仍要存储和检索，长任务延迟尚待解决。所读作者稿写最长8分钟，RSS官方摘要仍写2分钟，版本口径不一致，故不把8分钟作为正式会议结果。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>值得学的是给记忆模块增加可检查的训练任务，并逐项拆解问答和稀疏读取的作用。它也清楚展示了只会回答过去发生什么，与能够据此控制机器人之间的距离。采用未推荐过的7月会议论文补充邻近领域，不是今日新发表。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图3—4流程；表I—III与第IV-C节消融；附录VII-D漂移诊断、VII-F设置及VII-G生成提示词。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.15607/rss.2026.xxii.010" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2606.25136v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>ADJACENT FIELD</span><p>值得学的是给记忆模块增加可检查的训练任务，并逐项拆解问答和稀疏读取的作用。它也清楚展示了只会回答过去发生什么，与能够据此控制机器人之间的距离。采用未推荐过的7月会议论文补充邻近领域，不是今日新发表。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_0df2db3fcf948975">
+          <div class="paper-index">05</div>
+          <div class="paper-main">
+            <div class="meta"><span>IEEE/CVF CVPR 2026 · 2026</span><span>6 MIN</span><span>暂无可核验引用指标</span></div>
+            <h3>Continual Distillation of Teachers from Different Domains</h3>
+            <p class="authors">Nicolas Michel、Maorong Wang、Jiangpeng He、Toshihiko Yamasaki</p>
+            
+            <div class="plain"><small>说人话</small><p>小模型依次向不同老师学习时，即使没见过老师的原始训练图片，也能学到一些能力，但换老师后又会忘掉。保留自己上一阶段对特定图片的回答，能减轻遗忘；图片选错了，效果也会消失。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>老师模型不断更新，旧版本不再可用；能否只用一份固定、无标签的图片，让一个学生积累多个老师各自的视觉能力？</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>在固定图片上模仿当前老师的输出，同时在老师训练范围之外的图片上模仿上一阶段的自己。只在这部分图片上保留旧回答，以平衡学习新老师和保存旧能力。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把问题从变化的数据流改为变化的老师流，分离未直接见过领域的能力迁移与后续遗忘。</p></li><li><span>02</span><p>把常见自蒸馏限定到外部数据，系统检查数据来源、占比和领域距离。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>蒸馏、保存旧学生和防遗忘都已有先例；新贡献主要是固定无标签数据、顺序访问不同老师的评测设定，以及外部数据选择的作用。CIFAR20相关外部数据条件下，最终平均76.17%，普通自蒸馏74.93%，KL蒸馏71.36%。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>CIFAR20、Digits、DomainNet，各3随机种子。Digits最终87.00%对普通自蒸馏85.58%；DomainNet则48.01%低于48.76%。附录较小学生与CLIP教师仍显示收益依赖条件。相对最强简单基线收益有限，不能用相对较弱KL基线的差距代替。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>老师和学生从预训练权重起步，所谓未见仅指本实验蒸馏阶段的领域，不能保证从未出现在预训练中。需识别哪些数据属于老师未知领域，现实中很难；熵筛选只是探索性建议。实验以图像分类、共享类别和人工构造老师为主，尚未验证真实商业模型连续换代、语言模型或医学应用。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>适合关注模型复用的人：选择什么图片来问老师，可能和选什么损失函数一样关键。本文更值得借鉴的是问题拆分和负面结果，不是宣称一种普遍更强的防遗忘算法。CVPR2026未推荐候选的回补，非今日新论文。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图1—4问题和方法；表2—4最强基线与失败；第5.3节限制；附录A—B设置、C.2—C.3架构和顺序检验、D算法。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Michel_Continual_Distillation_of_Teachers_from_Different_Domains_CVPR_2026_paper.html" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2605.04059v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>ADJACENT FIELD</span><p>适合关注模型复用的人：选择什么图片来问老师，可能和选什么损失函数一样关键。本文更值得借鉴的是问题拆分和负面结果，不是宣称一种普遍更强的防遗忘算法。CVPR2026未推荐候选的回补，非今日新论文。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_7b7beb1eb8330258">
+          <div class="paper-index">10</div>
+          <div class="paper-main">
+            <div class="meta"><span>ICLR 2027 投稿 / arXiv · 2026</span><span>7 MIN</span><span>暂无可核验引用指标</span></div>
+            <h3>Context Language Models</h3>
+            <p class="authors">Rulin Shao、Shannon Zejiang Shen、Junjie Oscar Yin、Yuetai Li、Minheng Wang、Hamish Ivison、Radha Poovendran、Nathan Lambert、Teng Xiao、Mike Lewis、Wen-tau Yih、Luke Zettlemoyer、Pang Wei Koh</p>
+            
+            <div class="plain"><small>说人话</small><p>做长任务的AI不必等系统替它总结历史：它可以像改文件一样，自己删除、重排和保留下一轮要看的内容。强模型在一些任务上更省计算，但小模型未必能直接用好。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>长期搜索和编程会积累大量历史。固定摘要容易丢细节，预先规定的压缩工具又限制了模型如何组织信息；能否把上下文整理本身交给模型学习？</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>把下一次调用实际读到的历史映射为一个可编辑文件，允许模型用普通代码修改，后台同步到下一轮输入。再用任务反馈优化整理技巧或模型参数；另设计复用未改动后缀缓存的服务机制，减少重新计算。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>让模型直接编辑实际上下文，超出只保存外部笔记或调用固定摘要工具的范围。</p></li><li><span>02</span><p>建立四类精确保留与更新任务，分别检查直接使用、技巧优化、强化学习和缓存复用。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>ACM等已有模型主动压缩、移出与取回信息；这里把操作空间放宽为直接编辑完整历史。作者稿中，27B模型在830题BrowseComp-Plus上达到59.4%，相对最强摘要基线提高11.4%，并减少21.5%的理论推理计算量。11.4%是相对提升，不是11.4个百分点。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>9B模型强化学习后从28.8%到42.5%；同样训练的摘要基线为42.1%，准确率基本相当，主要优势是计算量1.34对2.19 PFLOPs／题。12小时仓库任务按每任务3次中的最好成绩汇总，不能读作平均可靠性。2026年11月17日核实官方页3份正式评分均为4（Clear acceptance）；评分采用四档语义，不换算十分制，也不代表已录用。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>稿件仍在评审讨论中。所读全文是arXiv v1，官方投稿页已于11月14日修改；新增回应不能替代完整修订稿核验，本条量化结论限已读作者稿。理论FLOPs不等于实际时延或费用，且省略部分运算。实验的编辑轮数、预算与回滚规则有不对称之处；小模型有条件下弱于摘要。缓存复用保留旧前缀影响，属于近似，也不能保证删掉文本就抹除了内部信息。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>适合把长任务系统拆成三个问题：允许怎样整理历史、怎样学会整理、整理后如何高效服务。与本期ModHarness不同：后者学习执行时固定的小程序，CLM让模型在每次任务中直接编辑历史。作为本周ICLR高分投稿加入邻近领域；公开评分只是筛选线索。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>第4节文件同步、学习目标与缓存；表2与附录E训练公平性；附录B缓存近似、C计算口径、D诊断任务及F—G弱模型和预算分析。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://openreview.net/forum?id=U1ObEVC4A7" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2609.37725v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>ADJACENT FIELD</span><p>适合把长任务系统拆成三个问题：允许怎样整理历史、怎样学会整理、整理后如何高效服务。与本期ModHarness不同：后者学习执行时固定的小程序，CLM让模型在每次任务中直接编辑历史。作为本周ICLR高分投稿加入邻近领域；公开评分只是筛选线索。</p></aside>
+        </article></section><section class="paper-section landmark" id="heavyweight"><header class="section-head"><div><span class="section-no">03</span><p>LANDMARK READ</p></div><h2>重量级内容</h2><p>已收录 2 篇 / 目标 2–3 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_4237d1700c867cde">
+          <div class="paper-index">06</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature Machine Intelligence · 2026</span><span>6 MIN</span><span>Crossref DOI cited-by; not publisher views 引用 0 · 2026-11-17</span></div>
+            <h3>Large-scale iontronic skins with neural-hierarchical processing architecture</h3>
+            <p class="authors">Zhibin Li、Bingxu Da、Junli Shi、Taihong Wang、Wenlong Si、Bowen Li、Hanxiang He、Zelong Liao、Tianyu Wu、Xudong Han、Longyi Bai、He Kong、Chaoyang Song、Chuan Fei Guo</p>
+            
+            <div class="plain"><small>说人话</small><p>把柔软触觉阵列做大后，真正难的还有读线太多、数据太多。这项工作把传感材料、并行读出和压缩一起设计，让机器人手指能依据局部压力调整动作；高识别率的泛化证据仍有限。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>机器人需要密集触觉，但大面积柔软阵列容易出现串扰，逐点扫描慢，海量读数又增加传输负担。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>用双层离子凝胶形成交叉阵列，以不同频率同时读取多路信号并抑制串扰；对压力图做小波变换、量化与无损编码，再用触觉序列分类和局部压力反馈控制。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把超过一万个触点的柔性阵列、100Hz读出和高比例压缩连成完整触觉系统。</p></li><li><span>02</span><p>展示手部、身体和软手指等不同形态，并演示识别、细物抓取和遇尖锐压力退让。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>同组2024年论文已使用频率复用和PZP串扰抑制，不能算本文首次。新意主要是双层材料降低对齐要求、阵列规模，以及读出与压缩的系统集成。最高1110触点／平方厘米与最大面积阵列是不同配置，不可拼成一个设备指标。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>正文报告串扰由39.4%降至1.3%；选定压缩设置下约268倍压缩且结构相似度高于0.97，完整管线约23毫秒。10类物体和10类手势报告98.2%与95.4%，但公开代码先生成帧／重叠窗口再random_split，提示验证可能共享同次动作的信息，不能等同独立用户或会话测试。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>外接读出硬件仍大；细铅芯、焊锡抓取是演示，没有系统成功率。手势来自4人，公开代码的划分限制高分解释。退让是压力阈值反馈，并非感受到疼痛。补充PDF两条公开入口无法读取；本文判断仅依据已完整读过的正文和方法、原始代码，不采纳依赖补充的寿命、痛觉模型或泛化主张。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>与触觉感知和机器人闭环控制直接相关：传感阵列的价值要与读出带宽、压缩损失、控制延迟一起评价，而不能只看触点密度或分类高分。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图1阵列和读出、图2串扰与压缩、图3—5应用；Methods数据集和训练；配合公开代码检查窗口划分。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1038/s42256-026-01325-6" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s42256-026-01325-6?error=cookies_not_supported" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>LANDMARK READ</span><p>与触觉感知和机器人闭环控制直接相关：传感阵列的价值要与读出带宽、压缩损失、控制延迟一起评价，而不能只看触点密度或分类高分。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_6deb51658e9aa9a7">
+          <div class="paper-index">07</div>
+          <div class="paper-main">
+            <div class="meta"><span>Light: Science &amp; Applications · 2026</span><span>7 MIN</span><span>Crossref DOI cited-by; not publisher views 引用 0 · 2026-11-17</span></div>
+            <h3>A single-chip, dual-gain color–NIR camera for fluorescence-guided lung and breast cancer surgery</h3>
+            <p class="authors">Zhongmin Zhu、Brianna Hajek、Yifei Jin、Sinisha Stojanovski、Anamarija Jankulovska、Darko Angjushev、Igor Djikovski、Nexhati Jakupi、Risto Colanceski、Imran Ferati、Borce Antevski、Ilir Vela、Despot Despotovski、Natasha Tolevska Dimitrovska、Magdalena Bogdanovska Todorovska、Goran Kondov、Borislav Kondov、Shuming Nie、Sunil Singhal、Viktor Gruev</p>
+            
+            <div class="plain"><small>说人话</small><p>同一颗相机芯片一边拍清手术部位，一边看到微弱的近红外荧光，不必为看荧光关暗手术灯；已做小规模患者成像，还没证明能减少复发或再次手术。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>手术需要明亮的彩色视野，但肿瘤或淋巴示踪荧光很弱；两颗相机还可能叠不准。如何在同一光路兼顾明亮结构与弱荧光？</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>在同一传感器上排列RGB与近红外滤光单元，同时保留高、低增益读出。用染料标准样品测试，再在20名肺癌患者的切下标本及35名乳腺癌患者的术中与标本成像中验证。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>将共光路彩色／近红外与双增益读出集成为用于手术流程的成像系统。</p></li><li><span>02</span><p>用真实患者样本检验弱信号可见性，并明确肺部标本与乳腺术中证据的区别。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>RGB–NIR相机和双增益读出均有前作；本文增量是将同片空间对应、弱荧光采集和开灯手术流程连起来。乳腺90个标本中，高增益相对同设备低增益的前哨淋巴结分类AUC为0.94对0.60。它不是与市售系统的全面优越性比较，也不是癌转移诊断AUC。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>肺部29病灶中20恶性，18检出；9良性中5也发荧光，提示假阳性。两设备在切下标本的二元荧光分类一致；肺部原型未直接决定术中操作。乳腺AUC以伽马探针的前哨结指定为参照，组织病理另确认组织和转移；统计未校正同一患者多个标本的相关性。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>小样本、无临床结局随机比较，不能声称降低复发或再手术率。每个光谱通道只占部分像素，有空间采样代价；仅一个近红外通道。补充PDF超出在线阅读器大小限制，未核验其HDR融合细节、深度测试和设备排行，因此这些不作为本条验证结论；临床AUC由正文明确的原始近红外通道计算。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>直接对应多光谱健康应用：真正的问题是明亮解剖结构和弱荧光如何同时可用。先看成像任务及患者证据，再决定是否深入器件结构。发表于2026-08-21，是180天窗口内的专题回看。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图2同次曝光的两种读出，图5—7患者成像；Methods的Image reconstruction和两项临床研究，Discussion最后的证据边界。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1038/s41377-026-02437-9" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s41377-026-02437-9?error=cookies_not_supported" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>LANDMARK READ</span><p>直接对应多光谱健康应用：真正的问题是明亮解剖结构和弱荧光如何同时可用。先看成像任务及患者证据，再决定是否深入器件结构。发表于2026-08-21，是180天窗口内的专题回看。</p></aside>
+        </article></section><section class="paper-section random" id="serendipity"><header class="section-head"><div><span class="section-no">04</span><p>SERENDIPITY</p></div><h2>其他领域</h2><p>已收录 1 篇 / 目标 1–2 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_56c067d4ded0c4df">
+          <div class="paper-index">08</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature Communications · 2026</span><span>5 MIN</span><span>Crossref DOI cited-by 引用 0 · 2026-11-17</span></div>
+            <h3>Single photon reflection from a quantum dot in a waveguide</h3>
+            <p class="authors">Tarun Patel、Matteo Pennacchietti、Sayan Gangopadhyay、Dan Dalacu、Philip J. Poole、Stephen Hughes、Michael E. Reimer</p>
+            
+            <div class="plain"><small>说人话</small><p>把一个量子点做成极小的光学接口，弱光照射时能得到光子很少成对到达的反射光。关键是精确对齐光路，滤掉绕过量子点的杂散激光。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>量子器件反射出的光很弱，容易被未与器件作用的激光淹没；怎样干净地观察单个量子点与少量光子的相互作用？</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>在低温下，将入射光与锥形纳米线的光学模式匹配，用散射图样指导对齐，并以单模光纤抑制杂散光；测量随光强改变的反射、双光子到达统计和光谱，与含电荷噪声的模型比较。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>通过空间模式匹配开放较干净的反射端口，无须依赖交叉偏振滤光。</p></li><li><span>02</span><p>用功率扫描、光子相关和光谱三类证据检验少光子非线性反射。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>单光子反聚束与量子点共振荧光并非新发现；新意在纳米线结构和对齐方法带来的干净反射通道。弱驱动时原始g²(0)=0.02±0.01，表示极短时间内成对探测的概率很低。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>10根纳米线检查了对齐时的反射消光；主要量子光学结果来自其中一根。光强增大后器件饱和，反聚束仍可见但相干性下降。补充材料列出耦合、收集、闪烁和线宽参数，支持区分测量值与模型估计。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>约95%的入耦合是结合消光和模拟的推算，不是95%光子被有效反射或送达探测器。器件需约4K低温，电荷噪声使谱线明显展宽；尚未实现光子逻辑门，动态脉冲与透射端实验属于后续工作。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>一个适合跨领域理解的例子：新实验能力有时来自把背景排除干净，而不是改变已知物理原理。可用它练习区分光子纯净度、耦合效率和整体器件效率。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图2对齐方法、图3饱和、图4光子统计和相干性；Discussion限制；补充Note1—6及表2—3。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1038/s41467-026-78984-x" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s41467-026-78984-x_reference.pdf?error=cookies_not_supported" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>SERENDIPITY</span><p>一个适合跨领域理解的例子：新实验能力有时来自把背景排除干净，而不是改变已知物理原理。可用它练习区分光子纯净度、耦合效率和整体器件效率。</p></aside>
+        </article></section><section class="paper-section ai-frontier" id="ai_frontier"><header class="section-head"><div><span class="section-no">05</span><p>AI FRONTIER</p></div><h2>AI 新动向</h2><p>已收录 1 篇 / 目标 0–1 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_b66d658d8995d48b">
+          <div class="paper-index">09</div>
+          <div class="paper-main">
+            <div class="meta"><span>arXiv · 2026</span><span>6 MIN</span><span>暂无可核验引用指标</span></div>
+            <h3>ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs for Agentic RL</h3>
+            <p class="authors">Zelin He、Siyu Zhu、Jacob Helwig、Yujian Liu、Li An、Rohit Jain、Shiyu Chang、Alborz Geramifard</p>
+            <p class="access-note">前沿预印本／技术报告 · 尚未经同行评审 · 阅读版本：arXiv2611.18533v1 submitted2026-11-13</p>
+            <div class="plain"><small>说人话</small><p>训练会用工具的AI时，除了改模型，还可以从失败记录中学出小程序：哪些历史内容该删、何时该提醒。执行这些程序无需再次调用大模型，但学习和筛选程序仍有成本。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>同一套固定提示和历史整理规则，可能不适合不同任务，也跟不上模型在训练中的变化。能否把这些辅助规则变成可检验、可更新的程序？</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>将每轮推理、工具参数和结果存成有类型的记录，用大模型生成压缩程序与提醒触发器；回放旧轨迹判断错误是否持续，再在独立训练保留集试跑，只安装表现更好的候选。压缩程序预先学习后固定，提醒规则与模型交替更新。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把上下文整理和提醒表示为可执行、可回放的小程序，执行时不调用额外模型。</p></li><li><span>02</span><p>按错误随训练变化的轨迹决定是否介入，分开检验生成、判断和共同训练的作用。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>HarnessForge等已共同优化辅助框架与模型，不能称首次让框架学习。本文进一步将规则写成作用于结构化记录的确定性程序，并回放历史错误。CodeSearch中8B、历史充足条件F1从0.403到0.460；相对最强比较方法0.430，增加0.030。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>CodeSearch评价288个未参与训练的任务，指标是文件／模块／实体定位F1，不是成功修复代码比例。4种模型规模／预算组合相对固定框架提高14–24%，这是相对增幅。完整方法与第三方比较主要限于CodeSearch；ALFWorld和BIRD只分别检查两个模块。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>尚未同行评审。误差棒来自同一训练检查点的重复评价，不能当作多次独立训练的稳定性证据。部分基线移植时改变了原算法训练方式；调用次数、token和耗时节省含估计或缩放值，不能视为实测总训练成本。依赖专有生成模型和小保留集；确定性规则难覆盖开放对话中的语义问题。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>可借鉴的是把经验变成能执行、能回放、能淘汰的规则，同时让模型继续学习。也提醒我们检查所谓共同进化到底更新了什么：这里压缩固定，只有提醒规则持续更新。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图2—3及第3.2节；表1主结果、表3消融；Limitations；附录A基线移植、C.3—C.4成本与缓存、D—E程序例子。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2611.18533" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2611.18533v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>AI FRONTIER</span><p>可借鉴的是把经验变成能执行、能回放、能淘汰的规则，同时让模型继续学习。也提醒我们检查所谓共同进化到底更新了什么：这里压缩固定，只有提醒规则持续更新。</p></aside>
+        </article></section></main>
+<footer><div><span class="brand-mark">RD</span><p><strong>Research Daily</strong><br>读全文，讲人话，不重复。</p></div><p>10 PAPERS · 60 MINUTES<br>ARCHIVED · 2026-11-17</p><a href="#top">BACK TO TOP ↑</a></footer><script src="../../app.js"></script><script src="../../feedback.js"></script></body></html>

@@ -1,0 +1,26 @@
+[
+  {
+    "paper_id": "p_026affb16e868769",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2611.27911v1",
+    "access_method": "author_copy",
+    "read_at": "2026-11-24T07:38:31.028251+00:00",
+    "plain_language_takeaway": "模型堆了很多层，不等于各层已经学会合作；这项工作测量训练如何让多层形成相互依赖的计算。",
+    "problem": "表征相似度和单层删除无法隔离只有多层一起才出现的计算。",
+    "method": "用包含排除分解，逐个绕过相邻层的子集，再删除联合分量与同长度随机方向比较；7个模型、3个家族，层组大小2至6。",
+    "contributions": [
+      "把层间协作定义为可单独删除的联合计算分量。",
+      "用等范数随机删除比较，而非仅靠表征相似性支持其功能相关性。"
+    ],
+    "delta": "把输入特征交互分解改成有顺序的层函数分解，获得可干预的多层联合计算量。",
+    "evidence": "35个模型×阶数格中，联合分量删除均比等范数随机删除更伤困惑度；训练中该指标增强，CKA不能替代它。",
+    "limitations": "只有WikiText103及相邻层；绕层产生反事实状态；计算量随层数组合指数增长；没有证明增强协作能提升能力，归一化值也不是贡献百分比。",
+    "why_read": "为剪层和模型机制分析提供一个比“看起来相似”更可检验的问题。",
+    "sections_to_read": "优先看层函数的包含排除分解、等范数删除结果、讨论和局限；读的是2026-11-20 v1未审稿。",
+    "reading_minutes": 5,
+    "quality_score": 7.6,
+    "relevance_score": 8,
+    "innovation_score": 7.8,
+    "reviewer_notes": "topic: learned_cross_layer_coordination\npeer_review_status: unreviewed\nversion: arXiv2611.27911v1,2026-11-20\nprimary_contribution: ai_method\nfrontier_delta: 精确隔离多层共同计算并做等范数删除对照，区别于表征相似度；结论限于被测模型与语料。\n全文正文方法、结果、讨论及局限已读；无附录。"
+  }
+]

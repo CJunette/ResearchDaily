@@ -1,0 +1,50 @@
+[
+  {
+    "paper_id": "p_a8a7568bd5b213c4",
+    "full_text_read": true,
+    "full_text_url": "https://www.nature.com/articles/s42256-026-01336-3",
+    "access_method": "open_access",
+    "read_at": "2026-11-12T07:58:58.240925+00:00",
+    "plain_language_takeaway": "某些神经网络训练时，起点只差极小一点，最后也可能学出不同答案；单纯提高计算精度未必能解决。",
+    "problem": "训练差异通常归因于随机取样或硬件噪声，但即使固定这些因素，为什么仍可能对微小扰动敏感？",
+    "method": "作者先用四参数小网络解释：通向不同训练结局的起点彼此穿插；再用约50万次训练，在VGG、ResNet和BERT等设置中测量参数及预测结果对扰动的敏感程度。",
+    "contributions": [
+      "把训练结局的敏感性与吸引域内部的细碎穿插联系起来，提出可测量的诊断。",
+      "同时检验参数差异和预测差异，避免把两套不同权重直接当成两种不同功能。"
+    ],
+    "delta": "此前工作已发现学习率等超参数空间的成败边界呈分形；本文进一步研究固定训练设置下，参数起点空间内部的不同结局如何穿插，并检查预测是否真的改变。",
+    "evidence": "在受控VGG实验中，固定CPU与批次顺序后，扰动缩小多个数量级仍留下约2.9%的预测分歧。小模型给出动力学机制，多个网络配置出现相似诊断；证据支持特定训练区域存在敏感性。约50万次是合计训练运行数，并非50万个大模型。",
+    "limitations": "吸引域由有限训练近似；补充§2、§9承认长暂态会让结局被误分。部分设置使用标签噪声、窄网络或特殊参数切片；性能与复现性的取舍并非所有配置都有。不是任意大模型都无法复现的证明，也不表示完全相同的确定性程序每次必然给不同输出。",
+    "why_read": "2026-11-05发表于Nature Machine Intelligence。适合借鉴如何把一个宏大的“复现困难”说法拆成可检验机制；本期期刊轮换由Nature/Science优先路线转入可完整核验的研究期刊。",
+    "sections_to_read": "Fig.1–2看机制；Fig.5看参数与预测区别；Methods及补充§2、§6–9看诊断条件与反例。",
+    "reading_minutes": 6,
+    "quality_score": 8.2,
+    "relevance_score": 7.8,
+    "innovation_score": 8.3,
+    "reviewer_notes": "topic: neural_training_dynamics\npeer_review_status: peer_reviewed\nversion: published Nature Machine Intelligence 2026-11-05 main text, methods and all extended-data captions read; key supplementary sections 1–3,6–9 inspected via official arXiv ancillary https://arxiv.org/src/2510.05606v2/anc/Supplementary_Information.pdf . Main Fig2 uses a long transient; do not call it a universal convergence theorem. Primary neighboring Sohl-Dickstein 2024 abstract inspected at https://arxiv.org/abs/2402.06184 ; prior comparison limited to its documented hyperparameter-boundary claim. Crossref identity and update-to plus OpenAlex retraction/citations checked 2026-11-12; no correction/retraction flag found. No PDF retained."
+  },
+  {
+    "paper_id": "p_7d142132d54434d3",
+    "full_text_read": true,
+    "full_text_url": "https://www.nature.com/articles/s43588-026-01045-2",
+    "access_method": "open_access",
+    "read_at": "2026-11-12T07:58:58.240925+00:00",
+    "plain_language_takeaway": "把晶体坐标写成文字喂给语言模型，它可能主要记住有哪些元素，却没学会原子怎样摆放；预测材料性质时，专门处理几何的模型仍更可靠。",
+    "problem": "材料预测做得好，究竟是学到了原子几何，还是仅凭元素组成就能猜中？真实数据中两者相关，单看总误差难以区分。",
+    "method": "用可调节“元素种类”和“坐标”贡献的合成任务分离两种能力；MatText再比较多种晶体文字表示，测试BERT预训练数据从3万到200万结构、Llama-2从7B到70B的低秩微调，并以五折交叉验证报告误差。",
+    "contributions": [
+      "用受控任务检验模型实际利用哪类信息，而不只比较最终排名。",
+      "提供多种表示的统一工具，并检查分词、数据量与模型大小是否能弥补坐标学习差距。"
+    ],
+    "delta": "此前LLM-Prop等已把晶体文字用于性质预测；本文重点不是再提出一个更大的预测器，而是把组成与坐标贡献拆开，说明较好分数未必代表理解几何。其GNN比较是选定基准上的经验结果。",
+    "evidence": "三类材料性质和合成任务中，显式加入坐标通常没有稳定收益，几何专用模型总体更强。放大数据或模型并非完全无效：部分形成能实验误差下降可达约50%，但仍未追平所比较的GNN；不能写成“扩规模毫无帮助”。",
+    "limitations": "只覆盖有限材料基准、BERT和Llama-2设置；70B实验为量化低秩微调，并未检验所有全量训练、几何嵌入或多模态模型。注意力分析是相关证据，不能单独证明因果机制。排行榜比较也不等同于统一算力预算下的严格架构消融。",
+    "why_read": "2026-10-12发表于Nature Computational Science，属于45天近期窗口。它把材料问题中的一种常见误判讲清楚：预测准确不等于模型学到了你以为它学到的物理关系。OpenAlex的32次引用可能合并较早预印本，不作为当月论文影响力或质量证明。",
+    "sections_to_read": "Fig.2看组成与坐标分离；Fig.5–6看表示和扩规模；Methods及Limitations看训练范围。",
+    "reading_minutes": 6,
+    "quality_score": 7.9,
+    "relevance_score": 7.4,
+    "innovation_score": 7.8,
+    "reviewer_notes": "topic: materials_property_modeling\npeer_review_status: peer_reviewed\nversion: published main text, Methods, Limitations and Extended Data Fig1 fully inspected; author arXiv 2406.17295v3 (2025-07-09) appendix §§5.1–5.8 read for representations, tokenization, attention and diversity. This author appendix predates acceptance; numerical brief claims come only from published main text, not unverified later supplementary deltas. Published Methods supplies central training settings and cross-validation. Primary neighboring LLM-Prop identity and approach verified through cited published record, no superiority claim inferred beyond current benchmark. Crossref identity/update-to and OpenAlex citation/retraction check 2026-11-12; no correction/retraction flag found. No PDF retained."
+  }
+]

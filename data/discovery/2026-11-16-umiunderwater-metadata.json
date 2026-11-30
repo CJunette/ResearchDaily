@@ -1,0 +1,131 @@
+{
+  "DOI": "10.15607/rss.2026.xxii.009",
+  "title": [
+    "UMI-Underwater: Learning Underwater Manipulation without Underwater Teleoperation"
+  ],
+  "author": [
+    {
+      "given": "Hao",
+      "family": "Li",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Long",
+      "family": "Chung",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jack",
+      "family": "Goler",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ryan",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xiaochi",
+      "family": "Xie",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Huy",
+      "family": "Ha",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Shuran",
+      "family": "Song",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mark",
+      "family": "Cutkosky",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Robotics: Science and Systems XXII"
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        7,
+        13
+      ]
+    ]
+  },
+  "published-print": null,
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        7,
+        13
+      ]
+    ]
+  },
+  "type": "proceedings-article",
+  "is-referenced-by-count": 0,
+  "update-to": null,
+  "relation": {},
+  "checked_at": "2026-11-16"
+}

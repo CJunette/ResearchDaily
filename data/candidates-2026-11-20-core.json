@@ -1,0 +1,39 @@
+[
+  {
+    "title": "GazeTune: Facilitating Precise Gaze-Driven Interactions with Cascaded Touch Input",
+    "authors": [
+      "Jina Kim",
+      "Eric J. Gonzalez",
+      "Yang Zhang",
+      "Sang Ho Yoon"
+    ],
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830481",
+    "arxiv_id": "2609.00716",
+    "source_url": "https://doi.org/10.1145/3830398.3830481",
+    "source_name": "UIST 2026 proceedings; Crossref verified 2026-11-20",
+    "track": "hci_ubicomp_sensing",
+    "citations": 0,
+    "citation_source": "Crossref https://api.crossref.org/works/10.1145/3830398.3830481",
+    "citation_checked_at": "2026-11-20"
+  },
+  {
+    "title": "HIDAgent: A Platform-Agnostic Hardware Bridge for Personal Computer Use Agents",
+    "authors": [
+      "Jeffrey P. Bigham"
+    ],
+    "publication_year": 2026,
+    "venue": "UIST 2026 · Short Paper",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830721",
+    "arxiv_id": "2602.00492",
+    "source_url": "https://doi.org/10.1145/3830398.3830721",
+    "source_name": "CMU UIST 2026 official accepted-paper catalog; Crossref verified 2026-11-20",
+    "track": "hci_ubicomp_sensing",
+    "citations": 0,
+    "citation_source": "Crossref https://api.crossref.org/works/10.1145/3830398.3830721",
+    "citation_checked_at": "2026-11-20"
+  }
+]

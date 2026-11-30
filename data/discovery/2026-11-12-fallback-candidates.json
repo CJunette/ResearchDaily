@@ -1,0 +1,41 @@
+[
+  {
+    "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+    "authors": [
+      "Andrew Ly",
+      "Pulin Gong"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-05",
+    "venue": "Nature Machine Intelligence",
+    "work_type": "journal-article",
+    "doi": "10.1038/s42256-026-01336-3",
+    "source_url": "https://doi.org/10.1038/s42256-026-01336-3",
+    "source_name": "Official journal catalog subject rotation https://www.nature.com/natmachintell/",
+    "track": "broad_impact",
+    "citations": 0,
+    "citation_source": "OpenAlex",
+    "citation_checked_at": "2026-11-12",
+    "is_retracted": false
+  },
+  {
+    "title": "Less can be more for predicting properties with large language models",
+    "authors": [
+      "Nawaf Alampara",
+      "Santiago Miret",
+      "Kevin Maik Jablonka"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-10-12",
+    "venue": "Nature Computational Science",
+    "work_type": "journal-article",
+    "doi": "10.1038/s43588-026-01045-2",
+    "source_url": "https://doi.org/10.1038/s43588-026-01045-2",
+    "source_name": "Official journal catalog subject rotation https://www.nature.com/natcomputsci/",
+    "track": "serendipity",
+    "citations": 32,
+    "citation_source": "OpenAlex",
+    "citation_checked_at": "2026-11-12",
+    "is_retracted": false
+  }
+]

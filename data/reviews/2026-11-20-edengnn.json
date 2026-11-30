@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_6b6913dc80780786",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2510.00788v2",
+  "access_method": "author_copy",
+  "read_at": "2026-11-20T07:53:46.342647+00:00",
+  "plain_language_takeaway": "先让模型预测电子怎样分布，再交给物理计算求能带，比反复从头计算更快，但最后的大矩阵求解仍然要做。",
+  "problem": "通用电子密度模型在密集网格上计算昂贵，PAW物理流程还需要既有模型常省略的局域补偿量。",
+  "method": "EdenGNN用旋转等变图网络预测原子叠加密度之外的变化，以可学习径向函数展开，并输出PAW补偿占据量；在分子动力学、扭转双层材料以及Materials Project与GNoME测试。",
+  "contributions": [
+    "把电子密度与PAW补偿量共同预测，使输出能接入相应物理求解流程。",
+    "把逐网格的昂贵信息传递改成可训练基函数展开，并保留物理先验。"
+  ],
+  "delta": "ChargE3Net已能预测多材料密度并加速DFT，也做非自洽性质预测 → 并非本文首次用AI预测电子结构 → 本文具体增量是完整PAW输入及高效展开 → 密度求解环节显著加速 → 不能把该加速等同完整能带计算加速。",
+  "evidence": "旧作者稿在5000个MP测试材料上密度归一MAE0.67%、能量14meV/atom、特征能0.102eV；1000个GNoME材料约0.66%密度误差。GaN密度推理比ChargE3Net约150倍、EAC-Net约50倍，仍是特定硬件任务结果；DFT用CPU、模型用A800 GPU，非同硬件对照。",
+  "limitations": "主文已说明最终Hamiltonian对角化仍需做，且未系统比较直接预测Hamiltonian的方法。模型训练限非磁性材料、局部环境，不能声称普遍适用。读取的是2026-03-13旧稿，期刊2026-10-23终版增加作者，数值仅归属于已读旧稿；终版修改及补充理论证明未核，相关结论不采用。",
+  "why_read": "可借鉴结构化物理先验、对称性和学习目标怎样共同改变计算成本，也适合练习区分局部模块加速与整套流程收益。",
+  "sections_to_read": "2.2密度层、2.4跨材料测试、Fig3计时、Discussion最后矩阵求解。",
+  "reading_minutes": 7,
+  "quality_score": 7.7,
+  "relevance_score": 7.5,
+  "innovation_score": 8,
+  "reviewer_notes": "topic: equivariant_electronic_density_surrogates\ndomain: ai_robotics\nresearch_fit: direct\nresearch_connection: Main contribution efficient equivariant GNN scalar-field representation and physics-guided surrogate learning; direct established AI methodology, not merely a materials application wish.\npeer_review_status: peer_reviewed\nversion: arXiv2510.00788v2 March13 author manuscript linked by publisher; published Oct23 final differs (7authors vs6in v2); full main including all Methods read; final-only claims excluded.\nCrossref final full7authors verified2026-11-20 cited-by0, publisher1369Accesses same date. No retraction/correction update found. Primary neighbor https://www.nature.com/articles/s41524-024-01343-1 checked: earlier charge density and property prediction, so no first universal electronic prediction claim. SI theoretical complexity proof unread and excluded. No optical focus match."
+}

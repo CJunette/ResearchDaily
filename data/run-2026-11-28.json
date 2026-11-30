@@ -1,0 +1,291 @@
+{
+  "edition_date": "2026-11-28",
+  "started_at": "2026-11-28T07:28:20.851160+00:00",
+  "timezone": "Europe/London",
+  "thread_title": "每日学术早报 · 2026-11-28",
+  "thread_rename": "succeeded",
+  "status": "committed_publish_pending",
+  "applied_preference_ids": [
+    "task-delta-before-mechanism"
+  ],
+  "active_temporary_focus": [
+    "optical_health_motion_2026w48_v1"
+  ],
+  "expired_focus_applied": [],
+  "target_counts": {
+    "core": 2,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "serendipity": 1,
+    "ai_frontier": 1
+  },
+  "discovery_skill": ".agents/skills/literature-discovery/SKILL.md",
+  "historical_hashes": {
+    "briefs/2026-11-20.md": "2e5be1bd526807ce37fd7118c12aeebef05e0b12e48b9f1bd1c57341f5e9fce1",
+    "briefs/2026-11-14.md": "3954a5db2559636797a6a8554e186c115234f0e7544c2cfe8dc401b0a74c77f7",
+    "briefs/2026-11-10.md": "9be715477cdc7d759377032472c8f85488c7b5dfc1fa7b2a27a1a1baff0321e4",
+    "briefs/2026-11-24.md": "569854fef0e60816e68c77cc6db967dca2a437d548449c2dea3508459c33c740",
+    "briefs/2026-11-11.md": "9d98f5c4c8610cc0274ab54988a8c4c5d84aa7ca183da1b27512b97e85d79131",
+    "briefs/2026-11-12.md": "bc81d431509b10c5664aea07ec6878f10a21b42e06c2682a74925a8a3f166c8d",
+    "briefs/2026-11-26.md": "ad23ca522ca92925ed2f24e21cffcf7df46115b8068d5ce14af282f7dd8b1f95",
+    "briefs/2026-11-16.md": "0f60bf1cc24dc2dae4a38adf79d39ffcc435a62630b7ae0e4f4d49b208c26d51",
+    "briefs/2026-11-17.md": "67ae176e11057827bcba9ba21df953071c85574d0807d2273b390560cc748541",
+    "briefs/2026-11-13.md": "a25d271ab6d438b26896418b1160266665a281c6119477e655b1b77f166c2fe9",
+    "sites/research-daily/site/archive/2026-11-10/index.html": "55cf70ef1ab8399c64b5d7eeffb9dfd63d7a151078a1eb7ece09b4604afe62c2",
+    "sites/research-daily/site/archive/2026-11-17/index.html": "5536cf2f458992a205d851b1816d530b703af245e97aef01309a32d7c2fcfe01",
+    "sites/research-daily/site/archive/2026-11-26/index.html": "e60cb6fbe1c68f84272cbe0970ba7da4311006f773edcd22617c59bcaf3f1e13",
+    "sites/research-daily/site/archive/2026-11-20/index.html": "3eb2fa88df6e378579466854f76462a0b683cb6b5582dad63194a0d912e594c2",
+    "sites/research-daily/site/archive/2026-11-16/index.html": "ae37bc840bcf37dc7e652a8ddd2361b1e132d2a54b3ca20c59470afd37929c65",
+    "sites/research-daily/site/archive/2026-11-11/index.html": "08dcab74c0caf0449133a0f97597d03a0612416f0cc93e1f94c3924970c2651d",
+    "sites/research-daily/site/archive/2026-11-14/index.html": "dc1a5259f8dbd238840ad75438e13bd917223ce736b57fd567fec635ef776c3b",
+    "sites/research-daily/site/archive/2026-11-13/index.html": "5c33be6799c0ec6c7762e987ff6bbdb6a1bf9b402cc4bad30bc2b94bed0957b1",
+    "sites/research-daily/site/archive/2026-11-24/index.html": "6656e54d7412b2826208abff84a9a50e94759b876d96e7e46ee57b99c0f344ec",
+    "sites/research-daily/site/archive/2026-11-12/index.html": "42c2b68e8a0fc69bb0cf0f55abec5a3a6243ecb7bab5b93f74d96cc20a6c82f3"
+  },
+  "timestamps": {
+    "review_coldread_completed_at": "2026-11-28T07:58:48.251871+00:00",
+    "committed_and_exported_at": "2026-11-28T07:59:54.142416+00:00",
+    "publish_requested_at": "2026-11-28T08:00:56.405374+00:00",
+    "finished_at": "2026-11-28T08:02:14.459326+00:00"
+  },
+  "access_attempts": [
+    {
+      "candidate": "LingBotMapv2/Navi",
+      "routes": [
+        "officialGitHubPDFUI",
+        "rawGitHubPDFreader"
+      ],
+      "result": "UIonly/unsupportedcontent-type; not reviewed"
+    },
+    {
+      "candidate": "skin/fractal/superfluid",
+      "result": "Public main and completeMethods read; inaccessible SI-only claims excluded, selected narrow conclusions have mainMethods. Fractal deduped."
+    },
+    {
+      "candidate": "CHORD",
+      "routes": [
+        "CVF403",
+        "authorPDFoversized",
+        "arXivHTMLsuccess"
+      ],
+      "result": "complete author manuscript read"
+    },
+    {
+      "candidate": "Treellis",
+      "routes": [
+        "publisherreader403",
+        "ordinarypublicHTML403",
+        "authorcatalogs nofulltext"
+      ],
+      "result": "blocked; not scientific rejection"
+    },
+    {
+      "candidate": "InvisiSpeech",
+      "result": "Remote14page authorPDFviewer; no download"
+    },
+    {
+      "candidate": "Site source opening",
+      "result": "Officialhelper sandbox failed without mutation; approved escalation opened existing project successfully; noGitmetadata moved"
+    }
+  ],
+  "pdf_downloaded": false,
+  "selected_ids": [
+    "p_313a7e41709b31a6",
+    "p_35b7e13aca812d5d",
+    "p_2651ba09eca4c963",
+    "p_87ce5727ec0d3209",
+    "p_2d871e2cd8d92dd0",
+    "p_942a725b49c04fc5",
+    "p_f51795cc0befab27",
+    "p_0991571b60da8eff"
+  ],
+  "actual_counts": {
+    "core": 2,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "serendipity": 1,
+    "ai_frontier": 1
+  },
+  "advisory_reading_minutes": 54,
+  "source_scopes": [
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "url": "https://uist.acm.org/2026/awards/",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "All18award titles revisited across programming, accessibility, creative support, fabrication and sensing. DOI/title reconciliation found D2,Sonic,Attribution,ArtScape,Collascope already served; excluded. Treellis new official title/DOI but publisher403/no author fulltext found. Awards only, not full program."
+    },
+    {
+      "source_key": "uist:2026:program-thermal-oral",
+      "url": "https://uist.acm.org/2026/schedule/",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "New independent thermal scheduling and oral input candidates promoted via official program/author pages, both full main+appendix read. Not full program/session census."
+    },
+    {
+      "source_key": "rss:2026:catalog",
+      "url": "https://www.roboticsproceedings.org/rss22/",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Official catalog bounded title windows p001–035, aroundp038–085,p100–139 viewed. TactAlignp006 complete main+appendixA–E reviewed. PGOp032 text fetched but reading unfinished; not rejected."
+    },
+    {
+      "source_key": "cvpr:2026:chord-revisit",
+      "url": "https://openaccess.thecvf.com/CVPR2026?day=2026-06-07",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Deferred CHORD full main+appendicesA–E now read. Official indexed CVF accepted title/authors/pages32647–32658 verified. CVFdirect403/authorPDFoversized then author arXivHTMLsuccess. Formal June exactday unknown, January author date not conference date. SC-GS official indexed predecessor description checked."
+    },
+    {
+      "source_key": "nature:2026:659-8142",
+      "url": "https://www.nature.com/nature/volumes/659/issues/8142",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Nov26 issue research title block read across physical/biological/independent directions. Quantum resistance Nov18 full main+Methods reviewed. Not all fulltexts or field exhausted."
+    },
+    {
+      "source_key": "nmi:2026-11-28:homepage",
+      "url": "https://www.nature.com/natmachintell/",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Latest6research plus visible review/comment titles read. Nov27 eBert full main+Methods and central author AppendixA-A–A-E reviewed. Nov5fractal reread but Nov12served; restored historical review. Other protein/RNA/material/cellular/gene titles remain provisional screening."
+    },
+    {
+      "source_key": "natsensors:2026-11-28:homepage",
+      "url": "https://www.nature.com/natsensors/",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Visible9browseentries inspected, research separated from commentary. Magnetic implant alreadyNov26served; olfaction unchanged blocker. Generic vision/battery/ion hardware not active optical-health/motion focus. Deeper catalog remains."
+    },
+    {
+      "source_key": "ncomms:2026:optical-health-fallback",
+      "url": "https://www.nature.com/articles/s41467-026-74380-7",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "SkinJun17 unserved163day fallback complete main+Methods reviewed and focusconfirmed. Sleep-riskAug3 main+Methods read but central SI/external-validation inconsistency unresolved, not full review or scientific rejection. No SI-only claims adopted."
+    },
+    {
+      "source_key": "nature:2026-11-28:optical-subject",
+      "url": "https://www.nature.com/subjects/optical-techniques",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "6 displayed titles inspected: gasBrillouinNov27,PdNov19,waveguideReviewNov12,electroactivefiberNov9,speckleedgeNov4,fiberendomicroscopeOct30. Initial relevance exclusions only. Focus supplementation checked Tricam project (prior PDF sizeblock unchanged), EMBC priorblock unchanged; no forced muscle-motion tag."
+    },
+    {
+      "source_key": "arxiv:2026-11-28:frontier-bounded",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Rolling30daysOct29–Nov28. cs.AIrecentfirst50,cs.AInewpartial,cs.ROrecentinitialtitles,cs.LGrecentfirst24 titles inspected. Accepted items outside frontier. TheoryNov25 newest fully qualified distinct-question manuscript in inspected shortlist. Newer visual/agent/memory titles deferred for seven-edition rotation or pending quality. Not a claim all newer works failed or feed exhausted."
+    },
+    {
+      "source_key": "qbitai:2026-11-28:media",
+      "url": "https://www.qbitai.com/2026/11/513227.html",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "FullNov27 LingBot report body read. Original technical-report lead, not standalone analysis. Official Mapv2 repo says base excludesGCR/weightsprivate, releaseNov21benchNov23. GitHubPDF36MB UIonly; rawPDFreader unsupportedoctet-stream. NaviGitHubUI/raw same blocker. No full-paper review, report claims not used as scientific proof."
+    },
+    {
+      "source_key": "jiqizhixin:2026-11-28:media",
+      "url": "https://www.jiqizhixin.com/",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Homepage currenttitles inspected; Muse interview original page15lines logintruncated, not fullarticle read."
+    },
+    {
+      "source_key": "aiera:2026-11-28:media",
+      "url": "https://aiera.com.cn/",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Visible137linefeed read, latestSep30 outside30daywindow within90. Frontier qualified in initialwindow; no empty-section fallback required."
+    }
+  ],
+  "remaining_gaps": [],
+  "focus_coverage": {
+    "optical_health_motion_2026w48_v1": [
+      "p_942a725b49c04fc5"
+    ]
+  },
+  "cold_read": {
+    "independent_agent": "/root/public_card_cold_read",
+    "input": "Rendered dated Markdown only",
+    "passes": 2,
+    "fixes": [
+      "5s preconditioning and timing origin",
+      "wired study/Bluetooth and calibrated conditions",
+      "tactile alignment phase",
+      "video optimization signal and separate vote metrics",
+      "skin bias directions/reflection path",
+      "phase slip definition",
+      "F1-F3 and recovery ratio"
+    ],
+    "final_small_wording_fixes": "self checked"
+  },
+  "feedback": {
+    "fully_read_ids": [
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "interpretation": "Concrete operational delta, decisive predecessors, ablations and evidence desired. Interest and assembly/innovation reservations can coexist. Pasted assistant text is not scientific evidence; stored signal not trusted."
+  },
+  "dedup_audit": {
+    "previously_served_rereads_excluded": [
+      "p_00bb78d360df7b47",
+      "p_aeaaa26d7c3450a9",
+      "p_a8a7568bd5b213c4",
+      "p_5d65f89d41e872ea"
+    ],
+    "historical_db_reviews_restored_from_dated_originals": true,
+    "selected_all_new": true,
+    "lesson": "Check DOI and normalized-title aliases against entire ledger; title-key unserved rows can duplicate served canonical rows."
+  },
+  "unfinished_not_rejected": [
+    "Sleep-risk SI and external validation unresolved",
+    "PGO reading unfinished",
+    "LingBotMapv2/Navi technical report access blocked",
+    "Treellis fulltext blocked"
+  ],
+  "scientific_rejections_today": 0,
+  "committed_hashes": {
+    "briefs/2026-11-28.md": "3cd9b47112d9b03ff5afc332d2faf71dda60fdfff5696c6c03cd0ff4d132c51a",
+    "sites/research-daily/site/archive/2026-11-28/index.html": "32436504c8decf560ea4899a741f2487ea420632203b61dc157e34c3967c2964"
+  },
+  "verification": {
+    "local_worker_build": "passed 17 assets",
+    "worker_feedback_api_mcp": "passed; expected simulated missing-table error returned503",
+    "immutable_hashes": "all20 historical files and new2 hashes preserved on rerun",
+    "novelty_cards": 8,
+    "counts": "2+2+2+1+1",
+    "selected_ids_no_prior_recommendations": "passed",
+    "feedback_readback": "reachable 50 entries latest72, no newer feedback",
+    "feedback_card_binding": "8 article.paper IDs and feedback.js loaded; live UI not browser-tested",
+    "publish_checkout": "all dated archives identical, feedback code/manifest/SQL journal preserved",
+    "publication": "async pending; no terminal success claimed, no status polling per Sites skill"
+  },
+  "publication": {
+    "id": "appgprj_6af30d47f760819190d37611f66f6371~appgdep_adf91435b8a081919c83bff1aea3e440",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "title": "Research Daily · 学术早报",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_d5c7fc2fd3608191816f0d190761f732",
+    "type": "publish",
+    "status": "pending",
+    "publication_stage": "publishing",
+    "is_async_publication": true,
+    "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site",
+    "has_mcp": null,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": null,
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-11-28T08:00:56.405374+00:00"
+  },
+  "site_source": {
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "checkout_path": "/private/tmp/rd-site28/.sites-checkout",
+    "commit_sha": "224fddd8cee6a5dde0663e76cb0cd1bee69dd676",
+    "archive": "/private/tmp/rd-site28/deployment.tar.gz"
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Micro-Edits: Computational Support for Fine-Scale Edits in Film",
+    "authors": [
+      "Nhan (Nathan) Tran",
+      "Hijung Valentina Shin",
+      "Abe Davis",
+      "Mackenzie Leake"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-02",
+    "venue": "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830545",
+    "source_url": "https://arxiv.org/html/2610.40653v1",
+    "source_name": "Official UIST2026 awards / accepted author manuscript",
+    "track": "hci_ubicomp_sensing",
+    "citations": 1,
+    "citation_source": "Crossref is-referenced-by-count (not global total)",
+    "citation_checked_at": "2026-11-16",
+    "venue_score": 9
+  },
+  {
+    "title": "Depth-Sensitive Optical Sensing for Non-Invasive Measurement of Human Muscle Activity",
+    "authors": [
+      "Kazunari Matsuo",
+      "D. S. V. Bandara",
+      "Hirofumi Nogami",
+      "Jumpei Arata"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-07-02",
+    "venue": "Sensors",
+    "work_type": "journal-article",
+    "doi": "10.3390/s26134172",
+    "source_url": "https://www.mdpi.com/1424-8220/26/13/4172",
+    "source_name": "Sensors2026 issue13 / temporary optical focus supplemental discovery",
+    "track": "hci_ubicomp_sensing",
+    "citations": 0,
+    "citation_source": "Crossref is-referenced-by-count (not global total)",
+    "citation_checked_at": "2026-11-16",
+    "venue_score": 6
+  }
+]

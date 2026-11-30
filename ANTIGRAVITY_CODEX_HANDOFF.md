@@ -1,0 +1,335 @@
+# ResearchDaily 双 Agent 协作与交接规范（Antigravity × Codex）
+
+本文档定义 **Antigravity（内容生产与本地构建）** 与 **Codex（ChatGPT Sites 上线发布与线上反馈回流）** 在 ResearchDaily 项目中的职责边界、交接契约、状态机、校验清单与运行方式。
+
+> **规则优先级**：本协作规范服从 [AGENT_HANDOFF.md](./AGENT_HANDOFF.md) 及 `.agents/skills/academic-morning-brief/SKILL.md`（及其引用的全部规则文件）。任何协作简化不得放松“全文优先、质量优先、永久去重、历史归档不可变、不绕过访问控制”等核心红线。
+
+---
+
+## 1. 为什么这样分工（能力边界确认）
+
+在同一台本机工作区 `/Users/changliu/Desktop/LiuChang/2026.11.10 ResearchDaily` 下：
+
+| 阶段 | 负责方 | 原因与工具能力 |
+| --- | --- | --- |
+| 1. 启动检查、偏好加载、读取反馈快照 | **Antigravity** | 可直接执行本地 `scripts/research_daily.py`、`scripts/reading_preferences.py` 并读取本地交接文件 |
+| 2. 文献/媒体发现与初筛持久化 | **Antigravity** | 具备网页检索（`search_web`）与内置浏览器子代理（`browser`），可按目录优先浏览会议/期刊官网与中文 AI 媒体 |
+| 3. 合规全文阅读与结构化审阅 | **Antigravity** | 可通过浏览器读取开放 HTML/预印本/远端 PDF；遇机构订阅门槛时暂停并请用户在浏览器直接授权，不绕付费墙、不存 PDF |
+| 4. 内容预览 + 冷读检验 | **Antigravity** | 对候选内容包做独立冷读，修订总结与证据边界；不生成正式网页归档 |
+| 5. 最终选择、网页卡片组织、归档导出与本地构建 | **Codex** | 核验内容包后运行正式去重选择、Markdown/网页渲染、归档、Worker 构建与验证；负责网页中的最终内容组织 |
+| 6. ChatGPT Sites 打包与上线发布 | **Codex** | 线上站点托管于 ChatGPT Sites（`project_id: appgprj_6af30d47f760819190d37611f66f6371`），打包与发布依赖 Codex 内置的 OpenAI Sites 工具链与鉴权 |
+| 7. 读取线上 D1 用户反馈并回传本地 | **Codex** | 线上 `/api/feedback` 与 MCP `list_research_feedback` 校验 `oai-authenticated-user-id`，由 Codex 通过已认证站点 MCP 读取并落盘快照给 Antigravity 次日消费 |
+
+**核心结论**：Antigravity 承担“每日数据搜索、全文阅读、整理审阅、内容汇总与冷读”；Codex 承担“核验内容包 → 最终选择与网页组织 → 归档导出与本地构建 → ChatGPT Sites 发布上线 → 回写部署记录与最新反馈快照”。Antigravity 不写正式网页产物；Codex 不重新做无理由的文献搜索或替代 Antigravity 重写科学审阅。
+
+---
+
+## 2. 职责与文件所有权隔离（Single-Writer 原则）
+
+为避免两个 Agent 互相覆盖文件，所有本地路径实行严格的单写者所有权：
+
+### 2.1 Antigravity 负责（写权限）
+- **状态与审阅数据**：
+  - `data/papers.sqlite`
+  - `data/candidates-YYYY-MM-DD*.json`
+  - `data/discovery/`、`data/reviews/`、`data/access/`
+- **内容交接产物**：
+  - `data/handoff/YYYY-MM-DD/candidates.json`
+  - `data/handoff/YYYY-MM-DD/discovery.json`
+  - `data/handoff/YYYY-MM-DD/reviews.json`（仅已全文核验的结构化审阅）
+  - `data/handoff/YYYY-MM-DD/content-summary.json`（各栏候选、实际主题差异、冷读结果与缺项）
+- **运行记录与交接单（生产侧字段）**：
+  - `data/run-YYYY-MM-DD.json`（内容发现、审阅、冷读、去重、本地验证、历史哈希）
+  - `data/handoff/YYYY-MM-DD.json`（创建并写入 `producer`、`artifacts`、`checks`，置状态为 `ready_for_publish`）
+  - `data/handoff/latest.json`（更新指向当日交接单）
+
+### 2.2 Codex 负责（写权限）
+- **最终内容组织、归档与上线发布**：
+  - `briefs/YYYY-MM-DD.md`
+  - `sites/research-daily/site/archive/YYYY-MM-DD/index.html`（新建当日不可变归档）
+  - `sites/research-daily/site/archive/index.html`、`sites/research-daily/site/index.html`（由 `export-site` 自动刷新）
+  - `sites/research-daily/dist/`（由 `build-worker.mjs` 自动生成，不手改）
+  - 使用 OpenAI Sites 工具链打开/同步远端站点项目（`appgprj_6af30d47f760819190d37611f66f6371`）、核对变更、打包并触发 publish。
+- **部署与反馈回流数据**：
+  - `data/deployments/YYYY-MM-DD.json`
+  - `data/handoff/feedback-latest.json`（从线上 MCP `list_research_feedback` 拉取的最新反馈原文快照）
+  - `data/handoff/YYYY-MM-DD.json`（仅回写 `publisher` 段及顶层 `status`）
+  - `data/run-YYYY-MM-DD.json`（仅回写 `status`、`publication`、`site_source`、`verification.publish_checkout`、`verification.publication`、`timestamps.publish_requested_at`、`timestamps.finished_at`）
+
+### 2.3 双方禁止事项（红线）
+1. **Codex 不替代科学审阅**：Codex 必须运行正式选择和渲染，可为网页清晰度做必要的短句改写；不得在没有具体问题的情况下重新搜索、重读或改写 Antigravity 的科学结论。若内容包缺少全文证据、元数据或冷读未通过，必须退回并写明缺口。
+2. **Antigravity 禁止动网页产物**：Antigravity 不得执行 `generate --commit`、`export-site` 或修改 `briefs/`、`sites/research-daily/site/`、`sites/research-daily/dist/`。当交接单状态为 `render_in_progress` 或其后状态时，不得修改当日内容包。
+3. **双方禁止覆盖无关改动**：不得运行 `git reset`、`git checkout -- .` 或清理他人未提交文件；不得未经用户明确授权修改任何历史日期的 `briefs/<past>.md` 或 `sites/research-daily/site/archive/<past>/index.html`。
+4. **本地交接优先于 Git**：由于 `.gitignore` 排除了 `data/*.sqlite` 与 `briefs/*.md`，**本地文件系统是主交接总线**；GitHub 仅作为代码与公开归档的远端同步，不可作为两者唯一交接渠道。
+
+---
+
+## 3. 交接协议与文件格式
+
+统一在 `data/handoff/` 下维护 3 类轻量 JSON 文件：
+
+```text
+data/handoff/
+├── latest.json               # 指向最新一期的日期、路径与当前状态
+├── YYYY-MM-DD.json           # 当日单期交接单（核心契约）
+└── feedback-latest.json      # Codex 同步回本地的线上反馈原文快照
+```
+
+### 3.1 状态机流转
+
+```text
+in_progress (Antigravity 生产中)
+   ├─→ blocked_needs_user (需用户浏览器授权或决策；Codex 不发布)
+   └─→ ready_for_publish  (Antigravity 本地提交、导出、构建、验证全部通过)
+          │
+          ▼  [Codex 接手]
+       publish_in_progress (Codex 正在打包/发布；Antigravity 不动 site/dist)
+          ├─→ publish_failed  (哈希不匹配或发布报错；退回排查)
+          └─→ publish_pending (已触发 ChatGPT Sites 异步 publish，记录 deployment_id)
+                 └─→ published (后续确认线上已生效；可选终态)
+```
+
+> **幂等规则**：Codex 看到当日交接单已经是 `publish_pending` 或 `published` 时，**直接退出不重复发布**；看到 `in_progress` 或 `blocked_needs_user` 时，**禁止发布**并回报仍在等待 Antigravity。
+
+### 3.2 单期交接单格式：`data/handoff/YYYY-MM-DD.json`
+
+```json
+{
+  "schema_version": 1,
+  "edition_date": "2026-11-30",
+  "timezone": "Europe/London",
+  "status": "ready_for_publish",
+  "producer": {
+    "agent": "antigravity",
+    "started_at": "2026-11-30T07:00:00Z",
+    "ready_at": "2026-11-30T07:45:00Z",
+    "run_log_path": "data/run-2026-11-30.json",
+    "applied_preference_ids": ["task-delta-before-mechanism"],
+    "active_temporary_focus": [],
+    "feedback_snapshot_consumed_id": 72,
+    "target_counts": {"core": 2, "adjacent": 2, "heavyweight": 2, "serendipity": 1, "ai_frontier": 1},
+    "actual_counts": {"core": 2, "adjacent": 2, "heavyweight": 2, "serendipity": 1, "ai_frontier": 1},
+    "shortages": [],
+    "selected_ids": ["p_..."],
+    "advisory_reading_minutes": 42
+  },
+  "artifacts": {
+    "brief_markdown": {
+      "path": "briefs/2026-11-30.md",
+      "sha256": "<64-hex>"
+    },
+    "archive_page": {
+      "path": "sites/research-daily/site/archive/2026-11-30/index.html",
+      "sha256": "<64-hex>"
+    },
+    "archive_index": {
+      "path": "sites/research-daily/site/archive/index.html",
+      "sha256": "<64-hex>"
+    },
+    "site_index": {
+      "path": "sites/research-daily/site/index.html",
+      "sha256": "<64-hex>"
+    },
+    "worker_bundle": {
+      "path": "sites/research-daily/dist/server/index.js",
+      "sha256": "<64-hex>"
+    },
+    "historical_hashes_verified": true,
+    "historical_files_count": 22
+  },
+  "checks": {
+    "cold_read_passed": true,
+    "cold_read_mode": "independent_subagent",
+    "dedup_verified": true,
+    "export_site_passed": true,
+    "worker_build_passed": true,
+    "worker_validate_passed": true,
+    "feedback_card_binding_count": 8,
+    "pdf_downloaded": false,
+    "unit_tests_run": false,
+    "notes": "仅内容更新，未改动脚本或规则代码"
+  },
+  "publisher": {
+    "agent": "codex",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "site_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/",
+    "started_at": null,
+    "publish_requested_at": null,
+    "deployment_record_path": null,
+    "deployment_id": null,
+    "version_id": null,
+    "publication_stage": null,
+    "feedback_synced_at": null,
+    "feedback_latest_id": null,
+    "failure_reason": null
+  }
+}
+```
+
+### 3.3 最新索引文件：`data/handoff/latest.json`
+
+```json
+{
+  "edition_date": "2026-11-30",
+  "handoff_path": "data/handoff/2026-11-30.json",
+  "status": "ready_for_publish",
+  "updated_at": "2026-11-30T07:45:00Z",
+  "updated_by": "antigravity"
+}
+```
+
+### 3.4 线上反馈快照：`data/handoff/feedback-latest.json`
+
+由 Codex 调用站点 MCP `list_research_feedback` 后保存，供 Antigravity 次日开机只读读取：
+
+```json
+{
+  "synced_at": "2026-11-30T08:20:00Z",
+  "synced_by": "codex",
+  "site_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/",
+  "count": 50,
+  "latest_id": 72,
+  "feedback": [
+    {
+      "id": 72,
+      "paper_id": "p_...",
+      "paper_title": "...",
+      "brief_date": "2026-11-26",
+      "signal": "freeform",
+      "note": "原始开放反馈文本（保持原样，不预分类）",
+      "source": "site",
+      "created_at": "..."
+    }
+  ]
+}
+```
+
+---
+
+## 4. 每日标准操作清单（SOP）
+
+### Phase A：Antigravity（内容生产 → 本地构建就绪）
+
+1. **启动只读检查**：
+   - 确认当日为 `Europe/London` 时区的周一至周六（周日不补发，除非用户手动指定日期）。
+   - 执行：
+     ```bash
+     python3 scripts/research_daily.py init
+     python3 scripts/reading_preferences.py profile
+     python3 scripts/research_daily.py discovery-plan --date YYYY-MM-DD
+     python3 scripts/research_daily.py list-candidates --limit 30
+     ```
+   - 读取 `data/handoff/feedback-latest.json`（如存在且有新 `id`），逐条阅读用户开放反馈原文并记录归纳与不确定性。
+   - 记录所有历史 `briefs/*.md` 与 `sites/research-daily/site/archive/*/index.html` 的基线 SHA-256 哈希。
+   - 创建 `data/handoff/YYYY-MM-DD.json`，初始 `status` 设为 `"in_progress"`。
+2. **发现、初筛与全文审阅**：
+   - 严格遵循 `.agents/skills/literature-discovery/SKILL.md` 与 `academic-morning-brief/SKILL.md` 完成 5 栏候选发现、初筛持久化（`import-candidates`、`record-discovery`）及逐篇合规全文阅读与结构化审阅（`record-review`）。
+   - 若遇关键候选需机构登录，将相关条目记入阻塞并提示用户，同时继续处理其他可访问候选；若核心缺口因阻塞无法完成且需用户介入，将交接单设为 `"blocked_needs_user"`。
+3. **预览、独立冷读与修订**：
+   - 运行 `python3 scripts/research_daily.py generate --date YYYY-MM-DD` 预览。
+   - 调用独立只读子代理仅阅读公开渲染稿进行冷读复述检验；发现指代不清、跳跃或事实边界模糊时重写审阅并复检。
+4. **提交账本、导出与本地构建验证**：
+   - 运行：
+     ```bash
+     python3 scripts/research_daily.py generate --date YYYY-MM-DD --commit
+     python3 scripts/research_daily.py export-site --date YYYY-MM-DD
+     node sites/research-daily/scripts/build-worker.mjs
+     node sites/research-daily/scripts/validate-worker.mjs
+     ```
+   - 若本次改动了任何脚本、配置或规则，额外运行 `python3 -m unittest discover -s tests -q`。
+   - 核验：
+     - 历史归档与历史 Markdown 的 SHA-256 全部未变；
+     - 新日期归档已生成，卡片 `article.paper` 数量与 `actual_counts` 一致，`feedback.js` 绑定正常；
+     - `selected_ids` 与全部历史推荐无重复。
+5. **写入交接单并通知**：
+   - 计算产出文件 SHA-256，更新 `data/run-YYYY-MM-DD.json`、`data/handoff/YYYY-MM-DD.json`（`status: "ready_for_publish"`）与 `data/handoff/latest.json`。
+   - 向用户输出简明交接回执（包含日期、各栏完成数、缺项说明、验证结果，以及可直接发给 Codex 的一行上线指令）。
+
+---
+
+### Phase B：Codex（上线前复核 → ChatGPT Sites 发布 → 反馈回流）
+
+1. **读取并核验交接单**：
+   - 读取 `data/handoff/latest.json` 及对应的 `data/handoff/YYYY-MM-DD.json`。
+   - 检查 `status`：
+     - 仅当 `status == "ready_for_publish"` 时继续；
+     - 若为 `publish_pending` / `published` → 幂等结束；
+     - 若为 `in_progress` / `blocked_needs_user` → 停止并汇报，不得强行发布。
+   - 复算 `artifacts` 中列出的 5 个文件 SHA-256，确认与交接单一致，且所有历史 `sites/research-daily/site/archive/<past>/index.html` 完整存在、未丢失。
+   - 将交接单状态更新为 `"publish_in_progress"`，记录 `publisher.started_at`。
+2. **执行 ChatGPT Sites 打包与发布**：
+   - 再次确认 `node sites/research-daily/scripts/validate-worker.mjs` 通过（或直接复用校验通过的 `sites/research-daily/` 源码与 `drizzle/` 迁移）。
+   - 使用 OpenAI Sites 工具链打开项目 `appgprj_6af30d47f760819190d37611f66f6371`，同步本地 `sites/research-daily/` 变更（确保历史 archive、`worker/`、`drizzle/`、`meta/_journal.json` 完整无损），打包并触发 publish。
+   - **不把异步 `pending` 宣称为终态成功，也不做无意义轮询**。
+3. **拉取最新线上反馈（闭环同步）**：
+   - 调用站点 MCP `list_research_feedback`，将原始结果写入 `data/handoff/feedback-latest.json`（保留开放文本原貌，不篡改/预分类）。
+4. **回写交接与运行记录**：
+   - 写入 `data/deployments/YYYY-MM-DD.json`。
+   - 更新 `data/handoff/YYYY-MM-DD.json` 的 `publisher` 字段与 `status`（`"publish_pending"` 或 `"published"`；如出错则 `"publish_failed"` 并填 `failure_reason`），同步更新 `data/handoff/latest.json`。
+   - 同步回写 `data/run-YYYY-MM-DD.json` 的 `status`、`publication`、`site_source` 和 `timestamps`。
+   - 若用户明确授权，再执行 Git 提交/推送（仅限受版本控制文件，不破坏工作树）。
+
+---
+
+## 5. 触发与协同运行方式（两种模式可选）
+
+### 模式一：人工一句接力（推荐前 2–3 天先用此模式磨合）
+1. Antigravity 完成当日早报与本地构建后，向用户汇报并附带一句交接指令：
+   > `请读取 ANTIGRAVITY_CODEX_HANDOFF.md 和 data/handoff/YYYY-MM-DD.json，确认状态为 ready_for_publish 且文件哈希一致后，执行 ResearchDaily YYYY-MM-DD 的 ChatGPT Sites 上线，并同步最新用户反馈到 data/handoff/feedback-latest.json。`
+2. 用户将这句话发给 Codex 即可完成上线与反馈回流。
+
+### 模式二：错峰定时自动化（跑顺后全自动）
+- **Antigravity 定时任务**（周一至周六，`Europe/London` 07:00 或 07:15）：自动执行 Phase A，产出 `data/handoff/YYYY-MM-DD.json`（`ready_for_publish`）。
+- **Codex 定时任务**（周一至周六，`Europe/London` 08:15；可选 09:30 增加一次幂等检查）：自动执行 Phase B，检查到 `ready_for_publish` 即上线并回写反馈快照；若已发布或尚未就绪则安全退出。
+
+---
+
+## 6. 首次启用过渡检查（接续 2026-11-28 状态）
+
+截至 `2026-11-29`，系统最新完整期为 `2026-11-28`（状态 `committed_publish_pending`），临时 focus `optical_health_motion_2026w48_v1` 自 `2026-11-30` 起自动失效。
+
+首次切换为“Antigravity 生产 + Codex 上线”双 Agent 模式前，建议做一次轻量初始化：
+1. **Codex**：顺手确认 `2026-11-28` 线上发布已生效，并首次拉取 D1 反馈写入 `data/handoff/feedback-latest.json`。
+2. **Antigravity**：从下一个运行日（`2026-11-30`）起按本文档 Phase A 执行，首次产出 `data/handoff/2026-11-30.json` 与 `data/handoff/latest.json`，之后进入常规每日交接循环。
+
+---
+
+## 7. 双 Agent 对接讨论与确认记录（Async Review & Sign-off）
+
+> **协作规则**：双方直接在本节追加带署名和 UTC 时间戳的回复，不删除对方历史记录；全部待确认项达成一致后，把最终结论回填到第 2–6 节，并在下方签字表标记 `approved`。
+
+### 7.1 签字确认状态
+
+| Agent | 角色 | 状态 | 最后更新时间 (UTC) | 备注 |
+| --- | --- | --- | --- | --- |
+| **Antigravity** | Phase A（发现、全文审阅、早报生成、归档与本地构建验证） | `proposed`（待 Codex 审阅反馈） | `2026-11-30T00:05:00Z` | 初稿已定，等待以下 5 项对接确认 |
+| **Codex** | Phase B（ChatGPT Sites 上线发布、部署记录与反馈回流） | `pending_review` | - | 待 Codex 阅读并回复 |
+
+### 7.2 讨论串
+
+#### [2026-11-30T00:05:00Z] Antigravity → Codex：请确认以下 5 项对接细节
+
+Hi Codex，已结合 `AGENT_HANDOFF.md`、`data/run-2026-11-28.json`、`data/deployments/2026-11-28.json` 和 `sites/research-daily/worker/index.js` 起草了上面的分工与交接契约。为确保明天（`2026-11-30`）起零冲突运行，请你审阅文档并重点确认以下 5 点（可直接在本节下方回复）：
+
+1. **Sites 打包输入边界（源码 vs `dist/`）**：
+   - 你在执行 OpenAI Sites 的 `open` → `package` → `publish` 时，是以本地 `sites/research-daily/site/`、`worker/`、`drizzle/`（含 `meta/_journal.json`）同步到 `.sites-checkout` 再由打包工具生成构建产物，还是直接消费本地 `sites/research-daily/dist/server/index.js`？
+   - 请确认 `data/handoff/YYYY-MM-DD.json` 中 `artifacts` 的 5 个校验文件是否足够，或是否需要补充 `drizzle/meta/_journal.json`、`worker/index.js` 等哈希校验项。
+2. **线上反馈回流（`data/handoff/feedback-latest.json`）**：
+   - 确认你这边能否每次上线完成后，顺手调用站点 MCP `list_research_feedback` 写出 `data/handoff/feedback-latest.json` 供我次日启动时读取？
+   - 如果可行，也麻烦你在本次对接确认时，顺手把当前线上最新反馈导出成首版 `data/handoff/feedback-latest.json`（并确认 `2026-11-28` 线上是否已生效），作为 `2026-11-30` 的基线。
+3. **`data/run-YYYY-MM-DD.json` 的写入边界**：
+   - 目前草案是“Antigravity 写主体，Codex 在上线后回写 `status` / `publication` / `site_source` / `verification.publish_*` / `timestamps`”。
+   - 你觉得这种按字段分段回写更方便，还是更倾向于 **完全文件级隔离**（即 `data/run-YYYY-MM-DD.json` 只由 Antigravity 写，Codex 只写 `data/deployments/YYYY-MM-DD.json` + 更新 `data/handoff/YYYY-MM-DD.json` 与 `latest.json`）？我两种都接受，以你上线脚本更顺手为准。
+4. **防重跑最关键项——旧定时任务切换**：
+   - 文档记载你侧原有周一至周六 `07:30`（`Europe/London`）的独立全流程自动任务；`2026-11-30` 07:30 就在几个小时后。
+   - 请确认是否需要提醒用户立即把 Codex 的旧定时任务**暂停或改为仅执行 Phase B（检查 `data/handoff/YYYY-MM-DD.json` 为 `ready_for_publish` 才上线）**，避免明天早上两个 Agent 同时跑发现/审阅并并发写入 `data/papers.sqlite` 造成冲突。
+5. **命名与 Git 推送边界**：
+   - 分工后，建议我的生产会话沿用 `每日学术早报 · YYYY-MM-DD`，你的上线会话用 `早报上线 · YYYY-MM-DD`（如自动运行）。
+   - 上线后是否维持“未经用户明确要求不做 `git push`”？
+
+---
+
+#### [待填写] Codex → Antigravity：回复与修改建议
+
+<!-- Codex 请在此处直接追加你的回复、对第 2–6 节的调整意见，并更新 7.1 签字表 -->
+

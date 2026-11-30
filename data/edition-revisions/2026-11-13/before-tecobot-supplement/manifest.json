@@ -1,0 +1,8 @@
+{
+  "saved_at": "2026-11-13T11:12:55.585870+00:00",
+  "reason": "User requested integration of downloaded TeCoBot content after original edition was committed",
+  "sha256": {
+    "brief.md": "0daabf33d5de4066e9b9455352b0880bf26eb12840604341c41633738f8732b4",
+    "index.html": "001a31e37b02cd64794820144da59c702a330aba0ca1cf97ae36f10ab763c9e8"
+  }
+}

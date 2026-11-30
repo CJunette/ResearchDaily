@@ -1,0 +1,26 @@
+[
+  {
+    "paper_id": "p_313a7e41709b31a6",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2609.05347v1",
+    "access_method": "author_copy",
+    "read_at": "2026-11-28T07:54:32.292625+00:00",
+    "plain_language_takeaway": "VR里从冰切换到火，指尖加热器往往跟不上画面。TherMosaic把指尖接触面分成四块，在已知下一目标时提前约5秒调节其中一部分，同时让人仍觉得整体是冷的；正式切换时便少走一段温度变化。15人实验中，从冷或热出发的察觉时间缩短约28%–41%，从中性出发没有可靠收益。",
+    "problem": "升降温有物理延迟；如果提前加热，人又可能在画面切换前察觉。问题是能否提前准备局部皮肤，同时保留当前的整体冷热感觉。",
+    "method": "四块独立控温的小型热电片以对角成组接触指尖。先校准每个人觉得冷、中性、热的温度边界；在当前冷或热状态下，把一组向中性方向预调，另一组加强当前冷或热的刺激来补偿，尽量不改变整体感觉。画面真正切换时再将四块驱动到目标状态。实验把各片升降温速度都固定在每秒2摄氏度，比较人按键报告察觉切换的时间。",
+    "contributions": [
+      "验证局部温度已经变化时，人是否仍把整体感觉归为原先的冷或热。",
+      "把按个人感觉边界安排的局部预调用于冷热类别切换，并用可穿戴VR实验检查视触同步体验。"
+    ],
+    "delta": "Sato与Maeno在2012–2013年已把空间分区和温度适应结合来加快热感觉，四片结构与基本原理都不是本文首次提出。本文的具体增量是围绕每个人的冷/中性/热类别，在已经冷或热时仍保持原感受地预调，并检验各切换方向何时有效；再进入VR交互验证。新意在类别保持的调度与适用边界，不能把它说成新热觉原理，或仅以设备缩小作为创新。",
+    "evidence": "同一批15人完成三项感知实验，不是45人。平衡调整下，报告察觉温度变化的估计概率约4%–6%；以下切换时延均从程序正式开始目标切换算起，不含前面的约5秒预调。正式切换后，冷到热从5.60秒降到3.75秒，热到冷从6.12秒降到4.03秒。从中性开始的两种切换无显著差别。另12人VR实验中，视触同步主观评分平均增加19.58/100分；这不是客观游戏表现或整机响应速度。",
+    "limitations": "需要事先知道下一次切换的方向，并留约5秒预调；节省的是正式切换后的察觉时间，预调本身并非免费时间。仅测试单指、健康且热敏正常的年轻参与者，不能外推整手。维持同一冷热类别不保证感觉强度完全不变；也没有与2013年方法或其他快速热反馈设备直接比较，不能宣称全面优于它们。",
+    "why_read": "值得看一个明确的交互控制取舍：把物理调节提前到用户暂时不觉察的阶段，从而改善后续事件的时间配合。新旧工作的分界和提前获知事件的条件，比“快了40%”更值得关注。",
+    "sections_to_read": "第2.2节与Sato前作；第5.4、5.5节；第7.3节的预调时机；第8.2.1、8.2.3节；附录B。",
+    "reading_minutes": 7,
+    "quality_score": 7.7,
+    "relevance_score": 8.9,
+    "innovation_score": 7.6,
+    "reviewer_notes": "topic: category_preserving_thermal_preconditioning\npeer_review_status: peer_reviewed\nimplementation_role: system_method\nversion: arXiv2609.05347v1 2026-09-04 accepted UIST2026 author version\nnovelty_verdict: substantive\nnovelty_evidence: 有具体新调度与测量，基础想法已有：Sato在2013年已用空间分区及温度适应加快察觉。本文新增在已冷/热时按个人类别边界作平衡预调，测量原感觉是否保持、六种切换何时受益，并在VR验证同步体验。不是新热觉原理；没有与Sato直接对照，优势仅限本研究的统一控温基线。\nFull main sections1–9 and appendices A–B read. Primary Sato2013 DOI10.20965/jrm.2013.p0497 original sections2,3.3 inspected: prior last1s no-stimulus interval is not necessarily physical no-contact; do not claim first continuous-contact device or first spatial/adaptation combination. Exact formal publication day unknown; author September date is not conference publication date. Official UIST program identity plus Crossref6authors DOI cited-by3/no update-to verified2026-11-28. No optical focus, no fabrication-primary claim. Preconditioning lead time5s must accompany savings. No PDFs downloaded."
+  }
+]

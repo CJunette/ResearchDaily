@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_ddf79158a8309c33",
+  "full_text_read": true,
+  "full_text_url": "https://www.nature.com/articles/s41746-026-03410-x",
+  "access_method": "open_access",
+  "read_at": "2026-11-20T07:53:46.342647+00:00",
+  "plain_language_takeaway": "即使先让医生独立判断，再看AI建议，医生也未必能发现AI正在持续出错。",
+  "problem": "人工监督常被当作AI故障的安全网，但可靠性逐渐下降时，独立判断是否真能保护医生的决策？",
+  "method": "预注册48人随机实验，24人先看AI、24人先独立听诊；40条心音分4块，人工设定建议正确率90%、60%、50%、0%，最后一块额外引入声图不一致。",
+  "contributions": [
+    "把持续恶化的系统可靠性纳入医疗人机监督实验。",
+    "直接检验先独立判断这一认知强制流程，而非只测信任态度。"
+  ],
+  "delta": "既有认知强制研究试图减少过度依赖 → 在专业听诊与逐渐恶化故障下是否成立不清楚 → 随机比较建议呈现顺序 → 本样本没有改善，末块先判断组反而更差 → 不能据此否定所有监督干预。",
+  "evidence": "联合正确率从81.45%降至58.33%；末块先AI组64.58%、先人组52.08%。仅12.5%自发提到可靠性下降，明确追问后37.5%。先人组独立判断表现稳定而信心下降，符合依赖问题；其心理因果机制仍是解释。",
+  "limitations": "48人中18人是最后一年医学生，不应全称资深医生。固定顺序、末块0%正确与声图不一致混杂，不能分离疲劳/顺序/故障类型。实验是孤立子任务，没有真实患者和额外临床信息；AI建议人为编辑；不能声称真实AI模型发生故障或临床结局受损。",
+  "why_read": "适合学习怎样把监督是否有效转化为可测的工作流问题；负结果直接提醒先答后看AI并非普遍有效。",
+  "sections_to_read": "Main Text结果与局限、Methods中刺激准备和分组、Fig1。",
+  "reading_minutes": 5,
+  "quality_score": 7.8,
+  "relevance_score": 8.8,
+  "innovation_score": 7.6,
+  "reviewer_notes": "topic: physician_ai_failure_oversight\npeer_review_status: peer_reviewed\ncontent_type: brief_communication\nFull main and all Methods read; supplementary sensitivity-only claims not independently verified and excluded. Crossref full authors/title/year verified2026-11-20 cited-by0, publisher3792Accesses same date. Main experiment not evidence of actual deployed model drift. Routing core: main contribution human oversight workflow evaluation; two UIST core retain conference-first."
+}

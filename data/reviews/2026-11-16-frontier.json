@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_69ca59f40cdb74c4",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2611.18543v1",
+  "access_method": "open_access",
+  "read_at": "2026-11-16T08:10:07.976Z",
+  "plain_language_takeaway": "一个人轮流教几个智能体后，训练时让“照着示范做”和“自己试”共同提建议，再学到能独立执行的策略；目前结果都来自模拟环境。",
+  "problem": "单人很难同时遥控整个机器人团队，单靠模仿又容易停在示范者水平；训练时有集中裁判，部署时怎样让各智能体独立行动？",
+  "method": "沿用R2BC轮流示范得到固定模仿策略，每个智能体同时提出模仿和强化学习动作，集中价值网络挑选组合。再用价值比较控制模仿损失，把有用动作教给独立策略。四个2—3智能体模拟任务各5个种子，另用一名作者的真实手柄示范复测一个任务。",
+  "contributions": [
+    "把单智能体IBRL的动作提议扩展为团队成员分别混合的组合。",
+    "加入随状态变化的模仿约束，缩小训练时集中决策与部署时独立策略的表现差距。"
+  ],
+  "delta": "IBRL早已让模仿策略持续提议，R2BC也已解决轮流示范；本文把两者接起来，并针对独立执行加入有条件的模仿。导航任务超过初始模仿策略的中位步数47k，对照122k与198k；这是环境交互步数优势，未报告等算力墙钟速度。",
+  "evidence": "去掉模仿约束会使某些任务独立策略明显落后于集中策略；成员混合只在Transport明显有效，并非所有任务都需要。真人示范共24回合、4,800步，超越初始模仿策略平均约123k步，对照约286k和296k；数据给各示范方法相同，支持受控设置的改进。",
+  "limitations": "仅模拟、仅2—3智能体，动作组合数为2的智能体数量次方，扩展困难。只用一名作者示范一个任务；需要预先给定奖励。本文每智能体3个价值网络，而基线只有1个，算力与估值稳定性未匹配；两项消融不单独识别软门控优于其他模仿损失。没有策略必然超过示范者或完全等价集中裁判的证明。",
+  "why_read": "新意是把示范策略作为训练中的持续参与者，再把集中选择转成可独立执行的控制器；适合追问哪些增益来自数据、选择机制还是额外价值网络。",
+  "sections_to_read": "图2与式8—9看训练和执行的区别；表1—2看不是处处占优的结果；第7—8节看单人示范和规模限制。",
+  "reading_minutes": 5,
+  "quality_score": 7.5,
+  "relevance_score": 8,
+  "innovation_score": 7.6,
+  "reviewer_notes": "topic: cooperative_imitation_bootstrap\npeer_review_status: unreviewed\nversion: arXiv2611.18543v1 (2026-11-13 18:50 UTC)\nstatus_verification: Earlier PhysCollaBot workshop version does not establish peer review for this full manuscript.\nprimary_contribution: ai_method\nfrontier_delta: 从固定团队模仿策略持续提出动作，集中评价成员组合并以条件模仿帮助分散执行；四任务5种子和移除组件实验支持部分交互效率增量，仍有价值网络数量混淆。\n完整主文1—9、全部正文图表及参考已读。文内提及Appendix C，但公开HTML和作者页未给该附录，远程PDF因10.8MB超读取上限不可读；不援引未见逐种子附录。主文报告协议、均值与误差足以评估此处有限结论。原始前身https://roboticsproceedings.org/rss20/p056.html核验IBRL，未发明IL与RL对立。arXiv和作者页2026-11-16无可靠引用/浏览计数，暂缺并非0；作者3名。主贡献算法而非交互用户研究，归AI新动向。"
+}

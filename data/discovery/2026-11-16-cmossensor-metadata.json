@@ -1,0 +1,201 @@
+{
+  "DOI": "10.1038/s41467-026-75707-0",
+  "title": [
+    "Multispectral image fusion via heterogeneous integration of broadband image sensor and sub‑Boltzmann Transistors on CMOS"
+  ],
+  "author": [
+    {
+      "given": "Anupom",
+      "family": "Devnath",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Batyrbek",
+      "family": "Alimkhanuly",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0009-1990-6914",
+      "authenticated-orcid": false,
+      "given": "Junseong",
+      "family": "Bae",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Minwoo",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jinsu",
+      "family": "Choi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Gisung",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Taemin",
+      "family": "Sim",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Seungwoo",
+      "family": "Moon",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hyunwoo",
+      "family": "Sohn",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3453-3940",
+      "authenticated-orcid": false,
+      "given": "Donguk",
+      "family": "Seo",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0999-1512",
+      "authenticated-orcid": false,
+      "given": "Sandeep Kumar",
+      "family": "Maurya",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9468-1692",
+      "authenticated-orcid": false,
+      "given": "Yoonmyung",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4701-2856",
+      "authenticated-orcid": false,
+      "given": "Seunghyun",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Nature Communications"
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        7,
+        22
+      ]
+    ]
+  },
+  "published-print": null,
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        7,
+        22
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "is-referenced-by-count": 0,
+  "update-to": null,
+  "relation": {},
+  "checked_at": "2026-11-16"
+}

@@ -1,0 +1,350 @@
+{
+  "date": "2026-11-14",
+  "started_at": "2026-11-14T07:41:14+00:00",
+  "timezone": "Europe/London",
+  "thread_rename": {
+    "status": "succeeded",
+    "title": "每日学术早报 · 2026-11-14"
+  },
+  "discovery_skill": "/Users/changliu/Desktop/LiuChang/2026.11.10 ResearchDaily/.agents/skills/literature-discovery/SKILL.md",
+  "applied_preference_ids": [],
+  "node": "/Users/changliu/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node",
+  "feedback": {
+    "retrieved_ids": [
+      21,
+      20,
+      19,
+      18,
+      17,
+      16,
+      15,
+      14,
+      13,
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "fully_read_new_notes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "prior_interpretations_reused_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stored_signal_ignored": true,
+    "signals": [
+      {
+        "id": 13,
+        "interpretation": "肯定引用核验及评估设计。"
+      },
+      {
+        "id": 14,
+        "interpretation": "打印内生感知有趣；关心跨形状精度及评价覆盖，自校准不能替代。"
+      },
+      {
+        "id": 15,
+        "interpretation": "创意工具亮点不明；追问普适价值，不推断排斥所有创造力。"
+      },
+      {
+        "id": 16,
+        "interpretation": "喜欢借全臂论文了解机器人基础；明确输入输出及采样、预测、QP分工。"
+      },
+      {
+        "id": 17,
+        "interpretation": "视觉工作难理解但有趣；先说训练什么、监督是什么、具体新意。"
+      },
+      {
+        "id": 18,
+        "interpretation": "脊髓调药离研究远，应归其他领域。"
+      },
+      {
+        "id": 19,
+        "interpretation": "仙人掌归其他领域，话题有趣；不改主题权重。"
+      },
+      {
+        "id": 20,
+        "interpretation": "肯定该篇其他领域选择；对替代工具和保存偏差有疑问，不推断固定考古偏好。"
+      },
+      {
+        "id": 21,
+        "interpretation": "ReTrace像HCI但尚可；关心静态工作流的准确、鲁棒性、陌生场景。"
+      }
+    ]
+  },
+  "stages": [
+    {
+      "stage": "first_complete_review",
+      "at": "2026-11-14T08:31:40.182873+00:00",
+      "paper_ids": [
+        "p_cc25362fd060595d"
+      ]
+    },
+    {
+      "stage": "reviews_complete",
+      "at": "2026-11-14T12:31:06.041703+00:00",
+      "completed_new_reviews": 9
+    },
+    {
+      "stage": "local_and_checkout_validation_passed",
+      "at": "2026-11-14T12:52:54.739819+00:00"
+    },
+    {
+      "stage": "publication_and_feedback_verified",
+      "at": "2026-11-14T12:54:43.520045+00:00"
+    }
+  ],
+  "access_attempts": [
+    {
+      "doi": "10.1038/s44460-026-00148-7",
+      "route": "authorized existing Chrome institutional session",
+      "result": "University of Cambridge access unavailable; preview only"
+    },
+    {
+      "doi": "10.1038/s44460-026-00157-6",
+      "route": "authorized existing Chrome session",
+      "result": "full text visible; incomplete reading; not reviewed"
+    },
+    {
+      "action": "save webpage",
+      "result": "automatic approval rejected; no save occurred",
+      "reason": "online reading authorized, local subscription content saving not authorized"
+    },
+    {
+      "candidate": "Print & Place",
+      "routes": [
+        "ACM403",
+        "HPI author PDF remote reader20MB size limit"
+      ],
+      "result": "replaced; no review/PDF retained"
+    },
+    {
+      "candidate": "TeethMark",
+      "routes": [
+        "ACM inaccessible",
+        "author Dropbox raw/dl remote unreadable"
+      ],
+      "result": "replaced; no review"
+    },
+    {
+      "candidate": "CapFM",
+      "routes": [
+        "ACM listing403",
+        "author laboratory PDF remote readable"
+      ],
+      "result": "full review saved"
+    },
+    {
+      "candidate": "RSS p007 co-training",
+      "routes": [
+        "official remote PDF unreadable",
+        "arXivv1 HTML readable"
+      ],
+      "result": "full review saved"
+    }
+  ],
+  "counts": {
+    "core": {
+      "scoped_candidate_titles": 14,
+      "full_reviews": 3,
+      "access_blocked": 6,
+      "unfinished": 5,
+      "scientific_rejections": 0
+    },
+    "adjacent": {
+      "scoped_candidate_titles": 14,
+      "full_reviews": 2,
+      "access_blocked": 0,
+      "unfinished": 12,
+      "scientific_rejections": 0
+    },
+    "heavyweight": {
+      "scoped_candidate_titles": 10,
+      "full_reviews": 2,
+      "access_blocked": 1,
+      "unfinished": 7,
+      "scientific_rejections": 0
+    },
+    "serendipity": {
+      "active_candidates": 1,
+      "full_reviews": 1,
+      "access_blocked": 0,
+      "unfinished": 0,
+      "scientific_rejections": 0
+    },
+    "ai_frontier": {
+      "scoped_candidate_titles": 6,
+      "full_reviews": 1,
+      "access_blocked": 0,
+      "unfinished": 4,
+      "status_ineligible": 1,
+      "scientific_rejections": 0
+    }
+  },
+  "publication": {
+    "status": "succeeded",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "commit_sha": "9710d1ef9024aed3d9a7935d2783766216c98abe",
+    "deployment_id": "appgdep_6af859b2b7bc819183e657d5936219cb",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_5c3193054f3c8191aa20b2c1e43ec3b8",
+    "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/archive/2026-11-14/",
+    "audience": "owner-only preserved",
+    "postpublication_feedback": {
+      "healthy": true,
+      "count": 21,
+      "ids": [
+        21,
+        20,
+        19,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    }
+  },
+  "historical_hashes": {
+    "briefs/2026-11-10.md": "9be715477cdc7d759377032472c8f85488c7b5dfc1fa7b2a27a1a1baff0321e4",
+    "briefs/2026-11-11.md": "9d98f5c4c8610cc0274ab54988a8c4c5d84aa7ca183da1b27512b97e85d79131",
+    "briefs/2026-11-12.md": "bc81d431509b10c5664aea07ec6878f10a21b42e06c2682a74925a8a3f166c8d",
+    "briefs/2026-11-13.md": "a25d271ab6d438b26896418b1160266665a281c6119477e655b1b77f166c2fe9",
+    "sites/research-daily/site/archive/2026-11-10/index.html": "55cf70ef1ab8399c64b5d7eeffb9dfd63d7a151078a1eb7ece09b4604afe62c2",
+    "sites/research-daily/site/archive/2026-11-11/index.html": "08dcab74c0caf0449133a0f97597d03a0612416f0cc93e1f94c3924970c2651d",
+    "sites/research-daily/site/archive/2026-11-13/index.html": "5c33be6799c0ec6c7762e987ff6bbdb6a1bf9b402cc4bad30bc2b94bed0957b1",
+    "sites/research-daily/site/archive/2026-11-12/index.html": "42c2b68e8a0fc69bb0cf0f55abec5a3a6243ecb7bab5b93f74d96cc20a6c82f3"
+  },
+  "discovery_plan_file": "data/discovery/2026-11-14-screening-plan.json",
+  "institutional_access_authorization": {
+    "authorized": true,
+    "scope": [
+      "10.1038/s44460-026-00148-7",
+      "10.1038/s44460-026-00157-6"
+    ],
+    "existing_browser_only": true
+  },
+  "reviewed_paper_ids": [
+    "p_cc25362fd060595d",
+    "p_353bf01a01efe4bc",
+    "p_c979ab44c44902ab",
+    "p_79546eabda1a4316",
+    "p_ab2d5a102a63fe84",
+    "p_afa86f79aaf0379f",
+    "p_1c03dcd14aa886a0",
+    "p_ea031b77e810eac6",
+    "p_0be73fb3448eb344"
+  ],
+  "stopping_reason": "Required3+2+2+1 and optionalAI1 fulfilled; topic and heavyweight direct relevance coverage satisfied, no elapsed-time cutoff.",
+  "discovery_handoff": "data/discovery/2026-11-14-handoff.json",
+  "count_scope_note": "Route scopes are operational, not a disjoint census: Nature Communications digitaldivide is also included in journal homepage scope. Only completed canonical reviews count for quotas. UIST blocked6 includes TeethMark and InvisiSpeech access attempts; unimported title-only leads retained in screening plan, not represented as scientific rejections.",
+  "rotation": {
+    "last_editions": [
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13"
+    ],
+    "primary": [
+      "Nature Electronics",
+      "Nature Machine Intelligence",
+      "Nature Sensors",
+      "Nature"
+    ],
+    "supplementary": [
+      "Nature Communications"
+    ],
+    "homepage_access_failures": [
+      "Nature Human Behaviour",
+      "Nature Medicine",
+      "npj Digital Medicine"
+    ],
+    "conference_fallback": "RSS2026 July13 within180days",
+    "ai_window": [
+      "2026-10-15",
+      "2026-11-14"
+    ]
+  },
+  "edition_audit": {
+    "issue": "Imported unconfigured track other_fields persisted because re-import does not update track; plastic paper incorrectly selected adjacent and other-field0",
+    "intended_counts": {
+      "core": 3,
+      "adjacent": 2,
+      "heavyweight": 2,
+      "serendipity": 1,
+      "ai_frontier": 1
+    },
+    "draft": "/Users/changliu/Desktop/LiuChang/2026.11.10 ResearchDaily/data/drafts/2026-11-14-correction.md",
+    "original_saved_untouched": true,
+    "at": "2026-11-14T12:32:17.853530+00:00",
+    "correction_authorized": true,
+    "snapshot": "/Users/changliu/Desktop/LiuChang/2026.11.10 ResearchDaily/data/edition-revisions/2026-11-14/before-routing-correction",
+    "corrected_at": "2026-11-14T12:51:09.830292+00:00"
+  },
+  "actual_committed_counts": {
+    "core": 3,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "serendipity": 1,
+    "ai_frontier": 1
+  },
+  "reader_minutes": 52,
+  "historical_hash_check": "8 previous Markdown/archive artifacts unchanged",
+  "checks": [
+    "All nine canonical reviews true and quality>=7",
+    "Five sections visible; nine stable feedback card IDs",
+    "Current correction authorized, original snapshot retained",
+    "Workspace Worker build/validate passed",
+    "Checkout Worker build/validate passed; missing-table stderr intentional negative test"
+  ],
+  "artifacts": {
+    "markdown": "/Users/changliu/Desktop/LiuChang/2026.11.10 ResearchDaily/briefs/2026-11-14.md",
+    "archive": "/Users/changliu/Desktop/LiuChang/2026.11.10 ResearchDaily/sites/research-daily/site/archive/2026-11-14/index.html",
+    "markdown_sha256": "3954a5db2559636797a6a8554e186c115234f0e7544c2cfe8dc401b0a74c77f7",
+    "archive_sha256": "dc1a5259f8dbd238840ad75438e13bd917223ce736b57fd567fec635ef776c3b",
+    "site_checkout": "/private/tmp/rd-site-20261114/.sites-checkout"
+  },
+  "finished_at": "2026-11-14T12:54:43.520045+00:00",
+  "duration_minutes": 313.49,
+  "duration_policy": "Diagnostics only; no elapsed-time cutoff used.",
+  "idempotency_check": "generate --commit and export-site reused corrected edition; Markdown/archive hashes unchanged",
+  "pending_work": "Requirements fulfilled; broader catalog batches and incomplete/unserved candidates remain queued, not rejected or field-exhausted. Authorized Nature Sensors muscle full text still needs complete reading; olfaction institution unavailable. Prior TeCoBot missing supplement remains unchanged."
+}

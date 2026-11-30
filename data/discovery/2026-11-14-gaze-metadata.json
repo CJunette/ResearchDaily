@@ -1,0 +1,66 @@
+{
+  "DOI": "10.1145/3830398.3830650",
+  "title": [
+    "Integrating Visual and Acoustic Modalities for Near-Eye Gaze Tracking"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0009-0008-4679-0454",
+      "authenticated-orcid": false,
+      "given": "Yuhan",
+      "family": "Ma",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "State Key Lab. of VR Technology and Systems, Beihang University, Beijing, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9064-7964",
+      "authenticated-orcid": false,
+      "given": "Feng",
+      "family": "Lu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "State Key Lab. of VR Technology and Systems, Beihang University, Beijing, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "type": "proceedings-article",
+  "container-title": [
+    "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+  ],
+  "is-referenced-by-count": 0,
+  "update-to": null,
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3830398.3830650",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ]
+}

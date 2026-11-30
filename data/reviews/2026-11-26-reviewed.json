@@ -1,0 +1,74 @@
+[
+  {
+    "full_text_read": true,
+    "access_method": "open_access",
+    "read_at": "2026-11-26T10:23:52.262422+00:00",
+    "paper_id": "p_67edf9b3cb69ce09",
+    "full_text_url": "https://arxiv.org/html/2604.11067v2",
+    "plain_language_takeaway": "把工作时随手记下的判断变成能检查和修改的AI上下文，让用户看见AI究竟依据什么理解任务。",
+    "problem": "自动记录屏幕知道用户做了什么，却未必知道用户为什么在意；聊天记录又难持续整理。",
+    "method": "先用10人研究探索片段加笔记，再用12人交叉对照比较有无可编辑上下文画布，两组保留片段捕捉与聊天。另在回答明显不同时盲选带或不带笔记的回答。",
+    "contributions": [
+      "将用户当下的判断与原始片段绑定，并把同一记忆结构变成可操作画布。",
+      "对照保留捕捉能力，单独检验画布对任务意识与控制感的作用。"
+    ],
+    "delta": "Memolet可重用旧对话，Sensecape组织模型输出；本文把正在形成的用户判断直接接入可编辑的AI记忆。画布相对时间线提高自报任务意识与控制感，但没有证明客观任务质量提高。",
+    "evidence": "12人任务意识5.67对4.33，控制感5.58对4.00（7分制）。平均约48%问题触发盲选，触发的回答对中78.1%偏好带笔记版本；该比例不能推广到全部问题。",
+    "limitations": "30分钟单次任务、小样本与自报量表；六项检验未见多重比较校正。截图噪声和整理负担仍在；隐藏卡片仍可被检索，画布也不是模型全部内部状态的透明视图。",
+    "why_read": "UIST 2026；本次读2026-08-18作者v2，正式出版精确日未确认。可借鉴把用户判断、系统解释与可纠正记忆连接起来的交互机制，以及控制捕捉能力的对照设计。",
+    "sections_to_read": "第4节记忆与画布，第5节基线、第6节结果；附录A–C检索和盲选触发规则。",
+    "reading_minutes": 6,
+    "quality_score": 7.7,
+    "relevance_score": 8.8,
+    "innovation_score": 7.9,
+    "reviewer_notes": "topic: inspectable_user_authored_ai_context\npeer_review_status: peer_reviewed\nnovelty_verdict: substantive\nnovelty_evidence: Memolet重用对话、Sensecape组织输出→把现场片段与用户判断连接至可修改的持续任务记忆；保留捕捉能力的无画布基线支持新增交互价值，客观任务效果仍未证实。\nAccepted UIST identity/DOI embedded in author v2 Aug18; main1–9 and appendicesA–D fully inspected. No PDF retained. Metrics unavailable, not zero; metadata verified2026-11-26.\nCrossref0citations2026-11-26 supersedes earlier unavailable metrics note."
+  },
+  {
+    "full_text_read": true,
+    "access_method": "open_access",
+    "read_at": "2026-11-26T10:23:52.262422+00:00",
+    "paper_id": "p_8c40ddc64b844a84",
+    "full_text_url": "https://arxiv.org/html/2608.13412v2",
+    "plain_language_takeaway": "同一组身体贴片可重新安排测哪里、何时振动和在哪里提醒，换训练任务时不用重写整套固件。",
+    "problem": "动作训练常为每个任务重做传感与反馈系统，难随训练阶段和个体感觉调整。",
+    "method": "把任务指标、阈值策略和单次佩戴配置分开，用IMU、可选触觉贴片和振动模块执行闭环；6名教练/治疗师与研究者共同配置，10名用户试用预设CPR任务。",
+    "contributions": [
+      "以共享的身体配置模型连接传感位置、校准、指标、触发逻辑和反馈位置。",
+      "验证跨任务重配与首次设置，同时揭示独立编写任务和校准的边界。"
+    ],
+    "delta": "Dots已有可配置感知/振动节点，触发规则工具也已存在；本文新增贯通身体位置、校准、指标和反馈的可复用执行模型。跨四类任务实例和两类用户研究支持配置能力，未证明训练效果更好。",
+    "evidence": "10人完成预设任务设置但全部问过澄清问题，设置平均12.4分钟，SUS78.75；关节角检查MAE约9°。BLE通信约38–43毫秒，不包含全部传感处理和振动起振。",
+    "limitations": "任务/策略创建仍由研究者帮助，无与Dots/其他配置工具的直接效率对照，无长期训练效果；阈值逻辑不支持通用时间序列或学习策略。续航主要由电流估算，不能统称持续实测21天。",
+    "why_read": "UIST 2026；本次读2026-08-16作者v2，正式出版精确日未确认。主要可借鉴共享配置模型，而不是普通IMU硬件；阅读时重点判断重配能力是否适合自己的训练系统。",
+    "sections_to_read": "第3节配置模型、第5–6节真实用户边界、附录A和B的规则、校准与延迟定义。",
+    "reading_minutes": 6,
+    "quality_score": 7.3,
+    "relevance_score": 8.7,
+    "innovation_score": 7.6,
+    "reviewer_notes": "topic: reconfigurable_sensorimotor_feedback\npeer_review_status: peer_reviewed\nimplementation_role: system_method\nnovelty_verdict: substantive\nnovelty_evidence: Dots复用节点、SmartFit编辑规则→共享身体模型贯通放置校准与反馈运行并无需任务固件重写；跨任务实例与研究支持端到端重配能力，独立编写效率及训练疗效未证明。\nNot an optical-focus match; no focus bonus. Main1–9 and appendicesA–B inspected; authorv2Aug16 contains accepted DOI. No new sensing algorithm claimed. Metadata checked2026-11-26; citations unavailable.\nCrossref0citations2026-11-26 supersedes earlier unavailable metrics note."
+  },
+  {
+    "full_text_read": true,
+    "access_method": "open_access",
+    "read_at": "2026-11-26T10:23:52.262422+00:00",
+    "paper_id": "p_529d52b2b36b3020",
+    "full_text_url": "https://www.nature.com/articles/s42256-026-01293-x",
+    "plain_language_takeaway": "改变模型内部与把握程度相关的信号，会改变它选择回答还是弃答；更敢回答并不意味着答得更准。",
+    "problem": "置信度能预测错误，不等于模型会利用这种信息决定是否回答。",
+    "method": "把SimpleQA改成四选一，用独立1000题校准与1000题主实验，先测置信度，再加入弃答及外部阈值；Gemma另用500道留出题施加高低置信方向的激活干预。",
+    "contributions": [
+      "把置信度相关性扩展为激活干预与阈值干预两条检验。",
+      "区分输出概率与单独自报置信，两者都能预测弃答，但不等同于正确性。"
+    ],
+    "delta": "已有工作外置校准或专门训练拒答；本文不新增训练，检验原生模型如何使用置信信息，并通过内部干预改变弃答行为。新增的是机制证据，不是新的更准确问答算法。",
+    "evidence": "Gemma在干预强度两端弃答约66.5%至7.0%，已回答题准确率59.2%至53.7%；说明提升作答意愿可增加错误。校准和主测题分离，干预题与构造向量题也分离。",
+    "limitations": "四选一事实回忆与单token输出不能推广到长推理或自由回答。方向按答案相对弃答的置信差构造，可能同时编码回答策略；非线性中介比例不能当作精确机制占比。Gemma阈值提示从20种中选最易弃答者，跨模型一致性需谨慎。",
+    "why_read": "2026-09-07发表，属于180天内的较早期刊补充。直接学习如何把可解释性中的相关观察推进到可干预的行为证据，并保留对干预特异性的质疑。",
+    "sections_to_read": "图1四阶段、图3回答率与准确率、Methods向量构造与Gemma提示选择。",
+    "reading_minutes": 7,
+    "quality_score": 8,
+    "relevance_score": 8.4,
+    "innovation_score": 8,
+    "reviewer_notes": "topic: confidence_guided_llm_abstention\ndomain: ai_robotics\nresearch_fit: direct\nresearch_connection: 直接研究LLM内部信号、可解释性干预及自主系统弃答，连接AI可靠性评估。\npeer_review_status: peer_reviewed\nnovelty_verdict: substantive\nnovelty_evidence: 既有校准/拒答微调主要外置控制→不重新训练而干预内部置信相关表征及外部阈值，留出500题显示弃答随方向变化；支持行为因果作用但非唯一神经实现。\nPublisher full main/Methods read; SI unread, no SI-only quantitative claim adopted. Public OA access. Retrieved2026-11-26 publisher33k accesses/8citations, dynamic and potentially include preprint. DOI/date/full5authors verified. Sept7 older fallback within180days.\nPrimary neighbor R-Tuning https://aclanthology.org/2024.naacl-long.394/ checked. Crossref2citations2026-11-26; publisher8 differs by provider, no conflation."
+  }
+]

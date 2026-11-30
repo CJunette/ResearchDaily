@@ -1,0 +1,98 @@
+[
+  {
+    "paper_id": "p_056e4ab4e697ec29",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2605.17681v1",
+    "access_method": "author_copy",
+    "read_at": "2026-11-24T07:58:41.794248+00:00",
+    "plain_language_takeaway": "把机器人记录里看似合理却不符合接触物理的动作，连同受力和机身参数一起重新估计。",
+    "problem": "仅估计运动轨迹或先固定接触顺序，会遗漏滚动接触和惯量误差。",
+    "method": "回溯RSS 2026七月会议版。联合估计轨迹、接触力和惯量，以平滑接触动力学和解析梯度求解；Go2和G1仿真及真机验证。",
+    "contributions": [
+      "在同一优化中联合恢复机器人轨迹、接触力和物理有效的惯量。",
+      "提供仿真、真机及同目标估计器的比较，显示离线日志修正的价值与代价。"
+    ],
+    "delta": "相对依赖预设接触顺序的估计器，能同时恢复多点接触变化与惯量；增量在联合接触建模，不在发明MAP或DDP。",
+    "evidence": "G1仿真接触力RMSE19.8N对73.1N；真机加识别24.5N对26.1N；10秒Go2数据需约200秒计算。",
+    "limitations": "对照还改变了接触几何，不能单独归因给平滑；接触松弛会产生隔空力；依赖动作激励和传感质量，尚无一般可识别性证明；是离线重建。",
+    "why_read": "理解机器人日志为何不能直接当作物理真实的训练数据。",
+    "sections_to_read": "回溯 RSS 2026 七月正式会议版；优先看平滑接触动力学、附录E同目标对照和真机力误差。",
+    "reading_minutes": 6,
+    "quality_score": 7.7,
+    "relevance_score": 8.5,
+    "innovation_score": 7.8,
+    "reviewer_notes": "topic: joint_contact_inertia_estimation\npeer_review_status: peer_reviewed\nversion: arXiv2605.17681v1,2026-05-17; RSS2026正式发表2026-07-13\nnovelty_verdict: substantive\nnovelty_evidence: 与同目标的固定接触序列基线相比，联合恢复接触、轨迹与惯量；附录E有同目标/代价对照，仿真力误差下降，真机证据更有限。\nimplementation_role: system_method\npublication_age: RSS2026七月旧会议版回溯，非本周新稿。\n正文与附录A-G已读。"
+  },
+  {
+    "paper_id": "p_d42c8df5b37d3439",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2608.26715v1",
+    "access_method": "author_copy",
+    "read_at": "2026-11-24T07:58:41.794248+00:00",
+    "plain_language_takeaway": "AR 助手不只提醒下一步，还用步骤依赖关系判断哪里做错、后面会受什么影响，以及该退回哪一步。",
+    "problem": "合理换序容易被误判漏做，单次图像判断又容易忘记已完成步骤。",
+    "method": "从教程建立任务依赖图，用相同视觉语言模型结合图状态检测四类错误，再按后果给出恢复提示；12人交叉比较。",
+    "contributions": [
+      "用显式任务依赖图维护可解释的实时步骤状态。",
+      "将错误分类与风险、恢复路径联系起来，并与同模型提示助手比较。"
+    ],
+    "delta": "已有任务图和视觉提示→多用于离线识别或顺序指导→显式图状态约束在线误差识别并给恢复路径。",
+    "evidence": "动作识别0.90对0.69，遗漏F1为0.76对0.32；同模型/输入/间隔对照，主观结构理解和恢复支持更好。",
+    "limitations": "仅两项短任务；两条件实际经历的错误不完全相同；界面和推理同时改变，不能拆出各自贡献；完成时间未显著缩短，行为恢复证据弱于主观感受；5秒采样会漏短动作。",
+    "why_read": "为情境助手设计可查看的共同任务状态，而非只靠会话记忆。",
+    "sections_to_read": "优先看任务依赖图、四类错误定义、同模型基线对照与12人研究；阅读版本为2026年8月作者稿。",
+    "reading_minutes": 6,
+    "quality_score": 7.7,
+    "relevance_score": 8.5,
+    "innovation_score": 7.7,
+    "reviewer_notes": "topic: procedural_error_recovery\npeer_review_status: peer_reviewed\nversion: arXiv2608.26715v1,2026-08-27; UIST2026正式会议版\nnovelty_verdict: substantive\nnovelty_evidence: 相比G2Vid离线图识别及prompt-only实时助手，依赖约束支持在线状态校验和可执行恢复提示；同模型日志对照证实遗漏误报减少，但未证明所有组件独立有效。\nimplementation_role: system_method\n正文1-8已读；不把提示生成或GPT/Gemini自身能力算成本论文发明。"
+  },
+  {
+    "paper_id": "p_abb049a71e907f40",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2610.26338v1",
+    "access_method": "author_copy",
+    "read_at": "2026-11-24T07:58:41.794248+00:00",
+    "plain_language_takeaway": "让扫描得到的逼真三维物体能在独立头显里被抓起、碰撞并投下阴影，减少开发者手动连接不同表示的工作。",
+    "problem": "高斯点表示缺少明确表面，不能直接使用游戏引擎的碰撞和阴影；既有渲染工具缺少完整AR交互流程。",
+    "method": "分离可见高斯点和不可见碰撞网格，自动生成并对齐；提供渲染、物理、特效和透视融合组件，做27配置性能测量与3人开发研究。",
+    "contributions": [
+      "提供自动对齐的高斯视觉表示与代理物理网格工作流。",
+      "量化独立头显性能边界，展示开发者制作的交互应用。"
+    ],
+    "delta": "相对仅渲染或需连电脑的工具，提供独立头显上同时可用的AR合成、碰撞、阴影与Unity开发流程；是系统能力增量，非新的3DGS算法。",
+    "evidence": "Quest3对象5万/10万点可72fps，密集室内20万点约36fps；3名开发者做出不同应用，证实基本可用但不是生产率对照。",
+    "limitations": "只有3名开发者，无受控效率基线；复杂场景卡顿/物理不稳；物体重建仍卸载到电脑，约2.38分钟；不支持真实动态高斯或随环境重照明。",
+    "why_read": "可迁移的设计点是把视觉、碰撞几何和语义绑定拆开并自动维护一致性。",
+    "sections_to_read": "优先看双表示架构、27配置性能表和3人开发者研究；阅读版本为2026年10月作者稿。",
+    "reading_minutes": 6,
+    "quality_score": 7.5,
+    "relevance_score": 8.5,
+    "innovation_score": 7.5,
+    "reviewer_notes": "topic: cross_representation_xr_toolkit\npeer_review_status: peer_reviewed\nversion: arXiv2610.26338v1,2026-10-19; UIST2026\nnovelty_verdict: substantive\nnovelty_evidence: 对比UnityGaussianSplatting、VR-GS及Reality Promises，独立AR中新增自动对齐的mesh-splat交互闭环；27配置实测与开发者应用证明可执行新交互。传统代理网格/阴影/渲染算法并非新发明，长期效率尚未证明。\nimplementation_role: system_method\n正文1-9与附录A已读。"
+  },
+  {
+    "paper_id": "p_5d8602920b726c64",
+    "full_text_read": true,
+    "full_text_url": "https://www.nature.com/articles/s41591-026-04680-4",
+    "access_method": "open_access",
+    "read_at": "2026-11-24T07:58:41.794248+00:00",
+    "plain_language_takeaway": "让患者能和脑电监测系统双向交流，并把患者对警报的反馈用来改进发作检测。",
+    "problem": "现有设备可发现事件，却通常只单向报警，患者无法顺畅查询数据或给模型提供反馈。",
+    "method": "连接住院脑电、受限数据查询AI和手机；13人真实住院使用；按时间顺序模拟每3小时用患者弱标签微调检测器。",
+    "contributions": [
+      "在真实住院监测中接通患者查询、警报确认与反馈收集。",
+      "用未来时间段评估患者弱标签适配检测器的潜在收益。"
+    ],
+    "delta": "相对单向预警与数月一次人工重训，新增患者查询—事件确认—算法适配闭环；临床交互是真实运行，更新模型收益只在伪前瞻分析验证。",
+    "evidence": "13人1307条消息；平台标签可用于微调者6人，后续数据误报约降80%，F1从0.021到0.143；35/38数据查询正确。",
+    "limitations": "单中心短住院，无随机对照或减少发作/改善生活的结论；推送原始敏感度低，F1仍低且需专家兜底；SUS仅5人；未证明LLM比结构化界面更好，技术依赖既有检测器。",
+    "why_read": "直接连接HCI、脑电监测、患者反馈和个性化健康AI，值得借鉴闭环评估的边界划分。",
+    "sections_to_read": "发表于2026-10-13；优先看患者交互流程、按时间微调评估和Methods。实际推送始终来自基线模型。",
+    "reading_minutes": 8,
+    "quality_score": 8.0,
+    "relevance_score": 8.5,
+    "innovation_score": 8.2,
+    "reviewer_notes": "topic: patient_feedback_eeg_adaptation\npeer_review_status: peer_reviewed\ndomain: hci_ubicomp_health\nresearch_fit: direct\nresearch_connection: 连续脑电感知经手机交互获得患者标签，用于个体化检测器适配；真实患者交互和未来时间数据评估是直接证据。\nnovelty_verdict: substantive\nnovelty_evidence: 相比仅单向报警的癫痫设备，新增可查询自身数据及患者反馈驱动的适配闭环；13人使用与时序验证支撑新能力，但未隔离LLM的必要性，也未验证临床获益。\nimplementation_role: application_evaluation\n正文Main/Results/Discussion/Methods全部已读；不采用未读补充材料专属结论。\n重要限制：实际患者收到的始终是基线模型警报，微调检测器未在线部署。"
+  }
+]

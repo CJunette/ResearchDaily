@@ -25,6 +25,8 @@ Use actual verified metadata, not these placeholders. Date/DOI may be omitted wh
 
 ## Progress and annotation interface
 
+AI-frontier media candidates additionally use `work_type: media-article`, actual outlet/byline/date and canonical original article URL, with no borrowed DOI/arXiv ID. Paper-reporting leads retain the underlying paper's identity and a provenance link instead. See `ai-frontier.md` for media-specific full-article review fields. Feed and media source checkpoints share the existing annotation interface; no new local article mirror is needed.
+
 `python3 scripts/research_daily.py record-discovery path.json` accepts:
 
 ```json

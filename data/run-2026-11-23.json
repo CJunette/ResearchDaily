@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-23",
+  "timezone": "Europe/London",
+  "status": "skipped",
+  "reason": "Explicit user-requested date exception for 2026-11-23; do not backfill. This overrides older resume-Nov23 text.",
+  "run_at": "2026-11-23T07:33:24.959532+00:00",
+  "thread_title": "每日学术早报 · 2026-11-23",
+  "thread_rename": "succeeded",
+  "discovery_performed": false,
+  "generation_performed": false,
+  "publication_performed": false,
+  "next_scheduled_edition": "2026-11-24"
+}

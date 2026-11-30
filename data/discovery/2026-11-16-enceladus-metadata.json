@@ -1,0 +1,289 @@
+{
+  "DOI": "10.1126/sciadv.aee7256",
+  "title": [
+    "Cassini CDA observes compositional segregation of Enceladus’ ice grains from slow freezing and fragmentation of oceanic spray"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-5862-4276",
+      "authenticated-orcid": true,
+      "given": "Frank",
+      "family": "Postberg",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Institute of Geological Sciences, Freie Universität Berlin, Berlin, Germany."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zenghui",
+      "family": "Zou",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Geological Sciences, Freie Universität Berlin, Berlin, Germany."
+        },
+        {
+          "name": "School of Mathematics and Physics, Qinghai University, Xining, China."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3544-3632",
+      "authenticated-orcid": true,
+      "given": "Yasuhito",
+      "family": "Sekine",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Earth-Life Science Institute (ELSI), Tokyo Institute of Technology, Tokyo, Japan."
+        },
+        {
+          "name": "GENTEN Research Center, Institute of Science Tokyo, Tokyo, Japan."
+        },
+        {
+          "name": "Institute of Nature and Environmental Technology, Kanazawa University, Kanazawa, Japan."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0001-3040-1521",
+      "authenticated-orcid": true,
+      "given": "Minori",
+      "family": "Koga",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Earth-Life Science Institute (ELSI), Tokyo Institute of Technology, Tokyo, Japan."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1289-9626",
+      "authenticated-orcid": true,
+      "given": "Jürgen",
+      "family": "Schmidt",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Geological Sciences, Freie Universität Berlin, Berlin, Germany."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4994-5203",
+      "authenticated-orcid": true,
+      "given": "Mark",
+      "family": "Fox-Powell",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Environment, Earth &amp; Ecosystem Sciences, The Open University, Milton-Keynes, UK."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5744-1718",
+      "authenticated-orcid": true,
+      "given": "Fabian",
+      "family": "Klenner",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Earth and Space Sciences, University of Washington, Seattle, WA 98195, USA."
+        },
+        {
+          "name": "Department of Earth and Planetary Sciences, University of California, Riverside, CA 92521, USA."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3657-1388",
+      "authenticated-orcid": true,
+      "given": "Jon K.",
+      "family": "Hillier",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Geological Sciences, Freie Universität Berlin, Berlin, Germany."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8237-1523",
+      "authenticated-orcid": true,
+      "given": "Nozair",
+      "family": "Khawaja",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Geological Sciences, Freie Universität Berlin, Berlin, Germany."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5299-556X",
+      "authenticated-orcid": true,
+      "given": "Toshihiko",
+      "family": "Kadono",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Basic Sciences, University of Occupational and Environmental Health, Kitakyushu, Japan."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5625-5705",
+      "authenticated-orcid": true,
+      "given": "Melih",
+      "family": "Çakar",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Geological Sciences, Freie Universität Berlin, Berlin, Germany."
+        },
+        {
+          "name": "Earth-Life Science Institute (ELSI), Tokyo Institute of Technology, Tokyo, Japan."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5236-3004",
+      "authenticated-orcid": true,
+      "given": "Sascha",
+      "family": "Kempf",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Laboratory for Atmospheric and Space Physics, University of Colorado in Boulder, Boulder, CO 80303, USA."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0353-0915",
+      "authenticated-orcid": true,
+      "given": "Ralf",
+      "family": "Srama",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institut für Raumfahrtsysteme, Universität Stuttgart, Stuttgart, Germany."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        25
+      ]
+    ]
+  },
+  "published-online": null,
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        25
+      ]
+    ]
+  },
+  "container-title": [
+    "Science Advances"
+  ],
+  "is-referenced-by-count": 2,
+  "update-to": null,
+  "relation": {},
+  "type": "journal-article",
+  "link": [
+    {
+      "URL": "https://www.science.org/doi/pdf/10.1126/sciadv.aee7256",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ]
+}

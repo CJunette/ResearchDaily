@@ -1,0 +1,98 @@
+[
+  {
+    "paper_id": "p_dc3da8c6b17de1d0",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2509.10764v3",
+    "access_method": "author_copy",
+    "read_at": "2026-11-24T07:58:41.794248+00:00",
+    "plain_language_takeaway": "让耳机里原本很粗的心跳声，变成可估计心脏机械活动时序的波形；目前是静止健康人的可行性验证。",
+    "problem": "已有耳内麦克风多测心率或心音，重建机械心脏信号的耳机方案依赖专用IMU。",
+    "method": "回溯CHI 2026四月正式版。用扬声器反向拾音或耳内麦克风采集心音，经质量筛选和个体校准的编码器—解码器重建胸部SCG/GCG；25名健康人、留一用户测试与5类耳机。",
+    "contributions": [
+      "以耳内声学信号重建机械心脏波形，并估计参考波形的关键事件时序。",
+      "用短配对校准及设备频响归一化支持跨人、跨耳机适配。"
+    ],
+    "delta": "把既有扬声器拾音用于机械心脏波形及事件时序重建，并用少量胸前手机IMU配对数据适配个体；新意在测量目标和跨设备校准系统，非发明扬声器当麦克风。",
+    "evidence": "留一用户再用5个心动周期校准，有线耳机SCG相关0.88；5类设备迁移仅3人，平均相关0.91；参考波形关键点误差中位0–4ms。",
+    "limitations": "参考是胸前手机IMU及算法标注，并非超声确认瓣膜；周期按峰对齐会限制绝对时序解释。运动片段被丢弃，运动分类训练只有1人；纵向/运动后测试仅2人。需外接声卡读取扬声器，不能称普通耳机纯软件升级；仅健康人，无诊断效用验证。",
+    "why_read": "值得关注从易测粗信号推断难测细信号时，如何验证模型没有只记住个体模板。",
+    "sections_to_read": "回溯 CHI 2026 四月正式版；优先看图8系统流程、图11–14留一用户与时序误差，以及第7节运动限制。",
+    "reading_minutes": 7,
+    "quality_score": 7.6,
+    "relevance_score": 8.5,
+    "innovation_score": 7.8,
+    "reviewer_notes": "topic: ear_acoustic_cardiomechanics\npeer_review_status: peer_reviewed\nversion: arXiv2509.10764v3,2026-04-08; CHI2026,2026-04-13\npublication_age: CHI2026为最新可用正式会议版回溯，超180天；非近期新发表。\nnovelty_verdict: substantive\nnovelty_evidence: Chen2024已用扬声器测心音，TWSCardio2025已用耳机IMU重建SCG；本文新增普通声学换能器到SCG/GCG及事件时序的跨用户/设备校准路径，留一用户和跨设备实验支持可行性，但不是与TWSCardio同数据的性能胜出。\nimplementation_role: system_method\n完整v3正文1–8、图表和局限已读；未使用旧v1的18人结果。"
+  },
+  {
+    "paper_id": "p_05aa2d0d62c37b18",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2507.18043v2",
+    "access_method": "author_copy",
+    "read_at": "2026-11-24T07:58:41.794248+00:00",
+    "plain_language_takeaway": "先找出训练样例中哪些输入最影响好坏回答，再把它们汇成方向，在生成时轻推模型；不用更新模型权重。",
+    "problem": "直接平均整段激活来干预模型，会混入与目标行为无关的信息，也可能损伤其他能力。",
+    "method": "回溯ACL 2026七月会议版。在50个偏好成对样例上计算积分梯度，选正负关键token、逐层PCA聚合成固定方向；生成时在所有位置加入方向并保持激活范数。",
+    "contributions": [
+      "用偏好目标下的输入归因筛选构建干预向量的token。",
+      "将同一机制用于语言与视觉语言模型，以消融检验选择和归一化的作用。"
+    ],
+    "delta": "相对CAA平均正负回答激活及VTI等模态特定方向，增加偏好损失驱动的输入token归因选择；随机/梯度/模态/归一化消融支持选择机制有用。",
+    "evidence": "Llama TruthfulQA准确率34.15→47.37%，比CAA44.62%再高2.75个百分点；IG平均59.75%对随机52.81%；Qwen跨数据POPE准确率79.85→84.06%。推理吞吐约降3.6%。",
+    "limitations": "需要白盒梯度和偏好数据；方向离线构建，运行时并不逐输入重新归因。LoRA仅10次迭代，不宜据此宣称胜过充分微调；Qwen-VL幻觉率LoRA0.461优于本文0.473。偏好似然、BLEU和GPT裁判并不等于真实部署安全；少量模型无形式保证。",
+    "why_read": "把解释信号用于可干预实验，而不是把显著性图直接当因果证明。",
+    "sections_to_read": "回溯 ACL 2026 七月会议版；优先看方法式(3)–(5)、表1–2及附录A.1划分、A.3消融。",
+    "reading_minutes": 6,
+    "quality_score": 7.6,
+    "relevance_score": 8.5,
+    "innovation_score": 7.7,
+    "reviewer_notes": "topic: attribution_guided_activation_steering\npeer_review_status: peer_reviewed\nversion: arXiv2507.18043v2,2026-07-10; ACL2026正式接收，官方Anthology月份July，无确切日\nnovelty_verdict: substantive\nnovelty_evidence: CAA(ACL2024,https://aclanthology.org/2024.acl-long.828/)已有固定激活方向；增量是偏好归因选token后构建跨模态方向，随机选择/IG对照与范数消融支持，而非重新发明activation addition。\nimplementation_role: system_method\n正文及附录A–E已读。注意正文宣称所有VLM幻觉最优与表2不符，以表为准。"
+  },
+  {
+    "paper_id": "p_c6596419bcd00d3d",
+    "full_text_read": true,
+    "full_text_url": "https://www.nature.com/articles/s41562-026-02590-6",
+    "access_method": "open_access",
+    "read_at": "2026-11-24T07:58:41.794248+00:00",
+    "plain_language_takeaway": "AI回答像不像人，与答得对不对是两种不同测量；连提问方式和裁判有没有训练，都能显著改变判断。",
+    "problem": "传统任务准确率和单一聊天图灵测试无法覆盖机器在不同任务中模仿人的程度。",
+    "method": "在图片描述、词联想、对话、颜色、物体识别和注视轨迹6任务收集人机回答；636人类答题者、37种机器代理、1916人类裁判，另比较机器裁判、反馈和互动测试。",
+    "contributions": [
+      "提供六种语言/视觉任务的人机回答与判断数据。",
+      "分别控制裁判训练、反馈和互动形式，检验何时人类或机器更会辨别。"
+    ],
+    "delta": "把模仿程度从单一聊天扩展成跨任务、跨裁判的受控评估，区分答题能力、可辨识度、裁判训练与测试交互形式。",
+    "evidence": "共72191次判断；离线语言任务平均辨识度约0.53–0.57，接近随机；互动对话与离线结果不同。完整监督训练的SVM往往强，但匹配少量反馈后人类可在部分任务超过它。",
+    "limitations": "多数基础模型较旧，少量补测GPT-4o/Claude3.7/Llama3.3，不代表2026前沿模型。部分机器对话截短/重采样，人工文本不做同样处理；SVM监督训练与未训练人类不公平，控制后结论依任务而异。英语人群、受限任务和判断偏置限制推广；不像人不等于不智能，像人也不证明意识。",
+    "why_read": "适合设计人机评估：把任务、输出处理、裁判经验和交互协议当作实验因素。",
+    "sections_to_read": "发表于2026-10-26；优先看图6匹配反馈控制、互动与离线对话对照，以及Methods的输出筛选规则。",
+    "reading_minutes": 8,
+    "quality_score": 7.8,
+    "relevance_score": 8.5,
+    "innovation_score": 7.8,
+    "reviewer_notes": "topic: cross_task_human_ai_imitation_evaluation\npeer_review_status: peer_reviewed\ndomain: ai_robotics\nresearch_fit: direct\nresearch_connection: 直接研究多模态AI评估与人类感知，并含眼动/视觉交互任务和人机裁判对照，连接AI与HCI实验设计。\nnovelty_verdict: substantive\nnovelty_evidence: 相比既有对话图灵测试，新增六类任务的统一数据/辨识指标、机器裁判及匹配反馈控制；跨模态结果显示任务质量指标不足以解释模仿程度，但有限模型相关性不证明普遍独立。\nimplementation_role: application_evaluation\n完整正文Results/Discussion/Methods与图表已读；未采用未读SI专属示例或无防护模型的精确成功率。\npublication_date不等于被测模型推出时间。"
+  },
+  {
+    "paper_id": "p_871bfe79d602a60e",
+    "full_text_read": true,
+    "full_text_url": "https://www.nature.com/articles/s43588-026-01058-x",
+    "access_method": "open_access",
+    "read_at": "2026-11-24T07:58:41.794248+00:00",
+    "plain_language_takeaway": "电脑设计出的多孔晶体能否真的做出来，比生成多少候选更重要；这项工作把生成、化学筛选与人工参与的合成接起来。",
+    "problem": "很多生成材料只证明计算稳定，没有证明实验可合成；大晶胞MOF也难直接做全原子生成。",
+    "method": "LLM提出配方，最多256原子的扩散模型生成晶体，经过几何/孔隙/量子计算及可合成性筛选，实验人员选择和修改候选，用机器人液体处理筛选条件，再用X射线表征。",
+    "contributions": [
+      "把全原子结构生成与可合成性筛选、人工参与的实验连接。",
+      "以真实晶体和衍射证据检验四个主要候选，揭示预测到实验之间的筛选成本。"
+    ],
+    "delta": "从大量预测结构推进到4种主要MOF样品的实验验证；重点是化学可实现性的层层约束，而非agent数量。",
+    "evidence": "生成259559种候选，最终挑出小部分进入合成；论文主图4展示4种主要AI-MOF与衍射证据，其中AI-MOF-4有单晶结构，其他主要依赖粉末衍射。",
+    "limitations": "没有等预算人工/普通筛选对照，无法量化加速多少。人工设计条件、修改配体且验证集中锌与MOF-5拓扑；不能称自主实验室。ML可合成性估计比专家乐观；部分所谓新配体本来可商业购买。未证明碳捕集/集水性能，数十万预测不能算数十万发现。",
+    "why_read": "跨出日常研究，观察化学界怎样把生成模型的可信度落到真实样品上。",
+    "sections_to_read": "发表于2026-11-20；优先看图1筛选链、图4四种主要样品和Methods人工设计实验条件的描述。",
+    "reading_minutes": 6,
+    "quality_score": 7.3,
+    "relevance_score": 8.5,
+    "innovation_score": 7.6,
+    "reviewer_notes": "topic: experiment_grounded_mof_generation\npeer_review_status: peer_reviewed\ndomain: physical_sciences\nresearch_fit: outside\nresearch_connection: 主证据是材料生成与晶体合成，非健康、HCI或机器人研究；置于其他领域。\nimplementation_role: application_evaluation\n完整主文Results/Discussion/Methods及主图表已读；不使用未读SI内的超参数、逐样本合成比例或额外样品结论。核心论点限于主文给出实验的4种主要样品，不推断所有结构已确定。\n无充分因果对照证明LLM必要性。"
+  }
+]

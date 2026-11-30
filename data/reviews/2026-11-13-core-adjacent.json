@@ -1,0 +1,50 @@
+[
+  {
+    "paper_id": "p_03676bb2caa6d0da",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2608.01267v1",
+    "access_method": "author_copy",
+    "read_at": "2026-11-13T07:45:00+00:00",
+    "plain_language_takeaway": "做拼贴时，不必先想好要搜什么：这个工具让人沿着故事、颜色或形状找素材，意外找到的东西还能反过来改变故事。",
+    "problem": "普通关键词搜索适合找已知目标，但创作意图常在挑选和拼接素材时才逐渐形成。",
+    "method": "把故事拆成可修改的场景组，用文字联想扩展概念，再将图像表示投影到颜色、形状、风格和情绪方向检索已有素材；12人交叉对比普通搜索，并完成开放创作。",
+    "contributions": [
+      "把故事意图、素材关系与拼贴画布放在同一可回溯流程中",
+      "用按属性检索支持难以用关键词描述的素材联想"
+    ],
+    "delta": "MetaMap等已有概念或相似图片探索；本文将属性投影检索用于已有素材库，并与持续变化的故事及画布关联。10分制探索评分8.50对6.29，但目标明确时部分用户仍偏好直接搜索。",
+    "evidence": "两项10分钟交叉任务中，探索与表达评分较高；其余创造力指标和工作负担差异未显著。访谈及作品显示用户会替换角色、调整故事，支持探索过程变化，尚不证明作品客观更好。",
+    "limitations": "仅12人、2403份精选素材；多项统计比较未校正。基线同时移除多个功能，无法分离属性检索的独立贡献；附录D主要给检索案例，没有大规模检索准确率验证。",
+    "why_read": "适合把研究问题从“AI能生成什么”转向“人怎样借现有材料逐步形成想法”。",
+    "sections_to_read": "图3—6、8—9；第4—7节及附录B—D。",
+    "reading_minutes": 5,
+    "quality_score": 7.5,
+    "relevance_score": 8.4,
+    "innovation_score": 7.5,
+    "reviewer_notes": "topic: creative_asset_exploration\npeer_review_status: peer_reviewed\nversion: arXiv v1 2026-08-02 UIST作者稿；正式出版2026-11-02\n正文及附录A—D已读，D为案例图而非完整定量测评；完整8作者、DOI10.1145/3830398.3830573由Crossref和作者稿核验。2026-11-13 Crossref引用计数0（不是全网总引用），无update-to更正关系和撤稿提示。"
+  },
+  {
+    "paper_id": "p_c88238c269b788da",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2607.09218v2",
+    "access_method": "author_copy",
+    "read_at": "2026-11-13T07:46:00+00:00",
+    "plain_language_takeaway": "让机械臂用整条胳膊托、推和翻动物体，同时根据触碰位置调整动作；在假人任务中比模仿学习更常成功，但还没有真人安全证据。",
+    "problem": "接触会沿机械臂移动，只看夹爪或画面，难以知道哪里压得过重；纯学习模型又可能预测出不合理的接触。",
+    "method": "结合RGB-D、22个压力传感器和关节状态，反复预测短期动作；已知运动学负责物理几何，学习模型预测接触变化，并优先尝试能减轻接触力的动作。",
+    "contributions": [
+      "把接触位置直接用于动作采样及混合预测，而非仅作为输入特征",
+      "同时测试感知、采样和混合模型，并开放触觉皮肤及采集装置"
+    ],
+    "delta": "已有整臂触觉控制与世界模型；本文将接触表示、按接触方向采样及运动学约束组合。模拟迷宫成功率87.2%，移除触觉和接近图降至63.5%；真实翻身12/20对模仿学习3/20。",
+    "evidence": "模拟消融支持三个设计的作用；真实搬腿14/20对5/20，仍低于专家20/20。力超限次数较少不等于无危险，也受任务时长影响；真人舒适度没有测试。",
+    "limitations": "真实迷宫每方法仅5次，护理用约46磅假人；稀疏传感器仅测法向力，漏测区域及摩擦仍可能出问题。没有形式化安全保证，需要底层柔顺控制及急停。",
+    "why_read": "2026-07-13正式发表于RSS2026；本次按180天回退，非新近论文。展示怎样把已有物理知识与学习模型分工，也提醒评估成功率、超力次数和真人安全应分别讨论。",
+    "sections_to_read": "图2；表II—VI；第IV、VI、VII节，附录C、E、G、H。",
+    "reading_minutes": 7,
+    "quality_score": 7.7,
+    "relevance_score": 8.6,
+    "innovation_score": 8.0,
+    "reviewer_notes": "topic: whole_arm_contact_control\npeer_review_status: peer_reviewed\nversion: arXiv v2 2026-07-13\n已读正文及附录A—I。RSS官方p060与Crossref核验DOI10.15607/RSS.2026.XXII.060、出版2026-07-13；180天回退，非新近发表。作者Sarah Grace Brown以论文及官方目录全名为准（Crossref略去Grace）。2026-11-13 Crossref引用计数0（非完整全球引用），无update-to和撤稿提示。"
+  }
+]

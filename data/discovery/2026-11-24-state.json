@@ -1,0 +1,230 @@
+{
+  "sources": [
+    {
+      "source_key": "uist:2026:session278187",
+      "url": "https://uist.acm.org/2026/program/",
+      "notes": "Seven session titles inspected: Remapping Time, Predicting Tool Extension, Benchmarking XR, SplatXR, ShadAR, Generative Proxy, RegulAR. Whole program not enumerated. Two selected after author full texts; Treellis and MuscleSense full text unavailable.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "chi:2026:deferred-hearable",
+      "url": "https://doi.org/10.1145/3772318.3790445",
+      "notes": "Activated unserved LubDubDecoder; v3 read instead of older n18 v1. Latest available CHI edition older than180days disclosed under conference-edition fallback.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "rss:2026:first28-sample",
+      "url": "https://www.roboticsproceedings.org/rss22/",
+      "notes": "Prior first28 scope continued to PRIME p029 plus deferred p060 identity check. PRIME fully reviewed; TACTIC p060 duplicate of Nov13 canonical recommendation, not a new review. Other entries remain.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "acl:2026:grains-gap",
+      "url": "https://aclanthology.org/2026.acl-long.2159/",
+      "notes": "Gap-driven cited method activation after duplicate Attribution Gradients and weak CompBench novelty. Full v2 plus appendices read; July conference age disclosed.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "cvpr:2026:catalog-first8",
+      "url": "https://openaccess.thecvf.com/CVPR2026",
+      "notes": "Prior deferred CompBench activated; arxivv4 main read. Novelty relative to existing complex editing benchmarks remains insufficient; supplemental dataset details unverified. No qualified full review/recommendation claimed.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "naturemed:2026-11-24:deferred-epilepsy",
+      "url": "https://www.nature.com/articles/s41591-026-04680-4",
+      "notes": "October13 unserved direct HealthAI/HCI lead fully reviewed; real clinical interaction distinguished from pseudoprospective model adaptation.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "nhb:2026-11-24:turing",
+      "url": "https://www.nature.com/articles/s41562-026-02590-6",
+      "notes": "October26 direct AI evaluation/human perception lead fully read, including all main Methods and controls. Broader journal catalog remains unscreened.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "ncomms:2026-11-24:research-sample",
+      "url": "https://www.nature.com/ncomms/research-articles",
+      "notes": "25 distinct latest research titles from homepage/subject groups sampled across biological, physical, environment, health and social sciences; latest research listing first20 read. Phase-shifter author main read; central phase-retrieval/topology SI unread after reader failures, deferred. PolyPulse main read but May25 outside180day journal fallback, excluded on age. Not field exhaustion.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "ncs:2026-11-24:research-sample",
+      "url": "https://www.nature.com/natcomputsci/",
+      "notes": "Displayed ten research leads sampled separately from news. Nov20 MOFGen full main including methods read; independent chemistry other-field. Cognitive grounding preview only, alternate author repository lacks paper.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "arxiv:cs.AI:2026-11-24:first50",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "notes": "First50 of214 listed titles sampled, newest inspected Nov20 submissions announcedNov23. Functional Depth newest eligible unreviewed method in inspected batch, v1 read; higher BioEmu2 title only off-route/deferred. Rolling30days Oct25–Nov24;90day extension unnecessary after qualified item. Whole feed not exhausted.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "media:2026-11-24:original-ai",
+      "url": "https://www.jiqizhixin.com/",
+      "notes": "All3 configured outlets checked: Jiqizhixin headlines/login only; Qbit and Aiera timed out. No complete original media articles read; no invented media scientific evidence.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "natsensors:2026-11-24:homepage",
+      "url": "https://www.nature.com/natsensors/",
+      "notes": "Six latest research titles and two News&Views inspected separately. Implant full-text reading pending from authorized route; olfaction access blocker unchanged. Vision chip hardware-primary excluded from current focus.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "nmi:2026-11-24:homepage",
+      "url": "https://www.nature.com/natmachintell/",
+      "notes": "Six research titles plus nine perspective/comment leads sampled separately. TeCoBot author lead located but existing critical-SI blocker unchanged; laboratory autonomy publisher preview only. Previously served titles deduplicated.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "npjdm:2026-11-24:homepage",
+      "url": "https://www.nature.com/npjdigitalmed/",
+      "notes": "Ten latest titles sampled Nov20–24. Asthma and ECG accepted-early pages only abstracts; TeleCranio cookie preview. No completed reviews or scientific rejections from previews.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "nature:2026-11-24:homepage",
+      "url": "https://www.nature.com/",
+      "notes": "Five latest research titles sampled; no directly fitting heavyweight full texts selected. Science/Science Robotics403; NBE cookie blocker. Additional source titles remain.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "focus:2026w48:optical-gap",
+      "url": "https://www.nature.com/articles/s41598-026-78614-y",
+      "notes": "Active optical health/motion gap queries conducted. New NIRS lead publisher abstract/PDF-reader blocked; Tricam and EMBC NIR armband unchanged oversized-reader blockers not retried. Hyperelastic artificial muscle work hardware-primary lacks validated human muscle measurement. No focus bonuses assigned.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    }
+  ],
+  "decisions": [
+    {
+      "paper_id": "p_056e4ab4e697ec29",
+      "source_key": "rss:2026:first28-sample",
+      "topic": "joint_contact_inertia_estimation",
+      "status": "shortlist",
+      "reason": "Full-text review completed and eligible; see retained scientific review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_d42c8df5b37d3439",
+      "source_key": "uist:2026:session278187",
+      "topic": "procedural_error_recovery",
+      "status": "shortlist",
+      "reason": "Full-text review completed and eligible; see retained scientific review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_abb049a71e907f40",
+      "source_key": "uist:2026:session278187",
+      "topic": "cross_representation_xr_toolkit",
+      "status": "shortlist",
+      "reason": "Full-text review completed and eligible; see retained scientific review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_5d8602920b726c64",
+      "source_key": "naturemed:2026-11-24:deferred-epilepsy",
+      "topic": "patient_feedback_eeg_adaptation",
+      "status": "shortlist",
+      "reason": "Full-text review completed and eligible; see retained scientific review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_dc3da8c6b17de1d0",
+      "source_key": "chi:2026:deferred-hearable",
+      "topic": "ear_acoustic_cardiomechanics",
+      "status": "shortlist",
+      "reason": "Full-text review completed and eligible; see retained scientific review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_05aa2d0d62c37b18",
+      "source_key": "acl:2026:grains-gap",
+      "topic": "attribution_guided_activation_steering",
+      "status": "shortlist",
+      "reason": "Full-text review completed and eligible; see retained scientific review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_c6596419bcd00d3d",
+      "source_key": "nhb:2026-11-24:turing",
+      "topic": "cross_task_human_ai_imitation_evaluation",
+      "status": "shortlist",
+      "reason": "Full-text review completed and eligible; see retained scientific review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_871bfe79d602a60e",
+      "source_key": "ncs:2026-11-24:research-sample",
+      "topic": "experiment_grounded_mof_generation",
+      "status": "shortlist",
+      "reason": "Full-text review completed and eligible; see retained scientific review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_026affb16e868769",
+      "source_key": "arxiv:cs.AI:2026-11-24:first50",
+      "topic": "learned_cross_layer_coordination",
+      "status": "shortlist",
+      "reason": "Full-text review completed and eligible; see retained scientific review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_b11e0ebf7f439814",
+      "source_key": "acl:2026:grains-gap",
+      "topic": "identity_or_access_screening",
+      "status": "reject",
+      "reason": "Identity-only duplicate of served Nov13 p_5d65f89d41e872ea; duplicate review removed, original untouched.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_997ebc7c8b605585",
+      "source_key": "rss:2026:first28-sample",
+      "topic": "identity_or_access_screening",
+      "status": "reject",
+      "reason": "Identity-only duplicate of served Nov13 p_c88238c269b788da; partial reread stopped, no new review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_ef21d445e8fb7455",
+      "source_key": "cvpr:2026:catalog-first8",
+      "topic": "identity_or_access_screening",
+      "status": "defer",
+      "reason": "Main read; substantive novelty not established and central supplemental dataset detail unverified; not a completed eligible review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_6b78fb17443a6888",
+      "source_key": "ncomms:2026-11-24:research-sample",
+      "topic": "identity_or_access_screening",
+      "status": "access_blocked",
+      "reason": "Author main read; central SI not accessible through remote readers, no complete scientific review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_b03dd0e7945bdff0",
+      "source_key": "ncomms:2026-11-24:research-sample",
+      "topic": "identity_or_access_screening",
+      "status": "defer",
+      "reason": "Full main read; journal dateMay25 is183days old, outside180day fallback. Main/Methods evaluation-N and duration discrepancies unresolved without SI; not scientific rejection.",
+      "retry_after": null
+    }
+  ]
+}

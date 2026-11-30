@@ -1,0 +1,94 @@
+[
+  {
+    "title": "Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering",
+    "authors": [
+      "Masahiro Kato"
+    ],
+    "venue": "arXiv",
+    "track": "ai_frontier",
+    "source_url": "https://arxiv.org/abs/2611.34841",
+    "publication_date": "2026-11-25",
+    "publication_year": 2026,
+    "doi": null,
+    "work_type": "preprint",
+    "source_name": "Official catalog and full author manuscript"
+  },
+  {
+    "title": "Causal evidence that language models use confidence to drive behaviour",
+    "authors": [
+      "Dharshan Kumaran",
+      "Nathaniel Daw",
+      "Simon Osindero",
+      "Petar Veličković",
+      "Viorica Patraucean"
+    ],
+    "venue": "Nature Machine Intelligence",
+    "track": "broad_impact",
+    "source_url": "https://www.nature.com/articles/s42256-026-01293-x",
+    "publication_date": "2026-09-07",
+    "publication_year": 2026,
+    "doi": "10.1038/s42256-026-01293-x",
+    "work_type": "journal-article",
+    "source_name": "Official catalog and full author manuscript"
+  },
+  {
+    "title": "Contexty: Capturing and Organizing In-situ Thoughts for Context-Aware AI Support",
+    "authors": [
+      "Yoonsu Kim",
+      "Chanbin Park",
+      "Kihoon Son",
+      "Saelyne Yang",
+      "Juho Kim"
+    ],
+    "venue": "UIST 2026",
+    "track": "hci_ubicomp_sensing",
+    "source_url": "https://arxiv.org/abs/2604.11067",
+    "publication_date": "2026-11-02",
+    "publication_year": 2026,
+    "doi": "10.1145/3830398.3830663",
+    "work_type": "proceedings-article",
+    "source_name": "Official catalog and full author manuscript"
+  },
+  {
+    "title": "Sensorimotor Stickies: A Reconfigurable On-Body Platform for Closed-Loop Sensorimotor Training",
+    "authors": [
+      "Tianhong Catherine Yu",
+      "Jiwei Zheng",
+      "Chi-Jung Lee",
+      "Qifeng Yang",
+      "Tingyu Cheng",
+      "Qiuyue (Shirley) Xue",
+      "Cheng Zhang",
+      "Yiyue Luo"
+    ],
+    "venue": "UIST 2026",
+    "track": "hci_ubicomp_sensing",
+    "source_url": "https://arxiv.org/abs/2608.13412",
+    "publication_date": "2026-11-02",
+    "publication_year": 2026,
+    "doi": "10.1145/3830398.3830699",
+    "work_type": "proceedings-article",
+    "source_name": "Official catalog and full author manuscript"
+  },
+  {
+    "title": "Efficient Feature-Free Initialization for Monocular Visual-Inertial Systems Using a Feed-Forward 3D Model",
+    "authors": [
+      "Yuantai Zhang",
+      "Jiaqi Yang",
+      "Huajian Zeng",
+      "Changhao Chen",
+      "Haoang Li",
+      "Liang Li",
+      "Dezhen Song",
+      "Xingxing Zuo"
+    ],
+    "venue": "Robotics: Science and Systems 2026",
+    "track": "ai_vision",
+    "source_url": "https://www.roboticsproceedings.org/rss22/p047.html",
+    "publication_date": "2026-07-13",
+    "publication_year": 2026,
+    "doi": "10.15607/RSS.2026.XXII.047",
+    "work_type": "proceedings-article",
+    "source_name": "Official catalog and full author manuscript"
+  }
+]

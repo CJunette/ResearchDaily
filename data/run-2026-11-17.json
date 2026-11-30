@@ -1,0 +1,328 @@
+{
+  "date": "2026-11-17",
+  "started_at": "2026-11-17T07:32:55+00:00",
+  "timezone": "Europe/London",
+  "thread_renamed": true,
+  "discovery_skill": ".agents/skills/literature-discovery/SKILL.md",
+  "applied_preference_ids": [],
+  "active_temporary_focus": [
+    "optical_health_motion_2026w47_v2",
+    "iclr2027_high_score_2026w47"
+  ],
+  "feedback_read_ids": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "feedback_interpretation": {
+    "31": "喜欢光纤肌肉检测及接触泄光改进；要求新旧原理和文章结构讲清楚。",
+    "32": "微剪辑贴近实际需求、有意思；先解释任务与语义信息如何减轻操作。",
+    "33": "质疑问题难度与真实增量；说明成熟算法以外的系统贡献。",
+    "34": "多光谱有收获；追问输入、融合、真值与现实测试。粘贴AI回答不作为手机普及或实验结论证据。",
+    "35": "效果不错但创新未确定；机器人先基础解释，再拆模块和消融。",
+    "36": "领域陌生、理解费劲；说明任务与学习算法关系、实际可行性、GPU加速创新边界。",
+    "37": "器件加工有用，但直接相关不足。",
+    "38": "单篇行星研究有意思，不据此改变其他领域主题权重。",
+    "39": "喜欢示教引导多智能体的新视角；讲清任务、阶段及前作增量。"
+  },
+  "no_hypothesis_promotion": true,
+  "pending_wechat_identity": "unchanged safety block; unread; do not guess",
+  "access_attempts": [
+    {
+      "target": "ICLR2027 official OpenReview",
+      "result": "listing loading; API403; submission verification; pending optional browser help"
+    },
+    {
+      "target": "EMBC NIR armband",
+      "result": "official conference+author repository; full reader rejects PDF size; pending"
+    },
+    {
+      "target": "UniKPT",
+      "result": "CVF403, arXiv alternative not found; pending"
+    },
+    {
+      "target": "camera SI",
+      "result": "publisher supplemental paths fail or exceed reader size; SI-dependent HDR/depth claims excluded"
+    },
+    {
+      "target": "NI-skin SI",
+      "result": "publisher static-content timeout/unavailable; SI-only claims excluded, all main methods and released split code inspected"
+    },
+    {
+      "target": "quantum SI",
+      "result": "publisher-link cached canonical redirect succeeded; final21pages read remotely, no download"
+    },
+    {
+      "target": "Sites repository",
+      "result": "sandboxDNSfailure then authorized escalation succeeded; no approval rejection"
+    }
+  ],
+  "stages": [
+    {
+      "at": "2026-11-17T07:40:00+00:00",
+      "stage": "configs_ledger_feedback_discovery_initialized"
+    },
+    {
+      "at": "2026-11-17T08:47:39+00:00",
+      "stage": "all_full_reviews_and_editorial_preview_complete"
+    },
+    {
+      "at": "2026-11-17T08:49:37.320773+00:00",
+      "stage": "edition_committed_exported_and_both_builds_validated"
+    },
+    {
+      "at": "2026-11-17T08:51:15.603659+00:00",
+      "stage": "private_publication_succeeded_feedback_healthy"
+    },
+    {
+      "at": "2026-11-17T09:55:26.140390+00:00",
+      "stage": "authorized_iclr_addition_published"
+    }
+  ],
+  "source_scopes": [
+    {
+      "source_key": "uist:2026:official-proceedings-sensing-gap",
+      "url": "https://dblp.org/db/conf/uist/uist2026.html",
+      "cursor": "Continue non-award entries beyond GazeTags, AdaptaFace and TransfHAR",
+      "complete": false,
+      "notes": "Official ACM403; venue-scoped DBLP fallback. Primary manuscript/DOI/full authors checked. Distinct identity, accessibility and wrist adaptation directions."
+    },
+    {
+      "source_key": "rss:2026:catalog-sample",
+      "url": "https://roboticsproceedings.org/rss22/",
+      "cursor": "Continue beyond approximately24-title scope and remaining deferred papers",
+      "complete": false,
+      "notes": "p010 reactivated and fully read; p007/p009 previously served. July edition explicitly older fallback."
+    },
+    {
+      "source_key": "cvpr:2026:catalog-first8",
+      "url": "https://openaccess.thecvf.com/CVPR2026",
+      "cursor": "Continue after saved first8; distillation reviewed, UniKPT pending access",
+      "complete": false,
+      "notes": "Reused official accepted-paper checkpoint. Current CVF403; distillation author full HTML available. UniKPT alternative not found after two routes."
+    },
+    {
+      "source_key": "nmi:2026-11-17:research-directory",
+      "url": "https://www.nature.com/natmachintell/research-articles",
+      "cursor": "Continue after first9 newest scoped entries through NI-skin Oct16",
+      "complete": false,
+      "notes": "Sample: CGMap, TeCoBot, synergy, fractal geometry, particle collisions, charge prediction, TrajectoryFlowNet, omics reusability, NI-skin. Reused served IDs and unchanged blockers. AI/robotics lane fulfilled by skin."
+    },
+    {
+      "source_key": "natsensors:2026-11-17:homepage-research",
+      "url": "https://www.nature.com/natsensors/",
+      "cursor": "Beyond first6 displayed research entries remains",
+      "complete": false,
+      "notes": "Prior implant/olfaction blockers unchanged, not retried."
+    },
+    {
+      "source_key": "nature:2026-11-17:homepage-research",
+      "url": "https://www.nature.com/nature/",
+      "cursor": "Other unscreened entries remain",
+      "complete": false,
+      "notes": "Primary journal rotation, partial homepage scope only."
+    },
+    {
+      "source_key": "science:2026-11-17:homepage-access",
+      "url": "https://www.science.org/journal/science",
+      "cursor": "Retry when directory access changes",
+      "complete": false,
+      "notes": "Official403, no title coverage claimed."
+    },
+    {
+      "source_key": "lsa:2026:optical-health-focus",
+      "url": "https://www.nature.com/articles/s41377-026-02437-9",
+      "cursor": "One Aug21 clinical imaging candidate reviewed; directory not enumerated",
+      "complete": false,
+      "notes": "Gap-specific multispectral health supplement. Main clinical evidence read; SI-dependent HDR/depth claims excluded."
+    },
+    {
+      "source_key": "ncomms:2026-11-17:cross-domain-sample",
+      "url": "https://www.nature.com/ncomms/",
+      "cursor": "Continue beyond physical/earth/clinical homepage sample",
+      "complete": false,
+      "notes": "Reactivated unserved quantum optics DOI Nov11; complete main and final SI remotely read. Geophysical full-text lead remains unfinished."
+    },
+    {
+      "source_key": "specialist:2026:optical-health-motion-gap",
+      "url": "https://cmsworkshops.com/EMBC2026/view_paper.php?PaperNum=2252&SessionID=1071&bare=1",
+      "cursor": "EMBC NIR armband awaits readable full manuscript; other candidates remain",
+      "complete": false,
+      "notes": "Conference and author repository checked; PDF reader size limit. ICRA muscle blocker unchanged. Multisite PPG/microwave fully reviewed6.7, excluded scientifically."
+    },
+    {
+      "source_key": "iclr:2027:official-review-focus",
+      "url": "https://openreview.net/group?id=ICLR.cc/2027/Conference",
+      "cursor": "Await official browser verification/API access before score shortlisting",
+      "complete": false,
+      "notes": "Listing Loading/API403/submission browser challenge. Forum leads U1ObEVC4A7,pJA2beWZvY,dQVkeGml4z only; no official score verified. Optional browser-help question sent. Thirdparty ratings unused."
+    },
+    {
+      "source_key": "arxiv:cs.AI:2026-11-17:feed-sample",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "cursor": "Latest visibleNov16 first12 compared with prior first50 checkpoint; remainder remains",
+      "complete": false,
+      "notes": "Rolling2026-10-18..2026-11-17. IBMARL newest already served; next eligible unserved ModHarness v1Nov13 full read. 90day extension unnecessary."
+    },
+    {
+      "source_key": "media:jiqizhixin:2026-11-17:new-list",
+      "url": "https://www.jiqizhixin.com/",
+      "cursor": "Full articles remain unread",
+      "complete": false,
+      "notes": "Homepage/headlines only; login/JS restrictions."
+    },
+    {
+      "source_key": "media:qbitai:2026-11-17:new-list",
+      "url": "https://www.qbitai.com/",
+      "cursor": "Retry when access changes",
+      "complete": false,
+      "notes": "Homepage timeout; no full-article coverage claimed."
+    },
+    {
+      "source_key": "media:aiera:2026-11-17:new-list",
+      "url": "https://aiera.com.cn/",
+      "cursor": "Other article access remains unread",
+      "complete": false,
+      "notes": "VisibleSep30andolder outside30days, ordinary product leads not selected. WeChat identity blocker unchanged; do not guess."
+    }
+  ],
+  "full_reviews_completed": 11,
+  "eligible_review_ids": [
+    "p_023bbe6ad3f12b76",
+    "p_56c067d4ded0c4df",
+    "p_7a34272ae6a01d4f",
+    "p_fb4641a4bc3b92ad",
+    "p_4237d1700c867cde",
+    "p_a9d667afca3b8d7c",
+    "p_6deb51658e9aa9a7",
+    "p_0df2db3fcf948975",
+    "p_b66d658d8995d48b",
+    "p_7b7beb1eb8330258"
+  ],
+  "scientific_rejections": [
+    "p_a20ca5a8c37b8d0c"
+  ],
+  "identity_duplicates": [
+    "p_c2e3b68be2a914b0"
+  ],
+  "coverage": {
+    "core": 3,
+    "adjacent": 3,
+    "heavyweight": 2,
+    "other": 1,
+    "ai_frontier": 1
+  },
+  "heavyweight_lanes": {
+    "ai_robotics": "p_4237d1700c867cde",
+    "hci_ubicomp_health": "p_6deb51658e9aa9a7"
+  },
+  "focus_coverage": {
+    "optical_health_motion_2026w47_v2": [
+      "p_6deb51658e9aa9a7"
+    ],
+    "iclr2027_high_score_2026w47": [
+      "p_7b7beb1eb8330258"
+    ]
+  },
+  "focus_gap": "Resolved using native browser DOM. Actual scale four categories; no conversion to10. One CLM focus paper added after full v1 review.",
+  "exploration_basis": "Independent quantum optics from deferred Nature Communications scope. No astronomy preference inferred from single positive note.",
+  "recent_rotation": "Previous7 edition dates checked through ledger. Core accessibility/head identity/wrist transfer; adjacent robot memory/teacher distillation; heavy tactile readout/clinical imaging; independent quantum optics. Frontier executable rule learning differs from prior coding memory and multiagent imitation.",
+  "stop_reason": "Full quotas/direct coverage fulfilled; no generation-time cutoff.",
+  "reader_minutes": 60,
+  "pdf_downloaded_or_retained": false,
+  "handoff_path": "data/discovery/2026-11-17-handoff.json",
+  "pending_counts_note": "All directories partial. Ten completed full reviews: nine eligible plus one scientific rejection. Unread/access leads remain pending, not scientific failures.",
+  "verification": {
+    "five_sections": true,
+    "canonical_feedback_card_ids": [
+      "paper-p_a9d667afca3b8d7c",
+      "paper-p_fb4641a4bc3b92ad",
+      "paper-p_7a34272ae6a01d4f",
+      "paper-p_023bbe6ad3f12b76",
+      "paper-p_0df2db3fcf948975",
+      "paper-p_4237d1700c867cde",
+      "paper-p_6deb51658e9aa9a7",
+      "paper-p_56c067d4ded0c4df",
+      "paper-p_b66d658d8995d48b"
+    ],
+    "workspace_worker_build": "pass",
+    "workspace_worker_feedback_mcp_validation": "pass",
+    "hosted_checkout_build": "pass",
+    "hosted_checkout_validation": "pass",
+    "intentional_negative_test_stderr": "missing feedback table",
+    "historical_file_hashes_unchanged": 13,
+    "immutable_generate_export_rerun": "reused_existing",
+    "browser_layout_qa": "not performed; no styling or app-code changes"
+  },
+  "finished_at": "2026-11-17T08:51:15.603659+00:00",
+  "elapsed_seconds": 4700.603659,
+  "elapsed_purpose": "diagnostics only, never cutoff",
+  "post_publication_feedback": {
+    "healthy": true,
+    "count": 39,
+    "latest_id": 39,
+    "new_since_initial_fetch": []
+  },
+  "publication": {
+    "status": "succeeded",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "deployment_id": "appgdep_6afc2450c658819195d30b4d5bbbb210",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_b73afb8fcea48191ba4458f183e0435b",
+    "commit_sha": "fef7ff16d89bc66e375e408f8b158f2595c7f509",
+    "audience": "owner-only preserved",
+    "edition_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/archive/2026-11-17/"
+  },
+  "ledger_final": {
+    "papers": 154,
+    "reviews": 53,
+    "recommendations": 51
+  },
+  "iclr_followup": {
+    "at": "2026-11-17T09:55:26.140390+00:00",
+    "authorization": "User requested continuing the brief after browser access restored. Add one normal adjacent item; preserve all previous9 and snapshot original edition.",
+    "added_paper_id": "p_7b7beb1eb8330258",
+    "formal_scores": [
+      4,
+      4,
+      4
+    ],
+    "formal_review_count": 3,
+    "scale": "actual four-category semantic ratings; all Clear acceptance; not normalized to10",
+    "full_text_version": "arXiv2609.37725v1; main1-6 and appendicesA-G fully read",
+    "official_revision": "2026-11-14; revised-only claims not treated as verified full text",
+    "pending": [
+      {
+        "forum": "pJA2beWZvY",
+        "scores": [
+          4,
+          3,
+          3
+        ],
+        "status": "official reviews read, full manuscript unavailable through two remote-reader routes; no review or recommendation"
+      }
+    ],
+    "scientific_rejections": [],
+    "verification": "10 stable feedback IDs, five sections, original9 notes unchanged, other-date hashes unchanged; workspace/hosted builds and feedback/MCP checks passed",
+    "deployment": {
+      "id": "appgdep_6afc2450c658819195d30b4d5bbbb210",
+      "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+      "title": "Research Daily · 学术早报",
+      "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_b73afb8fcea48191ba4458f183e0435b",
+      "type": "publish",
+      "status": "succeeded",
+      "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site",
+      "has_mcp": true,
+      "screenshot_asset_pointer": null,
+      "provider_deployment_id": "site---6af30d47f760819190d37611f66f6371",
+      "failure_message": null,
+      "env_set_revision": 0,
+      "updated_at": "2026-11-17T09:54:33.634035+00:00"
+    }
+  }
+}

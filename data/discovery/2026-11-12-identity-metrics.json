@@ -1,0 +1,217 @@
+[
+  {
+    "doi": "10.1145/3830398.3830556",
+    "retrieved_at": "2026-11-12",
+    "crossref": {
+      "title": [
+        "Declarative Dragging"
+      ],
+      "authors": [
+        "Joshua Horowitz",
+        "Andrew Blinn",
+        "Jeffrey Heer"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      },
+      "type": "proceedings-article",
+      "update-to": null,
+      "relation": {}
+    },
+    "openalex": {
+      "id": "https://openalex.org/W7225007127",
+      "cited_by_count": 0,
+      "is_retracted": false,
+      "publication_date": "2026-10-31",
+      "primary_location": "https://doi.org/10.1145/3830398.3830556"
+    }
+  },
+  {
+    "doi": "10.1145/3830398.3830486",
+    "retrieved_at": "2026-11-12",
+    "crossref": {
+      "title": [
+        "Sonic Stage: Automatically Generating Interactive Spatial Soundscapes to Facilitate Dialogue Video Comprehension for Blind Viewers"
+      ],
+      "authors": [
+        "Shuchang Xu",
+        "Xiaofu Jin",
+        "Gaurav Jain",
+        "Wenshuo Zhang",
+        "Huamin Qu",
+        "Brian A. Smith",
+        "Yukang Yan"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      },
+      "type": "proceedings-article",
+      "update-to": null,
+      "relation": {}
+    },
+    "openalex": {
+      "id": "https://openalex.org/W7170446739",
+      "cited_by_count": 0,
+      "is_retracted": false,
+      "publication_date": "2026-10-31",
+      "primary_location": "https://doi.org/10.1145/3830398.3830486"
+    }
+  },
+  {
+    "doi": "10.1038/s41586-026-11232-w",
+    "retrieved_at": "2026-11-12",
+    "crossref": {
+      "title": [
+        "Bureaucratic incentives shaped effectiveness of the one-child policy in China"
+      ],
+      "authors": [
+        "Lingsheng Meng",
+        "Hanmo Yang",
+        "Grant Miller",
+        "Hongbin Li"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            11
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            11
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "update-to": null,
+      "relation": {}
+    },
+    "openalex": {
+      "error": "HTTP Error 404: Not Found"
+    }
+  },
+  {
+    "doi": "10.1038/s41467-026-79046-y",
+    "retrieved_at": "2026-11-12",
+    "crossref": {
+      "title": [
+        "Electric vehicle battery materials supply disruptions can be mitigated  with chemistry changes and recycling"
+      ],
+      "authors": [
+        "Jason O’Connor",
+        "Karan Bhuwalka",
+        "Jeremy J. Michalek",
+        "Elsa A. Olivetti",
+        "Abigail Randall",
+        "Richard Roth",
+        "Kate S. Whitefoot"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            10
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            10
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "update-to": null,
+      "relation": {}
+    },
+    "openalex": {
+      "id": "https://openalex.org/W7225691775",
+      "cited_by_count": 0,
+      "is_retracted": false,
+      "publication_date": "2026-11-10",
+      "primary_location": "https://doi.org/10.1038/s41467-026-79046-y"
+    }
+  },
+  {
+    "doi": "10.15607/RSS.2026.XXII.076",
+    "retrieved_at": "2026-11-12",
+    "crossref": {
+      "title": [
+        "Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison"
+      ],
+      "authors": [
+        "David Snyder",
+        "Apurva Badithela",
+        "Nikolai Matni",
+        "George Pappas",
+        "Anirudha Majumdar",
+        "Masha Itkina",
+        "Haruki Nishimura"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            13
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            13
+          ]
+        ]
+      },
+      "type": "proceedings-article",
+      "update-to": null,
+      "relation": {}
+    },
+    "openalex": {
+      "id": "https://openalex.org/W7137994812",
+      "cited_by_count": 12,
+      "is_retracted": false,
+      "publication_date": "2026-07-13",
+      "primary_location": "https://doi.org/10.15607/rss.2026.xxii.076"
+    }
+  }
+]

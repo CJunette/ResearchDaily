@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_56c067d4ded0c4df",
+  "full_text_read": true,
+  "full_text_url": "https://www.nature.com/articles/s41467-026-78984-x_reference.pdf?error=cookies_not_supported",
+  "access_method": "open_access",
+  "read_at": "2026-11-17T08:47:39+00:00",
+  "plain_language_takeaway": "把一个量子点做成极小的光学接口，弱光照射时能得到光子很少成对到达的反射光。关键是精确对齐光路，滤掉绕过量子点的杂散激光。",
+  "problem": "量子器件反射出的光很弱，容易被未与器件作用的激光淹没；怎样干净地观察单个量子点与少量光子的相互作用？",
+  "method": "在低温下，将入射光与锥形纳米线的光学模式匹配，用散射图样指导对齐，并以单模光纤抑制杂散光；测量随光强改变的反射、双光子到达统计和光谱，与含电荷噪声的模型比较。",
+  "contributions": [
+    "通过空间模式匹配开放较干净的反射端口，无须依赖交叉偏振滤光。",
+    "用功率扫描、光子相关和光谱三类证据检验少光子非线性反射。"
+  ],
+  "delta": "单光子反聚束与量子点共振荧光并非新发现；新意在纳米线结构和对齐方法带来的干净反射通道。弱驱动时原始g²(0)=0.02±0.01，表示极短时间内成对探测的概率很低。",
+  "evidence": "10根纳米线检查了对齐时的反射消光；主要量子光学结果来自其中一根。光强增大后器件饱和，反聚束仍可见但相干性下降。补充材料列出耦合、收集、闪烁和线宽参数，支持区分测量值与模型估计。",
+  "limitations": "约95%的入耦合是结合消光和模拟的推算，不是95%光子被有效反射或送达探测器。器件需约4K低温，电荷噪声使谱线明显展宽；尚未实现光子逻辑门，动态脉冲与透射端实验属于后续工作。",
+  "why_read": "一个适合跨领域理解的例子：新实验能力有时来自把背景排除干净，而不是改变已知物理原理。可用它练习区分光子纯净度、耦合效率和整体器件效率。",
+  "sections_to_read": "图2对齐方法、图3饱和、图4光子统计和相干性；Discussion限制；补充Note1—6及表2—3。",
+  "reading_minutes": 5,
+  "quality_score": 7.6,
+  "relevance_score": 5.0,
+  "innovation_score": 7.7,
+  "reviewer_notes": "topic: quantum_dot_clean_reflection\ndomain: quantum_optics\nresearch_fit: outside\nresearch_connection: Independent other-field exploration, not heavyweight quota.\npeer_review_status: peer_reviewed\nversion: Nature Communications Article in Press published2026-11-11 accepted2026-10-06\nAll7main pages and final21page SI Notes1–6 read remotely; no PDF downloaded or retained. Main discussion and SI qualify efficiency, pure-dephasing, collection budget and future gates. Complete7authors/Crossref cited-by0, no correction/retraction returned, checked2026-11-17. Enriched canonical DOI replaces incomplete title-only placeholder p_c2e3b68be2a914b0; identity deduplication only."
+}

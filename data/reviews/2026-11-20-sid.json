@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_b4380de9d6233f9a",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2605.13428v1",
+  "access_method": "author_copy",
+  "read_at": "2026-11-20T07:53:46.342647+00:00",
+  "plain_language_takeaway": "机器人先把自己移回熟悉的观察位置，再做精细动作；动作偏离后可以重新对齐，因此少量示范也能应对物体换位置。",
+  "problem": "两次示范不足以覆盖物体位置与腕部相机视角变化，单个端到端策略容易在陌生状态失效。",
+  "method": "用物体位姿定义运动场，吸引机器人回到示范的靠近轨迹；在腕部视角下训练流匹配执行策略，以几何一致点云增强扩展样本；置信度低时重新对齐，六个真机任务各50次测试。",
+  "contributions": [
+    "明确拆开全局对齐与局部接触操作，并在执行中监测和恢复偏移。",
+    "重投影时同步修改动作标签，保持增强图像与监督动作的几何对应。"
+  ],
+  "delta": "已有粗到细及检索对齐 → 初始对齐后容易积累偏差 → 连续物体中心运动场加腕部策略和恢复 → 六任务陌生起点平均89.7%成功 → 依赖分割、物体网格和位姿估计，不能理解所有陌生物体。",
+  "evidence": "SID闭环六任务成功92/90/88/90/92/86%，每任务50次；2条原始示范增强为100条，比较策略用10或100条真实示范，预算不一致需说明。附录直接闭环位姿对齐与学习运动场接近甚至局部更好：挂杯均22/25，放盒22/25对21/25，不能把收益全归因新运动场。跨对象最远样本仅6/25，做咖啡14/25。",
+  "limitations": "主要是空间位置泛化，非跨类别泛化；FoundationPose需物体几何网格，依赖上游预训练。未显式避障，目标中心分割忽略环境会碰撞。收敛只在有界采样域、可靠位姿和可达条件下有直觉性支持，无全局保证。",
+  "why_read": "这是2026年7月13–17日RSS会议论文的较早回看。可参考把泛化困难拆成可恢复的几何状态问题；附录中的显式对齐对照尤其有助于判断真正创新增量。",
+  "sections_to_read": "III对齐和增强、TableI、附录G显式对齐与E跨对象。",
+  "reading_minutes": 6,
+  "quality_score": 7.8,
+  "relevance_score": 8,
+  "innovation_score": 7.7,
+  "reviewer_notes": "topic: geometric_distribution_recovery\npeer_review_status: peer_reviewed\nversion: arXiv2605.13428v1 May13 read with full main and appendices A-B through V-P; RSS2026 July13–17 older-edition fallback explicitly disclosed. Crossref authors/DOI2026-11-20 cited-by0. Spatial motion of robot is not human motion or optical muscle focus."
+}

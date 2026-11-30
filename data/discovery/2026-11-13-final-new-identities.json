@@ -1,0 +1,48 @@
+[
+  {
+    "title": "Stone and water governed early human settlement of the desert",
+    "authors": [
+      "Rudolf W. Dellmour",
+      "Emily Coco",
+      "Osama Samawi",
+      "Mohammed Al Kindi",
+      "Ali Al Mahrooqi",
+      "Michelle R. Bebber",
+      "Metin I. Eren",
+      "Mathias Harzhauser",
+      "Roman Garba",
+      "Jeffrey I. Rose"
+    ],
+    "doi": "10.1038/s41586-026-11180-5",
+    "publication_year": 2026,
+    "publication_date": "2026-10-28",
+    "venue": "Nature",
+    "work_type": "journal-article",
+    "source_url": "https://www.nature.com/articles/s41586-026-11180-5",
+    "source_name": "Official Nature research listing; independent archaeology fallback",
+    "track": "serendipity",
+    "citations": 1,
+    "citation_source": "Nature publisher Metrics (Crossref separately reports0)",
+    "citation_checked_at": "2026-11-13"
+  },
+  {
+    "title": "DirectFisheye-GS: Enabling Native Fisheye Input in Gaussian Splatting with Cross-View Joint Optimization",
+    "authors": [
+      "Zhengxian Yang",
+      "Fei Xie",
+      "Xutao Xue",
+      "Rui Zhang",
+      "Taicheng Huang",
+      "Yang Liu",
+      "Mengqi Ji",
+      "Tao Yu"
+    ],
+    "publication_year": 2026,
+    "venue": "IEEE/CVF CVPR 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_DirectFisheye-GS_Enabling_Native_Fisheye_Input_in_Gaussian_Splatting_with_Cross-View_CVPR_2026_paper.html",
+    "source_name": "Official CVF CVPR2026 catalog first 8 entries",
+    "track": "ai_vision",
+    "arxiv_id": "2604.00648"
+  }
+]

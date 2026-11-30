@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_4237d1700c867cde",
+  "full_text_read": true,
+  "full_text_url": "https://www.nature.com/articles/s42256-026-01325-6?error=cookies_not_supported",
+  "access_method": "open_access",
+  "read_at": "2026-11-17T08:42:00+00:00",
+  "plain_language_takeaway": "把柔软触觉阵列做大后，真正难的还有读线太多、数据太多。这项工作把传感材料、并行读出和压缩一起设计，让机器人手指能依据局部压力调整动作；高识别率的泛化证据仍有限。",
+  "problem": "机器人需要密集触觉，但大面积柔软阵列容易出现串扰，逐点扫描慢，海量读数又增加传输负担。",
+  "method": "用双层离子凝胶形成交叉阵列，以不同频率同时读取多路信号并抑制串扰；对压力图做小波变换、量化与无损编码，再用触觉序列分类和局部压力反馈控制。",
+  "contributions": [
+    "把超过一万个触点的柔性阵列、100Hz读出和高比例压缩连成完整触觉系统。",
+    "展示手部、身体和软手指等不同形态，并演示识别、细物抓取和遇尖锐压力退让。"
+  ],
+  "delta": "同组2024年论文已使用频率复用和PZP串扰抑制，不能算本文首次。新意主要是双层材料降低对齐要求、阵列规模，以及读出与压缩的系统集成。最高1110触点／平方厘米与最大面积阵列是不同配置，不可拼成一个设备指标。",
+  "evidence": "正文报告串扰由39.4%降至1.3%；选定压缩设置下约268倍压缩且结构相似度高于0.97，完整管线约23毫秒。10类物体和10类手势报告98.2%与95.4%，但公开代码先生成帧／重叠窗口再random_split，提示验证可能共享同次动作的信息，不能等同独立用户或会话测试。",
+  "limitations": "外接读出硬件仍大；细铅芯、焊锡抓取是演示，没有系统成功率。手势来自4人，公开代码的划分限制高分解释。退让是压力阈值反馈，并非感受到疼痛。补充PDF两条公开入口无法读取；本文判断仅依据已完整读过的正文和方法、原始代码，不采纳依赖补充的寿命、痛觉模型或泛化主张。",
+  "why_read": "与触觉感知和机器人闭环控制直接相关：传感阵列的价值要与读出带宽、压缩损失、控制延迟一起评价，而不能只看触点密度或分类高分。",
+  "sections_to_read": "图1阵列和读出、图2串扰与压缩、图3—5应用；Methods数据集和训练；配合公开代码检查窗口划分。",
+  "reading_minutes": 6,
+  "quality_score": 7.5,
+  "relevance_score": 9.0,
+  "innovation_score": 7.7,
+  "reviewer_notes": "topic: scalable_tactile_skin_readout\ndomain: ai_robotics\nresearch_fit: direct\nresearch_connection: Dense tactile sensing, bandwidth-aware readout and pressure-feedback robot control directly connect to sensing/robotics.\npeer_review_status: peer_reviewed\nversion: Nature Machine Intelligence 2026-10-16; 2026-11-06 open-access license change, not a scientific correction\nComplete main introduction, all results/discussion and Methods read. SI unavailable after publisher-linked static-content and retry; scope excludes SI-dependent durability/pain/generalization claims. GitHub jioy/NI-skins object/gesture dataload.py and train.py inspected read-only, not executed. Window-split concern is an inference from released code, not a claim of misconduct or exact undisclosed published split. Primary 2024 predecessor s41528-024-00295-2 inspected. Complete14author/Crossref metadata checked2026-11-17. No optical focus match."
+}

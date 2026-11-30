@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_6485decc06defc1d",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2603.13616v1",
+  "access_method": "author_copy",
+  "read_at": "2026-11-12T07:48:54.570146+00:00",
+  "plain_language_takeaway": "比较两个机器人时，把做到哪一步也算进成绩，并在证据足够时停止测试，可以少做许多轮；但前提是评分和取样方式可靠。",
+  "problem": "真机测试昂贵，只记成功或失败会丢失过程信息；反复看普通显著性检验再决定何时停止，也会增加误报。",
+  "method": "N-SCORE把每轮两种策略的分数差积累为检验量，用历史分数调整更新幅度。方法接受有界连续成绩，理论控制提前停止的误报，并在模拟、LBM和RoboArena已有测试数据上比较。",
+  "contributions": [
+    "把已有顺序检验扩展到更一般的任务进度分数，并优化比较效率。",
+    "把顺序停止、细粒度评分和新算法各自的收益分开与基线比较。"
+  ],
+  "delta": "STEP已能对二元成败提前停止；本文扩大可用指标范围。LBM仿真用进度评分时共需598轮，固定批次为2000、二元STEP为1280；但同一数据上的WSR为604，不能把全部节省归给新算法。",
+  "evidence": "TableII真机进度评分N-SCORE需286轮，WSR反而为260；RoboArena上新算法优于WSR。支持更一般指标和部分场景效率收益，不支持全面领先。未拒绝原假设不等于证明两策略等效。",
+  "limitations": "理论依赖独立同分布等条件；附录C.3承认复用数据存在配对/分层取样问题，主要实验未作最坏情况修正。评分是否代表真实任务价值也需另验。百分比是特定任务结果。",
+  "why_read": "适合借鉴如何给机器人或感知系统设计更有信息量的评估。发表于2026-07-13（RSS 2026），本期按180天回溯政策补充，不是今日新论文。",
+  "sections_to_read": "TableII先拆分评分与算法收益；Algorithm1、附录A看保证；附录C.3看取样条件。",
+  "reading_minutes": 6,
+  "quality_score": 7.7,
+  "relevance_score": 8.2,
+  "innovation_score": 7.8,
+  "reviewer_notes": "topic: robot_policy_evaluation\npeer_review_status: peer_reviewed\nversion: arXiv 2603.13616v1, 2026-03-13; RSS 2026 identity confirmed at https://www.roboticsproceedings.org/rss22/p076.html and Crossref, publication 2026-07-13. DOI 10.15607/RSS.2026.XXII.076. Complete main text, proofs and appendices A–C inspected. Primary neighboring STEP implementation inspected: https://tri-ml.github.io/step/ . Preserve title-key candidate ID for handoff; verified DOI in notes rather than creating a duplicate DOI-key row. Theorem1 Eq6 reverses the conditional in its displayed notation; brief follows the null-wise Ville bound in proof, not a posterior probability claim."
+}

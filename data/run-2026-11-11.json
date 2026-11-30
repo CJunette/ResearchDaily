@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-11",
+  "time_utc": "2026-11-11T09:45:52.867607+00:00",
+  "discovery": {
+    "lookback_start": "2026-09-27",
+    "openalex_fetched": 96,
+    "openalex_passed_filter_upserted": 59,
+    "official_supplements": [
+      "ACM DOI and MobiCom full author manuscript",
+      "Nature / npj Robotics publisher full text",
+      "PNAS publication page",
+      "CVF Open Access + Columbia author project",
+      "ACL Anthology",
+      "RSS proceedings"
+    ]
+  },
+  "feedback": {
+    "local": [],
+    "site_read_attempted": true,
+    "error": "D1_ERROR: no such table: feedback: SQLITE_ERROR",
+    "gemini_imported": false
+  },
+  "screening": {
+    "excluded_recommendations": 6,
+    "not_selected": [
+      "airkey: discovered ACM/arXiv; full review incomplete",
+      "other recent AI/health candidates: no genuine complete review recorded",
+      "RSS tactile papers: official discovery outside 45-day publication window"
+    ],
+    "selected": 3,
+    "reading_minutes": 21,
+    "core_shortfall": 1,
+    "quality_minimum": 7
+  },
+  "publication": {
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "audience": "owner only; unchanged",
+    "status": "succeeded",
+    "commit_sha": "10beebd0e47e0ac8df3c43db268fe2424f79e827",
+    "deployment_id": "appgdep_6af43973244c8191a76f2f86525ce5d7",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_034d8cc6aa808191a84196fb2a254182",
+    "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site",
+    "archive_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/archive/2026-11-11/"
+  },
+  "historical_page_sha256": "55cf70ef1ab8399c64b5d7eeffb9dfd63d7a151078a1eb7ece09b4604afe62c2",
+  "validation": [
+    "Worker built and validated",
+    "recommendation IDs unique: 9/9",
+    "today generator and export idempotent",
+    "prior dated webpage SHA256 unchanged"
+  ],
+  "completed_at_utc": "2026-11-11T09:48:39+00:00"
+}

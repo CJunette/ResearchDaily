@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_b66d658d8995d48b",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2611.18533v1",
+  "access_method": "open_access",
+  "read_at": "2026-11-17T08:45:08+00:00",
+  "plain_language_takeaway": "训练会用工具的AI时，除了改模型，还可以从失败记录中学出小程序：哪些历史内容该删、何时该提醒。执行这些程序无需再次调用大模型，但学习和筛选程序仍有成本。",
+  "problem": "同一套固定提示和历史整理规则，可能不适合不同任务，也跟不上模型在训练中的变化。能否把这些辅助规则变成可检验、可更新的程序？",
+  "method": "将每轮推理、工具参数和结果存成有类型的记录，用大模型生成压缩程序与提醒触发器；回放旧轨迹判断错误是否持续，再在独立训练保留集试跑，只安装表现更好的候选。压缩程序预先学习后固定，提醒规则与模型交替更新。",
+  "contributions": [
+    "把上下文整理和提醒表示为可执行、可回放的小程序，执行时不调用额外模型。",
+    "按错误随训练变化的轨迹决定是否介入，分开检验生成、判断和共同训练的作用。"
+  ],
+  "delta": "HarnessForge等已共同优化辅助框架与模型，不能称首次让框架学习。本文进一步将规则写成作用于结构化记录的确定性程序，并回放历史错误。CodeSearch中8B、历史充足条件F1从0.403到0.460；相对最强比较方法0.430，增加0.030。",
+  "evidence": "CodeSearch评价288个未参与训练的任务，指标是文件／模块／实体定位F1，不是成功修复代码比例。4种模型规模／预算组合相对固定框架提高14–24%，这是相对增幅。完整方法与第三方比较主要限于CodeSearch；ALFWorld和BIRD只分别检查两个模块。",
+  "limitations": "尚未同行评审。误差棒来自同一训练检查点的重复评价，不能当作多次独立训练的稳定性证据。部分基线移植时改变了原算法训练方式；调用次数、token和耗时节省含估计或缩放值，不能视为实测总训练成本。依赖专有生成模型和小保留集；确定性规则难覆盖开放对话中的语义问题。",
+  "why_read": "可借鉴的是把经验变成能执行、能回放、能淘汰的规则，同时让模型继续学习。也提醒我们检查所谓共同进化到底更新了什么：这里压缩固定，只有提醒规则持续更新。",
+  "sections_to_read": "图2—3及第3.2节；表1主结果、表3消融；Limitations；附录A基线移植、C.3—C.4成本与缓存、D—E程序例子。",
+  "reading_minutes": 6,
+  "quality_score": 7.4,
+  "relevance_score": 8.0,
+  "innovation_score": 7.6,
+  "reviewer_notes": "topic: executable_harness_policy_training\npeer_review_status: unreviewed\nversion: arXiv2611.18533v1 submitted2026-11-13\nprimary_contribution: ai_method\nfrontier_delta: Deterministic typed-state program representation enables replay of persistent failures and gated co-training; compression fixed, steering evolves.\nComplete main1–6/limitations plus appendicesA–E central settings, baseline adaptations, cost estimates, cache accounting and examples read. Primary neighbor HarnessForge arXiv2606.01779 inspected for co-evolution boundary. Latest unserved eligible lead within2026-10-18..2026-11-17 rolling window; newest listed IBMARL already served. Complete8authors/version verified2026-11-17. Citations unavailable; no impact proxy fabricated."
+}

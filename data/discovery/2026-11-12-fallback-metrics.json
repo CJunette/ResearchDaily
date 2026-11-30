@@ -1,0 +1,85 @@
+[
+  {
+    "doi": "10.1038/s42256-026-01336-3",
+    "retrieved_at": "2026-11-12",
+    "crossref": {
+      "title": [
+        "Fractal basin geometry and the limits to predictability and reproducibility in deep learning"
+      ],
+      "authors": [
+        "Andrew Ly",
+        "Pulin Gong"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            5
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            5
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "update-to": null,
+      "relation": {}
+    },
+    "openalex": {
+      "id": "https://openalex.org/W4414977885",
+      "cited_by_count": 0,
+      "is_retracted": false,
+      "publication_date": "2026-11-05",
+      "primary_location": "https://doi.org/10.1038/s42256-026-01336-3"
+    }
+  },
+  {
+    "doi": "10.1038/s43588-026-01045-2",
+    "retrieved_at": "2026-11-12",
+    "crossref": {
+      "title": [
+        "Less can be more for predicting properties with large language models"
+      ],
+      "authors": [
+        "Nawaf Alampara",
+        "Santiago Miret",
+        "Kevin Maik Jablonka"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            12
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            12
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "update-to": null,
+      "relation": {}
+    },
+    "openalex": {
+      "id": "https://openalex.org/W4400064820",
+      "cited_by_count": 32,
+      "is_retracted": false,
+      "publication_date": "2026-10-12",
+      "primary_location": "https://doi.org/10.1038/s43588-026-01045-2"
+    }
+  }
+]

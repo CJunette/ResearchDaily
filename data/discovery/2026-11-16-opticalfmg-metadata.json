@@ -1,0 +1,133 @@
+{
+  "DOI": "10.1002/aisy.202500537",
+  "title": [
+    "Optical Fiber‐Based Versatile Wearable Force Myography System: Application to Human–Robot Interaction"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0001-5713-6513",
+      "authenticated-orcid": false,
+      "given": "Chongyoung",
+      "family": "Chung",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Mechanical Engineering Korea Advanced Institute of Science and Technology (KAIST)  Daejeon 34141 Republic of Korea"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0621-7334",
+      "authenticated-orcid": false,
+      "given": "Heeju",
+      "family": "Mun",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Mechanical Engineering Korea Advanced Institute of Science and Technology (KAIST)  Daejeon 34141 Republic of Korea"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8495-8440",
+      "authenticated-orcid": false,
+      "given": "Seyed Farokh",
+      "family": "Atashzar",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Electrical and Computer Engineering New York University (NYU)  New York 11201 NY USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2707-8516",
+      "authenticated-orcid": false,
+      "given": "Ki‐Uk",
+      "family": "Kyung",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Mechanical Engineering Korea Advanced Institute of Science and Technology (KAIST)  Daejeon 34141 Republic of Korea"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2025,
+        9,
+        2
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        2025,
+        9,
+        2
+      ]
+    ]
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        2
+      ]
+    ]
+  },
+  "container-title": [
+    "Advanced Intelligent Systems"
+  ],
+  "is-referenced-by-count": 8,
+  "update-to": null,
+  "relation": {},
+  "type": "journal-article",
+  "link": [
+    {
+      "URL": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aisy.202500537",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://advanced.onlinelibrary.wiley.com/doi/full-xml/10.1002/aisy.202500537",
+      "content-type": "application/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aisy.202500537",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ]
+}

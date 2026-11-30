@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-11-24T11:41:32.610809+00:00",
+  "url": "https://www.nature.com/articles/s43588-026-01080-z",
+  "access": "Existing Chrome browser via supported browser client; visible page states full access via University of Cambridge.",
+  "login_page_opened": true,
+  "login_entry": "https://idp.nature.com/auth/personal/springernature?redirect_uri=https://www.nature.com/articles/s43588-026-01080-z",
+  "full_text_read": true,
+  "review_status": "Publisher main text including problem, related work, methods, results, discussion, limitations read; review recorded in data/reviews/2026-11-24-cognitive-grounding.json. Supplementary material not read; supplement-only claims excluded.",
+  "credentials_handled": false,
+  "pdfs_downloaded": false,
+  "review_completed_at": "2026-11-24T11:44:27+00:00",
+  "supplementary_material_read": false
+}

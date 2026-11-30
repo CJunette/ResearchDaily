@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-21",
+  "timezone": "Europe/London",
+  "status": "skipped",
+  "reason": "Explicit user-requested date exception; do not backfill.",
+  "run_at": "2026-11-21T11:56:34.087578+00:00",
+  "thread_title": "每日学术早报 · 2026-11-21",
+  "thread_rename": "succeeded",
+  "discovery_performed": false,
+  "generation_performed": false,
+  "publication_performed": false,
+  "next_scheduled_edition": "2026-11-23"
+}

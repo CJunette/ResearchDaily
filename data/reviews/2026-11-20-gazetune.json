@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_ec2ccd0844bb1462",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2609.00716v1",
+  "access_method": "author_copy",
+  "read_at": "2026-11-20T07:53:46.342647+00:00",
+  "plain_language_takeaway": "先用眼睛把光标带到附近，再在手表上微调，走动时拖放更准，但选中目标要多花一点时间。",
+  "problem": "人在走路时，眼动噪声和悬空手臂晃动会共同放大远处界面拖放误差，如何在一次连续操作里兼顾远距离移动与精细控制？",
+  "method": "眼睛粗定位，触碰手表后锁定光标并用触摸微调；超出凝视范围再重新定位。20人比较GazeTune、凝视加轻触、凝视加捏合，在静止和1.2m/s跑步机行走下完成3种距离的拖放。",
+  "contributions": [
+    "把凝视重新定位与锚定触摸微调串成连续拖放流程，减少持续凝视和举臂控制。",
+    "用移动与静止条件量化精度、时间、错误和负担之间的取舍。"
+  ],
+  "delta": "凝视加触摸早有研究 → 连续拖放在身体移动下容易失稳 → 以光标锚定、局部微调和凝视重定位组织控制 → 行走时拖放错误率更低 → 选择阶段更慢，整体不比所有基线更快。",
+  "evidence": "20人3960次试验中剔除130次（3.28%）。行走时错误率GazeTune为4.24%，GazeTap为9.70%，GazePinch为37.12%；静止为2.88%、8.94%、5.91%。GazeTap整体最快；GazeTune选择时间静止/行走为2.19/2.01秒，拖放阶段为2.77/2.59秒。身体负担和手臂疲劳部分优于捏合，但行走时若干其他负担指标并不占优。",
+  "limitations": "仅20名年轻成人、固定2米深度、3.5度目标与跑步机行走，未验证户外走路和多深度界面；移动条件固定块顺序。异常值剔除描述不一致，且引言与结果的部分角度数字不一致，故不用该角度作核心结论。研究没有细分微调的真实时间成本，不能把近似估算当直接测量。本次读取9月1日arXiv v1作者稿，会议收录身份另经核对。",
+  "why_read": "值得看的是如何划分眼睛与手指的控制职责，以及怎样通过行走条件暴露精度与速度的取舍；并非首次把凝视与触摸结合。",
+  "sections_to_read": "第3节状态切换图、第4–5节对照实验、第7节限制与附录A。",
+  "reading_minutes": 6,
+  "quality_score": 7.6,
+  "relevance_score": 9,
+  "innovation_score": 7.3,
+  "reviewer_notes": "topic: mobile_gaze_touch_dragging\npeer_review_status: peer_reviewed\ncontent_type: conference_paper\nFull author manuscript main, results tables, discussion, limitations and Appendix A read. Published UIST Nov2026 identity/title/four authors verified Crossref 2026-11-20 cited-by0, no correction relation returned. Read arxiv2609.00716v1 Sep1 author version; no final-only claims. Baseline families and MAGIC/gaze-touch antecedents read in related work; no first gaze-touch claim. Different problem from prior GazeTags."
+}

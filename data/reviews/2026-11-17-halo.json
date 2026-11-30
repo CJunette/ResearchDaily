@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_023bbe6ad3f12b76",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2606.25136v1",
+  "access_method": "author_copy",
+  "read_at": "2026-11-17T08:40:00+00:00",
+  "plain_language_takeaway": "机器人做家务时，不只要看眼前，还得记得刚才放了几个东西、东西原来在哪。让它一边学动作、一边回答有关过去的问题，再只取少量相关记忆，能减少长任务中的失误。",
+  "problem": "把整段历史都交给机器人，既可能记住无关线索，也可能让早期错误持续影响后续动作。怎样学会在需要时找回真正有用的过去？",
+  "method": "从示范视频分阶段生成文字记录和记忆问答，用问答与动作模仿共同训练同一模型；保存历史图像和动作的表示，每次只取最相关的8项。问答用于训练，执行时直接产生动作。",
+  "contributions": [
+    "用任务相关视频问答约束记忆检索，而非只把视觉语言模型的文字摘要当成全部记忆。",
+    "将共同训练与稀疏检索分开消融，覆盖位置、关系、计数和事件时间等记忆要求。"
+  ],
+  "delta": "注意力检索、视觉语言知识蒸馏和稀疏注意力都有前例。本文的新组合，是让同一检索模块同时服务过去事件问答与低层动作，再限制每次读取的历史。模拟四任务平均成功率41%，压缩场景记忆基线34%，普通Transformer22%；并非每个任务都第一。",
+  "evidence": "模拟每任务50次，真实五任务各20次，后者平均55%对普通Transformer的36%。模拟去掉问答后31%，支持问答的增益；稀疏检索相对全注意力另有9个百分点提升。附录给出逐任务模型、20–30k问答和训练细节；动作分布漂移0.06对0.07只是诊断，不能独立证明因果机制。",
+  "limitations": "真实对比仅普通Transformer，样本少且没有充分置信区间；每个任务分别训练，不能理解成通用家务机器人。全部历史仍要存储和检索，长任务延迟尚待解决。所读作者稿写最长8分钟，RSS官方摘要仍写2分钟，版本口径不一致，故不把8分钟作为正式会议结果。",
+  "why_read": "值得学的是给记忆模块增加可检查的训练任务，并逐项拆解问答和稀疏读取的作用。它也清楚展示了只会回答过去发生什么，与能够据此控制机器人之间的距离。采用未推荐过的7月会议论文补充邻近领域，不是今日新发表。",
+  "sections_to_read": "图3—4流程；表I—III与第IV-C节消融；附录VII-D漂移诊断、VII-F设置及VII-G生成提示词。",
+  "reading_minutes": 6,
+  "quality_score": 7.5,
+  "relevance_score": 8.2,
+  "innovation_score": 7.6,
+  "reviewer_notes": "topic: robot_episodic_memory_retrieval\npeer_review_status: peer_reviewed\nversion: RSS2026; author manuscript arXiv2606.25136v1 2026-06-23\nMain I–V and Appendix VII-A–G read. Official RSS title, five authors and DOI verified 2026-11-17. RSS catalog abstract says two minutes while read author version says eight; reported main comparisons attributed to author manuscript, no eight-minute formal-result claim. Crossref cited-by and corrections metadata inspected. 180-day unserved fallback. No ICLR focus score assigned.\nPrimary Longformer arXiv2004.05150 checked for prior sparse/local-global attention; novelty restricted to robotic retrieval supervision and integration."
+}

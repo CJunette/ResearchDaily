@@ -1,0 +1,62 @@
+{
+  "sources": [
+    {
+      "source_key": "nmi:2026-11-12:homepage-sample",
+      "url": "https://www.nature.com/natmachintell/",
+      "cursor": "Continue other unscreened latest-research entries",
+      "complete": false,
+      "notes": "One theory/reproducibility candidate enriched and reviewed; not full catalog coverage"
+    },
+    {
+      "source_key": "ncs:2026-11-12:homepage-sample",
+      "url": "https://www.nature.com/natcomputsci/",
+      "cursor": "Continue other unscreened latest-research entries",
+      "complete": false,
+      "notes": "One material-property candidate enriched and reviewed; subject rotation away from health"
+    }
+  ],
+  "decisions": [
+    {
+      "paper_id": "p_a8a7568bd5b213c4",
+      "source_key": "nmi:2026-11-12:homepage-sample",
+      "topic": "neural_training_dynamics",
+      "status": "shortlist",
+      "reason": "Complete full-text review recorded separately; eligible for this edition"
+    },
+    {
+      "paper_id": "p_7d142132d54434d3",
+      "source_key": "ncs:2026-11-12:homepage-sample",
+      "topic": "materials_property_modeling",
+      "status": "shortlist",
+      "reason": "Complete full-text review recorded separately; eligible for this edition"
+    },
+    {
+      "paper_id": "p_e80c8a90630c97fc",
+      "source_key": "nature:2026-11-11:homepage-research",
+      "topic": "social_policy",
+      "status": "access_blocked",
+      "reason": "Published main read; key published supplementary appendix unavailable via publisher static-content and author/public copy route. Earlier 2025 author paper differs in results; no review recorded."
+    },
+    {
+      "paper_id": "p_b7b95f7b5d1d193f",
+      "source_key": "nature:2026-11-11:homepage-research",
+      "topic": "ecology",
+      "status": "access_blocked",
+      "reason": "Publisher full text paywall; targeted lawful OA lookup failed. Optional authorization request sent for signed-in browser; not blocking this edition."
+    },
+    {
+      "paper_id": "p_4061ad68ef08b6a5",
+      "source_key": "ncomms:2026-11-12:homepage-sample",
+      "topic": "materials_supply",
+      "status": "access_blocked",
+      "reason": "Main article read; essential supply-model supplement inaccessible via publisher and alternate access lookup. Replaced; no full review stored."
+    },
+    {
+      "paper_id": "p_e7b3017eb5a60a74",
+      "source_key": "ncomms:2026-11-12:homepage-sample",
+      "topic": "high_pressure_materials",
+      "status": "access_blocked",
+      "reason": "Main paper read; critical supplementary structural validation inaccessible through publisher and remote viewer. Replaced; no full review stored."
+    }
+  ]
+}

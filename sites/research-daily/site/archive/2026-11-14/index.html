@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research Daily · 2026-11-14</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700;900&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../styles.css"><style>.paper-section.ai-frontier{--accent:#126871}</style></head>
+<body><header class="masthead"><a class="brand" href="../"><span class="brand-mark">RD</span><span><strong>RESEARCH DAILY</strong><small>FULL-TEXT REVIEWED</small></span></a><div class="issue"><a class="archive-link" href="../">综合目录</a>&nbsp;&nbsp;·&nbsp;&nbsp;2026-11-14</div></header>
+<main><section class="hero archive-hero"><div class="hero-copy"><p class="eyebrow">PERMANENT DAILY EDITION</p><h1>2026-11-14<br><em>学术早报</em></h1><p class="dek">共 9 篇，建议阅读 52 分钟。此页面按日期永久保存，后续早报不会覆盖本期内容。</p><p class="access-note">资料时点：UIST 2026 为 11 月 2—5 日会议；机器人数据比较来自 RSS 2026（2026-07-13），是本期补充阅读的较早会议论文。AI 新动向读取 arXiv v1（2026-11-12），尚未经同行评审。</p><div class="hero-actions"><a class="primary" href="#core">开始阅读 <span>↓</span></a><a class="ghost archive-button" href="../">查看全部日期</a></div></div><aside class="reading-map"><div class="map-head"><span>ARCHIVED EDITION</span><strong>52<span>MIN</span></strong></div><p class="archive-count">9 篇全文核验论文<br>推荐记录已写入永久去重账本</p></aside></section>
+<section class="priority"><div class="priority-label"><span>IF YOU ONLY READ TWO</span><b>只读两篇</b></div><a href="#paper-p_ea031b77e810eac6"><span>01</span><strong>教机器人做动作时，继续混入看图说话和其他机器人的数据有助于应对陌生指令与场景；把动作再压成文字式符号，在这套实验里没有稳定增益。</strong><i>7 min ↗</i></a><a href="#paper-p_353bf01a01efe4bc"><span>02</span><strong>让模型从街景里找出并描述城市艺术，再放进可搜索地图；最值得警惕的是，地图漏掉的作品可能被人误认为不存在。</strong><i>6 min ↗</i></a></section><section class="paper-section core" id="core"><header class="section-head"><div><span class="section-no">01</span><p>PRIMARY SIGNAL</p></div><h2>核心兴趣</h2><p>已收录 3 篇 / 目标 3–4 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_353bf01a01efe4bc">
+          <div class="paper-index">01</div>
+          <div class="paper-main">
+            <div class="meta"><span>ACM UIST 2026 · 2026</span><span>6 MIN</span><span>Crossref 引用 1 · 2026-11-14</span></div>
+            <h3>ArtScape: Detecting, Characterizing, and Interactively Exploring Urban Art at Scale Using Vision Language Models</h3>
+            <p class="authors">Lucy Jiang、Jared Hwang、Jon E. Froehlich</p>
+            
+            <div class="plain"><small>说人话</small><p>让模型从街景里找出并描述城市艺术，再放进可搜索地图；最值得警惕的是，地图漏掉的作品可能被人误认为不存在。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>城市艺术分散且经常变化，现有目录不全，盲人和低视力者还缺少可理解的作品描述。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>街景全景切成六个视角，经两轮视觉语言模型检测、描述和过滤，再用深度估计定位、图像匹配去重，组成可搜索地图；在西雅图49,859张街景上运行，并让12人在线试用。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>组合检测、定位、描述、去重和地图探索，构建可扩展城市艺术目录。</p></li><li><span>02</span><p>揭示自动目录怎样影响文化可见性和用户对完整性的信任。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>2024年作者的城市艺术无障碍研究已提出描述与AI方向；本文把需求做成城市尺度系统及评估。新增的是自动建目录与探索工作流，而非新的视觉模型；实际批处理配置也牺牲了召回率。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>六城704张图像由一位研究者标注并分开发和测试；完整配置F1为0.83，实际部署的批处理配置为0.74（精确率0.90、召回率0.62）。12人定性研究包含3位盲人或低视力者，支持探索价值；没有实地访问或对照试验证明出行、文化参与改善。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>检测采用宽松的位置匹配，错误类别仍可计入真阳性，不能当成标准目标检测成绩。抽查100个去重匹配有27个误合并，其中24个是涂鸦；没有完整街区人工真值。深度比例用20张图校准，不等于定位误差验证。描述评价和小样本主观评分有选择偏差。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>可迁移的研究问题是：AI整理现实世界时，哪些错误会改变人的判断？读其部署精度与信任的落差，比只看一个艺术地图应用更有价值。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>第3节流程、第4节与附录A4/A5的不同配置成绩；第5—6节看用户信任和漏检的文化后果。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1145/3830398.3830557" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://makeabilitylab.cs.washington.edu/media/publications/Jiang_ArtscapeDetectingCharacterizingAndInteractivelyExploringUrbanArtAtScaleUsingVisionLanguageModels_UIST2026.pdf" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>可迁移的研究问题是：AI整理现实世界时，哪些错误会改变人的判断？读其部署精度与信任的落差，比只看一个艺术地图应用更有价值。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_c979ab44c44902ab">
+          <div class="paper-index">02</div>
+          <div class="paper-main">
+            <div class="meta"><span>ACM UIST 2026 · 2026</span><span>6 MIN</span><span>Crossref 引用 0 · 2026-11-14</span></div>
+            <h3>CapFM: A Foundation Model for Capacitive Touch Sensing</h3>
+            <p class="authors">Rachel Schuchert、Christian Holz</p>
+            
+            <div class="plain"><small>说人话</small><p>先用大量没有标签的触屏原始信号学一个通用表示，再接小模型预测手指、接触区域和手姿；省去反复训练整套模型，但跨设备迁移并非处处领先。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>电容触屏研究常为每个任务分别收集昂贵标签、训练模型，能力难以累积到同一个表示。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>统一七个数据集的428万帧电容图像，预训练遮挡重建及由输入自动生成的接触区域预测；固定编码器后连接八类任务头，分别比较留出用户、少标签及原论文协议，并区分预训练包含或排除目标数据。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把不同触屏任务的数据整合为可复用编码器，八个输出共享计算。</p></li><li><span>02</span><p>用目标数据排除实验和少标签实验检验表示迁移的范围。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>TouchPose等已从电容图像恢复手姿和深度；CapFM把逐任务监督训练改为跨数据集自监督预训练。贡献在复用和标签效率，不是首次从触屏估计三维手，也不是全面替代时间序列模型。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>统一单帧、留出用户协议下，接触区域IoU约0.725对0.701，深度误差18.63对22.21毫米。原协议排除目标数据后，多项任务反而落后原方法；三维手姿约31.3毫米仍逊于原时间序列方法11.8毫米。少标签和随机初始化消融支持预训练有用，额外接触目标的优势主要在几何输出。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>只有单帧、平面手指触摸的窄分布，尚未验证曲面、柔性传感器和实物交互。统一比较去掉部分基线时间信息；原协议结果不能混为全面胜出。留出用户数较少，未见重复划分置信区间。附录KnuckleTouch正文称95胜92，但表中P1恰是原方法95、CapFM92，存在文字与表格冲突。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>适合思考感知系统如何把各任务的数据积累变为共享基础，以及评估中应怎样区分同分布预训练收益与真正跨设备迁移。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图2与第3节看输入和训练目标；第4.4节与P3结果看协议；第6节及附录表10看边界和报告冲突。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1145/3830398.3830703" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://static.siplab.org/papers/uist2026-capfm.pdf" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>适合思考感知系统如何把各任务的数据积累变为共享基础，以及评估中应怎样区分同分布预训练收益与真正跨设备迁移。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_cc25362fd060595d">
+          <div class="paper-index">03</div>
+          <div class="paper-main">
+            <div class="meta"><span>ACM UIST 2026 · 2026</span><span>5 MIN</span><span>Crossref 引用 0 · 2026-11-14</span></div>
+            <h3>A Text-Native Interface for Generative Video Authoring</h3>
+            <p class="authors">Xingyu Bruce Liu、Mira Dontcheva、Dingzeyu Li</p>
+            
+            <div class="plain"><small>说人话</small><p>把故事、角色设定和生成的镜头放进同一份可编辑文档，修改角色时能找到受影响的镜头；代价是音乐重叠、转场和精确节奏仍难表达。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>做多镜头生成视频，要在剧本、角色图、提示词和剪辑软件之间反复搬运内容，修改一处也难追踪影响。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>文档对应整片、段落对应序列、镜头标记后的文字对应一个镜头；角色和风格可命名复用。程序解析引用与依赖，模型改写提示词，先生成图再生成视频；AI代理与人都修改同一份文档。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把可复用定义、作用范围和镜头依赖组合成能执行的视频文档。</p></li><li><span>02</span><p>用一周日记研究呈现低门槛创作与精确时间控制之间的取舍。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>文字驱动剪辑、文档生成视频和动态文档都有先例；本文把参数定义、依赖更新与多镜头生成放在同一可编辑表示中。并非新的视频生成模型，也未证明优于现有编辑器。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>10人一周研究提交46个视频，平均67秒，SUS均值81.2；日志和访谈支持工具可用及实际工作流。没有对照组，所谓更快主要来自自述，无法分离界面与底层生成模型的作用。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>4人来自作者所在组织；任务开放、要求每日使用，不能推断长期采用。9人报告输出不符预期；文本难表达跨段音乐及并发时间关系，生成一致性没有独立量化验证。文中每日最低时长有50分钟/1小时表述差异。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>值得研究的是一个共享表示怎样减少修改传播的混乱，以及简化界面会牺牲哪些控制能力。可读其评估取舍，但不要把满意度当成创作质量提升。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图10与第4.2—4.4节理解执行链；第5—7节看研究设计和时间表达限制；附录9.2看编辑API。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1145/3830398.3830715" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2603.09072v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>值得研究的是一个共享表示怎样减少修改传播的混乱，以及简化界面会牺牲哪些控制能力。可读其评估取舍，但不要把满意度当成创作质量提升。</p></aside>
+        </article></section><section class="paper-section adjacent" id="adjacent"><header class="section-head"><div><span class="section-no">02</span><p>ADJACENT FIELD</p></div><h2>邻近领域</h2><p>已收录 2 篇 / 目标 2–3 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_ea031b77e810eac6">
+          <div class="paper-index">04</div>
+          <div class="paper-main">
+            <div class="meta"><span>RSS 2026 · 2026</span><span>7 MIN</span><span>Crossref 引用 0 · 2026-11-14</span></div>
+            <h3>A Systematic Study of Data Modalities and Strategies for Co-training Large Behavior Models for Robot Manipulation</h3>
+            <p class="authors">Fanqi Lin、Kushal Arora、Jean Mercat、Haruki Nishimura、Paarth Shah、Chen Xu、Mengchao Zhang、Mark Zolotas、Maya Angeles、Owen Pfannenstiehl、Andrew Beaulieu、Jose Barreiros</p>
+            
+            <div class="plain"><small>说人话</small><p>教机器人做动作时，继续混入看图说话和其他机器人的数据有助于应对陌生指令与场景；把动作再压成文字式符号，在这套实验里没有稳定增益。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>机器人示范昂贵且覆盖窄，混入现成图文、其他机器人和人类视频是否有用、应该在哪个阶段使用，缺少同一条件下的比较。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>固定视觉语言主干和连续动作生成头，输入四路当前图像与指令，输出16步末端姿态及夹爪动作；比较五类辅助数据和三种训练阶段安排。总计训练89个策略，进行约5.8万次仿真和2,835次真实机器人试验，并检验少量示范微调。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>在统一框架下区分辅助数据类型、训练时机和推理时显式生成中间文字的效果。</p></li><li><span>02</span><p>报告有效与无明显收益的结果，提供真实任务评分和盲法复核。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>先前大行为模型及VLA已有图文联合训练、动作分词和跨机器人预训练；本文的新增是覆盖这些做法的系统消融与组合实验，不是首次实现语言控制机器人。它把“加更多数据”拆成可比较的设计选择。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>组合有效数据后，仿真未见任务成功率72.6%，较基线相对提高36.4%；真实语言任务平均完成度69.4%，相对提高45.3%。三种长流程任务各200个示范微调后完成度90.2%。注意后两者是里程碑完成比例，非整项成功率。895次盲法视频复核与原评分平均差异2.01%。多重比较有校正，但未覆盖训练随机种子变化。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>最终组合增大批量并增加训练阶段，整体提升不能全部归于数据语义；单模态消融更有解释力。仅一套主干和双臂平台；仿真“未见任务”仍用已见物体与环境。动作符号及中间文字无收益仅适用于此数据规模、低层动作表示和任务，不能推成所有机器人推理无用。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>适合建立机器人学习的输入输出概念，并学习怎样把数据、训练和评估协议分开。尤其值得看负结果的适用范围，以及完成度与成功率为什么不能互换。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图1及第II节理解输入输出；图4—11看单因素和组合；附录2、5、7D看训练量、统计和评分复核。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://roboticsproceedings.org/rss22/p007.html" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2602.01067v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>ADJACENT FIELD</span><p>适合建立机器人学习的输入输出概念，并学习怎样把数据、训练和评估协议分开。尤其值得看负结果的适用范围，以及完成度与成功率为什么不能互换。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_afa86f79aaf0379f">
+          <div class="paper-index">05</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature Communications · 2026</span><span>6 MIN</span><span>Crossref 引用 0 · 2026-11-14</span></div>
+            <h3>Scaling medical imaging report generation with multimodal reinforcement learning</h3>
+            <p class="authors">Qianchu Liu、Sheng Zhang、Guanghui Qin、Yu Gu、Ying Jin、Sam Preston、Yanbo Xu、Sid Kiblawi、Wen-wai Yim、Timothy Ossowski、Tristan Naumann、Mu Wei、Hoifung Poon</p>
+            
+            <div class="plain"><small>说人话</small><p>生成胸片报告时，先奖励内容相符，再专门惩罚事实错误，比只学着模仿报告更有效；不过较好的自动分数还不能证明临床可靠。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>报告生成模型容易学到医院写作习惯，文字看似合理却遗漏或捏造影像发现，换医院后也可能退步。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>在8B视觉语言模型上先做监督训练，再用组内相对奖励训练：第一阶段联合优化语义和临床结构相似度，第二阶段加入模型判定的错误惩罚并限制策略偏移；输入当前胸片、上下文及可用的既往影像报告。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>给出分阶段、多目标奖励的胸片报告训练方案，并用相同初始模型做奖励消融。</p></li><li><span>02</span><p>比较公开留出集、未见来源和医生评分，而不只检查词语重合。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>MedVersa等已有多模态医学报告生成；GRPO也不是本文发明。实际新增的是报告任务的两阶段复合奖励配方及跨来源验证。优化目标和主要排行榜指标高度相关，排行榜增益不能独立代表临床进步。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>同一MIMIC监督起点，附录中1/RadCliQ由0.962升至1.110；零样本评估包括590例IU和11,815例独立私有数据。4位医生评分中总体质量均值3.92对GPT-5的3.77，平均错误2.49对2.58；仍会错误否认气胸及漏掉重要发现。证据支持基准改进，不支持“普遍可靠、公平”的强措辞。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>公平分析仅62例，部分分组不到十余例，把所有非白人与未知合并；不显著不等于等效或公平。专家评估未清楚给出病例总数、盲法和评分差异区间，部分结果及私有队列无法独立复核。按检查而非患者重采样可能低估重复就诊相关性。只研究胸片，未做实际临床部署试验。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>值得借鉴的是把训练目标拆成“写得像”与“少犯事实错误”，以及用独立人工评估防止奖励分数自我证明；同时观察强泛化措辞如何超过证据。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>Methods的两步优化；图2消融、图4外部验证；补充表8及表10—11检查公平与医生评价。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1038/s41467-026-78767-4" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s41467-026-78767-4_reference.pdf" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>ADJACENT FIELD</span><p>值得借鉴的是把训练目标拆成“写得像”与“少犯事实错误”，以及用独立人工评估防止奖励分数自我证明；同时观察强泛化措辞如何超过证据。</p></aside>
+        </article></section><section class="paper-section landmark" id="heavyweight"><header class="section-head"><div><span class="section-no">03</span><p>LANDMARK READ</p></div><h2>重量级内容</h2><p>已收录 2 篇 / 目标 2–3 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_79546eabda1a4316">
+          <div class="paper-index">06</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature Machine Intelligence · 2026</span><span>6 MIN</span><span>Crossref 引用 0 · 2026-11-14</span></div>
+            <h3>Multimodal cell foundation models require synergistic integration beyond alignment</h3>
+            <p class="authors">Till Richter、Eric Zimmermann、James Hall、Fabian J. Theis、Srivatsan Raghavan、Peter S. Winter、Ava P. Amini、Lorin Crawford</p>
+            
+            <div class="plain"><small>说人话</small><p>把两种数据的表示拉得相似，可能反而丢掉必须结合两者才能看出的信息；这篇用细胞图像和基因数据说明怎样检查这种损失。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>多模态模型常用对齐目标让不同输入相似，但相似并不保证保留对下游任务有用的互补信息。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>固定已有图像与基因编码器，比较十种融合或对齐目标，在肺、乳腺及胸腺空间数据上进行五折评估；用融合结果相对最强单模态的增益度量任务上的额外价值，再用理论与合成实验说明线性对齐的限制。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>给出冻结编码器、线性读出及特定归一化条件下的对齐瓶颈分析。</p></li><li><span>02</span><p>把最强单模态和简单拼接设为必要参照，建立任务依赖的融合诊断。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>CoMM在ICLR2025已提出对融合表示做对比学习来保留互补信息；本文不是发明CoMM，而是把它等十种策略用于细胞基础表示，分析何时对齐有损、何时融合才带来额外收益。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>胸腺分类CoMM的F1为0.372，对最强图像单模态0.332和简单拼接0.356；肺细胞组成预测则最强基因单模态R²0.684，高于CoMM0.665。结果支持收益取决于任务，不能证明某个融合方法通胜。补充材料五折配对检验在多重校正后未达显著，细小名次应谨慎。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>指标度量的是超过最强单模态的任务增益，并非严格分离的信息论协同量；弱模态的独有信息也可能贡献增益。理论不能直接推广到端到端训练与非线性读出。五折不是五个独立临床队列，部分样本计数前后不一，精细排名和生物学外推有限。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>直接对应多传感器和健康AI中的方法选择：先验证两种输入是否互补，再选择融合目标，并用最强单路与简单拼接防止复杂模型制造虚假进步。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图1与表1先看单模态参照；Methods理论假设；补充材料第4—5节看不确定性与显著性。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1038/s42256-026-01328-3" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s42256-026-01328-3" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>LANDMARK READ</span><p>直接对应多传感器和健康AI中的方法选择：先验证两种输入是否互补，再选择融合目标，并用最强单路与简单拼接防止复杂模型制造虚假进步。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_ab2d5a102a63fe84">
+          <div class="paper-index">07</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature Communications · 2026</span><span>5 MIN</span><span>Crossref 引用 0 · 2026-11-14</span></div>
+            <h3>Evidence and measures of the digital usage divide from 40 million Windows devices</h3>
+            <p class="authors">Mayana Pereira、Shane Greenstein、Raffaella Sadun、Prasanna Tambe、Lucia Ronchi Darre、Tammy Glazer、Allen Kim、Rahul Dodhia、Juan Lavista Ferres</p>
+            
+            <div class="plain"><small>说人话</small><p>有电脑、有宽带，仍不代表人们以同样深度使用数字工具；四千万台设备的记录让这种差距在同一城市内部也变得可见。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>只统计设备与网络普及率，会漏掉实际使用的差异；问卷又难以持续覆盖细小地区。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>利用2022年10月至2023年3月约四千万台同意诊断数据共享的美国消费级Windows设备，按软件类别汇总月度活跃时长，经对数变换和主成分权重组成两个使用指数，再以差分隐私发布邮区汇总并与人口统计关联。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>提供细粒度的数字工具使用强度与多样性指标及开放地区数据。</p></li><li><span>02</span><p>显示基础设施接入相近的地区，实际使用仍与收入、教育及城乡条件相关。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>Internet Skills Scale等先前研究已区分技能与接入；本文新增的是规模大、可按地区持续计算的行为指标。它测量软件使用的代理量，而没有直接测量技能、学习成效或数字服务受益。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>城市与乡村的标准化MCI均值约0.19与−0.27；控制基础设施、人口及州效应后，收入与MCI/CCI的系数约0.09/0.06。描述性结果支持使用差异并非接入率所能概括，不证明收入或教育造成差距，也未检验培训干预是否有效。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>设备不等于人或家庭，样本遗漏智能手机、其他系统及拒绝遥测者；地区相关不能推到个人。网页办公只记作浏览器，指数受软件分类和活跃时长影响，并按设备使用时间加权，偏向重度使用者。正文和附录出现28,199、28,987及30,776个邮区等不同口径，需澄清样本衔接；代码依赖内部数据，复现受限。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>直接关乎HCI的数字包容与行为测量：怎样把一个容易取得的日志指标，与真正想研究的能力和获益区分开。可借其大规模数据方法，也应借其构念边界。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>Methods与附录的参与时长定义、分类限制和加权公式；图1看城市内差异，图3看控制变量后的变化。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1038/s41467-026-78689-1" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s41467-026-78689-1_reference.pdf" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>LANDMARK READ</span><p>直接关乎HCI的数字包容与行为测量：怎样把一个容易取得的日志指标，与真正想研究的能力和获益区分开。可借其大规模数据方法，也应借其构念边界。</p></aside>
+        </article></section><section class="paper-section random" id="serendipity"><header class="section-head"><div><span class="section-no">04</span><p>SERENDIPITY</p></div><h2>其他领域</h2><p>已收录 1 篇 / 目标 1–2 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_1c03dcd14aa886a0">
+          <div class="paper-index">09</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature Communications · 2026</span><span>5 MIN</span><span>Crossref 引用 0 · 2026-11-14</span></div>
+            <h3>Selective aromatization of polyolefins by temporal decoupling from cracking</h3>
+            <p class="authors">Xinquan Xu、Yuhang Ding、Guodong Qi、Ruichen Wang、Lingyu Bai、Chaojie Guo、Ruoyi Gao、Guanqing Feng、Yijing Feng、Sai Chen、Zhi-Jian Zhao、Chunlei Pei、Donglong Fu、Jinlong Gong</p>
+            
+            <div class="plain"><small>说人话</small><p>把废塑料先裂成小分子、再变成有用化工原料，关键是让两步在升温过程的不同阶段接力，而不是让它们同时抢原料。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>长塑料链进不了催化剂微孔，先裂解出来的小分子又容易走向不想要的产物，难兼顾转化速度和芳香化学品产率。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>在一个反应器中混合两种沸石：一种在较低温度裂解长链，另一种在更高温度把中间产物变成芳香化合物；用不同温度、催化剂替换和空间距离实验检验接力机制，并对消费后塑料做克级实验。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>以不同主要反应温区协调裂解与芳构化，减少对金属和额外反应物的依赖。</p></li><li><span>02</span><p>结合产物、光谱及替换实验解释两种催化剂为何需要靠近且速率匹配。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>2020年的铂催化等先例已能把聚乙烯变成烷基芳香物，两步反应也非全新概念；本文把金属/共反应物或双反应器路线改为同锅、温度驱动的顺序接力，产物和条件不同，不能直接拿最高产率跨论文排名。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>3.6克、四种塑料等质量混合物在380°C恒温30分钟后得到60.3重量%的芳香产物；其中PS本来含芳香环。低温中间产物再送入第二催化剂得到接近的产率，以及拉远催化剂后产率下降，支持接力解释。连续循环为再生测试，非原催化剂不经处理连续运行。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>30分钟不含升降温；每轮600°C再生2小时，并向400毫克催化剂补约30毫克新品，因此40次不能证明无补充寿命。选定添加剂不代表所有混杂垃圾；液体量由质量差计算，误差会传播。机制部分仍是间接推断。减排与盈利来自工厂模型，部分产能口径不一致，未建成示范厂。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>这是独立的化学视野：系统效率可以来自协调步骤的时机，而非追求单个部件最快。也值得练习把实验性能、维护条件与产业模型分别读清楚。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图1看接力思想，图3看机制对照；Methods的反应时间与催化剂再生；补充图S65及表S4—9看产业假设。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1038/s41467-026-79441-5" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s41467-026-79441-5_reference.pdf" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>SERENDIPITY</span><p>这是独立的化学视野：系统效率可以来自协调步骤的时机，而非追求单个部件最快。也值得练习把实验性能、维护条件与产业模型分别读清楚。</p></aside>
+        </article></section><section class="paper-section ai-frontier" id="ai_frontier"><header class="section-head"><div><span class="section-no">05</span><p>AI FRONTIER · PREPRINT</p></div><h2>AI 新动向</h2><p>已收录 1 篇 / 目标 0–1 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_0be73fb3448eb344">
+          <div class="paper-index">08</div>
+          <div class="paper-main">
+            <div class="meta"><span>arXiv · 2026</span><span>6 MIN</span><span>暂无可核验引用指标</span></div>
+            <h3>CoReMem: Cost-Internalizing Memory for Successive Coding Tasks with Prospective Valuation</h3>
+            <p class="authors">Peiwen Li、Harshit Verma、Sophia Zhou、Haiwen Wang、Ngoc Bui、Heng Chang、Fei Fei、David van Dijk、Rex Ying</p>
+            <p class="access-note">前沿预印本／技术报告 · 尚未经同行评审 · 阅读版本：arXiv2611.17316v1,2026-11-12T18:58:22Z</p>
+            <div class="plain"><small>说人话</small><p>编程代理交接任务时，留下准确的代码位置和检查命令，可能比一长段过程总结更省事；还可以训练代理学会何时使用这些记忆。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>同一代码库接连出现不同任务，前一项任务结束时并不知道下一项要修什么；记忆可能节省查找，也可能增加阅读和写作成本。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>从相同继承代码状态出发，对下一任务比较有无不同记录片段的效果，据此设计紧凑记忆。再把有本库记忆、无记忆、错库记忆的运行分组训练，成功优先、成功后再奖励少步骤，并额外奖励首次使用记忆中特定代码位置或检查命令的步骤。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把记忆价值定义为它对下一项未知任务的实际帮助，而非前一项任务的重放收益。</p></li><li><span>02</span><p>在执行模型训练中区分整体任务回报与可追踪的记忆使用，使“记什么”和“何时用”能分别评估。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>MemOp已有通过运行效果评估和优化记忆的方法；本文转向代码修改持续继承的连续任务，并训练读记忆的执行模型。新的AI方法在于下一任务的配对估值与按来源分配奖励，不是简单写一个交接模板。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>主要测试为按仓库分离的48条任务链、96个任务边界并多次重放。27B模型从未训练且无记忆的21.0%解决率升到25.7%，步骤少17%、含记忆模块的缓存折算token少11%。同一紧凑记忆不加训练时为23.4%、总token约不变，说明大幅收益并非仅由短记忆产生。其他执行框架中token反而增加，收益需要限定环境。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>尚未经同行评审。来源匹配只是字符串线索，不等于证明某一步由记忆因果促成；无记忆运行仍有约1.61%的匹配。片段设计的训练/测试隔离需进一步澄清，外部数据的记忆提示在看过首轮结果后修改，仓库状态描述也有矛盾。主要是Python短任务链；token折算不等于延迟、能耗或训练总成本。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>可读的是怎样用反事实运行检验记忆是否真正省工，以及如何把记忆设计与执行模型学习分开。先关注配对实验和消融，暂不把某个模板当成通用最佳实践。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图4—5理解估值与训练分工；表1分开未训练记忆和训练收益；附录B/C看划分与消融，E/G看外部迁移和来源匹配的误差。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2611.17316" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2611.17316v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>AI FRONTIER · PREPRINT</span><p>可读的是怎样用反事实运行检验记忆是否真正省工，以及如何把记忆设计与执行模型学习分开。先关注配对实验和消融，暂不把某个模板当成通用最佳实践。</p></aside>
+        </article></section></main>
+<footer><div><span class="brand-mark">RD</span><p><strong>Research Daily</strong><br>读全文，讲人话，不重复。</p></div><p>9 PAPERS · 52 MINUTES<br>ARCHIVED · 2026-11-14</p><a href="#top">BACK TO TOP ↑</a></footer><script src="../../app.js"></script><script src="../../feedback.js"></script></body></html>

@@ -1,0 +1,122 @@
+{
+  "DOI": "10.1038/s41467-026-78984-x",
+  "title": [
+    "Single photon reflection from a quantum dot in a waveguide"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-3264-739X",
+      "authenticated-orcid": false,
+      "given": "Tarun",
+      "family": "Patel",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9046-6610",
+      "authenticated-orcid": false,
+      "given": "Matteo",
+      "family": "Pennacchietti",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6695-4833",
+      "authenticated-orcid": false,
+      "given": "Sayan",
+      "family": "Gangopadhyay",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6204-3952",
+      "authenticated-orcid": false,
+      "given": "Dan",
+      "family": "Dalacu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5163-7640",
+      "authenticated-orcid": false,
+      "given": "Philip J.",
+      "family": "Poole",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5486-2015",
+      "authenticated-orcid": false,
+      "given": "Stephen",
+      "family": "Hughes",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-1338-1397",
+      "authenticated-orcid": false,
+      "given": "Michael E.",
+      "family": "Reimer",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Nature Communications"
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        11
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "is-referenced-by-count": 0,
+  "update-to": null,
+  "relation": {}
+}

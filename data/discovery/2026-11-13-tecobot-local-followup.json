@@ -1,0 +1,12 @@
+{
+  "sources": [],
+  "decisions": [
+    {
+      "paper_id": "p_61c548600a5cf211",
+      "source_key": "nmi:2026-11-12:homepage-sample",
+      "topic": "modular_compliant_robots",
+      "status": "access_blocked",
+      "reason": "User supplied local16-page PDF. Full main13 pages and Reporting Summary3 pages read; central Supplementary Notes1–11/Tables1–3/Figs1–29 still unavailable. Integrated a clearly labeled post-publication editorial supplement at user request; NOT a complete full-text review or formal recommendation. See data/edition-supplements/2026-11-13-tecobot.json."
+    }
+  ]
+}

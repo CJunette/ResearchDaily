@@ -24,6 +24,12 @@ Score quality from 0 to 10. A paper below the configured threshold is ineligible
 
 Venue reputation is a prior, not proof of quality. A preprint may qualify only when unusually strong and clearly labeled as not peer reviewed. Random exploration uses the same gate.
 
+For 核心兴趣、邻近领域 and 重量级内容, additionally write a novelty verdict in the internal review: `substantive`, `incremental` or `unclear`. It must identify the closest relevant baseline/precedent, what exact capability/measurement/mechanism changes, and evidence that the difference matters. An incremental or unclear verdict is not eligible for those three sections even if the venue is strong. Hardware, fabrication, package, circuit or material work is not automatically innovative just because it is technically difficult; it requires an end-to-end task change and comparative validation to count as substantive for this reader.
+
+For every recommended item, including 其他领域 and AI 新动向, write a reader-facing innovation judgement with one concrete reason. Distinguish a new idea or capability from a reasonable pipeline assembled from existing components; do not equate technical complexity, venue prestige, or accuracy gains with conceptual novelty. If the closest prior work is not established, say the judgement is uncertain instead of guessing. The label and reason must appear directly on the public card, outside the collapsed reading notes.
+
+For original media articles in AI 新动向, judge substantive information/insight, clear attribution, traceable sources, factual accuracy, novelty relative to familiar discussion and acknowledged uncertainty at the same quality threshold. Do not invent scientific experiments or a measured benefit to fill the schema: contributions means main viewpoints/new information, method means argument/reporting approach and delta means what the perspective or application adds. Research-reporting articles remain leads for full-paper review. Read the media route in the discovery skill's `references/ai-frontier.md` before recommending a standalone article.
+
 ## Plain-language standard
 
 The first sentence must be understandable to an educated reader outside the subfield. Prefer a concrete before/after contrast:

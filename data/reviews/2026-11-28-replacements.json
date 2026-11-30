@@ -1,0 +1,50 @@
+[
+  {
+    "paper_id": "p_35b7e13aca812d5d",
+    "full_text_read": true,
+    "full_text_url": "https://static.siplab.org/papers/uist2026-invisispeech.pdf",
+    "access_method": "author_copy",
+    "read_at": "2026-11-28T07:51:28.620433+00:00",
+    "plain_language_takeaway": "想悄悄向电脑发出指令，已有静默语音常仍需明显口型或脸上的传感器。InvisiSpeech把接触式振动传感器贴近后牙，让人用轻微舌部动作和口内气流输入指令，再把信号转换给已有语音模型。15人实验支持固定指令识别，但走路明显变差，人体测试也尚未用全无线版本。",
+    "problem": "不出声并不等于看不出来：嘴唇动作和外露设备仍可能暴露交互。已有口内电容式系统可静默拼字，尚需另一种能捕获细微口内发音活动的输入途径。",
+    "method": "先用5人同时比较口内振动传感器、口内麦克风和口外振动传感器，选择口内接触振动。人体测试中，口内传感器通过细线接到口外电路，再由蓝牙发送数据给手机或电脑；保持Whisper语音模型不变，只训练一个小转换网络，将无声信号的表示靠近同一句有声指令的表示。模型输出文字后，再匹配到预设50条指令之一。使用时嘴唇留小缝，并非完全闭嘴。",
+    "contributions": [
+      "提出后牙附近接触振动配合细微口内发音的静默指令输入方式，并进行传感位置比较。",
+      "验证跨用户、个人校准、背景噪声和走路条件，区分固定指令可行性与移动中的困难。"
+    ],
+    "delta": "SilentSpeller早已用口内电容传感追踪舌头、逐字拼词；Whisper及小型特征转换网络也不是新算法。本文的增量是让后牙附近的机械振动承载较少外显动作的整句指令输入，并检验这一信号能否支持识别。不是首次口内输入，更不是仅把电路缩小就算新意。",
+    "evidence": "15名21–30岁参与者；留一人测试的安静坐姿指令正确率78.92%，用5条指定指令做个人校准后91.54%。同样做个人校准时，约70dB模拟人群噪声中为86.27%，走路时降到47.63%；这些是50选1的指令分类率，不能称自由说话转写准确率。去掉文字预测训练损失后性能下降，支持转换网络对识别的作用。原型演示及自报隐蔽性尚非旁观者识别实验。",
+    "limitations": "关键边界：人体实验把微控制器和供电放在口外，用四根细线连接；论文另做全无线原型，但不能把15人结果当成无线版本的长期验证。声泄漏测得约36.6dB(A)，不等于任何安静场景都听不见。固定6秒录音段、日常误触发、跨日重戴与患者使用未验证；自由词汇只做1人10条探索，不能外推。",
+    "why_read": "可直接检验“有新输入能力”与“主要是工程组装”的区别：这里值得看的增量是可识别的口内信号和更少外显动作，最该追问的是测试原型与最终设备是否相同，以及移动时性能为何大跌。",
+    "sections_to_read": "第3节的位置比较；第4.2节识别流程；第5.1节Apparatus；表2、3；第7.2节与附录A.1。",
+    "reading_minutes": 7,
+    "quality_score": 7.2,
+    "relevance_score": 8.9,
+    "innovation_score": 7.6,
+    "reviewer_notes": "topic: tooth_coupled_silent_speech_commands\npeer_review_status: peer_reviewed\nimplementation_role: system_method\nnovelty_verdict: substantive\nnovelty_evidence: 有具体新输入能力，但验证边界很窄：SilentSpeller已能口内静默拼字；本文改用后牙附近接触振动感知细微发音活动，并将其转为预设整句指令。位置比较和15人识别实验支持该信号路线，不是新Whisper算法；人体实验仍带线，不能把无线、全天候或自由转写当成已实现能力。\nFull14page author PDF main sections1–8, tables, command library and cost appendix read remotely; no PDF downloaded. Primary SilentSpeller ACM SIGCHI author abstract inspected; no first-ever oral input claim. Complete7authors official DOI/title/venue Crossref cited-by4 no update-to checked2026-11-28. Not optical focus: no measured optical health/motion task. Main Fig3 100mAh conflicts text35mAh, no battery endurance comparison claimed. Calibration held-out command protocol details limited, not assumed independent cross-day trial."
+  },
+  {
+    "paper_id": "p_2d871e2cd8d92dd0",
+    "full_text_read": true,
+    "full_text_url": "https://www.nature.com/articles/s42256-026-01320-x",
+    "access_method": "author_copy",
+    "read_at": "2026-11-28T07:51:28.620433+00:00",
+    "plain_language_takeaway": "机器狗要换步态，通常由控制器规定各条腿怎么配合。作者先计算弹性身体本来会怎样一起振动，再在往复振动即将反向时补能量、按对应腿对迈步。仿真得到六种步态，实物实现四种；这支持用身体动力学缩小控制问题，尚未证明更省电或更稳。",
+    "problem": "弹簧可储存和释放能量，但柔软身体的多方向、大幅运动很难事先预测。已有被动行走和较简单平面机器人，不能据此知道一个完整三维四足身体能支持哪些协调运动。",
+    "method": "作者对带弹簧关节的12自由度eBert建模。先假定四脚固定、忽略摩擦，从小幅振动逐步增加能量，计算持续往复的协调方式，即非线性模态。再用关节位置推算弹簧力矩，判断振动何时转向并短暂驱动电机；同向振动的腿往往成对卸载，因此从各模态的腿部对称关系推断哪两条腿适合一起迈；这还要靠脚离地后的实验检验。步长等参数仍需黑箱优化，每模态先做约100–200次仿真试验，再在实物调整。",
+    "contributions": [
+      "把既有非线性模态分析应用到完整三维四足平台，连接身体结构、协调振动与多种步态。",
+      "在仿真与实物中核对模态能否维持、哪些步态能落地，并暴露理想模型漏掉的传动限制。"
+    ],
+    "delta": "2023年同团队已用模态理论在平面弹性四足模型中产生小跑和跳跃；数值延拓算法与切换控制也沿用前作。本文新增完整三维、可多方向摆动的身体及其六种模态，从模态的腿部配对形成多步态，并在实物验证其中四种。方法增量在高维物理结构到可实现协调动作的连接，不是首次利用共振或发明新优化器。",
+    "evidence": "六种预测模态都能在仿真和实物中被激发并维持；增加迈步后，仿真六种均产生前移，实物仅四种形成预期步态，另两种因后腿传动带打滑失败。部分振动模式的正机械功中被动贡献可达约80%，但这是弹性机械功的比例，不是整机省电80%；论文明确尚未评估步态能耗。",
+    "limitations": "只有单一平台和平地，缺少不同控制器、扰动和复杂环境的系统对照。脚离地和碰撞后，不再严格满足最初固定脚、无耗散模型的理论前提；模态是协调线索，不是完整步态的数学证明。姿态先做16种网格搜索，控制器和步长也需要调参，不能说身体自己学会走。",
+    "why_read": "适合看具身智能的一个可检查例子：先给身体能做什么建立预测，再让实验检验，而不是只把机器人跑起来作为结论。也值得看作者怎样明确承认两种硬件步态失败。",
+    "sections_to_read": "图2–5；Methods的模态与步态控制；Discussion的能耗与理论前提；作者稿附录A-A、A-D、A-E。",
+    "reading_minutes": 7,
+    "quality_score": 7.8,
+    "relevance_score": 8.4,
+    "innovation_score": 8.0,
+    "reviewer_notes": "topic: nonlinear_body_modes_multigait_locomotion\ndomain: ai_robotics\nresearch_fit: direct\nresearch_connection: 直接研究机器人身体动力学与多步态控制，连接具身智能、运动生成和仿真到实物验证。\npeer_review_status: peer_reviewed\nimplementation_role: system_method\nnovelty_verdict: substantive\nnovelty_evidence: 有具体新能力，范围应收窄：既有平面弹性四足与模态控制已能产生步态；本文把分析推进到完整三维身体的六种协调振动，并用相应腿对生成多种运动，实物四种成功、两种失败。新意在可分析的身体—控制连接及实验证据，不是新共振理论，也未证明能耗领先。\nPublisher full main and complete Methods read. Central computation, posture search and controller parameters read in author arXiv2609.00539v2 appendices A-A–A-E, not substituted for final main numerical claims. Primary predecessor DOI10.1109/LRA.2023.3249631 publisher and institutional original introduction inspected. Crossref complete16authors date2026-11-27 DOI cited-by0 no update-to checked2026-11-28. Not optical focus or fabrication-primary."
+  }
+]

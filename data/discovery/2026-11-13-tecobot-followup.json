@@ -1,0 +1,12 @@
+{
+  "sources": [],
+  "decisions": [
+    {
+      "paper_id": "p_61c548600a5cf211",
+      "source_key": "nmi:2026-11-12:homepage-sample",
+      "topic": "modular_compliant_robots",
+      "status": "access_blocked",
+      "reason": "Post-publication user authorized existing institutional session. Publisher main access confirmed; long text extraction incomplete and central supplementary PDF blank after reload / public reader unavailable. No full-text review recorded; retain for later verification. See data/access/2026-11-13-tecobot-authorized.json."
+    }
+  ]
+}

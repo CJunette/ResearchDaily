@@ -1,0 +1,14 @@
+{
+  "status": "pending",
+  "publication_stage": "publishing",
+  "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site",
+  "dated_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/archive/2026-11-24/",
+  "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+  "deployment_id": "appgprj_6af30d47f760819190d37611f66f6371~appgdep_d2ded5140e388191b7cefb614b6d8000",
+  "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_3778004c77a48191a700b8faf898d386",
+  "commit_sha": "8943dd124386885550db2327b08736de049f299b",
+  "archive": "/private/tmp/rd-site-20261124-deployment.tar.gz",
+  "source_checkout": "/private/tmp/rd-site-20261124/.sites-checkout",
+  "audience": "owner-private preserved",
+  "requested_at": "2026-11-24T08:02:26.473544+00:00"
+}

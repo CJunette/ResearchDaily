@@ -1,0 +1,130 @@
+{
+  "DOI": "10.1145/3830398.3830708",
+  "title": [
+    "AdaptaFace: Adversarial Assistance for Inclusive Facial Gesture Interaction"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0009-0003-2754-5529",
+      "authenticated-orcid": false,
+      "given": "Siyu",
+      "family": "Zhang",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "University of Bristol, Bristol, United Kingdom"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0005-5317-9467",
+      "authenticated-orcid": false,
+      "given": "Yelu",
+      "family": "Gu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Bristol, Bristol, United Kingdom"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5726-163X",
+      "authenticated-orcid": false,
+      "given": "Xiaoyun",
+      "family": "Xu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Zhongguancun Academy, Beijing, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3435-2392",
+      "authenticated-orcid": false,
+      "given": "Kirsten",
+      "family": "Cater",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Bristol, Bristol, United Kingdom"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3882-3243",
+      "authenticated-orcid": false,
+      "given": "Oussama",
+      "family": "Metatla",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Bristol, Bristol, United Kingdom"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        2
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "type": "proceedings-article",
+  "is-referenced-by-count": 0,
+  "update-to": null,
+  "relation": {}
+}

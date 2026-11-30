@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_fb4641a4bc3b92ad",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2610.19977v1",
+  "access_method": "author_copy",
+  "read_at": "2026-11-17T08:07:00+00:00",
+  "plain_language_takeaway": "用户只需做自己做得到的面部动作，软件稍微改一下摄像头画面，帮助原有识别器读懂指令；目前对配套识别器有效，换一个识别器就弱得多。",
+  "problem": "手部操作困难的人不一定能做出识别软件要求的标准表情。除了让人反复练习或为每个人重训模型，能否在摄像头输入处完成适配？",
+  "method": "先登记个人做得到的动作及目标指令；运行时匹配动作，再用小幅像素扰动把图像推向目标面部动作单元。识别器参数不变。访谈12人形成设计原则，16名运动障碍参与者比较原识别器与整套辅助系统，并做跨数据／识别器分析。",
+  "contributions": [
+    "将已有对抗输入优化用于无障碍适配，并提供四种动作登记与目标匹配模式。",
+    "呈现真实目标用户的操作效果，同时明确跨识别器迁移和组件归因的限制。"
+  ],
+  "delta": "输入扰动及固定模型再利用已有技术；这里的新意是把它接在个人可行动作与既有图像识别接口之间。任务内动作完成比例从59.7%升至90.5%，但比较包含模板匹配、目标分配和扰动整个流程，不能把30.8个百分点都归给扰动。若应用本就允许直接发送命令，模板匹配直连可能更简单。",
+  "evidence": "16人被试内设计，计划512任务块／2,560次动作；顺序平衡。完成时间16.6降到13.4秒，SUS47.3到70.8。完成率比例为描述统计，完整任务块完成用GEE检验；TLX5.61到4.21是描述比较。在线生成扰动与评价共用OpenFace；换到独立识别器时，增强Top-1仅0.3022到0.3475，远小于同识别器的改善。",
+  "limitations": "无组件消融或直接命令映射比较；没有验证长期疲劳、光照姿态变化和日常误触。16人中5人参与过形成性访谈；会话仅30—60分钟。远程浏览器使用者不等于全部运算在手机，本实验由带RTX3060的笔记本运算，帧延迟低于80毫秒。",
+  "why_read": "一个清楚的交互设计问题：怎样保留用户舒适的动作，又兼容不能修改的识别系统。可借鉴输入端适配，也可练习判断整套系统收益与单项算法收益的区别。",
+  "sections_to_read": "图1系统逻辑，第4.3节为何不直接触发命令，表4—7用户效果与迁移边界；附录A/B解释匹配和统计。",
+  "reading_minutes": 6,
+  "quality_score": 7.5,
+  "relevance_score": 9.1,
+  "innovation_score": 7.8,
+  "reviewer_notes": "topic: input_mediation_accessible_facial_gestures\npeer_review_status: peer_reviewed\nversion: UIST2026 accepted author manuscript arXiv2610.19977v1 2026-10-14\nRead complete main sections1–8 and appendicesA–C including statistical fixed-effect tables and gesture inventory. Official SIGCHI program, manuscript DOI and Crossref complete5authors agree; Crossref cited-by0 checked2026-11-17, no retraction/update-to found. Core because principal advance is accessible interaction, not an AI-frontier capability. No optical focus: ordinary RGB facial interface is not multispectral or optical muscle-motion sensing validation."
+}

@@ -1,0 +1,463 @@
+[
+  {
+    "title": "Non-invasive oral magnetoelectric vagus nerve neuromodulation for Parkinson’s disease therapy",
+    "authors": [
+      "Cam-Hoa Mac",
+      "Pei-Ju Chang",
+      "Hsing-Wen Sung"
+    ],
+    "publication_date": "2026-11-03",
+    "publication_year": 2026,
+    "venue": "Nature Biomedical Engineering",
+    "work_type": "journal-article",
+    "doi": "10.1038/s41551-026-01829-x",
+    "source_url": "https://www.nature.com/articles/s41551-026-01829-x",
+    "source_name": "Official journal homepage; sampled metadata, author list provisional until identity enrichment",
+    "track": "broad_impact",
+    "_source_key": "nbe:2026-11-13:homepage-sample",
+    "_topic": "oral_neuromodulation"
+  },
+  {
+    "title": "Re-timing mortality risk through individualized modelling of lifespan trajectories",
+    "authors": [
+      "Ting Xu",
+      "Qingsheng Peng",
+      "Ching-Yu Cheng"
+    ],
+    "publication_date": "2026-11-02",
+    "publication_year": 2026,
+    "venue": "Nature Biomedical Engineering",
+    "work_type": "journal-article",
+    "doi": "10.1038/s41551-026-01822-4",
+    "source_url": "https://www.nature.com/articles/s41551-026-01822-4",
+    "source_name": "Official journal homepage; sampled metadata, author list provisional until identity enrichment",
+    "track": "broad_impact",
+    "_source_key": "nbe:2026-11-13:homepage-sample",
+    "_topic": "retinal_mortality_prediction"
+  },
+  {
+    "title": "A single-step injectable Janus-adhesive hydrogel for endoscopic gastrointestinal fistula repair",
+    "authors": [
+      "Sen Liang",
+      "Jingtao Li",
+      "Shuo Bai"
+    ],
+    "publication_date": "2026-10-30",
+    "publication_year": 2026,
+    "venue": "Nature Biomedical Engineering",
+    "work_type": "journal-article",
+    "doi": "10.1038/s41551-026-01820-6",
+    "source_url": "https://www.nature.com/articles/s41551-026-01820-6",
+    "source_name": "Official journal homepage; sampled metadata, author list provisional until identity enrichment",
+    "track": "broad_impact",
+    "_source_key": "nbe:2026-11-13:homepage-sample",
+    "_topic": "fistula_repair"
+  },
+  {
+    "title": "Optimal closed-loop feedback control of blood flow after spinal cord injury with norepinephrine",
+    "authors": [
+      "Denis Routkevitch",
+      "Patrick Kramer",
+      "Nitish V. Thakor"
+    ],
+    "publication_date": "2026-10-29",
+    "publication_year": 2026,
+    "venue": "Nature Biomedical Engineering",
+    "work_type": "journal-article",
+    "doi": "10.1038/s41551-026-01777-6",
+    "source_url": "https://www.nature.com/articles/s41551-026-01777-6",
+    "source_name": "Official journal homepage; sampled metadata, author list provisional until identity enrichment",
+    "track": "broad_impact",
+    "_source_key": "nbe:2026-11-13:homepage-sample",
+    "_topic": "spinal_perfusion_control"
+  },
+  {
+    "title": "Millisecond olfaction system with in-sensor feature extraction",
+    "authors": [
+      "Zhen Yuan",
+      "Ruilin Yang",
+      "Huiling Tai"
+    ],
+    "publication_date": "2026-11-03",
+    "publication_year": 2026,
+    "venue": "Nature Sensors",
+    "work_type": "journal-article",
+    "doi": "10.1038/s44460-026-00148-7",
+    "source_url": "https://www.nature.com/articles/s44460-026-00148-7",
+    "source_name": "Official journal homepage; sampled metadata, author list provisional until identity enrichment",
+    "track": "broad_impact",
+    "_source_key": "natsensors:2026-11-13:homepage-sample",
+    "_topic": "rapid_olfaction"
+  },
+  {
+    "title": "A wireless magnetic implant system for continuous neuromuscular sensing",
+    "authors": [
+      "Christopher C. Shallal",
+      "Cameron R. Taylor",
+      "Hugh M. Herr"
+    ],
+    "publication_date": "2026-10-29",
+    "publication_year": 2026,
+    "venue": "Nature Sensors",
+    "work_type": "journal-article",
+    "doi": "10.1038/s44460-026-00157-6",
+    "source_url": "https://www.nature.com/articles/s44460-026-00157-6",
+    "source_name": "Official journal homepage; sampled metadata, author list provisional until identity enrichment",
+    "track": "broad_impact",
+    "_source_key": "natsensors:2026-11-13:homepage-sample",
+    "_topic": "magnetic_neuromuscular_sensing"
+  },
+  {
+    "title": "Augmented vision sensors for data-efficient and precise spatiotemporal perception",
+    "authors": [
+      "Qinqi Ren",
+      "Zhiyuan Li",
+      "Yang Chai"
+    ],
+    "publication_date": "2026-10-20",
+    "publication_year": 2026,
+    "venue": "Nature Sensors",
+    "work_type": "journal-article",
+    "doi": "10.1038/s44460-026-00146-9",
+    "source_url": "https://www.nature.com/articles/s44460-026-00146-9",
+    "source_name": "Official journal homepage; sampled metadata, author list provisional until identity enrichment",
+    "track": "ai_vision",
+    "_source_key": "natsensors:2026-11-13:homepage-sample",
+    "_topic": "event_vision_devices"
+  },
+  {
+    "title": "A dendrite-sensing composite solid electrolyte for smart lithium batteries",
+    "authors": [
+      "Boheng Yuan",
+      "Chen Li",
+      "Yu-Guo Guo"
+    ],
+    "publication_date": "2026-10-12",
+    "publication_year": 2026,
+    "venue": "Nature Sensors",
+    "work_type": "journal-article",
+    "doi": "10.1038/s44460-026-00145-w",
+    "source_url": "https://www.nature.com/articles/s44460-026-00145-w",
+    "source_name": "Official journal homepage; sampled metadata, author list provisional until identity enrichment",
+    "track": "serendipity",
+    "_source_key": "natsensors:2026-11-13:homepage-sample",
+    "_topic": "battery_dendrite_detection"
+  },
+  {
+    "title": "Tensegrity continuum robots enable task-adaptive morphologies for cooperative behaviours",
+    "authors": [
+      "Mahmud Hasan Saikot",
+      "Sydney Spiegel",
+      "Jianguo Zhao"
+    ],
+    "publication_date": "2026-11-11",
+    "publication_year": 2026,
+    "venue": "Nature Machine Intelligence",
+    "work_type": "journal-article",
+    "doi": "10.1038/s42256-026-01335-4",
+    "source_url": "https://www.nature.com/articles/s42256-026-01335-4",
+    "source_name": "Official journal homepage; sampled metadata, author list provisional until identity enrichment",
+    "track": "broad_impact",
+    "_source_key": "nmi:2026-11-12:homepage-sample",
+    "_topic": "modular_compliant_robots"
+  },
+  {
+    "title": "Multimodal cell foundation models require synergistic integration beyond alignment",
+    "authors": [
+      "Till Richter",
+      "Eric Zimmermann",
+      "Lorin Crawford"
+    ],
+    "publication_date": "2026-11-09",
+    "publication_year": 2026,
+    "venue": "Nature Machine Intelligence",
+    "work_type": "journal-article",
+    "doi": "10.1038/s42256-026-01328-3",
+    "source_url": "https://www.nature.com/articles/s42256-026-01328-3",
+    "source_name": "Official journal homepage; sampled metadata, author list provisional until identity enrichment",
+    "track": "broad_impact",
+    "_source_key": "nmi:2026-11-12:homepage-sample",
+    "_topic": "multimodal_cell_synergy"
+  },
+  {
+    "title": "Foundation model for particle collision data analysis",
+    "authors": [
+      "Ting-Hsiang Hsu",
+      "Baihong Zhou",
+      "Yulei Zhang"
+    ],
+    "publication_date": "2026-10-29",
+    "publication_year": 2026,
+    "venue": "Nature Machine Intelligence",
+    "work_type": "journal-article",
+    "doi": "10.1038/s42256-026-01322-9",
+    "source_url": "https://www.nature.com/articles/s42256-026-01322-9",
+    "source_name": "Official journal homepage; sampled metadata, author list provisional until identity enrichment",
+    "track": "serendipity",
+    "_source_key": "nmi:2026-11-12:homepage-sample",
+    "_topic": "particle_foundation_models"
+  },
+  {
+    "title": "Efficient equivariant framework for universal charge density prediction",
+    "authors": [
+      "Xiwen Li",
+      "Zaizhou Xin",
+      "Hongjun Xiang"
+    ],
+    "publication_date": "2026-10-23",
+    "publication_year": 2026,
+    "venue": "Nature Machine Intelligence",
+    "work_type": "journal-article",
+    "doi": "10.1038/s42256-026-01326-5",
+    "source_url": "https://www.nature.com/articles/s42256-026-01326-5",
+    "source_name": "Official journal homepage; sampled metadata, author list provisional until identity enrichment",
+    "track": "broad_impact",
+    "_source_key": "nmi:2026-11-12:homepage-sample",
+    "_topic": "charge_density_models"
+  },
+  {
+    "title": "Generalizable Structure-Aware Keypoint Correspondence for Category-Unified 3D Single Object Tracking",
+    "authors": [
+      "Jie Xiao",
+      "Yinchao Ma",
+      "Yuyang Tang",
+      "Dengqing Yang",
+      "Jianpeng Yang",
+      "Xu Zhou",
+      "Qiao Li",
+      "Wenfei Yang",
+      "Tianzhu Zhang"
+    ],
+    "publication_year": 2026,
+    "venue": "IEEE/CVF CVPR 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_Generalizable_Structure-Aware_Keypoint_Correspondence_for_Category-Unified_3D_Single_Object_Tracking_CVPR_2026_paper.html",
+    "source_name": "Official CVF CVPR2026 catalog first 8 entries",
+    "track": "ai_vision",
+    "arxiv_id": null,
+    "_source_key": "cvpr:2026:catalog-first8",
+    "_topic": "category_object_tracking"
+  },
+  {
+    "title": "DirectFisheye-GS: Enabling Native Fisheye Input in Gaussian Splatting with Cross-View Joint Optimization",
+    "authors": [
+      "Zhengxian Yang",
+      "Fei Xie",
+      "Xutao Xue",
+      "Rui Zhang",
+      "Taicheng Huang",
+      "Yang Liu",
+      "Mengqi Ji",
+      "Tao Yu"
+    ],
+    "publication_year": 2026,
+    "venue": "IEEE/CVF CVPR 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_DirectFisheye-GS_Enabling_Native_Fisheye_Input_in_Gaussian_Splatting_with_Cross-View_CVPR_2026_paper.html",
+    "source_name": "Official CVF CVPR2026 catalog first 8 entries",
+    "track": "ai_vision",
+    "arxiv_id": "2604.00648",
+    "_source_key": "cvpr:2026:catalog-first8",
+    "_topic": "native_fisheye_reconstruction"
+  },
+  {
+    "title": "CompBench: Benchmarking Complex Instruction-guided Image Editing",
+    "authors": [
+      "Bohan Jia",
+      "Wenxuan Huang",
+      "Yuntian Tang",
+      "Junbo Qiao",
+      "Jincheng Liao",
+      "Shaosheng Cao",
+      "Fei Zhao",
+      "Zhaopeng Feng",
+      "Zhouhong Gu",
+      "Zhenfei Yin",
+      "Lei Bai",
+      "Wanli Ouyang",
+      "Lin Chen",
+      "Fei Zhao",
+      "Zihan Wang",
+      "Yuan Xie",
+      "Shaohui Lin"
+    ],
+    "publication_year": 2026,
+    "venue": "IEEE/CVF CVPR 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jia_CompBench_Benchmarking_Complex_Instruction-guided_Image_Editing_CVPR_2026_paper.html",
+    "source_name": "Official CVF CVPR2026 catalog first 8 entries",
+    "track": "ai_vision",
+    "arxiv_id": "2505.12200",
+    "_source_key": "cvpr:2026:catalog-first8",
+    "_topic": "complex_image_editing_evaluation"
+  },
+  {
+    "title": "Choreographing a World of Dynamic Objects",
+    "authors": [
+      "Yanzhe Lyu",
+      "Chen Geng",
+      "Karthik Dharmarajan",
+      "Yunzhi Zhang",
+      "Hadi Alzayer",
+      "Shangzhe Wu",
+      "Jiajun Wu"
+    ],
+    "publication_year": 2026,
+    "venue": "IEEE/CVF CVPR 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Choreographing_a_World_of_Dynamic_Objects_CVPR_2026_paper.html",
+    "source_name": "Official CVF CVPR2026 catalog first 8 entries",
+    "track": "ai_vision",
+    "arxiv_id": "2601.04194",
+    "_source_key": "cvpr:2026:catalog-first8",
+    "_topic": "dynamic_scene_choreography"
+  },
+  {
+    "title": "Spk2VidNet: A Hierarchical Recurrent Architecture for High-Fidelity Video Reconstruction from Long Spike-Camera Streams",
+    "authors": [
+      "Yuanlin Wang",
+      "Ruiqin Xiong",
+      "Jiyu Xie",
+      "Zhenkun Zhu",
+      "Zhaofei Yu",
+      "Xiaopeng Fan",
+      "Tiejun Huang"
+    ],
+    "publication_year": 2026,
+    "venue": "IEEE/CVF CVPR 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Spk2VidNet_A_Hierarchical_Recurrent_Architecture_for_High-Fidelity_Video_Reconstruction_from_CVPR_2026_paper.html",
+    "source_name": "Official CVF CVPR2026 catalog first 8 entries",
+    "track": "ai_vision",
+    "arxiv_id": null,
+    "_source_key": "cvpr:2026:catalog-first8",
+    "_topic": "spike_video_reconstruction"
+  },
+  {
+    "title": "Continual Distillation of Teachers from Different Domains",
+    "authors": [
+      "Nicolas Michel",
+      "Maorong Wang",
+      "Jiangpeng He",
+      "Toshihiko Yamasaki"
+    ],
+    "publication_year": 2026,
+    "venue": "IEEE/CVF CVPR 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Michel_Continual_Distillation_of_Teachers_from_Different_Domains_CVPR_2026_paper.html",
+    "source_name": "Official CVF CVPR2026 catalog first 8 entries",
+    "track": "ai_vision",
+    "arxiv_id": "2605.04059",
+    "_source_key": "cvpr:2026:catalog-first8",
+    "_topic": "continual_distillation"
+  },
+  {
+    "title": "GT-SVJ: Generative-Transformer-Based Self-Supervised Video Judge For Efficient Video Reward Modeling",
+    "authors": [
+      "Shivanshu Shekhar",
+      "Uttaran Bhattacharya",
+      "Raghavendra Addanki",
+      "Mehrab Tanjim",
+      "Somdeb Sarkhel",
+      "Tong Zhang"
+    ],
+    "publication_year": 2026,
+    "venue": "IEEE/CVF CVPR 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shekhar_GT-SVJ_Generative-Transformer-Based_Self-Supervised_Video_Judge_For_Efficient_Video_Reward_Modeling_CVPR_2026_paper.html",
+    "source_name": "Official CVF CVPR2026 catalog first 8 entries",
+    "track": "ai_vision",
+    "arxiv_id": "2602.05202",
+    "_source_key": "cvpr:2026:catalog-first8",
+    "_topic": "video_reward_models"
+  },
+  {
+    "title": "Beyond Euclidean Gossip: KL-Barycentric Consensus on Heterogeneous and Imbalanced Images",
+    "authors": [
+      "Lu Xu",
+      "Guosheng Yin"
+    ],
+    "publication_year": 2026,
+    "venue": "IEEE/CVF CVPR 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Beyond_Euclidean_Gossip_KL-Barycentric_Consensus_on_Heterogeneous_and_Imbalanced_Images_CVPR_2026_paper.html",
+    "source_name": "Official CVF CVPR2026 catalog first 8 entries",
+    "track": "ai_vision",
+    "arxiv_id": null,
+    "_source_key": "cvpr:2026:catalog-first8",
+    "_topic": "distributed_image_learning"
+  },
+  {
+    "title": "Contrastive Discovery: Open-Ended Scientific Discovery over Competing Explanations",
+    "authors": [
+      "Ziang Liu",
+      "James J. Kim",
+      "Yijia Dai",
+      "Jennifer J. Sun"
+    ],
+    "publication_year": 2026,
+    "arxiv_id": "2611.14514",
+    "source_url": "https://arxiv.org/abs/2611.14514",
+    "source_name": "Official arXiv cs.AI recent, first4; accepted first2 routed away from frontier",
+    "track": "ai_vision",
+    "_source_key": "arxiv:cs.AI:2026-11-11:first4",
+    "_topic": "scientific_competing_explanations"
+  },
+  {
+    "title": "Comparative Analysis of Agent Evaluation Frameworks: Stability, Detection, and Discovery in Enterprise Analytics Agents",
+    "authors": [
+      "Howard Zhang",
+      "Chuck Arvin",
+      "Logan Brown",
+      "Mihir Bhatia",
+      "Neelu Choudhary",
+      "Lily Miao"
+    ],
+    "publication_year": 2026,
+    "arxiv_id": "2611.14493",
+    "source_url": "https://arxiv.org/abs/2611.14493",
+    "source_name": "Official arXiv cs.AI recent, first4; accepted first2 routed away from frontier",
+    "track": "ai_vision",
+    "_source_key": "arxiv:cs.AI:2026-11-11:first4",
+    "_topic": "enterprise_agent_evaluation"
+  },
+  {
+    "title": "ReTrace: Distilling Tool-Using Agents into Planner-Free Workflows",
+    "authors": [
+      "Kaiyuan Hou",
+      "Yang Ping Kuo",
+      "Indranil Bhattacharya",
+      "Rohith Nama",
+      "Arushi Gupta",
+      "Carlos D. Castillo",
+      "Prathap Ramachandra",
+      "Xiaofan Jiang",
+      "Francesco Carbone"
+    ],
+    "publication_year": 2026,
+    "arxiv_id": "2611.14492",
+    "source_url": "https://arxiv.org/abs/2611.14492",
+    "source_name": "Official arXiv cs.AI recent, first4; accepted first2 routed away from frontier",
+    "track": "ai_frontier",
+    "_source_key": "arxiv:cs.AI:2026-11-11:first4",
+    "_topic": "compiled_agent_workflows"
+  },
+  {
+    "title": "Re-Search: Dissecting LLM Ideation Through a Two-Player Questioning Game",
+    "authors": [
+      "Muhan Gao",
+      "Hangxiao Zhu",
+      "Xinqi Su",
+      "Yu Zhang",
+      "Daniel Khashabi",
+      "Kuan-Hao Huang"
+    ],
+    "publication_year": 2026,
+    "arxiv_id": "2611.14487",
+    "source_url": "https://arxiv.org/abs/2611.14487",
+    "source_name": "Official arXiv cs.AI recent, first4; accepted first2 routed away from frontier",
+    "track": "ai_frontier",
+    "_source_key": "arxiv:cs.AI:2026-11-11:first4",
+    "_topic": "questioning_based_ideation"
+  }
+]

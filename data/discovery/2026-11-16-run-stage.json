@@ -1,0 +1,197 @@
+{
+  "review_completed_at": "2026-11-16T08:17:19.525Z",
+  "stopping_reason": "Required 3+2+2+1 counts and both direct heavyweight lanes fulfilled; newest eligible optional frontier selected. Unfinished pool is not exhausted.",
+  "counts": {
+    "core": {
+      "candidates": 7,
+      "full_text_reviews": 4,
+      "eligible": 3,
+      "scientific_rejections": 1,
+      "access_blocked": 2,
+      "unfinished": 1
+    },
+    "adjacent": {
+      "candidates": 2,
+      "full_text_reviews": 2,
+      "eligible": 2,
+      "scientific_rejections": 0,
+      "access_blocked": 0,
+      "unfinished": 0
+    },
+    "heavyweight": {
+      "candidates": 3,
+      "full_text_reviews": 2,
+      "eligible": 2,
+      "scientific_rejections": 0,
+      "access_blocked": 1,
+      "unfinished": 0
+    },
+    "serendipity": {
+      "candidates": 1,
+      "full_text_reviews": 1,
+      "eligible": 1,
+      "scientific_rejections": 0,
+      "access_blocked": 0,
+      "unfinished": 0
+    },
+    "ai_frontier": {
+      "candidates": 2,
+      "full_text_reviews": 1,
+      "eligible": 1,
+      "scientific_rejections": 0,
+      "access_blocked": 0,
+      "unfinished": 1
+    }
+  },
+  "focus_coverage": {
+    "id": "optical_sensing_2026w47",
+    "confirmed_paper_ids": [
+      "p_0b25b900cb0e262c",
+      "p_3687680d6a293ab6",
+      "p_6b0aeecc32f8d99e"
+    ],
+    "mechanisms": [
+      "Contact-modulated optical fiber force myography; camera-validated motion",
+      "15-band auxiliary sensing retained through end-to-end color correction",
+      "Low-leakage CMOS broadband array with sequential UV/visible/NIR captures"
+    ],
+    "not_matched": [
+      "p_8b50b2149250f16d: muscle depth attribution not independently validated; quality rejected",
+      "RGB lighting design and monocular depth are not automatically multispectral focus"
+    ],
+    "excluded_section": "serendipity; unchanged astronomy exploration",
+    "expires_after": "2026-11-22"
+  },
+  "heavyweight_coverage": {
+    "ai_robotics": "p_f068b0952224e0cf",
+    "hci_ubicomp_health": "p_6b0aeecc32f8d99e",
+    "both_research_fit": "direct"
+  },
+  "access_attempts": [
+    {
+      "paper_id": "p_9647e020f0f8083e",
+      "routes": [
+        "ACM full/DOI unavailable",
+        "CityU author PDF remote reader failure"
+      ],
+      "outcome": "replacement; no review"
+    },
+    {
+      "paper_id": "p_44f034735bf74db6",
+      "routes": [
+        "IEEE official full route unavailable",
+        "NewDexterity author publications directory no located manuscript"
+      ],
+      "outcome": "replacement; no review"
+    },
+    {
+      "paper_id": "p_0289785dbebebe6e",
+      "routes": [
+        "Springer official critical supplement inaccessible",
+        "PMC/EuropePMC lawful supplement route unavailable"
+      ],
+      "outcome": "main partially inspected; critical methods missing; replacement; no review"
+    },
+    {
+      "paper_id": "p_6b0aeecc32f8d99e",
+      "routes": [
+        "Publisher full HTML successful",
+        "Springer supplementary reader unavailable",
+        "PMC supplementary recaptcha"
+      ],
+      "outcome": "Complete main methods/results review; supplement-only metrics excluded; central hardware claim inspectable in main"
+    },
+    {
+      "paper_id": "p_ab7d49cf534f53d7",
+      "routes": [
+        "Science official main unavailable",
+        "PMC full main successful",
+        "PMC supplementary reader unavailable",
+        "Science supplement unavailable"
+      ],
+      "outcome": "Complete main including laboratory and thermodynamic methods; additional SI statistics not used"
+    },
+    {
+      "paper_id": "p_69ca59f40cdb74c4",
+      "routes": [
+        "arXiv full HTML successful",
+        "remote PDF reader rejects10.8MB",
+        "author project checked; no linked AppendixC"
+      ],
+      "outcome": "Complete main review; stated missing per-seed appendix not cited"
+    },
+    {
+      "paper_id": "p_3687680d6a293ab6",
+      "routes": [
+        "Official CVF main403",
+        "arXiv accepted v2 full successful",
+        "supplement remote403 (A1 cached page inspected only)"
+      ],
+      "outcome": "Complete main and all four main tables; no supplementary latency or compute claims"
+    },
+    {
+      "paper_id": "p_0b25b900cb0e262c",
+      "routes": [
+        "Wiley public full HTML successful",
+        "supplement archive not downloaded"
+      ],
+      "outcome": "Main all methods, tables, claims inspected; uninspected video and network-structure details not relied upon"
+    }
+  ],
+  "discovery": {
+    "handoff": "data/discovery/2026-11-16-handoff.json",
+    "registered_candidates_this_run": 14,
+    "reconsidered_prior_candidates": 1,
+    "initial_screen_scope": "18 UIST award titles, first50/164 cs.AI titles,6 latest NMI titles,6 latest Nature Photonics titles and partial other registered catalogs; not all were new after ledger dedup",
+    "unresolved_title_leads": [
+      "OmniTex author project abstract only",
+      "MuscleSense metadata only",
+      "earlier arXiv optical/spectral leads2611.16802/2611.14496/2611.01396"
+    ],
+    "independent_other_field_basis": "Rotate from last editions' archaeology/chemistry/social topics to planetary science; Nature news as lead, original peer-reviewed Science Advances main reviewed",
+    "journal_rotation": [
+      "Nature Machine Intelligence",
+      "Nature Communications",
+      "Nature Sensors",
+      "Nature Photonics",
+      "Science Advances"
+    ],
+    "supplemental_query_reasons": [
+      "Active explicit optical focus: multispectral CMOS/hyperspectral integration",
+      "Active explicit optical focus: lightmyography and optical force myography",
+      "Adjacent gap: accepted CVPR multispectral end-to-end correction"
+    ],
+    "date_fallbacks": [
+      "RSS2026 July13",
+      "CVPR2026 June; exact day unverified",
+      "NMI Sep28",
+      "NC Jul22",
+      "ScienceAdvances Sep25",
+      "AIS first-online2025-09-02; 2026issue; explicit thematic earlier unserved revisit"
+    ],
+    "frontier": {
+      "window": [
+        "2026-10-17",
+        "2026-11-16"
+      ],
+      "eligible_version": "2611.18543v1 2026-11-13",
+      "fallback_90_days_used": false,
+      "whole_window_exhausted": false,
+      "media_full_articles_read": 0,
+      "media_lists_visited": 3
+    },
+    "field_wide_exhaustion_claimed": false
+  },
+  "prior_rotation": {
+    "editions_inspected": [
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14"
+    ],
+    "earlier_editions_available": false,
+    "sunday_2026_11_15": "rest; no edition/backfill"
+  },
+  "reader_minutes": 55
+}

@@ -1,0 +1,201 @@
+{
+  "sources": [
+    {
+      "source_key": "uist:2026:cmu-catalog",
+      "url": "https://hcii.cmu.edu/news/cmu-uist-2026",
+      "notes": "Catalog visible papers, short papers, demos/posters read; full-paper expansion includes HIDAgent short paper. Full proceedings remain unscreened.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "uist:2026:awards-sample",
+      "url": "https://uist.acm.org/2026/awards/",
+      "notes": "18 full-paper award titles inspected; previously served identities excluded. GazeTune expanded via proceedings metadata; not whole conference.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "rss:2026:first28-sample",
+      "url": "https://www.roboticsproceedings.org/rss22/",
+      "notes": "First approximately28 entries inspected across imitation, control, manipulation and assistive robotics; activated unserved SID and RAG-Diff. July13–17 older fallback.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "npjdm:2026-11-20:homepage-sample",
+      "url": "https://www.nature.com/npjdigitalmed/",
+      "notes": "10 visible recent research titles; oversight and consumer EEG direct research connections fully reviewed.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "nmi:2026-11-20:homepage-sample",
+      "url": "https://www.nature.com/natmachintell/",
+      "notes": "Displayed latest research title batch plus deferred EdenGNN activated. Final publisher metadata verified; full author v2 read, final-only claims excluded.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "natsensors:2026-11-20:homepage-sample",
+      "url": "https://www.nature.com/natsensors/",
+      "notes": "Six visible research titles; no newly verified optical-health/motion match. Authorized prior implant route preserved; no repeated unchanged full-text failures.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "ncomms:2026-11-20:homepage-sample",
+      "url": "https://www.nature.com/ncomms/",
+      "notes": "20 visible latest research titles across mechanics, bubbles, soil, social science. Large remote PDFs inaccessible on bounded attempts; independent ecology fallback used.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "ncomms:2026:microbial-ecology-sample",
+      "url": "https://www.nature.com/subjects/microbial-ecology/ncomms",
+      "notes": "Approximately27 displayed titles into September screened; selected Sep25 permafrost soil-inoculation experiment under180day fallback. Not issue exhaustion.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "eccv:2026:tricam-optical-focus",
+      "url": "https://eccv.ecva.net/virtual/2026/papers.html",
+      "notes": "Accepted Tricam-rPPG identity verified and multispectral-health lead prioritized. Author19.56MB PDF exceeds remote-reader size; Springer preview not full text; deferred, no focus bonus.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "iclr:2027:public-score-inspection",
+      "url": "https://openreview.net/group?id=ICLR.cc/2027/Conference",
+      "notes": "Official active listing first25 titles partial. CoMP pJA2beWZvY formal reviews4,3,3 on four semantic categories; three reviews, ongoing discussion, modifiedNov11. No numeric /10 conversion. Unchanged inaccessible manuscript, no recommendation.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "arxiv:cs.AI:2026-11-20:first50",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "notes": "First50/252 listed titles screened; newest PlayCraft Nov19v1 fully read and quality6.8 rejected. 30day windowOct21–Nov20,90dayAug22–Nov20; sampled, not exhausted.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "media:2026-11-20:original-ai-sample",
+      "url": "https://www.jiqizhixin.com/",
+      "notes": "Machine Intelligence headlines/login-only not full article; Qbit timed out; Aiera datedSep30 listing within90days outside30days read, no eligible full original media. No guessed WeChat identity.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "uist:2026:gazetune-proceedings",
+      "url": "https://doi.org/10.1145/3830398.3830481",
+      "cursor": "Full proceedings beyond identified paper remain unscreened",
+      "complete": false,
+      "notes": "Non-award expansion via proceedings catalog and Crossref identity verification; arxiv author acceptance notice independently checked."
+    }
+  ],
+  "decisions": [
+    {
+      "paper_id": "p_ec2ccd0844bb1462",
+      "source_key": "uist:2026:gazetune-proceedings",
+      "topic": "mobile_gaze_touch_dragging",
+      "status": "shortlist",
+      "reason": "Full author paper read; 20-person speed/accuracy tradeoff, distinct from served GazeTags.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_02fae31b4cc2fc3e",
+      "source_key": "uist:2026:cmu-catalog",
+      "topic": "portable_hardware_personal_agents",
+      "status": "shortlist",
+      "reason": "Official catalog links read author manuscript; tool affordances supported, efficacy unproven.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_ddf79158a8309c33",
+      "source_key": "npjdm:2026-11-20:homepage-sample",
+      "topic": "physician_ai_failure_oversight",
+      "status": "shortlist",
+      "reason": "Full main and methods read; workflow contribution core.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_d80e6b39eb21ef34",
+      "source_key": "npjdm:2026-11-20:homepage-sample",
+      "topic": "consumer_eeg_measurement_validity",
+      "status": "shortlist",
+      "reason": "Full main methods results read; direct HCI/Sensing health evaluation.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_b4380de9d6233f9a",
+      "source_key": "rss:2026:first28-sample",
+      "topic": "recoverable_few_demo_manipulation",
+      "status": "shortlist",
+      "reason": "Full manuscript and appendices; strong explicit geometric alignment comparator limits innovation claim.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_3d096ef1f2598463",
+      "source_key": "rss:2026:first28-sample",
+      "topic": "retrieval_guided_robot_constraints",
+      "status": "shortlist",
+      "reason": "Full official11pagepaper read; assistive adaptation, comparator asymmetry and small user study disclosed.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_6b6913dc80780786",
+      "source_key": "nmi:2026-11-20:homepage-sample",
+      "topic": "equivariant_charge_density_prediction",
+      "status": "shortlist",
+      "reason": "Direct AI representation method; full author version read and final-version mismatch disclosed.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_ab043dcf5da928af",
+      "source_key": "ncomms:2026:microbial-ecology-sample",
+      "topic": "permafrost_microbial_functional_limitation",
+      "status": "shortlist",
+      "reason": "Independent environment direction; full main and Methods read, Sep25 fallback date disclosed.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_0cd9bc62e3f1b730",
+      "source_key": "arxiv:cs.AI:2026-11-20:first50",
+      "topic": "agent_playtesting_game_mastery",
+      "status": "reject",
+      "reason": "Full text reviewed q6.8 below7; human engagement proxy unvalidated, three repeats, no uncertainty or component ablations.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_b7e8e84aed194015",
+      "source_key": "uist:2026:cmu-catalog",
+      "topic": "everyday_object_microagents",
+      "status": "access_blocked",
+      "reason": "Two author PDF routes22MB exceed remote reader size; project page not full paper; no PDF retained.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_f10335749911cbea",
+      "source_key": "uist:2026:awards-sample",
+      "topic": "visual_acoustic_gaze_tracking",
+      "status": "access_blocked",
+      "reason": "ACM full and PDF inaccessible, author copy not found; no full review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_08077a100dedfa5d",
+      "source_key": "uist:2026:awards-sample",
+      "topic": "generative_visual_effect_authoring",
+      "status": "defer",
+      "reason": "Author publication page inspected, no manuscript link; not full text.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_723ee941bbc0f5f7",
+      "source_key": "uist:2026:awards-sample",
+      "topic": "collage_asset_exploration",
+      "status": "reject",
+      "reason": "Identity-only duplicate of canonical p_03676bb2caa6d0da, already recommended2026-11-13; dedup exclusion, not scientific rejection.",
+      "retry_after": null
+    }
+  ]
+}

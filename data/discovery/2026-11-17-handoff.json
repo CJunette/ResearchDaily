@@ -1,0 +1,199 @@
+{
+  "sources": [
+    {
+      "source_key": "uist:2026:official-proceedings-sensing-gap",
+      "url": "https://dblp.org/db/conf/uist/uist2026.html",
+      "cursor": "Continue non-award entries beyond GazeTags, AdaptaFace and TransfHAR",
+      "complete": false,
+      "notes": "Official ACM403; venue-scoped DBLP fallback. Primary manuscript/DOI/full authors checked. Distinct identity, accessibility and wrist adaptation directions."
+    },
+    {
+      "source_key": "rss:2026:catalog-sample",
+      "url": "https://roboticsproceedings.org/rss22/",
+      "cursor": "Continue beyond approximately24-title scope and remaining deferred papers",
+      "complete": false,
+      "notes": "p010 reactivated and fully read; p007/p009 previously served. July edition explicitly older fallback."
+    },
+    {
+      "source_key": "cvpr:2026:catalog-first8",
+      "url": "https://openaccess.thecvf.com/CVPR2026",
+      "cursor": "Continue after saved first8; distillation reviewed, UniKPT pending access",
+      "complete": false,
+      "notes": "Reused official accepted-paper checkpoint. Current CVF403; distillation author full HTML available. UniKPT alternative not found after two routes."
+    },
+    {
+      "source_key": "nmi:2026-11-17:research-directory",
+      "url": "https://www.nature.com/natmachintell/research-articles",
+      "cursor": "Continue after first9 newest scoped entries through NI-skin Oct16",
+      "complete": false,
+      "notes": "Sample: CGMap, TeCoBot, synergy, fractal geometry, particle collisions, charge prediction, TrajectoryFlowNet, omics reusability, NI-skin. Reused served IDs and unchanged blockers. AI/robotics lane fulfilled by skin."
+    },
+    {
+      "source_key": "natsensors:2026-11-17:homepage-research",
+      "url": "https://www.nature.com/natsensors/",
+      "cursor": "Beyond first6 displayed research entries remains",
+      "complete": false,
+      "notes": "Prior implant/olfaction blockers unchanged, not retried."
+    },
+    {
+      "source_key": "nature:2026-11-17:homepage-research",
+      "url": "https://www.nature.com/nature/",
+      "cursor": "Other unscreened entries remain",
+      "complete": false,
+      "notes": "Primary journal rotation, partial homepage scope only."
+    },
+    {
+      "source_key": "science:2026-11-17:homepage-access",
+      "url": "https://www.science.org/journal/science",
+      "cursor": "Retry when directory access changes",
+      "complete": false,
+      "notes": "Official403, no title coverage claimed."
+    },
+    {
+      "source_key": "lsa:2026:optical-health-focus",
+      "url": "https://www.nature.com/articles/s41377-026-02437-9",
+      "cursor": "One Aug21 clinical imaging candidate reviewed; directory not enumerated",
+      "complete": false,
+      "notes": "Gap-specific multispectral health supplement. Main clinical evidence read; SI-dependent HDR/depth claims excluded."
+    },
+    {
+      "source_key": "ncomms:2026-11-17:cross-domain-sample",
+      "url": "https://www.nature.com/ncomms/",
+      "cursor": "Continue beyond physical/earth/clinical homepage sample",
+      "complete": false,
+      "notes": "Reactivated unserved quantum optics DOI Nov11; complete main and final SI remotely read. Geophysical full-text lead remains unfinished."
+    },
+    {
+      "source_key": "specialist:2026:optical-health-motion-gap",
+      "url": "https://cmsworkshops.com/EMBC2026/view_paper.php?PaperNum=2252&SessionID=1071&bare=1",
+      "cursor": "EMBC NIR armband awaits readable full manuscript; other candidates remain",
+      "complete": false,
+      "notes": "Conference and author repository checked; PDF reader size limit. ICRA muscle blocker unchanged. Multisite PPG/microwave fully reviewed6.7, excluded scientifically."
+    },
+    {
+      "source_key": "iclr:2027:official-review-focus",
+      "url": "https://openreview.net/group?id=ICLR.cc/2027/Conference",
+      "cursor": "Await official browser verification/API access before score shortlisting",
+      "complete": false,
+      "notes": "Listing Loading/API403/submission browser challenge. Forum leads U1ObEVC4A7,pJA2beWZvY,dQVkeGml4z only; no official score verified. Optional browser-help question sent. Thirdparty ratings unused."
+    },
+    {
+      "source_key": "arxiv:cs.AI:2026-11-17:feed-sample",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "cursor": "Latest visibleNov16 first12 compared with prior first50 checkpoint; remainder remains",
+      "complete": false,
+      "notes": "Rolling2026-10-18..2026-11-17. IBMARL newest already served; next eligible unserved ModHarness v1Nov13 full read. 90day extension unnecessary."
+    },
+    {
+      "source_key": "media:jiqizhixin:2026-11-17:new-list",
+      "url": "https://www.jiqizhixin.com/",
+      "cursor": "Full articles remain unread",
+      "complete": false,
+      "notes": "Homepage/headlines only; login/JS restrictions."
+    },
+    {
+      "source_key": "media:qbitai:2026-11-17:new-list",
+      "url": "https://www.qbitai.com/",
+      "cursor": "Retry when access changes",
+      "complete": false,
+      "notes": "Homepage timeout; no full-article coverage claimed."
+    },
+    {
+      "source_key": "media:aiera:2026-11-17:new-list",
+      "url": "https://aiera.com.cn/",
+      "cursor": "Other article access remains unread",
+      "complete": false,
+      "notes": "VisibleSep30andolder outside30days, ordinary product leads not selected. WeChat identity blocker unchanged; do not guess."
+    }
+  ],
+  "decisions": [
+    {
+      "paper_id": "p_023bbe6ad3f12b76",
+      "source_key": "rss:2026:catalog-sample",
+      "topic": "robot_episodic_memory_retrieval",
+      "status": "shortlist",
+      "reason": "Full-text quality 7.5/10; eligible distinct question.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_56c067d4ded0c4df",
+      "source_key": "ncomms:2026-11-17:cross-domain-sample",
+      "topic": "quantum_dot_clean_reflection",
+      "status": "shortlist",
+      "reason": "Full-text quality 7.6/10; eligible distinct question.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_7a34272ae6a01d4f",
+      "source_key": "uist:2026:official-proceedings-sensing-gap",
+      "topic": "head_directed_tagged_object_awareness",
+      "status": "shortlist",
+      "reason": "Full-text quality 7.6/10; eligible distinct question.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_fb4641a4bc3b92ad",
+      "source_key": "uist:2026:official-proceedings-sensing-gap",
+      "topic": "input_mediation_accessible_facial_gestures",
+      "status": "shortlist",
+      "reason": "Full-text quality 7.5/10; eligible distinct question.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_a20ca5a8c37b8d0c",
+      "source_key": "specialist:2026:optical-health-motion-gap",
+      "topic": "multisite_optical_microwave_cardiovascular_acquisition",
+      "status": "reject",
+      "reason": "Full-text quality 6.7/10; unsupported added value and independent measurement validation.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_4237d1700c867cde",
+      "source_key": "nmi:2026-11-17:research-directory",
+      "topic": "scalable_tactile_skin_readout",
+      "status": "shortlist",
+      "reason": "Full-text quality 7.5/10; eligible distinct question.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_a9d667afca3b8d7c",
+      "source_key": "uist:2026:official-proceedings-sensing-gap",
+      "topic": "user_defined_wrist_activity_transfer",
+      "status": "shortlist",
+      "reason": "Full-text quality 7.8/10; eligible distinct question.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_6deb51658e9aa9a7",
+      "source_key": "lsa:2026:optical-health-focus",
+      "topic": "lights_on_coregistered_surgical_fluorescence",
+      "status": "shortlist",
+      "reason": "Full-text quality 7.7/10; eligible distinct question.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_0df2db3fcf948975",
+      "source_key": "cvpr:2026:catalog-first8",
+      "topic": "sequential_teacher_distillation",
+      "status": "shortlist",
+      "reason": "Full-text quality 7.3/10; eligible distinct question.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_b66d658d8995d48b",
+      "source_key": "arxiv:cs.AI:2026-11-17:feed-sample",
+      "topic": "executable_harness_policy_training",
+      "status": "shortlist",
+      "reason": "Full-text quality 7.4/10; eligible distinct question.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_c2e3b68be2a914b0",
+      "source_key": "ncomms:2026-11-17:cross-domain-sample",
+      "topic": "quantum_dot_clean_reflection",
+      "status": "reject",
+      "reason": "Identity-only duplicate: incomplete title placeholder replaced by DOI canonical p_56c067d4ded0c4df; not scientific rejection.",
+      "retry_after": null
+    }
+  ]
+}

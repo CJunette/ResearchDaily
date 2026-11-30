@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-11-17T09:48:32.571553+00:00",
+  "access": "resolved via browser-client setupBrowserRuntime, browserAgent.browsers.get(2), tabs.get(1), playwright.domSnapshot",
+  "user_verification_required": false,
+  "url": "https://openreview.net/forum?id=r6dS5BYw3y",
+  "title": "Pulse2View",
+  "formal_review_count": 3,
+  "ratings": [
+    2,
+    2,
+    1
+  ],
+  "rating_labels": [
+    "Weak rejection",
+    "Weak rejection",
+    "Clear rejection"
+  ],
+  "manuscript_modified": "2026-10-05",
+  "full_text_read": false,
+  "high_score_focus_eligible": false
+}

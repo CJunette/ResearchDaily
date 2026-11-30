@@ -1,0 +1,50 @@
+[
+  {
+    "paper_id": "p_fcf48b425e47cb1e",
+    "full_text_read": true,
+    "access_method": "institutional",
+    "read_at": "2026-11-26T10:19:00+00:00",
+    "full_text_url": "https://www.nature.com/articles/s44460-026-00157-6",
+    "plain_language_takeaway": "在肌肉内植入小磁珠，从体外追踪肌肉长度变化，帮助截肢者持续控制脚踝动作；比肌电更稳定的部分证据目前只来自很少的人。",
+    "problem": "肌电反映电活动而非肌肉实际形变，表面电极位置与环境也会影响信号；需要连续、可用于控制的肌肉机械状态测量。",
+    "method": "MuSE用640个三轴磁场传感器和时序信息滤波同时定位多颗无源磁珠，再将肌肉长度映射到踝角和二维光标。3名具有特殊截肢重建结构的参与者接受测试，其中只有2人完成二维控制，与表面及植入肌电比较。",
+    "contributions": [
+      "将磁性肌肉测长扩展为可同时定位多颗磁珠、实时运行的人体控制系统。",
+      "以相同磁场模型比较信息滤波与逐帧优化，并在人类连续动作控制中评估机械测量和肌电的差异。"
+    ],
+    "delta": "2021年的磁性肌肉测长和2022年自由活动动物追踪已证明磁珠测长可行，既有工作也有磁性手部控制；本文新增高密度阵列、多磁珠时序估计与人体连续多自由度控制验证。仿真和计算时间比较支持估计器增量，人体结果支持特定任务可行，不能称为首次磁性测长或全面优于肌电。",
+    "evidence": "动态仿真平均定位误差0.42对0.72毫米，台架单次更新耗时第99百分位98对5530微秒，均不是完整控制链延迟。人体踝角相关性平均更高，但个体内差异未达显著；二维控制中植入肌电轨迹平均更直，MuSE保持位置更稳。",
+    "limitations": "仅3名特殊手术参与者，瘢痕或植入位置导致部分肌肉无法跟踪；二维任务仅2人。植入肌电在另一天测量；踝角映射按参考轨迹优化，未见独立留出测试说明。阵列约11W并需散热，无源磁珠不等于整套系统无电池；尚未演示真实行走控制，也不能据小样本长期随访推断普遍安全。",
+    "why_read": "2026-10-29发表。直接关联肌肉状态测量与假肢人机控制，适合比较机械测量与电活动测量各自在哪类控制指标上有价值。",
+    "sections_to_read": "图1系统、INFO估计器比较、人体踝镜像与二维控制结果，以及Methods参与者/跨会话比较设置。",
+    "reading_minutes": 7,
+    "quality_score": 8,
+    "relevance_score": 9.1,
+    "innovation_score": 8.2,
+    "reviewer_notes": "topic: magnetic_muscle_state_control\ndomain: hci_ubicomp_health\nresearch_fit: direct\nresearch_connection: 直接测量肌肉机械形变并用于连续假肢控制，包含与表面/植入肌电的任务比较。\nimplementation_role: system_method\nnovelty_verdict: substantive\nnovelty_evidence: Taylor2021磁性测长、2022自由活动动物跟踪及既有磁性手部控制→高密度阵列与INFO多磁珠连续定位、人类多自由度控制；相同场模型估计器对照与人体任务验证支持系统方法增量，未证明全面控制优势。\nFull publisher main and Methods inspected in existing authorized institutional browser session. SI unread; no SI-only claim adopted. Neighbor primary https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2022.1010275/full checked. Not optical, no focus bonus. Publisher1745 accesses/1citation checked2026-11-26; Crossref1 separately. All18authors/date verified."
+  },
+  {
+    "paper_id": "p_8f242c7175a069bf",
+    "full_text_read": true,
+    "access_method": "author_copy",
+    "read_at": "2026-11-26T10:19:00+00:00",
+    "full_text_url": "https://arxiv.org/html/2611.23470v1",
+    "plain_language_takeaway": "一颗小恒星钻进巨星外层后，系统先慢慢变亮七年再爆发；观测显示，释放很多能量也未必能把巨星外壳全部吹走。",
+    "problem": "两颗恒星被同一片气体包裹后，轨道能量会怎样分配、外壳是否被抛掉，长期缺乏覆盖缓慢演变至爆发的观测。",
+    "method": "对仙女座AT2025abao结合多年光学和红外记录、爆发光谱、SPHEREx/JWST观测及恒星结构和尘埃模型，重建2018—2025年缓慢增亮和2025年10月爆发，比较辐射、动能与包层束缚能。",
+    "contributions": [
+      "把七年缓慢前兆与一次红新星爆发连接，检验伴星进入巨星包层的阶段性过程。",
+      "估算能量去向与抛出质量，揭示能量足够和有效抛出整个包层并非同一件事。"
+    ],
+    "delta": "既有前兆观测仍可由恒星自身演变解释；新增实际爆发、速度随时间变化及红外约束，使伴星旋入解释更有支持，并可估算能量主要去了哪里。光谱和模型支持几何结构与能量分配，未直接分辨出包层内的伴星轨道。",
+    "evidence": "模型估算主星约7个太阳质量、伴星约0.7个；缓慢阶段能量约10^46尔格，多以辐射释放，快速阶段约10^48尔格主要成为动能。估算抛出约0.2—0.4个太阳质量，仅包层约一成；数值依赖尘埃与恒星模型。",
+    "limitations": "不是拍到了包层内部，也没有测到明确轨道周期；伴星质量、尘气比、尘埃性质、潮汐处理和早期少量波段测光都引入模型依赖。最终合并较可能，但仍不能完全排除存活双星，需要后续红外与光谱跟踪。",
+    "why_read": "2026-11-18发表。独立于AI和传感主题，展示如何用长期观测区分看似合理的物理解释，以及为何能量账本必须考虑转化效率。",
+    "sections_to_read": "主文图1时间线、图3速度演变与能量讨论；Methods质量/尘埃推断和Extended Data能量账本。",
+    "reading_minutes": 5,
+    "quality_score": 8.2,
+    "relevance_score": 6.5,
+    "innovation_score": 8.4,
+    "reviewer_notes": "topic: common_envelope_energy_budget\ndomain: physical_sciences\npeer_review_status: peer_reviewed\nFull author manuscript main, Methods1.1–1.4.6 and ExtendedData1–10 inspected, matched NatureNov18 identity. All45authors and DOI verified viaCrossref. Crossref0citations checked2026-11-26; not absence of impact. Astronomy independent exploration from Nature659/8141 official issue. No AI4Science relabeling. No PDF retained."
+  }
+]

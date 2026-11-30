@@ -1,0 +1,396 @@
+[
+  {
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://doi.org/10.1145/3830398.3830556",
+    "source_name": "UIST 2026 official awards/catalog sample",
+    "track": "hci_ubicomp_sensing",
+    "title": "Declarative Dragging",
+    "authors": [
+      "Joshua Horowitz",
+      "Andrew Blinn",
+      "Jeffrey Heer"
+    ],
+    "doi": "10.1145/3830398.3830556"
+  },
+  {
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://doi.org/10.1145/3830398.3830486",
+    "source_name": "UIST 2026 official awards/catalog sample",
+    "track": "hci_ubicomp_sensing",
+    "title": "Sonic Stage: Automatically Generating Interactive Spatial Soundscapes to Facilitate Dialogue Video Comprehension for Blind Viewers",
+    "authors": [
+      "Shuchang Xu",
+      "Xiaofu Jin",
+      "Gaurav Jain",
+      "Wenshuo Zhang",
+      "Huamin Qu",
+      "Brian A. Smith",
+      "Yukang Yan"
+    ],
+    "doi": "10.1145/3830398.3830486"
+  },
+  {
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://uist.acm.org/2026/awards/",
+    "source_name": "UIST 2026 official awards/catalog sample",
+    "track": "hci_ubicomp_sensing",
+    "title": "Kneadix: A Multi-Process Textile Loom with Dynamic Warp-Weft Assignment",
+    "authors": [
+      "Shuhong Wang",
+      "Shengyuehui Li",
+      "Xiaoman Yang",
+      "Vivien Chen",
+      "Yoobin Lee",
+      "Brianna Cheng",
+      "François Guimbretière"
+    ]
+  },
+  {
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://uist.acm.org/2026/awards/",
+    "source_name": "UIST 2026 official awards/catalog sample",
+    "track": "hci_ubicomp_sensing",
+    "title": "Print & Place: Using a 3D printer for Continuous Assembly of Electronic Devices",
+    "authors": [
+      "Oliver Child",
+      "Patrick Baudisch",
+      "Mike Fraser"
+    ]
+  },
+  {
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://uist.acm.org/2026/awards/",
+    "source_name": "UIST 2026 official awards/catalog sample",
+    "track": "hci_ubicomp_sensing",
+    "title": "SpeLL: A Generative Framework for Synthesizing 3D Visual Effects from Text Prompts with Large Language Models",
+    "authors": [
+      "Jeongseok Oh",
+      "SeungJun Kim"
+    ]
+  },
+  {
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://uist.acm.org/2026/awards/",
+    "source_name": "UIST 2026 official awards/catalog sample",
+    "track": "hci_ubicomp_sensing",
+    "title": "Treellis: Creating In-Situ Parametric Editing Tools to Progressively Design AI-Generated 3D Models",
+    "authors": [
+      "Yixiang Chen",
+      "Adele Tong",
+      "Praneeth Perera",
+      "Chuancheng Shi",
+      "Per Ola Kristensson",
+      "Zhiyong Wang",
+      "Rajesh Balan",
+      "Alistair McEwan",
+      "Zhanna Sarsenbayeva",
+      "Anusha Withana"
+    ]
+  },
+  {
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://uist.acm.org/2026/awards/",
+    "source_name": "UIST 2026 official awards/catalog sample",
+    "track": "hci_ubicomp_sensing",
+    "title": "ArtScape: Detecting, Characterizing, and Interactively Exploring Urban Art at Scale Using Vision Language Models",
+    "authors": [
+      "Lucy Jiang",
+      "Jared Hwang",
+      "Jon E. Froehlich"
+    ]
+  },
+  {
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://uist.acm.org/2026/awards/",
+    "source_name": "UIST 2026 official awards/catalog sample",
+    "track": "hci_ubicomp_sensing",
+    "title": "Attribution Gradients: Incrementally Unfolding Citations for Critical Examination of Attributed AI Answers",
+    "authors": [
+      "Hita Kambhamettu",
+      "Alyssa Hwang",
+      "Philippe Laban",
+      "Andrew Head"
+    ]
+  },
+  {
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://uist.acm.org/2026/awards/",
+    "source_name": "UIST 2026 official awards/catalog sample",
+    "track": "hci_ubicomp_sensing",
+    "title": "Collascope: Supporting Serendipitous Asset Exploration for Collage-Based Storytelling",
+    "authors": [
+      "Jiayi Zhou",
+      "Longji Huang",
+      "Lvmin Zhang",
+      "Yun Wang",
+      "Zeyu Wang",
+      "Maneesh Agrawala",
+      "Huamin Qu",
+      "Anyi Rao"
+    ]
+  },
+  {
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://uist.acm.org/2026/awards/",
+    "source_name": "UIST 2026 official awards/catalog sample",
+    "track": "hci_ubicomp_sensing",
+    "title": "Integrating Visual and Acoustic Modalities for Near-Eye Gaze Tracking",
+    "authors": [
+      "Yuhan Ma",
+      "Feng Lu"
+    ]
+  },
+  {
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://uist.acm.org/2026/awards/",
+    "source_name": "UIST 2026 official awards/catalog sample",
+    "track": "hci_ubicomp_sensing",
+    "title": "Object-Agent Twins (OATs): Expressive Micro-Agent Avatars for Inanimate Everyday Objects",
+    "authors": [
+      "Daehwa Kim",
+      "Chris Harrison"
+    ]
+  },
+  {
+    "publication_year": 2026,
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "source_url": "https://uist.acm.org/2026/awards/",
+    "source_name": "UIST 2026 official awards/catalog sample",
+    "track": "hci_ubicomp_sensing",
+    "title": "X-Hinges: 3D-Printed Self-Sensing Compliant Mechanisms for Continuous and Multi-DOF Motion Sensing",
+    "authors": [
+      "Xiang Chang",
+      "Haiyang Yan",
+      "Stefanie Mueller",
+      "Jiaji Li"
+    ]
+  },
+  {
+    "title": "Bureaucratic incentives shaped effectiveness of the one-child policy in China",
+    "authors": [
+      "Lingsheng Meng",
+      "Hanmo Yang",
+      "Grant Miller",
+      "Hongbin Li"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature",
+    "work_type": "journal-article",
+    "source_name": "Official catalog sample; incomplete unreviewed author lists require enrichment",
+    "track": "broad_impact",
+    "source_url": "https://doi.org/10.1038/s41586-026-11232-w",
+    "publication_date": "2026-11-11",
+    "doi": "10.1038/s41586-026-11232-w"
+  },
+  {
+    "title": "Severe drought and warming increase the extinction risk of cacti",
+    "authors": [
+      "Michiel D. Pillet",
+      "Brian S. Maitner",
+      "Brian J. Enquist"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature",
+    "work_type": "journal-article",
+    "source_name": "Official catalog sample; incomplete unreviewed author lists require enrichment",
+    "track": "broad_impact",
+    "source_url": "https://doi.org/10.1038/s41586-026-11265-1",
+    "publication_date": "2026-11-11",
+    "doi": "10.1038/s41586-026-11265-1"
+  },
+  {
+    "title": "Human replisomes direct a dedicated leading-strand primase for fork restart",
+    "authors": [
+      "Cristian Polo Rivera",
+      "Johann J. Roske",
+      "Joseph T. P. Yeeles"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature",
+    "work_type": "journal-article",
+    "source_name": "Official catalog sample; incomplete unreviewed author lists require enrichment",
+    "track": "broad_impact",
+    "source_url": "https://www.nature.com/",
+    "publication_date": "2026-11-11"
+  },
+  {
+    "title": "Validation of clinical and preclinical obesity across global cohorts",
+    "authors": [
+      "An Pan",
+      "Shengping Yang",
+      "Francesco Rubino"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature",
+    "work_type": "journal-article",
+    "source_name": "Official catalog sample; incomplete unreviewed author lists require enrichment",
+    "track": "digital_health",
+    "source_url": "https://www.nature.com/",
+    "publication_date": "2026-11-11"
+  },
+  {
+    "title": "UNC13A splice correction rescues synaptic dysfunction induced by TDP-43 loss",
+    "authors": [
+      "Matthew J. Keuss",
+      "Peter Harley",
+      "Pietro Fratta"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature",
+    "work_type": "journal-article",
+    "source_name": "Official catalog sample; incomplete unreviewed author lists require enrichment",
+    "track": "broad_impact",
+    "source_url": "https://www.nature.com/",
+    "publication_date": "2026-11-11"
+  },
+  {
+    "title": "Electric vehicle battery materials supply disruptions can be mitigated with chemistry changes and recycling",
+    "authors": [
+      "Jason O’Connor",
+      "Karan Bhuwalka",
+      "Jeremy J. Michalek",
+      "Elsa A. Olivetti",
+      "Abigail Randall",
+      "Richard Roth",
+      "Kate S. Whitefoot"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature Communications",
+    "work_type": "journal-article",
+    "source_name": "Official catalog sample; incomplete unreviewed author lists require enrichment",
+    "track": "serendipity",
+    "source_url": "https://doi.org/10.1038/s41467-026-79046-y",
+    "publication_date": "2026-11-10",
+    "doi": "10.1038/s41467-026-79046-y"
+  },
+  {
+    "title": "High-pressure synthesis of a polymeric N3H2 solid stabilized by hydrogen bonds",
+    "authors": [
+      "Umbertoluca Ranieri",
+      "Grégory Geneste",
+      "Gunnar Weck",
+      "Sarah Bolton",
+      "James Spender",
+      "Akun Liang",
+      "Bernhard Massani",
+      "Gaston Garbarino",
+      "Dominique Laniel"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature Communications",
+    "work_type": "journal-article",
+    "source_name": "Official catalog sample; incomplete unreviewed author lists require enrichment",
+    "track": "serendipity",
+    "source_url": "https://doi.org/10.1038/s41467-026-79382-z",
+    "publication_date": "2026-11-11",
+    "doi": "10.1038/s41467-026-79382-z"
+  },
+  {
+    "title": "Autapse-inspired neuromorphic hardware with synapse–neuron integration for bidirectional feedback control",
+    "authors": [
+      "Chan Kim",
+      "Seonkwon Kim",
+      "Jeong Ho Cho"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature Communications",
+    "work_type": "journal-article",
+    "source_name": "Official catalog sample; incomplete unreviewed author lists require enrichment",
+    "track": "serendipity",
+    "source_url": "https://www.nature.com/ncomms/",
+    "publication_date": "2026-11-12"
+  },
+  {
+    "title": "Single photon reflection from a quantum dot in a waveguide",
+    "authors": [
+      "Tarun Patel",
+      "Matteo Pennacchietti",
+      "Michael E. Reimer"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature Communications",
+    "work_type": "journal-article",
+    "source_name": "Official catalog sample; incomplete unreviewed author lists require enrichment",
+    "track": "serendipity",
+    "source_url": "https://www.nature.com/ncomms/",
+    "publication_date": "2026-11-11"
+  },
+  {
+    "title": "Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison",
+    "authors": [
+      "David Snyder",
+      "Apurva Badithela",
+      "Nikolai Matni",
+      "George J. Pappas",
+      "Anirudha Majumdar",
+      "Masha Itkina",
+      "Haruki Nishimura"
+    ],
+    "publication_year": 2026,
+    "venue": "Robotics: Science and Systems 2026",
+    "work_type": "proceedings-article",
+    "source_name": "Official catalog sample; incomplete unreviewed author lists require enrichment",
+    "track": "robotics_hri",
+    "source_url": "https://www.roboticsproceedings.org/rss22/"
+  },
+  {
+    "title": "TACTIC: Tactile and Vision Conditioned Contact-Centric Control for Whole-Arm Manipulation",
+    "authors": [
+      "Rishabh Madan",
+      "Angchen Xie",
+      "Samantha Saak",
+      "Andres Blanco",
+      "Dohyeok Lee",
+      "Sarah Grace Brown",
+      "Yunting Yan",
+      "Mark Zolotas",
+      "Jose Barreiros",
+      "Tapomayukh Bhattacharjee"
+    ],
+    "publication_year": 2026,
+    "venue": "Robotics: Science and Systems 2026",
+    "work_type": "proceedings-article",
+    "source_name": "Official catalog sample; incomplete unreviewed author lists require enrichment",
+    "track": "robotics_hri",
+    "source_url": "https://www.roboticsproceedings.org/rss22/"
+  },
+  {
+    "title": "AI Isn't Getting Dumber, We're Getting Pickier: Rising Standards in Human Evaluation of Large Language Models",
+    "authors": [
+      "Zihan Chen",
+      "Lei Nico Zheng",
+      "Di Zhu"
+    ],
+    "publication_year": 2026,
+    "venue": "arXiv",
+    "work_type": "preprint",
+    "source_name": "Official catalog sample; incomplete unreviewed author lists require enrichment",
+    "track": "ai_frontier",
+    "source_url": "https://arxiv.org/abs/2611.14333",
+    "publication_date": "2026-11-10",
+    "arxiv_id": "2611.14333"
+  }
+]

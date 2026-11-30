@@ -1,0 +1,133 @@
+{
+  "DOI": "10.1038/s42256-026-01328-3",
+  "title": [
+    "Multimodal cell foundation models require synergistic integration beyond alignment"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0001-6008-8209",
+      "authenticated-orcid": false,
+      "given": "Till",
+      "family": "Richter",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0009-6805-1561",
+      "authenticated-orcid": false,
+      "given": "Eric",
+      "family": "Zimmermann",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "James",
+      "family": "Hall",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2419-1943",
+      "authenticated-orcid": false,
+      "given": "Fabian J.",
+      "family": "Theis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5374-9918",
+      "authenticated-orcid": false,
+      "given": "Srivatsan",
+      "family": "Raghavan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6557-3219",
+      "authenticated-orcid": false,
+      "given": "Peter S.",
+      "family": "Winter",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8601-6040",
+      "authenticated-orcid": false,
+      "given": "Ava P.",
+      "family": "Amini",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0178-8242",
+      "authenticated-orcid": false,
+      "given": "Lorin",
+      "family": "Crawford",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        9
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "container-title": [
+    "Nature Machine Intelligence"
+  ],
+  "is-referenced-by-count": 0,
+  "update-to": null
+}

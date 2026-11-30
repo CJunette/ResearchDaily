@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_a20ca5a8c37b8d0c",
+  "full_text_read": true,
+  "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13667672/",
+  "access_method": "open_access",
+  "read_at": "2026-11-17T07:47:00+00:00",
+  "plain_language_takeaway": "这套装置同时记录多个部位的心电、不同颜色的脉搏光信号和微波信号；目前证明能采到数据，还没有证明多加这些通道能把健康指标测得更好。",
+  "problem": "如何同步取得不同部位和不同物理机制的心血管波形，并比较采集位置对信号质量的影响。",
+  "method": "32名自报无已知心血管或呼吸疾病的成人静坐约一小时，记录4路光学、4路4.9GHz微波、心电及加速度。中指光学含465—940nm六波长。过滤后按信号质量阈值筛选波形，并比较形态、心率误差和脉搏检测。",
+  "contributions": [
+    "搭建多部位多模态同步采集硬件和界面。",
+    "披露不同位置信号质量和微波检测的不足。"
+  ],
+  "delta": "已有同步PPG/ECG或多部位平台；本文把六波长PPG和多处微波加入同一采集系统。可取得更多原始信号，但未实证其相对单光学或心电的健康指标增益，也未发布原始数据供复核。",
+  "evidence": "指部光学心率误差约0.82—0.85次/分，但筛选后的优质脉搏占比仅59%—64%，腕部20%，微波21%—30%。脉搏检测F1光学约0.34—0.74、微波0.33—0.43。六波长平均波形差别很小，不能据此认定分辨了不同组织层或提高诊断。",
+  "limitations": "静止健康志愿者实验；没有独立临床参照或诊断／血压估计验证，没有测多模态增益或抗运动伪影。用生理延迟展示同步，不替代外部时钟误差测试。S6/S7部位在方法与部分讨论中互换；部分文字称负SNR与表中正值不一致。数据尚不开放。",
+  "why_read": "适合作为采集平台设计线索，但证据和系统增量不足以成为今天正式推荐。",
+  "sections_to_read": "表2—3质量筛选与漏检，4.3—4.6节尚未验证的多模态收益，第6节限制与数据声明。",
+  "reading_minutes": 6,
+  "quality_score": 6.7,
+  "relevance_score": 8.9,
+  "innovation_score": 6.0,
+  "reviewer_notes": "topic: multisite_optical_microwave_cardiovascular_acquisition\npeer_review_status: peer_reviewed\nScientific rejection below7.0 after full main sections1–6, methods, tables, discussion, data/conflict declarations read. No central appendices listed. Crossref and PubMed complete4authors/DOI/date checked2026-11-17; Crossref cited-by0. Active focus is topically relevant health acquisition, but topical relevance never overrides independent quality gate. No recommended focus bonus assigned."
+}

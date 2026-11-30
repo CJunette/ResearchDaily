@@ -1,0 +1,434 @@
+{
+  "date": "2026-11-16",
+  "started_at": "2026-11-16T07:34:08+00:00",
+  "timezone": "Europe/London",
+  "thread_rename": {
+    "status": "succeeded",
+    "title": "每日学术早报 · 2026-11-16"
+  },
+  "applied_preference_ids": [],
+  "applied_temporary_focus_ids": [
+    "optical_sensing_2026w47"
+  ],
+  "node": "/Users/changliu/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node",
+  "discovery_skill": "/Users/changliu/Desktop/LiuChang/2026.11.10 ResearchDaily/.agents/skills/literature-discovery/SKILL.md",
+  "stages": [
+    {
+      "stage": "identity_config_ledger_preferences_feedback_inspected",
+      "at": "2026-11-16T07:38:42.292211+00:00"
+    },
+    {
+      "stage": "all_required_reviews_and_discovery_handoff_complete",
+      "at": "2026-11-16T08:17:19.616753+00:00"
+    },
+    {
+      "stage": "committed_exported_workspace_worker_validated",
+      "at": "2026-11-16T08:18:40.885297+00:00"
+    },
+    {
+      "stage": "idempotency_and_historical_integrity_verified",
+      "at": "2026-11-16T08:20:18.508514+00:00"
+    },
+    {
+      "stage": "published_and_feedback_verified",
+      "at": "2026-11-16T08:21:40.942477+00:00"
+    }
+  ],
+  "access_attempts": [
+    {
+      "paper_id": "p_9647e020f0f8083e",
+      "routes": [
+        "ACM full/DOI unavailable",
+        "CityU author PDF remote reader failure"
+      ],
+      "outcome": "replacement; no review"
+    },
+    {
+      "paper_id": "p_44f034735bf74db6",
+      "routes": [
+        "IEEE official full route unavailable",
+        "NewDexterity author publications directory no located manuscript"
+      ],
+      "outcome": "replacement; no review"
+    },
+    {
+      "paper_id": "p_0289785dbebebe6e",
+      "routes": [
+        "Springer official critical supplement inaccessible",
+        "PMC/EuropePMC lawful supplement route unavailable"
+      ],
+      "outcome": "main partially inspected; critical methods missing; replacement; no review"
+    },
+    {
+      "paper_id": "p_6b0aeecc32f8d99e",
+      "routes": [
+        "Publisher full HTML successful",
+        "Springer supplementary reader unavailable",
+        "PMC supplementary recaptcha"
+      ],
+      "outcome": "Complete main methods/results review; supplement-only metrics excluded; central hardware claim inspectable in main"
+    },
+    {
+      "paper_id": "p_ab7d49cf534f53d7",
+      "routes": [
+        "Science official main unavailable",
+        "PMC full main successful",
+        "PMC supplementary reader unavailable",
+        "Science supplement unavailable"
+      ],
+      "outcome": "Complete main including laboratory and thermodynamic methods; additional SI statistics not used"
+    },
+    {
+      "paper_id": "p_69ca59f40cdb74c4",
+      "routes": [
+        "arXiv full HTML successful",
+        "remote PDF reader rejects10.8MB",
+        "author project checked; no linked AppendixC"
+      ],
+      "outcome": "Complete main review; stated missing per-seed appendix not cited"
+    },
+    {
+      "paper_id": "p_3687680d6a293ab6",
+      "routes": [
+        "Official CVF main403",
+        "arXiv accepted v2 full successful",
+        "supplement remote403 (A1 cached page inspected only)"
+      ],
+      "outcome": "Complete main and all four main tables; no supplementary latency or compute claims"
+    },
+    {
+      "paper_id": "p_0b25b900cb0e262c",
+      "routes": [
+        "Wiley public full HTML successful",
+        "supplement archive not downloaded"
+      ],
+      "outcome": "Main all methods, tables, claims inspected; uninspected video and network-structure details not relied upon"
+    }
+  ],
+  "counts": {
+    "core": {
+      "candidates": 7,
+      "full_text_reviews": 4,
+      "eligible": 3,
+      "scientific_rejections": 1,
+      "access_blocked": 2,
+      "unfinished": 1
+    },
+    "adjacent": {
+      "candidates": 2,
+      "full_text_reviews": 2,
+      "eligible": 2,
+      "scientific_rejections": 0,
+      "access_blocked": 0,
+      "unfinished": 0
+    },
+    "heavyweight": {
+      "candidates": 3,
+      "full_text_reviews": 2,
+      "eligible": 2,
+      "scientific_rejections": 0,
+      "access_blocked": 1,
+      "unfinished": 0
+    },
+    "serendipity": {
+      "candidates": 1,
+      "full_text_reviews": 1,
+      "eligible": 1,
+      "scientific_rejections": 0,
+      "access_blocked": 0,
+      "unfinished": 0
+    },
+    "ai_frontier": {
+      "candidates": 2,
+      "full_text_reviews": 1,
+      "eligible": 1,
+      "scientific_rejections": 0,
+      "access_blocked": 0,
+      "unfinished": 1
+    }
+  },
+  "publication": {
+    "status": "succeeded",
+    "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/archive/2026-11-16/",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "deployment_id": "appgdep_6afabca39dd48191ba1b6f0ab6eb49e6",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_17514d55934c81919450a389b857275f",
+    "commit_sha": "90fa8e1a9c2a2c970acb6c0076698c1ad915bac4",
+    "audience": "owner-only preserved",
+    "feedback": {
+      "healthy": true,
+      "count": 30,
+      "ids": [
+        30,
+        29,
+        28,
+        27,
+        26,
+        25,
+        24,
+        23,
+        22,
+        21,
+        20,
+        19,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "checked_at": "2026-11-16T08:21:40.853Z"
+    }
+  },
+  "historical_hashes": {
+    "briefs/2026-11-14.md": "3954a5db2559636797a6a8554e186c115234f0e7544c2cfe8dc401b0a74c77f7",
+    "briefs/2026-11-10.md": "9be715477cdc7d759377032472c8f85488c7b5dfc1fa7b2a27a1a1baff0321e4",
+    "briefs/2026-11-11.md": "9d98f5c4c8610cc0274ab54988a8c4c5d84aa7ca183da1b27512b97e85d79131",
+    "briefs/2026-11-12.md": "bc81d431509b10c5664aea07ec6878f10a21b42e06c2682a74925a8a3f166c8d",
+    "briefs/2026-11-13.md": "a25d271ab6d438b26896418b1160266665a281c6119477e655b1b77f166c2fe9",
+    "sites/research-daily/site/archive/2026-11-10/index.html": "55cf70ef1ab8399c64b5d7eeffb9dfd63d7a151078a1eb7ece09b4604afe62c2",
+    "sites/research-daily/site/archive/2026-11-11/index.html": "08dcab74c0caf0449133a0f97597d03a0612416f0cc93e1f94c3924970c2651d",
+    "sites/research-daily/site/archive/2026-11-14/index.html": "dc1a5259f8dbd238840ad75438e13bd917223ce736b57fd567fec635ef776c3b",
+    "sites/research-daily/site/archive/2026-11-13/index.html": "5c33be6799c0ec6c7762e987ff6bbdb6a1bf9b402cc4bad30bc2b94bed0957b1",
+    "sites/research-daily/site/archive/2026-11-12/index.html": "42c2b68e8a0fc69bb0cf0f55abec5a3a6243ecb7bab5b93f74d96cc20a6c82f3"
+  },
+  "feedback": {
+    "retrieved_ids": [
+      30,
+      29,
+      28,
+      27,
+      26,
+      25,
+      24,
+      23,
+      22,
+      21,
+      20,
+      19,
+      18,
+      17,
+      16,
+      15,
+      14,
+      13,
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "fully_read_new_notes": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "prior_interpretations_reused_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "stored_signal_ignored": true,
+    "signals": [
+      {
+        "ids": [
+          22,
+          23
+        ],
+        "interpretation": "ArtScape内容深度有限、CapFM核心价值仍不清楚；追问必要性、实际研究增量、与简单方案比较，不能把助手夸赞当科学解释。"
+      },
+      {
+        "ids": [
+          24
+        ],
+        "interpretation": "肯定Doki设计依据，但功能多令核心创新难抓；先说一个中心改变，再解释支撑机制及由何种需求证据推导。"
+      },
+      {
+        "ids": [
+          25
+        ],
+        "interpretation": "该机器人学习领域有趣；想明白输入输出、模态为何有效、数据量与额外训练量的混淆。"
+      },
+      {
+        "ids": [
+          26
+        ],
+        "interpretation": "对医学报告核心贡献不清，质疑将SFT/RL描成对立；关注监督信息公平性、替代标签方案与实验依据。不可沿用粘贴助手的无证据断言。"
+      },
+      {
+        "ids": [
+          27
+        ],
+        "interpretation": "喜欢经验现象背后有理论贡献的该篇风格，愿了解理论但时间有限；追问冻结假设和SIS合理性，不推广成必须有理论的长期偏好。"
+      },
+      {
+        "ids": [
+          28
+        ],
+        "interpretation": "数字使用鸿沟偏社科，希望以后归其他领域；按主贡献分类而非宽泛HCI标签。"
+      },
+      {
+        "ids": [
+          29
+        ],
+        "interpretation": "化学内容不熟因此未展开；这是阅读难度反馈，不推断排斥化学或改变其他领域权重。"
+      },
+      {
+        "ids": [
+          30
+        ],
+        "interpretation": "对编码智能体有效记忆内容有兴趣，追问代码本身基线、location源自哪里、具体机制；不据此收窄整个AI方向。"
+      }
+    ]
+  },
+  "duration_policy": "Diagnostics only; elapsed time never limits discovery or review.",
+  "review_completed_at": "2026-11-16T08:17:19.525Z",
+  "stopping_reason": "Required 3+2+2+1 counts and both direct heavyweight lanes fulfilled; newest eligible optional frontier selected. Unfinished pool is not exhausted.",
+  "focus_coverage": {
+    "id": "optical_sensing_2026w47",
+    "confirmed_paper_ids": [
+      "p_0b25b900cb0e262c",
+      "p_3687680d6a293ab6",
+      "p_6b0aeecc32f8d99e"
+    ],
+    "mechanisms": [
+      "Contact-modulated optical fiber force myography; camera-validated motion",
+      "15-band auxiliary sensing retained through end-to-end color correction",
+      "Low-leakage CMOS broadband array with sequential UV/visible/NIR captures"
+    ],
+    "not_matched": [
+      "p_8b50b2149250f16d: muscle depth attribution not independently validated; quality rejected",
+      "RGB lighting design and monocular depth are not automatically multispectral focus"
+    ],
+    "excluded_section": "serendipity; unchanged astronomy exploration",
+    "expires_after": "2026-11-22"
+  },
+  "heavyweight_coverage": {
+    "ai_robotics": "p_f068b0952224e0cf",
+    "hci_ubicomp_health": "p_6b0aeecc32f8d99e",
+    "both_research_fit": "direct"
+  },
+  "discovery": {
+    "handoff": "data/discovery/2026-11-16-handoff.json",
+    "registered_candidates_this_run": 14,
+    "reconsidered_prior_candidates": 1,
+    "initial_screen_scope": "18 UIST award titles, first50/164 cs.AI titles,6 latest NMI titles,6 latest Nature Photonics titles and partial other registered catalogs; not all were new after ledger dedup",
+    "unresolved_title_leads": [
+      "OmniTex author project abstract only",
+      "MuscleSense metadata only",
+      "earlier arXiv optical/spectral leads2611.16802/2611.14496/2611.01396"
+    ],
+    "independent_other_field_basis": "Rotate from last editions' archaeology/chemistry/social topics to planetary science; Nature news as lead, original peer-reviewed Science Advances main reviewed",
+    "journal_rotation": [
+      "Nature Machine Intelligence",
+      "Nature Communications",
+      "Nature Sensors",
+      "Nature Photonics",
+      "Science Advances"
+    ],
+    "supplemental_query_reasons": [
+      "Active explicit optical focus: multispectral CMOS/hyperspectral integration",
+      "Active explicit optical focus: lightmyography and optical force myography",
+      "Adjacent gap: accepted CVPR multispectral end-to-end correction"
+    ],
+    "date_fallbacks": [
+      "RSS2026 July13",
+      "CVPR2026 June; exact day unverified",
+      "NMI Sep28",
+      "NC Jul22",
+      "ScienceAdvances Sep25",
+      "AIS first-online2025-09-02; 2026issue; explicit thematic earlier unserved revisit"
+    ],
+    "frontier": {
+      "window": [
+        "2026-10-17",
+        "2026-11-16"
+      ],
+      "eligible_version": "2611.18543v1 2026-11-13",
+      "fallback_90_days_used": false,
+      "whole_window_exhausted": false,
+      "media_full_articles_read": 0,
+      "media_lists_visited": 3
+    },
+    "field_wide_exhaustion_claimed": false
+  },
+  "prior_rotation": {
+    "editions_inspected": [
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14"
+    ],
+    "earlier_editions_available": false,
+    "sunday_2026_11_15": "rest; no edition/backfill"
+  },
+  "reader_minutes": 55,
+  "historical_precommit_verified": true,
+  "validation": {
+    "historical_hashes_unchanged": true,
+    "paper_cards": 9,
+    "unique_feedback_ids": 9,
+    "five_sections_visible": true,
+    "worker_feedback_mcp": "passed (intentional broken DB test returns503)",
+    "idempotency_markdown_and_webpage": true,
+    "prior_edition_hashes_verified_after_export": true,
+    "no_sunday_backfill": true,
+    "ledger_unique_recommendations": true,
+    "ledger_counts": {
+      "papers": 145,
+      "reviews": 42,
+      "recommendations": 41
+    }
+  },
+  "finished_at": "2026-11-16T08:21:40.942477+00:00",
+  "durations_seconds": {
+    "total_run": 2852.9,
+    "usage": "efficiency diagnostics only, never a stop criterion"
+  },
+  "pdf_downloaded_or_retained": false
+}

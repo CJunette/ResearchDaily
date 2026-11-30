@@ -1,0 +1,255 @@
+{
+  "date": "2026-11-24",
+  "timezone": "Europe/London",
+  "started_at": "2026-11-24T07:34:42+00:00",
+  "updated_at": "2026-11-24T08:03:32.034215+00:00",
+  "status": "edition_complete_publication_pending",
+  "thread_renamed": true,
+  "discovery_skill": ".agents/skills/literature-discovery/SKILL.md",
+  "applied_preference_ids": [],
+  "active_temporary_focus": [
+    "optical_health_motion_2026w48_v1"
+  ],
+  "feedback": {
+    "latest_id": 57,
+    "new_ids": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "status": "Owner-authored leading comments43–57 read; long pasted AI conversations only partially inspected and not used as preference evidence.",
+    "owner_comment_ids_read": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "learned_preferences_promoted": false
+  },
+  "stages": [
+    {
+      "stage": "configuration_ledger_and_catalog_inspection",
+      "at": "2026-11-24T07:37:58.828505+00:00"
+    },
+    {
+      "stage": "nine_qualified_reviews_saved_and_identity_audited",
+      "at": "2026-11-24T08:01:14.110310+00:00"
+    },
+    {
+      "stage": "private_publication_requested_and_feedback_read_verified",
+      "at": "2026-11-24T08:03:32.034215+00:00"
+    }
+  ],
+  "counts": {
+    "selected": 9,
+    "core": 3,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "other": 1,
+    "ai_frontier": 1,
+    "new_full_text_reviews": 9,
+    "reading_minutes": 58
+  },
+  "notes": [
+    "No backfill of skipped dates.",
+    "No PDFs downloaded or retained.",
+    "Novelty substantive and innovation>=7.5 required in first three sections.",
+    "All current catalog scans partial; unscreened items remain."
+  ],
+  "deduplication": [
+    {
+      "duplicate_id": "p_b11e0ebf7f439814",
+      "canonical_served_id": "p_5d65f89d41e872ea",
+      "action": "Removed new duplicate review; served original untouched; identity rejection only."
+    },
+    {
+      "duplicate_id": "p_997ebc7c8b605585",
+      "canonical_served_id": "p_c88238c269b788da",
+      "action": "Stopped partial reread; not a new full review or scientific rejection."
+    }
+  ],
+  "source_scopes": [
+    {
+      "source_key": "uist:2026:session278187",
+      "url": "https://uist.acm.org/2026/program/",
+      "notes": "Seven session titles inspected: Remapping Time, Predicting Tool Extension, Benchmarking XR, SplatXR, ShadAR, Generative Proxy, RegulAR. Whole program not enumerated. Two selected after author full texts; Treellis and MuscleSense full text unavailable.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "chi:2026:deferred-hearable",
+      "url": "https://doi.org/10.1145/3772318.3790445",
+      "notes": "Activated unserved LubDubDecoder; v3 read instead of older n18 v1. Latest available CHI edition older than180days disclosed under conference-edition fallback.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "rss:2026:first28-sample",
+      "url": "https://www.roboticsproceedings.org/rss22/",
+      "notes": "Prior first28 scope continued to PRIME p029 plus deferred p060 identity check. PRIME fully reviewed; TACTIC p060 duplicate of Nov13 canonical recommendation, not a new review. Other entries remain.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "acl:2026:grains-gap",
+      "url": "https://aclanthology.org/2026.acl-long.2159/",
+      "notes": "Gap-driven cited method activation after duplicate Attribution Gradients and weak CompBench novelty. Full v2 plus appendices read; July conference age disclosed.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "cvpr:2026:catalog-first8",
+      "url": "https://openaccess.thecvf.com/CVPR2026",
+      "notes": "Prior deferred CompBench activated; arxivv4 main read. Novelty relative to existing complex editing benchmarks remains insufficient; supplemental dataset details unverified. No qualified full review/recommendation claimed.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "naturemed:2026-11-24:deferred-epilepsy",
+      "url": "https://www.nature.com/articles/s41591-026-04680-4",
+      "notes": "October13 unserved direct HealthAI/HCI lead fully reviewed; real clinical interaction distinguished from pseudoprospective model adaptation.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "nhb:2026-11-24:turing",
+      "url": "https://www.nature.com/articles/s41562-026-02590-6",
+      "notes": "October26 direct AI evaluation/human perception lead fully read, including all main Methods and controls. Broader journal catalog remains unscreened.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "ncomms:2026-11-24:research-sample",
+      "url": "https://www.nature.com/ncomms/research-articles",
+      "notes": "25 distinct latest research titles from homepage/subject groups sampled across biological, physical, environment, health and social sciences; latest research listing first20 read. Phase-shifter author main read; central phase-retrieval/topology SI unread after reader failures, deferred. PolyPulse main read but May25 outside180day journal fallback, excluded on age. Not field exhaustion.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "ncs:2026-11-24:research-sample",
+      "url": "https://www.nature.com/natcomputsci/",
+      "notes": "Displayed ten research leads sampled separately from news. Nov20 MOFGen full main including methods read; independent chemistry other-field. Cognitive grounding preview only, alternate author repository lacks paper.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "arxiv:cs.AI:2026-11-24:first50",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "notes": "First50 of214 listed titles sampled, newest inspected Nov20 submissions announcedNov23. Functional Depth newest eligible unreviewed method in inspected batch, v1 read; higher BioEmu2 title only off-route/deferred. Rolling30days Oct25–Nov24;90day extension unnecessary after qualified item. Whole feed not exhausted.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "media:2026-11-24:original-ai",
+      "url": "https://www.jiqizhixin.com/",
+      "notes": "All3 configured outlets checked: Jiqizhixin headlines/login only; Qbit and Aiera timed out. No complete original media articles read; no invented media scientific evidence.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "natsensors:2026-11-24:homepage",
+      "url": "https://www.nature.com/natsensors/",
+      "notes": "Six latest research titles and two News&Views inspected separately. Implant full-text reading pending from authorized route; olfaction access blocker unchanged. Vision chip hardware-primary excluded from current focus.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "nmi:2026-11-24:homepage",
+      "url": "https://www.nature.com/natmachintell/",
+      "notes": "Six research titles plus nine perspective/comment leads sampled separately. TeCoBot author lead located but existing critical-SI blocker unchanged; laboratory autonomy publisher preview only. Previously served titles deduplicated.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "npjdm:2026-11-24:homepage",
+      "url": "https://www.nature.com/npjdigitalmed/",
+      "notes": "Ten latest titles sampled Nov20–24. Asthma and ECG accepted-early pages only abstracts; TeleCranio cookie preview. No completed reviews or scientific rejections from previews.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "nature:2026-11-24:homepage",
+      "url": "https://www.nature.com/",
+      "notes": "Five latest research titles sampled; no directly fitting heavyweight full texts selected. Science/Science Robotics403; NBE cookie blocker. Additional source titles remain.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    },
+    {
+      "source_key": "focus:2026w48:optical-gap",
+      "url": "https://www.nature.com/articles/s41598-026-78614-y",
+      "notes": "Active optical health/motion gap queries conducted. New NIRS lead publisher abstract/PDF-reader blocked; Tricam and EMBC NIR armband unchanged oversized-reader blockers not retried. Hyperelastic artificial muscle work hardware-primary lacks validated human muscle measurement. No focus bonuses assigned.",
+      "cursor": "Continue beyond the sampled entries and retain deferred papers",
+      "complete": false
+    }
+  ],
+  "discovery_handoff": "data/discovery/2026-11-24-handoff.json",
+  "remaining_required_gaps": [],
+  "applied_focus_ids": [],
+  "focus_result": "No full-text-confirmed eligible optical-health/motion match; no bonus.",
+  "publication": {
+    "status": "pending",
+    "publication_stage": "publishing",
+    "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site",
+    "dated_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/archive/2026-11-24/",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "deployment_id": "appgprj_6af30d47f760819190d37611f66f6371~appgdep_d2ded5140e388191b7cefb614b6d8000",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_3778004c77a48191a700b8faf898d386",
+    "commit_sha": "8943dd124386885550db2327b08736de049f299b",
+    "archive": "/private/tmp/rd-site-20261124-deployment.tar.gz",
+    "source_checkout": "/private/tmp/rd-site-20261124/.sites-checkout",
+    "audience": "owner-private preserved",
+    "requested_at": "2026-11-24T08:02:26.473544+00:00"
+  },
+  "finished_at": "2026-11-24T08:03:32.034215+00:00",
+  "verification": {
+    "prior_edition_hashes_unchanged": 16,
+    "committed_regeneration_idempotent": true,
+    "nine_cards_five_sections_checked": true,
+    "workspace_and_hosted_worker_validated": true,
+    "migration_sql_and_journal_preserved": true,
+    "browser_visual_qa": "Not performed; reused layout and validated cards/Worker/API/MCP.",
+    "pdfs_downloaded_or_retained": false,
+    "latest_feedback_id_after_publish_request": 57,
+    "live_feedback_read_succeeded": true,
+    "source_commit_files": [
+      "dist/server/index.js",
+      "site/archive/2026-11-24/index.html",
+      "site/archive/index.html"
+    ]
+  },
+  "post_publication_followup": {
+    "date": "2026-11-24",
+    "paper_id": "p_b11eb3135278f0f4",
+    "doi": "10.1038/s43588-026-01080-z",
+    "institutional_full_main_read": true,
+    "supplementary_material_read": false,
+    "review_file": "data/reviews/2026-11-24-cognitive-grounding.json",
+    "decision_file": "data/discovery/2026-11-24-cognitive-grounding-followup.json",
+    "disposition": "Scientific review complete; novelty incremental, innovation 7.3; existing nine-item edition retained.",
+    "site_deployment_status": "succeeded",
+    "site_dated_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/archive/2026-11-24/"
+  }
+}

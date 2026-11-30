@@ -1,0 +1,58 @@
+[
+  {
+    "doi": "10.1038/s41586-026-11265-1",
+    "retrieved_at": "2026-11-12",
+    "crossref": {
+      "title": [
+        "Severe drought and warming increase the extinction risk of cacti"
+      ],
+      "authors": [
+        "Michiel D. Pillet",
+        "Brian S. Maitner",
+        "Mónica Arakaki",
+        "Diogo S. A. Araujo",
+        "Marc A. Baker",
+        "Duniel Barrios",
+        "Bradley L. Boyle",
+        "David D. Breshears",
+        "Xiao Feng",
+        "Bárbara Goettsch",
+        "Pablo C. Guerrero",
+        "Tania Hernández-Hernández",
+        "Lucas C. Majure",
+        "Beatriz M. Meriño",
+        "Efthymios I. Nikolopoulos",
+        "Raúl Puente-Martínez",
+        "Patrick R. Roehrdanz",
+        "Josep M. Serra-Diaz",
+        "Mark C. Urban",
+        "Cory Merow",
+        "Brian J. Enquist"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            11
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            11
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "update-to": null,
+      "relation": {}
+    },
+    "openalex": {
+      "error": "HTTP Error 404: Not Found"
+    }
+  }
+]

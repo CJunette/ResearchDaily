@@ -1,0 +1,117 @@
+[
+  {
+    "DOI": "10.2352/cic.2008.16.1.art00036",
+    "title": [
+      "Evaluating Wide Gamut Color Capture of Multispectral Cameras"
+    ],
+    "author": [
+      {
+        "given": "Yuri",
+        "family": "Murakami",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Keiko",
+        "family": "Iwase",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Masahiro",
+        "family": "Yamaguchi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Nagaaki",
+        "family": "Ohyama",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2008,
+          1,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Color and Imaging Conference"
+    ],
+    "is-referenced-by-count": 1,
+    "update-to": null
+  },
+  {
+    "DOI": "10.5594/j10807",
+    "title": [
+      "Color Correction Techniques for Television Cameras"
+    ],
+    "author": [
+      {
+        "given": "John F.",
+        "family": "Monahan",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Robert A.",
+        "family": "Dischert",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1969,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of the SMPTE"
+    ],
+    "is-referenced-by-count": 4,
+    "update-to": null
+  }
+]

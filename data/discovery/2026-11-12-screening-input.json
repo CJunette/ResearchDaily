@@ -1,0 +1,170 @@
+[
+  {
+    "title": "Declarative Dragging",
+    "source_key": "uist:2026:official-awards-sample",
+    "topic": "interaction_authoring",
+    "status": "shortlist",
+    "reason": "不同交互/无障碍问题，进入全文核验"
+  },
+  {
+    "title": "Sonic Stage: Automatically Generating Interactive Spatial Soundscapes to Facilitate Dialogue Video Comprehension for Blind Viewers",
+    "source_key": "uist:2026:official-awards-sample",
+    "topic": "accessible_video",
+    "status": "shortlist",
+    "reason": "不同交互/无障碍问题，进入全文核验"
+  },
+  {
+    "title": "Kneadix: A Multi-Process Textile Loom with Dynamic Warp-Weft Assignment",
+    "source_key": "uist:2026:official-awards-sample",
+    "topic": "textile_fabrication",
+    "status": "defer",
+    "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估"
+  },
+  {
+    "title": "Print & Place: Using a 3D printer for Continuous Assembly of Electronic Devices",
+    "source_key": "uist:2026:official-awards-sample",
+    "topic": "electronics_fabrication",
+    "status": "defer",
+    "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估"
+  },
+  {
+    "title": "SpeLL: A Generative Framework for Synthesizing 3D Visual Effects from Text Prompts with Large Language Models",
+    "source_key": "uist:2026:official-awards-sample",
+    "topic": "visual_effect_authoring",
+    "status": "defer",
+    "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估"
+  },
+  {
+    "title": "Treellis: Creating In-Situ Parametric Editing Tools to Progressively Design AI-Generated 3D Models",
+    "source_key": "uist:2026:official-awards-sample",
+    "topic": "parametric_editing",
+    "status": "defer",
+    "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估"
+  },
+  {
+    "title": "ArtScape: Detecting, Characterizing, and Interactively Exploring Urban Art at Scale Using Vision Language Models",
+    "source_key": "uist:2026:official-awards-sample",
+    "topic": "urban_art",
+    "status": "defer",
+    "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估"
+  },
+  {
+    "title": "Attribution Gradients: Incrementally Unfolding Citations for Critical Examination of Attributed AI Answers",
+    "source_key": "uist:2026:official-awards-sample",
+    "topic": "citation_inspection",
+    "status": "defer",
+    "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估"
+  },
+  {
+    "title": "Collascope: Supporting Serendipitous Asset Exploration for Collage-Based Storytelling",
+    "source_key": "uist:2026:official-awards-sample",
+    "topic": "creative_exploration",
+    "status": "defer",
+    "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估"
+  },
+  {
+    "title": "Integrating Visual and Acoustic Modalities for Near-Eye Gaze Tracking",
+    "source_key": "uist:2026:official-awards-sample",
+    "topic": "gaze_sensing",
+    "status": "defer",
+    "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估"
+  },
+  {
+    "title": "Object-Agent Twins (OATs): Expressive Micro-Agent Avatars for Inanimate Everyday Objects",
+    "source_key": "uist:2026:official-awards-sample",
+    "topic": "object_agents",
+    "status": "defer",
+    "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估"
+  },
+  {
+    "title": "X-Hinges: 3D-Printed Self-Sensing Compliant Mechanisms for Continuous and Multi-DOF Motion Sensing",
+    "source_key": "uist:2026:official-awards-sample",
+    "topic": "mechanical_sensing",
+    "status": "defer",
+    "reason": "保留独立主题；本轮24项抽样尚未安排全文，奖项不代替质量评估"
+  },
+  {
+    "title": "Bureaucratic incentives shaped effectiveness of the one-child policy in China",
+    "source_key": "nature:2026-11-11:homepage-research",
+    "topic": "bureaucratic_fertility",
+    "status": "shortlist",
+    "reason": "独立方向，进入全文核验"
+  },
+  {
+    "title": "Severe drought and warming increase the extinction risk of cacti",
+    "source_key": "nature:2026-11-11:homepage-research",
+    "topic": "drought_ecology",
+    "status": "defer",
+    "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑"
+  },
+  {
+    "title": "Human replisomes direct a dedicated leading-strand primase for fork restart",
+    "source_key": "nature:2026-11-11:homepage-research",
+    "topic": "dna_replication",
+    "status": "defer",
+    "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑"
+  },
+  {
+    "title": "Validation of clinical and preclinical obesity across global cohorts",
+    "source_key": "nature:2026-11-11:homepage-research",
+    "topic": "obesity_definition",
+    "status": "defer",
+    "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑"
+  },
+  {
+    "title": "UNC13A splice correction rescues synaptic dysfunction induced by TDP-43 loss",
+    "source_key": "nature:2026-11-11:homepage-research",
+    "topic": "synaptic_splicing",
+    "status": "defer",
+    "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑"
+  },
+  {
+    "title": "Electric vehicle battery materials supply disruptions can be mitigated with chemistry changes and recycling",
+    "source_key": "ncomms:2026-11-12:homepage-sample",
+    "topic": "battery_supply_risk",
+    "status": "shortlist",
+    "reason": "独立方向，进入全文核验"
+  },
+  {
+    "title": "High-pressure synthesis of a polymeric N3H2 solid stabilized by hydrogen bonds",
+    "source_key": "ncomms:2026-11-12:homepage-sample",
+    "topic": "high_pressure_chemistry",
+    "status": "defer",
+    "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑"
+  },
+  {
+    "title": "Autapse-inspired neuromorphic hardware with synapse–neuron integration for bidirectional feedback control",
+    "source_key": "ncomms:2026-11-12:homepage-sample",
+    "topic": "neuromorphic_hardware",
+    "status": "defer",
+    "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑"
+  },
+  {
+    "title": "Single photon reflection from a quantum dot in a waveguide",
+    "source_key": "ncomms:2026-11-12:homepage-sample",
+    "topic": "quantum_optics",
+    "status": "defer",
+    "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑"
+  },
+  {
+    "title": "Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison",
+    "source_key": "rss:2026:catalog-sample",
+    "topic": "robot_policy_evaluation",
+    "status": "shortlist",
+    "reason": "进入全文核验；RSS采用180天回溯，July 2026会议，预印本更早"
+  },
+  {
+    "title": "TACTIC: Tactile and Vision Conditioned Contact-Centric Control for Whole-Arm Manipulation",
+    "source_key": "rss:2026:catalog-sample",
+    "topic": "whole_arm_control",
+    "status": "defer",
+    "reason": "保留主题轮换；未全文评估，作者目录显示不完整，须补全后再考虑"
+  },
+  {
+    "title": "AI Isn't Getting Dumber, We're Getting Pickier: Rising Standards in Human Evaluation of Large Language Models",
+    "source_key": "arxiv:cs.HC:2026-11-11:page1-sample",
+    "topic": "human_evaluation_drift",
+    "status": "shortlist",
+    "reason": "独立方向，进入全文核验"
+  }
+]

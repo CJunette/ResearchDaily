@@ -1,0 +1,101 @@
+{
+  "status": "Previously served; excluded. Original historical DB reviews restored from dated review JSON; no historical edition altered.",
+  "items": [
+    {
+      "paper_id": "p_00bb78d360df7b47",
+      "full_text_read": true,
+      "full_text_url": "https://andrewblinn.com/papers/D2.pdf",
+      "access_method": "author_copy",
+      "read_at": "2026-11-28T07:32:30.859814+00:00",
+      "plain_language_takeaway": "做可拖拽的图表时，开发者通常既要写图怎么画，还要另算鼠标移到哪里算换位。本文让开发者列出“拖完可能变成哪些排列”，系统预先画出这些结果，反过来生成落点和过渡动画。它减少了交互代码，但把难点转移到了列举可达状态。",
+      "problem": "同一个拖拽动作会同时牵涉坐标、合法落点、预览和动画；底层事件处理灵活但难维护，现成排序组件又难表达嵌套列表或代数变形。",
+      "method": "开发者先写从数据状态到SVG图形的绘制函数，再为可拖元素提供可到达的状态。Dragology逐一试画，读出被拖元素在各结果中的位置，按鼠标位置选择结果或在结果之间插值；吸附、自由移动和连续参数调整可组合。删除物体等情况仍需显式指定投放区。",
+      "contributions": [
+        "把离散结构变化和连续拖动放入同一套可组合的交互描述，复用已有绘制函数来推导落点。",
+        "用嵌套列表、代数变形和约束树等实例检验表达范围，并观察13名开发者学习过程。"
+      ],
+      "delta": "g9等已有系统能从绘制函数反推连续参数，常用拖拽库则要求写投放区。本文增加对“若干完整离散结果”的试画，以及组合这些行为的规则语言；关键变化是开发者描述结果集合，系统推导空间操作，而非另写一条从鼠标坐标回到数据的程序。代价是状态枚举和重复渲染。",
+      "evidence": "13名有编程经验者参加90–120分钟引导式访谈与实践；反馈支持代码简洁、动画连贯和易试验，但没有独立开发速度的随机对照。附录C在同一个嵌套列表任务上每种库跑5次编程智能体：本库4/5完全达标，其他0–2/5；本库另有专用指导文件，样本和任务都很窄，不能当成人类效率提升80%。",
+      "limitations": "目前主要面向React/SVG、一次一个触点；画笔轨迹等操作难表达，两个结果落在同一位置时无法判断意图。引导式研究不能证明长期采用。512状态示例的拖动初始化超过1.5秒，说明大量候选的预渲染成本真实存在。",
+      "why_read": "值得看的是一种交互编程抽象：把“画出来会怎样”用于生成操作规则。它的增量可与已有反向图形求解直接比较，而不是靠工具包功能数量判断创新。",
+      "sections_to_read": "图1；第2.2、3节的既有工作与新抽象；第7–9节；附录C的对照设置。",
+      "reading_minutes": 6,
+      "quality_score": 8.0,
+      "relevance_score": 9,
+      "innovation_score": 8.3,
+      "reviewer_notes": "topic: result_space_drag_interaction\npeer_review_status: peer_reviewed\nversion: full author manuscript D2.pdf, accessed 2026-11-28; draft front matter, accepted identity independently verified by UIST awards and Crossref\nnovelty_verdict: substantive\nnovelty_evidence: 有具体新想法：g9已能由绘制函数反求连续数值；本文把离散的完整后继状态也交给试画，再用同一套规则组合吸附、插值与自由移动。多种结构交互实例证明表达能力，13人引导研究支持可理解性；尚无独立开发效率的因果证据。\nPrimary neighboring source inspected: https://github.com/bijection/g9 README; project https://declarative-dragging.github.io/; full main and central appendix C read via remote PDF viewer, no PDF saved. Full author/DOI/year/venue and Crossref0 cited-by/no update-to checked 2026-11-28; exact formal publication day unavailable."
+    },
+    {
+      "paper_id": "p_aeaaa26d7c3450a9",
+      "full_text_read": true,
+      "full_text_url": "https://arxiv.org/html/2607.20835v2",
+      "access_method": "author_copy",
+      "read_at": "2026-11-28T07:32:30.859814+00:00",
+      "plain_language_takeaway": "盲人看对白密集的电影时，常来不及听人物走动的解说。Sonic Stage先把不同镜头还原到同一个场景，再让人声随人物在场景中的位置播放，补上动作音效；想听细节时点一下暂停听解说。12人短片实验中，人物位置与移动的答题正确率高于逐帧触摸探索的对照。",
+      "problem": "传统口述影像通常避开对白；逐帧暂停探索虽能补信息，却难判断“人物真的移动了，还是镜头换了”。问题是怎样在对白继续时传达稳定的位置与动作线索。",
+      "method": "系统用多帧三维重建估计人物轨迹，把听者放在场景中心并固定左右方向；分离出的对白按位置做空间音频。模型检测缺失音效的可见动作，生成并筛选音效，另按对白生成可点播的短描述。不是实时处理：每分钟输入视频平均需8.2分钟预处理。",
+      "contributions": [
+        "把镜头内的屏幕位置改成跨镜头一致的场景位置，使听者能连续跟踪人物。",
+        "把持续的位置声音、动作音效和按需解说结合，形成对白期间可使用的无障碍观看方式。"
+      ],
+      "delta": "SPICA已支持暂停视频、触摸对象、听描述与空间音效；本文的具体变化是将跨镜头人物放入共享场景坐标，随播放持续传达位置，而不要求用户从几张静止画面自行拼出移动。新三维、声音和解说模块整体验证，不能把所有收益单独归功于场景坐标。",
+      "evidence": "12名盲或重度低视力、听力正常的普通话观众，各看两套匹配短片，条件与顺序平衡；每条件360道作答来自同12人。位置正确率89%对44%，移动86%对18%；动作65%对42%，视觉细节85%对64%。对白答题差异p=.08，总观看时间差异p=.156，都不能说显著改善。16段视频的轨迹与描述人工判定正确率为91.9%、94.3%，不是毫米级测量精度。",
+      "limitations": "对照是作者按SPICA改编的手机系统，描述用单声道，不能概括为击败所有原版SPICA功能。三项设计同时改变、没有逐模块消融；只测短片即时事实回忆，未证实长电影理解或长期舒适度。特写多、暗场、交叠说话和听力受限人群仍是边界；生成音效与解说可能弄错。",
+      "why_read": "适合研究无障碍多模态界面：核心是让反馈对应稳定的真实对象关系，而不是把更多AI组件叠在播放器上。也可借鉴它把空间理解、语义理解和观看打断分别测量的方式。",
+      "sections_to_read": "图3与第3.3节；第5.1.2节对照边界；图5、6；第7.2、7.6节及附录A.4。",
+      "reading_minutes": 6,
+      "quality_score": 7.9,
+      "relevance_score": 9,
+      "innovation_score": 7.9,
+      "reviewer_notes": "topic: cross_cut_scene_anchored_accessibility\npeer_review_status: peer_reviewed\nversion: arXiv2607.20835v2 2026-07-30 author accepted copy, UIST2026 official DOI verified\nnovelty_verdict: substantive\nnovelty_evidence: 有具体新能力：SPICA已有逐帧探索和空间音效；本文改为跨镜头共享场景坐标中的连续人物声音，避免把切镜头误听成人物移动。12人研究的位置与移动回忆改善支持整体交互价值，但没有消融证明这一个机制独立贡献了多少。\nFull HTML main and central appendices A.1–A.5 read; neighboring primary SPICA project https://sites.google.com/nd.edu/spica/home inspected, including its existing spatial audio. Crossref complete7authors/title/DOI/year/venue, cited-by0/no update-to checked2026-11-28. Exact formal day unavailable; July author date is not formal conference date. No PDF downloaded."
+    },
+    {
+      "paper_id": "p_a8a7568bd5b213c4",
+      "full_text_read": true,
+      "full_text_url": "https://www.nature.com/articles/s42256-026-01336-3",
+      "access_method": "open_access",
+      "read_at": "2026-11-28T07:46:25.021657+00:00",
+      "plain_language_takeaway": "训练神经网络时，只把起始权重改小小一点，最后可能得到预测不同的模型；以前已观察到这一点。本文进一步问：把改动缩小很多倍，结果会不会更一致？它给出一套测量方法，在所测设置中发现一致性几乎没有改善，并提出一种训练动力学解释。",
+      "problem": "已有研究证明随机种子、数据顺序或一次末位数字变化都能影响训练结果；但仅报告敏感性，还不能区分“提高起始精度能解决”和“在所测尺度内始终难以稳定”这两种情况。",
+      "method": "作者先分析只有两个隐层神经元的小网络，再在固定数据顺序等条件下训练大量相近起点的网络，逐步缩小起始权重的差异。除比较训练最终到达哪里，还比较同一测试输入上两个模型是否给出不同答案，测量这种分歧随扰动大小的变化。",
+      "contributions": [
+        "把结果分歧与扰动尺度的关系变成可测量指标，而不是只比较几次不同种子的跑分。",
+        "提出不同训练结果在起点空间中细密交织的候选解释，并区分参数不同与实际预测不同。"
+      ],
+      "delta": "2021年Summers与Dinneen已发现一个比特的变化足以造成大差异，本文并非首次发现训练不稳定。准确增量是系统扫描扰动尺度，提出预测行为层面的“不确定性指数”：若差异缩小很多倍而预测分歧不降，指数就接近零。小网络的对称结构分析提供解释路线，更大网络的实验提供相符征象。",
+      "evidence": "主例是约1.2万参数的VGG-12，在一半标签被打乱的MNIST上训练；固定数据顺序、用确定性CPU计算后，邻近起点所得模型仍约有2.9%的测试预测不同，且分歧在所测扰动区间内近乎不降。主文还分析小网络的稳定性。证据支持特定设置的尺度不敏感现象，不足以证明所有现代大模型都具有同一种几何结构。",
+      "limitations": "代表性网络为便于高密度实验而缩小、去偏置，且主例有标签噪声。有限时间、有限数值精度的实验不能证明无限精度下仍不可预测；小网络轨迹还有长时间瞬态与舍入误差问题。完全相同的初值和确定性程序仍可重复。补充材料未核读，因此不采用其中各架构的额外数值或普适性主张。",
+      "why_read": "它把“复现”从平均分接近，推进到同一个样本是否得到相同判断。对评估感知模型和AI系统尤其有用，也提醒我们不要把小幅领先单次跑分当成稳定进步。",
+      "sections_to_read": "图1、4、5；Methods的训练设置与结果判定；与2021年一比特扰动研究对照。",
+      "reading_minutes": 7,
+      "quality_score": 7.8,
+      "relevance_score": 8.6,
+      "innovation_score": 8.1,
+      "reviewer_notes": "topic: scale_sensitive_training_reproducibility\ndomain: ai_robotics\nresearch_fit: direct\nresearch_connection: 直接研究AI训练可复现性和样本级预测稳定性，可用于感知模型与交互系统的评估。\npeer_review_status: peer_reviewed\nnovelty_verdict: substantive\nnovelty_evidence: 有具体新方法与解释：2021年已有单比特扰动现象；本文新增跨扰动尺度的预测分歧诊断与训练终点交织的动力学分析。关键证据是确定性CPU对照下分歧随扰动缩小仍近乎不降；这不是首次发现不稳定，也还不是对所有大模型的普适证明。\nPublisher complete main, Methods and author v3 ExtendedData read; primary neighboring https://proceedings.mlr.press/v139/summers21a.html inspected. Publisher is final evidence; author v3 Nov20 differs in numerical exposition and is not substituted for final. SI reader failed at publisher and official CDN; selected narrow main Fig5 empirical diagnostic is fully described in Methods, SI-only generality/critical-period/tradeoff claims excluded. Complete2authors DOI date venue Crossref cited-by0/no update-to checked2026-11-28."
+    },
+    {
+      "paper_id": "p_5d65f89d41e872ea",
+      "full_text_read": true,
+      "full_text_url": "https://arxiv.org/html/2510.00361v3",
+      "access_method": "author_copy",
+      "read_at": "2026-11-28T07:51:28.620433+00:00",
+      "plain_language_takeaway": "检查AI答案时，点开引用常只看到另一篇论文的概括，还得继续寻找原始研究。这个界面把一句话拆成可检查的主张，逐层展开支持、反对的原文；遇到“这篇又引用了别篇”，还能继续展开被引论文。15人短时实验中，读者修改答案时更能保留证据细节，但提取过程仍有人工作业。",
+      "problem": "带引用的答案并不自动可靠：一句话可能包含多个主张，引文也可能只是转述别人。已有原文提示和支持/反对分类，仍需用户手工追查引用链。",
+      "method": "以已有科学问答系统OpenSciLM为基础，GPT-5.1拆出主张、从引用论文抽取原文、判断其支持还是反对，以及证据由本论文产生还是转引。点击原文可定位到PDF；若原文转引其他论文，系统检索那篇论文并在原处展示相关摘录。研究前离线处理，部分参考文献由人手工查找。",
+      "contributions": [
+        "将答案中的主张、证据类型、原文上下文与引用链连成可逐步展开的检查路径。",
+        "以闭卷修改答案的质量和使用行为，检验读者有没有真正吸收来源中的限定条件。"
+      ],
+      "delta": "NEEDLE已有主张检索、支持/反对比较与原文上下文，Marco已有表格到原文的跳转。本文的明确增量是把这些步骤放到生成答案的具体主张旁，并允许继续展开“引用中的引用”。15人研究支持这条完整路径的价值；没有逐功能消融，不能说递归展开单独带来了全部改善。",
+      "evidence": "15名熟悉学术论文的研究生，每人用两种界面各做10分钟任务；对照可通过ChatDOC查询同一批一手及二手来源。盲于条件的外部评分者给修改后答案的总体评分为4.00对2.87，事实正确性4.13对3.07，相关显著差异经多重比较校正仍成立。证据回忆题取材偏向新界面，不宜把51.3%对17.3%当成无偏学习效果。",
+      "limitations": "仅两个科学问答任务，不能推广到所有读者和搜索。完整路径一起改变，没有拆分各部件贡献；流程太慢，且只有74.5%的二级引用来源被找回。附录核查113条摘录：被系统归为直接支持的材料，只有36.4%被人工判为原创数据/结果，另40%为理论或综合解释。因此界面的证据类型标签仍需读者检查；不是自动事实裁判。",
+      "why_read": "直接对应你关心的“引用到底证明了什么”：新意在让检查更容易执行，证据边界在自动分类与来源选择。它只沿原答案及其引用继续找，原答案漏掉的研究仍可能看不到。",
+      "sections_to_read": "图1、3；第3节的对照与评分；第5节局限；附录A.1、A.3。",
+      "reading_minutes": 7,
+      "quality_score": 7.7,
+      "relevance_score": 9.1,
+      "innovation_score": 7.8,
+      "reviewer_notes": "topic: recursive_citation_evidence_inspection\npeer_review_status: peer_reviewed\nversion: arXiv2510.00361v3 2026-10-28 accepted UIST2026 author version\nnovelty_verdict: substantive\nnovelty_evidence: 有具体新交互能力：原文跳转、主张比较和证据分类已有先例；本文把生成答案中的主张连到可递归展开的引用链，减少手动追查“引用中的引用”。同源材料的15人对照支持整套检查路径改善答案修订，但不能分离递归功能的独立作用，也未解决自动分类错误。\nFull main and appendices A.1–A.4 read. Primary NEEDLE publisher article DOI10.1145/3706598.3713715 and Marco arXiv2405.01501 inspected for predecessor scope, no first-ever excerpt classification claim. Crossref complete4authors, official title, DOI, cited-by1 and no update-to checked2026-11-28. V3 n15 used, not old v1 n20. Current canonical DOI ID reused for review; earlier title-key candidate p_b11e0ebf7f439814 remains unserved alias."
+    }
+  ]
+}

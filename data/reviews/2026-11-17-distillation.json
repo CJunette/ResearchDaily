@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_0df2db3fcf948975",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2605.04059v1",
+  "access_method": "author_copy",
+  "read_at": "2026-11-17T08:47:00+00:00",
+  "plain_language_takeaway": "小模型依次向不同老师学习时，即使没见过老师的原始训练图片，也能学到一些能力，但换老师后又会忘掉。保留自己上一阶段对特定图片的回答，能减轻遗忘；图片选错了，效果也会消失。",
+  "problem": "老师模型不断更新，旧版本不再可用；能否只用一份固定、无标签的图片，让一个学生积累多个老师各自的视觉能力？",
+  "method": "在固定图片上模仿当前老师的输出，同时在老师训练范围之外的图片上模仿上一阶段的自己。只在这部分图片上保留旧回答，以平衡学习新老师和保存旧能力。",
+  "contributions": [
+    "把问题从变化的数据流改为变化的老师流，分离未直接见过领域的能力迁移与后续遗忘。",
+    "把常见自蒸馏限定到外部数据，系统检查数据来源、占比和领域距离。"
+  ],
+  "delta": "蒸馏、保存旧学生和防遗忘都已有先例；新贡献主要是固定无标签数据、顺序访问不同老师的评测设定，以及外部数据选择的作用。CIFAR20相关外部数据条件下，最终平均76.17%，普通自蒸馏74.93%，KL蒸馏71.36%。",
+  "evidence": "CIFAR20、Digits、DomainNet，各3随机种子。Digits最终87.00%对普通自蒸馏85.58%；DomainNet则48.01%低于48.76%。附录较小学生与CLIP教师仍显示收益依赖条件。相对最强简单基线收益有限，不能用相对较弱KL基线的差距代替。",
+  "limitations": "老师和学生从预训练权重起步，所谓未见仅指本实验蒸馏阶段的领域，不能保证从未出现在预训练中。需识别哪些数据属于老师未知领域，现实中很难；熵筛选只是探索性建议。实验以图像分类、共享类别和人工构造老师为主，尚未验证真实商业模型连续换代、语言模型或医学应用。",
+  "why_read": "适合关注模型复用的人：选择什么图片来问老师，可能和选什么损失函数一样关键。本文更值得借鉴的是问题拆分和负面结果，不是宣称一种普遍更强的防遗忘算法。CVPR2026未推荐候选的回补，非今日新论文。",
+  "sections_to_read": "图1—4问题和方法；表2—4最强基线与失败；第5.3节限制；附录A—B设置、C.2—C.3架构和顺序检验、D算法。",
+  "reading_minutes": 6,
+  "quality_score": 7.3,
+  "relevance_score": 7.7,
+  "innovation_score": 7.2,
+  "reviewer_notes": "topic: sequential_teacher_distillation\npeer_review_status: peer_reviewed\nversion: CVPR2026 accepted author manuscript arXiv2605.04059v1 (displayed10Apr2026)\nComplete main1–6 and central appendicesA/B/C/D inspected including strongest-baseline reversals, training preinitialization, seeds and algorithms. Prior official CVF catalog checkpoint confirms identity; current CVF route403, author arXiv full HTML accessible and accepted status verified. Full4authors. Citations unavailable rather than invented zero. No ICLR2027 score or focus.\nPrimary neighboring Learning without Forgetting arXiv1606.09282 checked for preserved-output prior; no first-distillation claim."
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "title": "PRIME: Physically-consistent Robotic Inertial and Motion Estimation for Legged and Humanoid Robots",
+    "authors": [
+      "Jiarong Kang",
+      "Kunzhao Ren",
+      "Tao Pang",
+      "Xiaobin Xiong"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-07-13",
+    "venue": "Robotics: Science and Systems XXII",
+    "work_type": "proceedings-article",
+    "doi": "10.15607/RSS.2026.XXII.029",
+    "arxiv_id": "2605.17681",
+    "source_url": "https://doi.org/10.15607/RSS.2026.XXII.029",
+    "source_name": "Crossref identity; official catalog handoff 2026-11-24",
+    "track": "robotics_hri",
+    "citations": 0,
+    "citation_source": "Crossref https://api.crossref.org/works/10.15607/RSS.2026.XXII.029",
+    "citation_checked_at": "2026-11-24"
+  },
+  {
+    "title": "RegulAR: Graph-Grounded Error Recognition and Assistance for Procedural Tasks in AR",
+    "authors": [
+      "Yi-Lin Ye",
+      "Jindu Wang",
+      "Hiu Tung Wong",
+      "Shuchang Xu",
+      "Huamin Qu",
+      "Wong Kam-Kwai"
+    ],
+    "publication_year": 2026,
+    "publication_date": null,
+    "venue": "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830593",
+    "arxiv_id": "2608.26715",
+    "source_url": "https://doi.org/10.1145/3830398.3830593",
+    "source_name": "Crossref identity; official catalog handoff 2026-11-24",
+    "track": "hci_ubicomp_sensing",
+    "citations": 0,
+    "citation_source": "Crossref https://api.crossref.org/works/10.1145/3830398.3830593",
+    "citation_checked_at": "2026-11-24"
+  },
+  {
+    "title": "LubDubDecoder: Bringing Micro-Mechanical Cardiac Monitoring to Hearables",
+    "authors": [
+      "Siqi Zhang",
+      "Xiyuxing Zhang",
+      "Duc Nguyen Tien Vu",
+      "Tao Qiang",
+      "Clara Palacios",
+      "Jiangyifei Zhu",
+      "Yuntao Wang",
+      "Mayank Goel",
+      "Justin Chan"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-04-13",
+    "venue": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3772318.3790445",
+    "arxiv_id": "2509.10764",
+    "source_url": "https://doi.org/10.1145/3772318.3790445",
+    "source_name": "Crossref identity; official catalog handoff 2026-11-24",
+    "track": "hci_ubicomp_sensing",
+    "citations": 0,
+    "citation_source": "Crossref https://api.crossref.org/works/10.1145/3772318.3790445",
+    "citation_checked_at": "2026-11-24"
+  },
+  {
+    "title": "Measuring multi-site pulse transit time with an AI-enabled mmWave radar",
+    "authors": [
+      "Jiangyifei Zhu",
+      "Kuang Yuan",
+      "Akarsh Prabhakara",
+      "Yunzhi Li",
+      "Gongwei Wang",
+      "Kelly Michaelsen",
+      "Justin Chan",
+      "Swarun Kumar"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-05-25",
+    "venue": "Nature Communications",
+    "work_type": "journal-article",
+    "doi": "10.1038/s41467-026-73453-x",
+    "arxiv_id": null,
+    "source_url": "https://doi.org/10.1038/s41467-026-73453-x",
+    "source_name": "Crossref identity; official catalog handoff 2026-11-24",
+    "track": "broad_impact",
+    "citations": 2,
+    "citation_source": "Crossref https://api.crossref.org/works/10.1038/s41467-026-73453-x",
+    "citation_checked_at": "2026-11-24"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "paper_id": "p_5d65f89d41e872ea",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2510.00361v2",
+    "access_method": "author_copy",
+    "read_at": "2026-11-13T07:45:35+00:00",
+    "plain_language_takeaway": "把 AI 答案里的引文逐层展开成支持、反对和原始出处，15 人实验中，读者随后改写论断更准确，但查证仍然费脑。",
+    "problem": "一个引用编号没有告诉读者，原文究竟支持了哪句话，还是只转引别人的结果。",
+    "method": "在 OpenSciLM 上加入论断拆分、证据分组、原文定位和二级引文展开；15 名学生交叉使用它与可向论文提问的 ChatDOC，每题阅读10分钟，再闭卷改写。",
+    "contributions": [
+      "把论断到原始证据串成可逐步展开的交互路径",
+      "用闭卷改写检验读者实际理解，而非只问是否信任系统"
+    ],
+    "delta": "已有阅读工具提供预览、问答或原文跳转；本文把这些步骤串起来，并能继续追溯被引文献。整体改写评分4.00对2.87；没有逐项拆出各功能的独立贡献。",
+    "evidence": "盲评改写的正确性、忠实度等优于基线，心理负担无显著差异。记忆题偏向本系统抽取的证据，51.3%对17.3%应谨慎解释。",
+    "limitations": "仅15名学生、两道短任务；改写主要由一位外部评审评分。附录113条证据核验显示证据级别分类并不可靠，二级支持仅46.8%确为转引，不能把颜色当事实裁决。",
+    "why_read": "适合思考科研阅读助手怎样帮助人核查论断，而不是只生成更顺滑的摘要。",
+    "sections_to_read": "图1、3—5；第3—5节与附录A.1。",
+    "reading_minutes": 6,
+    "quality_score": 7.8,
+    "relevance_score": 9.2,
+    "innovation_score": 7.6,
+    "reviewer_notes": "topic: citation_inspection\npeer_review_status: peer_reviewed\nversion: author manuscript arXiv v2 2026-04-03; UIST 2026正式身份由官方获奖目录和Crossref核验。\n已读正文及附录A.1—A.2；Crossref DOI10.1145/3830398.3830624、完整4作者、印刷出版2026-11-02，2026-11-13核验；Crossref引用计数0，不代表全球零引用；无update-to更正关系，目录无撤稿提示。"
+  },
+  {
+    "paper_id": "p_e09c140238f7452c",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2609.11077v1",
+    "access_method": "author_copy",
+    "read_at": "2026-11-13T07:45:35+00:00",
+    "plain_language_takeaway": "用三种打印材料把关节和传感线路一起做出来，让柔性关节知道自己往哪边弯；但三方向同时测量的角度误差仍约7度。",
+    "problem": "打印物体会动以后，另贴传感器很麻烦；只用一种导电材料，又难分清电阻变化来自哪个方向。",
+    "method": "高电阻材料负责感知形变、低电阻材料负责走线、绝缘TPU做主体；成对线路抵消部分串扰，再用时间卷积模型把电阻历史译成角度和位移。",
+    "contributions": [
+      "在一次多材料打印中集成连续多方向形变感知",
+      "提供读出电路、设计工具和基于相机标记的逐件校准流程"
+    ],
+    "delta": "已有MetaSense、LattiSense等已把感知放进打印结构，但多轴连续解码受限；本文分开感知材料与走线，并为各方向配置线路。代价是专用电路、逐件校准与材料迟滞。",
+    "evidence": "三自由度原型横向、纵向角度MAE7.35°、6.59°，位移1.35毫米；131093样本来自一条约44分钟记录，按时间切分。跨打印单轴误差10.02°经校准降至3.96°。",
+    "limitations": "三轴性能只在一个原型验证，不能把时间点数量当独立样件数量。单轴42万次耐久测试也不能证明三轴解码精度长期不变；手套、灯和游戏是演示，非长期用户验证。",
+    "why_read": "把器件设计、制造和算法的贡献分开看，能判断新感知方案究竟省了哪一步，以及为校准付出什么。",
+    "sections_to_read": "图2、15—16；第3、5、8—9节及附录A.3、A.6。",
+    "reading_minutes": 6,
+    "quality_score": 7.6,
+    "relevance_score": 9.4,
+    "innovation_score": 8.0,
+    "reviewer_notes": "topic: printed_multiaxis_sensing\npeer_review_status: peer_reviewed\nversion: accepted author manuscript arXiv v1 2026-09-10\n已读正文、局限及附录A.1—A.6；官方UIST目录、论文首页及Crossref核验4作者/DOI/2026-11-02出版；2026-11-13 Crossref is-referenced-by-count=0（非完整引用量），无update-to更正关系及撤稿提示。原目录标题的3D-Printed与正式3D Printing已对齐为同一论文。"
+  }
+]

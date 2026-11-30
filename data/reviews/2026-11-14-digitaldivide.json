@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_ab2d5a102a63fe84",
+  "full_text_read": true,
+  "full_text_url": "https://www.nature.com/articles/s41467-026-78689-1_reference.pdf",
+  "access_method": "open_access",
+  "read_at": "2026-11-14T12:23:03.894436+00:00",
+  "plain_language_takeaway": "有电脑、有宽带，仍不代表人们以同样深度使用数字工具；四千万台设备的记录让这种差距在同一城市内部也变得可见。",
+  "problem": "只统计设备与网络普及率，会漏掉实际使用的差异；问卷又难以持续覆盖细小地区。",
+  "method": "利用2022年10月至2023年3月约四千万台同意诊断数据共享的美国消费级Windows设备，按软件类别汇总月度活跃时长，经对数变换和主成分权重组成两个使用指数，再以差分隐私发布邮区汇总并与人口统计关联。",
+  "contributions": [
+    "提供细粒度的数字工具使用强度与多样性指标及开放地区数据。",
+    "显示基础设施接入相近的地区，实际使用仍与收入、教育及城乡条件相关。"
+  ],
+  "delta": "Internet Skills Scale等先前研究已区分技能与接入；本文新增的是规模大、可按地区持续计算的行为指标。它测量软件使用的代理量，而没有直接测量技能、学习成效或数字服务受益。",
+  "evidence": "城市与乡村的标准化MCI均值约0.19与−0.27；控制基础设施、人口及州效应后，收入与MCI/CCI的系数约0.09/0.06。描述性结果支持使用差异并非接入率所能概括，不证明收入或教育造成差距，也未检验培训干预是否有效。",
+  "limitations": "设备不等于人或家庭，样本遗漏智能手机、其他系统及拒绝遥测者；地区相关不能推到个人。网页办公只记作浏览器，指数受软件分类和活跃时长影响，并按设备使用时间加权，偏向重度使用者。正文和附录出现28,199、28,987及30,776个邮区等不同口径，需澄清样本衔接；代码依赖内部数据，复现受限。",
+  "why_read": "直接关乎HCI的数字包容与行为测量：怎样把一个容易取得的日志指标，与真正想研究的能力和获益区分开。可借其大规模数据方法，也应借其构念边界。",
+  "sections_to_read": "Methods与附录的参与时长定义、分类限制和加权公式；图1看城市内差异，图3看控制变量后的变化。",
+  "reading_minutes": 5,
+  "quality_score": 7.2,
+  "relevance_score": 8.2,
+  "innovation_score": 7.2,
+  "reviewer_notes": "topic: digital_usage_inequality\ndomain: hci_ubicomp_health\nresearch_fit: direct\nresearch_connection: 研究对象是人的数字工具使用及数字包容，方法是设备交互日志、隐私保护与使用行为指标；与HCI/UbiComp行为测量直接共享问题。不是仅由期刊身份或泛社会意义划入。\npeer_review_status: peer_reviewed\n主文全部及补充Methods、隐私预算、表1—4与结果已读；补充样本流程图远程渲染失败，文字中样本口径不一致如实保留。出版社核验2026-11-09、完整作者；Crossref2026-11-14引用0，无update-to。独立邻近研究：https://ora.ox.ac.uk/objects/uuid%3A58770fcd-2768-4274-a446-d591bfa6362f 。"
+}

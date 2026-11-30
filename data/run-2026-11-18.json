@@ -1,0 +1,48 @@
+{
+  "automation_id": "automation",
+  "edition_date": "2026-11-18",
+  "timezone": "Europe/London",
+  "recorded_at": "2026-11-18T07:31:17.033276+00:00",
+  "status": "skipped",
+  "reason": "explicit_one_date_skip",
+  "backfill": false,
+  "thread_title": "每日学术早报 · 2026-11-18",
+  "thread_rename": "succeeded",
+  "discovery_started": false,
+  "generation_started": false,
+  "publication_attempted": false,
+  "applied_preference_ids": [],
+  "applied_temporary_focus_ids": [],
+  "category_counts": {
+    "core": {
+      "candidates": 0,
+      "access_attempts": 0,
+      "rejections": 0,
+      "full_text_reviews": 0
+    },
+    "adjacent": {
+      "candidates": 0,
+      "access_attempts": 0,
+      "rejections": 0,
+      "full_text_reviews": 0
+    },
+    "heavyweight": {
+      "candidates": 0,
+      "access_attempts": 0,
+      "rejections": 0,
+      "full_text_reviews": 0
+    },
+    "other": {
+      "candidates": 0,
+      "access_attempts": 0,
+      "rejections": 0,
+      "full_text_reviews": 0
+    },
+    "ai_frontier": {
+      "candidates": 0,
+      "access_attempts": 0,
+      "rejections": 0,
+      "full_text_reviews": 0
+    }
+  }
+}

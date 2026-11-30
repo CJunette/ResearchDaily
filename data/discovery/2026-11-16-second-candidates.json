@@ -1,0 +1,83 @@
+[
+  {
+    "title": "Multispectral image fusion via heterogeneous integration of broadband image sensor and sub‑Boltzmann Transistors on CMOS",
+    "authors": [
+      "Anupom Devnath",
+      "Batyrbek Alimkhanuly",
+      "Junseong Bae",
+      "Minwoo Lee",
+      "Jinsu Choi",
+      "Gisung Lee",
+      "Taemin Sim",
+      "Seungwoo Moon",
+      "Hyunwoo Sohn",
+      "Donguk Seo",
+      "Sandeep Kumar Maurya",
+      "Yoonmyung Lee",
+      "Seunghyun Lee"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-07-22",
+    "venue": "Nature Communications 17:8937 (2026-07-22)",
+    "work_type": "journal-article",
+    "doi": "10.1038/s41467-026-75707-0",
+    "source_url": "https://www.nature.com/articles/s41467-026-75707-0",
+    "source_name": "Official catalogs and documented OA fallback",
+    "track": "broad_impact",
+    "citations": 0,
+    "citation_source": "Crossref is-referenced-by-count (not global total)",
+    "citation_checked_at": "2026-11-16",
+    "venue_score": 9
+  },
+  {
+    "title": "Minute-scale training for microrobot navigation",
+    "authors": [
+      "Yinghan Sun",
+      "Aoji Zhu",
+      "Xiang Ji",
+      "Yamei Li",
+      "Jiachi Zhao",
+      "Yun Wang",
+      "Li Zhang",
+      "Huijun Gao",
+      "Lidong Yang"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-09-28",
+    "venue": "Nature Machine Intelligence 8:1523-1536 (2026-09-28)",
+    "work_type": "journal-article",
+    "doi": "10.1038/s42256-026-01305-w",
+    "source_url": "https://www.nature.com/articles/s42256-026-01305-w",
+    "source_name": "Official catalogs and documented OA fallback",
+    "track": "broad_impact",
+    "citations": 0,
+    "citation_source": "Crossref is-referenced-by-count (not global total)",
+    "citation_checked_at": "2026-11-16",
+    "venue_score": 9
+  },
+  {
+    "title": "UMI-Underwater: Learning Underwater Manipulation without Underwater Teleoperation",
+    "authors": [
+      "Hao Li",
+      "Long Yin Chung",
+      "Jack Goler",
+      "Ryan Zhang",
+      "Xiaochi Xie",
+      "Huy Ha",
+      "Shuran Song",
+      "Mark Cutkosky"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-07-13",
+    "venue": "Robotics: Science and Systems 2026 (2026-07-13)",
+    "work_type": "proceedings-article",
+    "doi": "10.15607/RSS.2026.XXII.009",
+    "source_url": "https://roboticsproceedings.org/rss22/p009.html",
+    "source_name": "Official catalogs and documented OA fallback",
+    "track": "robotics_hri",
+    "citations": 0,
+    "citation_source": "Crossref is-referenced-by-count (not global total)",
+    "citation_checked_at": "2026-11-16",
+    "venue_score": 9
+  }
+]

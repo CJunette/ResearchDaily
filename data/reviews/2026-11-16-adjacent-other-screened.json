@@ -1,0 +1,98 @@
+[
+  {
+    "full_text_read": true,
+    "read_at": "2026-11-16T08:08:42.992Z",
+    "paper_id": "p_3687680d6a293ab6",
+    "full_text_url": "https://arxiv.org/html/2512.08441v2",
+    "access_method": "author_copy",
+    "plain_language_takeaway": "手机相机旁的小型多光谱传感器，不必算完白平衡就被丢到一边；让它参与整个校色过程，能在合成测试里明显减少色偏，实机效果还待验证。",
+    "problem": "RGB三通道难分清照明和物体反射造成的颜色变化；多光谱信息常只用于估计照明，后续颜色变换仍沿用固定管线。",
+    "method": "把512×512的RGB图与64×64、15波段的辅助图输入同一校色网络，直接输出标准照明下的XYZ颜色。以两类既有网络实现，使用1,144个高光谱反射场景和102种照明合成训练测试，按场景划分，并分别训练7种RGB相机模型。",
+    "contributions": [
+      "把多光谱特征保留到最终颜色变换，而非只替代白平衡估计。",
+      "构建按场景划分的双传感器模拟数据，并检查几何错位、曝光变化和移除多光谱的效果。"
+    ],
+    "delta": "WACV2024的Beyond RGB等已研究手机多光谱辅助，本文不是发明多光谱手机硬件。改变是端到端颜色映射；同一LPIENet骨干加多光谱后，手机模型平均ΔE00由3.29降至1.66，约减半。传统管线对照还同时改变了训练目标，不能把全部优势都归于额外波段。",
+    "evidence": "同骨干移除多光谱的消融直接支持光谱输入有用；两类网络、多个相机响应及曝光与错位实验增强可信度。116,688组是每种相机的合成组合，不是真实手机拍摄数量；错位来自真实配对数据估出的变换，再应用于合成图像。",
+    "limitations": "每种RGB相机单独训练，未证明跨新相机零样本泛化。未见真实双传感器端到端校色评测，也未核验补充材料的运行开销，因此不承诺手机实时性能。隐式输出缺少可解释的照明和反射中间量；低亮度会压低ΔE00，作者另用重现误差评估曝光。",
+    "why_read": "对应本周多光谱方向的算法与应用端：额外传感数据应该在哪一步进入处理管线，以及怎样用同骨干消融证明不是单纯换大网络。",
+    "sections_to_read": "图2—3看数据流与数据生成；表3看多光谱真实增量；表4和Limitations看曝光与部署边界。",
+    "reading_minutes": 6,
+    "quality_score": 7.6,
+    "relevance_score": 9,
+    "innovation_score": 7.5,
+    "reviewer_notes": "topic: multispectral_end_to_end_mobile_color_correction\npeer_review_status: peer_reviewed\nfocus_matches: optical_sensing_2026w47\nfocus_reason: 15个400—700nm光谱通道作为辅助传感输入，全校色管线保留其特征；表3同骨干RGB消融验证光谱增量。非新增传感器制造。\nversion: CVPR2026 pp12438—12447，会议正式收录；作者稿arXiv2512.08441v2 2026-03-23，首次预印本2025-12-09。已读主文1—6、全部正文表1—4及讨论；Supplement A首页数据准备已查看，其余无法公开读取，不援引其计算开销或逐相机额外指标。近期不足按最新CVPR2026目录回看，实际会议月份2026-06，未虚构具体日。五作者与接受状态由作者稿/CVF及作者页核对，Crossref2026-11-16题名查询无对应DOI或计数，arXiv不提供引用/阅读计数；指标暂缺并非0。邻近原始论文https://openaccess.thecvf.com/content/WACV2024/html/Glatt_Beyond_RGB_A_Real_World_Dataset_for_Multispectral_Imaging_in_WACV_2024_paper.html核验多光谱移动摄影已有先例。主贡献为视觉处理算法，归adjacent。"
+  },
+  {
+    "full_text_read": true,
+    "read_at": "2026-11-16T08:08:42.992Z",
+    "paper_id": "p_6468b3c4413068bc",
+    "full_text_url": "https://arxiv.org/html/2603.27012v1",
+    "access_method": "author_copy",
+    "plain_language_takeaway": "机器人先在泳池自动练抓取，人只在陆地演示哪里好抓，再把这份位置提示交给水下控制策略；这种分工能跨背景，但对照实验没有完全分离额外信息的作用。",
+    "problem": "水下人工遥控示范成本高，颜色和背景变化又容易让视觉抓取策略失效；陆地示范怎样帮助水下系统，需要处理外观和相机几何差异。",
+    "method": "分阶段视觉伺服自动收集536次水下抓取，保留233次成功作为动作训练数据。陆地手持夹具收集800次、6类物体、8种背景，自动追踪接触点；基于单目预测深度的网络将当前和目标图转成可抓位置热图，再与深度、机器人状态一起输入扩散控制策略。",
+    "contributions": [
+      "用自动尝试、恢复和拖拽验收替代水下人工逐次遥控采集。",
+      "把陆地学到的抓取位置表示跨到水下，动作策略仍用水下轨迹训练。"
+    ],
+    "delta": "AquaBot已结合人类示范和水下自改进；本文减少的是水下遥控，并借陆地多样数据学习目标定位。换泳池背景后完整方法16/20次成功，RGB基线0/20；同样有热图和深度、再加RGB的消融也为0/20，支持这个有限场景中原始外观可能诱导过拟合。",
+    "evidence": "每方法每条件20次。原环境17/20对RGB13/20，新物体15/20对10/20。全部动作策略使用同一水下成功集，但RGB基线没有目标图，也没有陆地抓点监督，故差异不能全归因于深度或表示设计。保留目标条件的加RGB消融更具可比性；仍缺匹配目标和陆地数据的RGB强基线。",
+    "limitations": "小泳池、固定俯仰角、有限物体和背景，不是开放海域可靠性证明。约15小时自动运行仍需散布物体、处理卡住和缆线缠绕；不是完全无人维护。在线推理依赖桌面RTX5090，策略1Hz更新。过冲可能使热图转向干扰物；零样本仅指陆地位置模型下水，不是整套策略没用水下数据。",
+    "why_read": "适合看清表征迁移、动作数据和监督信息的分工，也能练习审查所谓公平基线中，任务目标和额外标注是否真的相同。",
+    "sections_to_read": "图3—7看采集与训练接口；IV-B的Goal inputs and fairness、监督说明；表II及失败分析。",
+    "reading_minutes": 6,
+    "quality_score": 7.2,
+    "relevance_score": 8,
+    "innovation_score": 7.4,
+    "reviewer_notes": "topic: land_to_underwater_grasp_affordance_transfer\npeer_review_status: peer_reviewed\nversion: RSS2026正式DOI10.15607/RSS.2026.XXII.009，2026-07-13；精读arXiv2603.27012v1 2026-03-27公开作者稿，未发现后续版本。全部主文I—V、方法、三表、限制已读，无另附正文附录。8作者核对官方目录和作者稿；Crossref省写Long Chung，已按官方Long Yin Chung校正。引用0、无update-to于2026-11-16核验。原始邻近论文https://arxiv.org/abs/2410.18969核对AquaBot人类示范+自学习路线，未把自动采集说成首次。180日回看，归adjacent因主贡献机器人学习。预测深度不是本周多光谱/肌肉运动，不加focus。"
+  },
+  {
+    "full_text_read": true,
+    "read_at": "2026-11-16T08:08:42.992Z",
+    "paper_id": "p_ab7d49cf534f53d7",
+    "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13614379/",
+    "access_method": "open_access",
+    "plain_language_takeaway": "土卫二喷出的冰粒各自偏爱不同盐，未必来自不同海水；同一滴水先慢慢结冰、再被撞碎，就可能把成分分装到不同小颗粒里。",
+    "problem": "同一个地下海洋喷出的冰粒为何会有截然不同的盐组成？如果每颗粒不是一滴海水的原样快照，未来采样该怎样解释？",
+    "method": "重分析Cassini在2004—2008年15段观测中7,353份E环颗粒质谱，识别961份富盐谱并细分组成，检查撞击速度影响。另将类海水液滴按不同尺寸和降温速度冻结，做元素成像，再用化学平衡和既有喷口流动模型比较可能机制。",
+    "contributions": [
+      "从平均海水成分转向单个颗粒的组成异质性，辨识盐类主要分居不同颗粒。",
+      "以可控冻结实验连接盐析顺序与空间分离，提出慢冻后碎裂的形成解释。"
+    ],
+    "delta": "既有工作已从富盐冰粒推断地下海洋，本文没有重新发现海洋。新变化是961个单粒数据揭示的分离规律；约858份可分类钠盐谱中仅12份同时呈氯化物和碳酸盐，促使作者放弃每粒都是直接速冻海水滴的解释。",
+    "evidence": "约200微米液滴在每分钟5—10K缓慢降温时出现盐类分区，快速冻结更混合；每条件多个液滴及热力学析出顺序与颗粒差异定性一致。喷口中先慢冻、再撞壁碎裂是与资料相容的机制推断，不是拍到了喷口内过程。",
+    "limitations": "实验液滴置于地球重力下的金属板上、形状扁平，非悬浮球滴；元素成像分辨率与二维积分限制分离程度判断，实验磷酸盐浓度也刻意提高。粒子撞击速度和尺寸依赖间接估计；氢氧化物的来源及部分钾盐现象仍未解释。模型不能唯一确定真实喷口结构，也不证明存在生命。",
+    "why_read": "有趣之处是采样过程会先把混合物分离：少量颗粒的异常高浓度，可能反映冻结和破碎历史，而不是海洋本身处处浓度很高。",
+    "sections_to_read": "表1看单粒分类；图6—10看冻结与化学解释；图11—12及Experimental limitations区分观测与推断。",
+    "reading_minutes": 7,
+    "quality_score": 8,
+    "relevance_score": 6.3,
+    "innovation_score": 8,
+    "reviewer_notes": "topic: enceladus_ice_grain_freezing_fractionation\ndomain: physical_sciences\npeer_review_status: peer_reviewed\nversion: Science Advances12(39)eaee7256，2026-09-25；由11月Nature新闻线索回查原始研究，不当作11月新发表。全文引言、全部结果、讨论、方法、数据披露及全部正文图表已读。补充S1—S3经PMC与Science两路线不可读；不使用只在补充中的精确显著性或额外模型量化结论，正文实验方法足以评估有限的定性结论。13作者、DOI、引用2、无update-to经Crossref2026-11-16核验；PMC与PubMed对齐。邻近2009论文10.1038/nature08046仅核身份，主要差异依据本文原始数据与相关工作；不宣称推翻全部海洋成分估计。52日前的180日回看。主问题行星形成/采样，归其他领域且不受临时光学偏好影响。"
+  },
+  {
+    "full_text_read": true,
+    "read_at": "2026-11-16T08:08:42.992Z",
+    "paper_id": "p_8b50b2149250f16d",
+    "full_text_url": "https://www.mdpi.com/1424-8220/26/13/4172",
+    "access_method": "open_access",
+    "plain_language_takeaway": "用同一束近红外光、不同收光距离识别前臂动作，实验里能分出九种动作；但还没有证明多距离信号是在单独读取不同深度的肌肉。",
+    "problem": "肌肉活动的光学读数混合皮肤、组织形变和血流因素，能否利用收发距离增加动作区分信息？",
+    "method": "850纳米光源配6种12—48毫米收发距离，以分层光子模拟和仿体检查穿透，再用10名健康参与者九种动作训练线性判别模型。按重复动作组作五折测试，比较不同通道组合。",
+    "contributions": [
+      "构建6距离光学采集并报告动作分类。",
+      "检查通道组合对识别的影响。"
+    ],
+    "delta": "增加不同收发距离后，最佳单通道41.9%提升到六通道平均87.5%；但增加通道数和改变采样深度同时发生，不能把增益唯一归于深度选择性。",
+    "evidence": "模拟、仿体和按动作组留出的分类支持信号可分。缺少同步肌电、超声或力参考，没有同样通道数但相同距离的控制，不能证明特定深层肌肉被隔离。",
+    "limitations": "10人中9男1女；缺跨人、跨日与真实佩戴稳定性验证。形变、血液与光程作用未拆分，生理解释强于实验能支持的范围。",
+    "why_read": "留作方法对照，帮助区分动作分类有效与深层肌肉测量有效两个不同结论；证据强度未过本期推荐门槛。",
+    "sections_to_read": "方法的收发距离和测试划分；结果的通道消融；讨论的生理来源。",
+    "reading_minutes": 5,
+    "quality_score": 6.8,
+    "relevance_score": 9,
+    "innovation_score": 6.7,
+    "reviewer_notes": "topic: multi_distance_optical_muscle_classification\npeer_review_status: peer_reviewed\nstatus: scientifically_rejected_for_brief\n完整主文方法、结果、讨论、结论、所有正文图表已读，构成真实审阅；质量6.8低于7，不纳入。暂不标focus_matches：850nm光学信号与肌肉形变/深度关系缺参考测量，标题不能确认。Crossref4作者、DOI10.3390/s26134172、引用0、无update-to，2026-11-16核验。"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_a9d667afca3b8d7c",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2608.15861v2",
+  "access_method": "author_copy",
+  "read_at": "2026-11-17T07:50:00+00:00",
+  "plain_language_takeaway": "先让手表从大量普通动作中学会辨认运动规律，用户再演示少量新动作，就能教它识别自己的活动；细小而相似的动作仍容易混淆。",
+  "problem": "手表原有标签往往不包含用户真正想记录的动作。如何让用户临时增加活动类别，又不为每个类别从头训练整套模型？",
+  "method": "整理公共手腕运动数据，统一采样率与坐标，隐藏部分信号后训练模型补回；固定已训练的表示模型，用户只训练很小的分类层。Apple Watch本地运行采集、适配和识别。",
+  "contributions": [
+    "检验粗粒度手腕预训练向未见细粒度任务的迁移，而非发明新的传感器或自监督原理。",
+    "实现可由用户定义活动的手表流程，并在离线数据与摘下重戴后的跨会话数据上评价。"
+  ],
+  "delta": "LSM-2等已有传感器预训练，既有系统也允许少样本定制；本文组合公共手腕表示、冻结模型和手表本地线性适配，把活动集合交给用户。10人各选7类，每类5个标注窗口达到86.7%平衡准确率，每类训练一段1分钟记录达到90.4%。",
+  "evidence": "个人实验按整段会话划分训练／测试，摘下重戴后轮换验证，避免相邻重叠窗口跨训练测试。架构匹配比较支持预训练有效；三个公开任务全训练集条件较既有监督基线平均约高6.2个百分点。该优势不能解释为5次示范就超过全部监督基线；公共任务的5样本效果明显低于个人7分类实验。",
+  "limitations": "10名大学参与者的短时实验，无长期漂移、临床或全天运行验证。每1.3秒刷新，23.8毫秒仅是窗口备齐后的推理；不能叫23.8毫秒动作识别延迟。21.4M参数模型约40.8MB、8.83GFLOPs／窗口，未测续航。搓乳液、滚屏等相似腕动仍难分；也未和所有同期自监督骨干公平比较。",
+  "why_read": "一个可借鉴的传感系统分工：把通用运动表示的昂贵训练放在前面，个人适配只修改最后小层。也展示如何用跨会话测试和不同基线区分表示收益与模型容量收益。",
+  "sections_to_read": "图4—5训练与使用流程，表3架构匹配比较，第6.2节数据划分，图8／11个人效果和失败；附录A—C。",
+  "reading_minutes": 6,
+  "quality_score": 7.8,
+  "relevance_score": 9.5,
+  "innovation_score": 7.6,
+  "reviewer_notes": "topic: user_defined_wrist_activity_transfer\npeer_review_status: peer_reviewed\nversion: UIST2026 accepted manuscript arXiv2608.15861v2 2026-09-02\nComplete main1–8 and appendicesA–C read. Official UIST2026 scoped proceedings fallback and manuscript DOI agree; Crossref complete4authors/date/cited-by checked2026-11-17. LSM-2 primary arXiv2506.05321 inspected for prior architecture/masking boundary; no claim this paper invented SSL. No optical focus bonus: IMU motion sensing."
+}

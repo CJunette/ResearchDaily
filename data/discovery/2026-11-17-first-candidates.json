@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Camera-Free Object Discovery and Interaction with GazeTags",
+    "authors": [
+      "Vimal Mollyn",
+      "Chris Harrison"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-02",
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830713",
+    "arxiv_id": "2611.02599",
+    "source_url": "https://arxiv.org/abs/2611.02599",
+    "source_name": "UIST official program and author manuscript; Crossref verified",
+    "track": "hci_ubicomp_sensing",
+    "citations": 0,
+    "citation_source": "Crossref DOI cited-by; not publisher views",
+    "citation_checked_at": "2026-11-17",
+    "is_retracted": false
+  }
+]

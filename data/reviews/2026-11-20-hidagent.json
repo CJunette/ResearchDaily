@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_02fae31b4cc2fc3e",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2602.00492v1",
+  "access_method": "author_copy",
+  "read_at": "2026-11-20T07:53:46.342647+00:00",
+  "plain_language_takeaway": "让代理像外接键盘鼠标一样操作另一台设备，可以把自己的助手带到不同设备上；目前验证的是原型可行性。",
+  "problem": "现有电脑操作代理依赖目标设备的软件权限、专用API或远程桌面，难以研究跨设备携带、个人辅助与不同系统上的交互。",
+  "method": "用RP2040微控制器模拟键鼠，CH340串口桥连接控制电脑，HDMI采集目标屏幕，配套Python库与指针校准。作者报告三块现成硬件合计不到30美元，另需控制电脑、线缆及推理资源；搭建五种应用原型。",
+  "contributions": [
+    "把代理运行位置与被操作设备分开，用同一硬件输入输出通道支持跨系统原型。",
+    "展示通用代理、界面数据收集、跨设备读屏、上下文迁移与屏幕辅助五条研究路径。"
+  ],
+  "delta": "软件代理能看屏幕、点界面 → 控制接口仍受系统与安装权限限制 → 改用屏幕采集和外接键鼠模拟 → 同一工具可跨设备构建交互原型 → 没有证明代理更聪明、用户效率更高或无障碍效果更好。",
+  "evidence": "五个原型的描述性验证；通用代理在Android、iOS、Mac和Windows上作非正式任务测试，没有报告可复核的任务成功率、延迟分布或用户样本。跨设备原型演示先在电脑查询iPhone设置，再接到iPhone继续执行；读屏原型将识别到的界面转为可访问网页并把操作传回。",
+  "limitations": "是工具短文，证据支持能搭建这些原型，不支持效果或普适可靠性。需设备支持视频输出与外接键鼠，iOS仍须开启辅助触控和完整键盘权限；不是任意设备即插即用。高分辨率定位和移动端找应用仍会失败；完整控制电脑仍不可省。全文为2026年1月31日作者稿，正式UIST 2026短文改了标题，未独立读取终版，结论限定在该作者稿。",
+  "why_read": "新价值在可携带助手与外部辅助界面的交互边界，适合作为研究原型工具参考。若关注算法突破或已验证的用户收益，这篇优先级较低。",
+  "sections_to_read": "第2节现有控制路径、第3节硬件与校准、第4节五个原型及第5节未解决的问题。",
+  "reading_minutes": 4,
+  "quality_score": 7.1,
+  "relevance_score": 8.8,
+  "innovation_score": 7.5,
+  "reviewer_notes": "topic: portable_cross_device_agent_bridge\npeer_review_status: peer_reviewed\ncontent_type: conference_short_paper\nOfficial CMU UIST2026 accepted short-paper catalog links this arxiv directly, tying changed final title to author version. Crossref DOI10.1145/3830398.3830721 single author published Nov2026 cited-by0 no update/correction relation returned. Full arxiv2602.00492v1 Jan31 main methods prototypes discussion limitations read; final ACM route inaccessible. Toolkit quality judged by newly enabled interaction scenarios and implementation specificity, not descriptive prototypes as quantitative evaluation; no empirical efficacy claim."
+}

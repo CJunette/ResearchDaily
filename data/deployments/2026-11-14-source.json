@@ -1,0 +1,49 @@
+{
+  "opening_result": {
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "checkout_path": "/private/tmp/rd-site-20261114/.sites-checkout",
+    "commit_sha": "4f04d2e66c68fdbc173edb648551ec4f20fd9c4e"
+  },
+  "package_result": {
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "checkout_path": "/private/tmp/rd-site-20261114/.sites-checkout",
+    "commit_sha": "9710d1ef9024aed3d9a7935d2783766216c98abe",
+    "archive": "/private/tmp/rd-site-20261114/research-daily-2026-11-14.tar.gz"
+  },
+  "deployment": {
+    "status": "succeeded",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "commit_sha": "9710d1ef9024aed3d9a7935d2783766216c98abe",
+    "deployment_id": "appgdep_6af859b2b7bc819183e657d5936219cb",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_5c3193054f3c8191aa20b2c1e43ec3b8",
+    "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/archive/2026-11-14/",
+    "audience": "owner-only preserved",
+    "postpublication_feedback": {
+      "healthy": true,
+      "count": 21,
+      "ids": [
+        21,
+        20,
+        19,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    }
+  }
+}

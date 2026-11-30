@@ -1,0 +1,21 @@
+[
+  {
+    "title": "A Text-Native Interface for Generative Video Authoring",
+    "authors": [
+      "Xingyu Bruce Liu",
+      "Mira Dontcheva",
+      "Dingzeyu Li"
+    ],
+    "publication_year": 2026,
+    "venue": "ACM UIST 2026",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830715",
+    "arxiv_id": "2603.09072",
+    "source_url": "https://doi.org/10.1145/3830398.3830715",
+    "source_name": "UIST2026 official awards; Crossref",
+    "track": "hci_ubicomp_sensing",
+    "citations": 0,
+    "citation_source": "Crossref",
+    "citation_checked_at": "2026-11-14"
+  }
+]

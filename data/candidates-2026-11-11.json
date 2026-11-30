@@ -1,0 +1,80 @@
+[
+  {
+    "id": "p_9be939632498697f",
+    "canonical_key": "doi:10.1145/3795866.3796700",
+    "title": "Exploring the Feasibility of Full-Body Muscle Activation Sensing with Insole Pressure Sensors",
+    "publication_year": 2026,
+    "publication_date": "2026-10-26",
+    "venue": "Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking (MobiCom 2026)",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3795866.3796700",
+    "arxiv_id": null,
+    "source_url": "https://doi.org/10.1145/3795866.3796700",
+    "pdf_url": "https://arxiv.org/html/2602.10442v1",
+    "source_name": "Crossref / publisher / OpenAlex",
+    "track": "hci_ubicomp_sensing",
+    "citations": 0,
+    "citation_source": "OpenAlex",
+    "citation_checked_at": "2026-11-11",
+    "venue_score": 9.0,
+    "is_retracted": 0,
+    "created_at": "2026-11-11T07:49:20+00:00",
+    "updated_at": "2026-11-11T07:49:20+00:00",
+    "authors": [
+      "Hao Zhou",
+      "Mahanth Gowda"
+    ]
+  },
+  {
+    "id": "p_47b8872020bb8f10",
+    "canonical_key": "doi:10.1073/pnas.2611349123",
+    "title": "Generating interesting scientific ideas using knowledge graphs and LLMs: Evaluations with 100 research group leaders",
+    "publication_year": 2026,
+    "publication_date": "2026-11-09",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "work_type": "article",
+    "doi": "10.1073/pnas.2611349123",
+    "arxiv_id": null,
+    "source_url": "https://doi.org/10.1073/pnas.2611349123",
+    "pdf_url": null,
+    "source_name": "Crossref / publisher / OpenAlex",
+    "track": "broad_impact",
+    "citations": 65,
+    "citation_source": "OpenAlex",
+    "citation_checked_at": "2026-11-11",
+    "venue_score": 9.0,
+    "is_retracted": 0,
+    "created_at": "2026-11-11T07:49:20+00:00",
+    "updated_at": "2026-11-11T07:49:20+00:00",
+    "authors": [
+      "Xuemei Gu",
+      "Mario Krenn"
+    ]
+  },
+  {
+    "title": "A tongue-controlled FES-robotic exoskeleton restores hand function in users with cervical spinal cord injury",
+    "authors": [
+      "Oguzhan Kirtas",
+      "Peter H. Veltink",
+      "Rasmus L. Kæseler",
+      "Alexander L. Ammitzbøll",
+      "Ellen M. Hagen",
+      "Mostafa Mohammadi",
+      "Lotte N. S. Andreasen Struijk"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-10-08",
+    "venue": "npj Robotics",
+    "work_type": "journal-article",
+    "doi": "10.1038/s44182-026-00117-9",
+    "source_url": "https://doi.org/10.1038/s44182-026-00117-9",
+    "pdf_url": "https://www.nature.com/articles/s44182-026-00117-9",
+    "source_name": "Publisher / Crossref / OpenAlex",
+    "track": "robotics_hri",
+    "citations": 0,
+    "citation_source": "OpenAlex",
+    "citation_checked_at": "2026-11-11",
+    "venue_score": 8,
+    "is_retracted": false
+  }
+]

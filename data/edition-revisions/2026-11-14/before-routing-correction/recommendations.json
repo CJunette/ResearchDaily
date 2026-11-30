@@ -1,0 +1,65 @@
+[
+  {
+    "brief_date": "2026-11-14",
+    "paper_id": "p_353bf01a01efe4bc",
+    "section": "core",
+    "position": 1,
+    "created_at": "2026-11-14T12:31:06+00:00"
+  },
+  {
+    "brief_date": "2026-11-14",
+    "paper_id": "p_c979ab44c44902ab",
+    "section": "core",
+    "position": 2,
+    "created_at": "2026-11-14T12:31:06+00:00"
+  },
+  {
+    "brief_date": "2026-11-14",
+    "paper_id": "p_cc25362fd060595d",
+    "section": "core",
+    "position": 3,
+    "created_at": "2026-11-14T12:31:06+00:00"
+  },
+  {
+    "brief_date": "2026-11-14",
+    "paper_id": "p_ea031b77e810eac6",
+    "section": "adjacent",
+    "position": 4,
+    "created_at": "2026-11-14T12:31:06+00:00"
+  },
+  {
+    "brief_date": "2026-11-14",
+    "paper_id": "p_afa86f79aaf0379f",
+    "section": "adjacent",
+    "position": 5,
+    "created_at": "2026-11-14T12:31:06+00:00"
+  },
+  {
+    "brief_date": "2026-11-14",
+    "paper_id": "p_79546eabda1a4316",
+    "section": "heavyweight",
+    "position": 6,
+    "created_at": "2026-11-14T12:31:06+00:00"
+  },
+  {
+    "brief_date": "2026-11-14",
+    "paper_id": "p_ab2d5a102a63fe84",
+    "section": "heavyweight",
+    "position": 7,
+    "created_at": "2026-11-14T12:31:06+00:00"
+  },
+  {
+    "brief_date": "2026-11-14",
+    "paper_id": "p_0be73fb3448eb344",
+    "section": "ai_frontier",
+    "position": 8,
+    "created_at": "2026-11-14T12:31:06+00:00"
+  },
+  {
+    "brief_date": "2026-11-14",
+    "paper_id": "p_1c03dcd14aa886a0",
+    "section": "adjacent",
+    "position": 9,
+    "created_at": "2026-11-14T12:31:06+00:00"
+  }
+]

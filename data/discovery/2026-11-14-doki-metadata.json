@@ -1,0 +1,84 @@
+{
+  "DOI": "10.1145/3830398.3830715",
+  "title": [
+    "A Text-Native Interface for Generative Video Authoring"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-6988-5471",
+      "authenticated-orcid": false,
+      "given": "Bruce",
+      "family": "Liu",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Adobe Research, San Francisco, California, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0006-5394-2706",
+      "authenticated-orcid": false,
+      "given": "Mira",
+      "family": "Dontcheva",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Adobe Research, Seattle, Washington, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4222-8105",
+      "authenticated-orcid": false,
+      "given": "Ding",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Adobe Research, Seattle, Washington, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "type": "proceedings-article",
+  "container-title": [
+    "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+  ],
+  "is-referenced-by-count": 0,
+  "update-to": null,
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3830398.3830715",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ]
+}

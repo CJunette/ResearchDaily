@@ -1,0 +1,112 @@
+{
+  "DOI": "10.1145/3830398.3830545",
+  "title": [
+    "Micro-Edits: Computational Support for Fine-Scale Edits in Film"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0001-6352-3659",
+      "authenticated-orcid": false,
+      "given": "Nhan (Nathan)",
+      "family": "Tran",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Cornell University, Ithaca, New York, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8798-4580",
+      "authenticated-orcid": false,
+      "given": "Hijung Valentina",
+      "family": "Shin",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Adobe Research, Cambridge, Massachusetts, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1469-2696",
+      "authenticated-orcid": false,
+      "given": "Abe",
+      "family": "Davis",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Cornell University, Ithaca, New York, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8070-4918",
+      "authenticated-orcid": false,
+      "given": "Mackenzie",
+      "family": "Leake",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Adobe Research, San Francisco, California, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        2
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "type": "proceedings-article",
+  "is-referenced-by-count": 1,
+  "update-to": null,
+  "relation": {}
+}

@@ -1,0 +1,256 @@
+{
+  "date": "2026-11-20",
+  "started_at": "2026-11-20T07:31:09Z",
+  "status": "completed",
+  "thread_renamed": true,
+  "applied_preference_ids": [],
+  "active_temporary_focus_ids": [
+    "optical_health_motion_2026w47_v2",
+    "iclr2027_high_score_2026w47"
+  ],
+  "feedback": {
+    "ids_read": [
+      40,
+      41,
+      42
+    ],
+    "interpretation": "40 likes TransfHAR; limited prior familiarity is item scoped. 41 values adversarial input adaptation for interaction; questions separability and mechanism. 42 skeptical about meaningful novelty beyond engineering optimization; controlled characterization baseline, AI assistant framing not implementation. Pasted assistant claims are not evidence."
+  },
+  "discovery_skill": ".agents/skills/literature-discovery/SKILL.md",
+  "access_attempts": [
+    {
+      "url": "https://www.nature.com/natmachintell/",
+      "result": "cookie redirect tool failure"
+    },
+    {
+      "url": "https://www.nature.com/natsensors/",
+      "result": "cookie redirect tool failure"
+    },
+    {
+      "url": "https://tricam-rppg.github.io/Final_rPPG_DataSet_Paper_ECCV_2026.pdf",
+      "result": "remote reader content too large; no PDF saved"
+    },
+    {
+      "url": "https://tricam-rppg.github.io/Final_rPPG_DataSet_Paper_ECCV_2026.pdf",
+      "result": "Author19.56MB remote PDF too large in both web readers; Springer chapter subscription preview only; deferred, no PDF retained"
+    },
+    {
+      "url": "https://openreview.net/forum?id=pJA2beWZvY",
+      "result": "Browser official formal reviews4,3,3; three reviews, ongoing discussion, modifiedNov11; full manuscript previous two-route access blocker unchanged"
+    },
+    {
+      "url": "https://chrisharrison.net/projects/oats/OATsKimHarrison.pdf",
+      "result": "22MB remote reader too large; second author daehwakim.com/paper/OATs_paper.pdf same; no review"
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3830398.3830650",
+      "result": "ACM full and PDF inaccessible; legitimate author copy not located; replaced"
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3830398.3830721",
+      "result": "Final ACM inaccessible; official CMU catalog linked arxiv2602.00492v1 fully read; published title change and old version disclosed"
+    },
+    {
+      "url": "https://www.nature.com/ncomms/",
+      "result": "Recent hyperelastic actuator13.59MB, bubble17.8MB PDFs oversized; soil microbiome publisher remote error and biorxiv403; real-estate publisher remote error/researchsquare400. Bounded replacement to accessible permafrost full HTML."
+    }
+  ],
+  "finished_at": "2026-11-20T07:57:32.903051+00:00",
+  "elapsed_seconds": 1584,
+  "stages": {
+    "edition_committed_at": "2026-11-20T07:55:10+00:00",
+    "deployment_completed_at": "2026-11-20T07:56:01.792746+00:00",
+    "feedback_verified_at": "2026-11-20T07:57:32.903051+00:00",
+    "last_new_full_text_review_recorded_at": "2026-11-20T07:54:08Z"
+  },
+  "discovery_handoff": "data/discovery/2026-11-20-handoff.json",
+  "source_scopes": [
+    {
+      "source_key": "uist:2026:cmu-catalog",
+      "url": "https://hcii.cmu.edu/news/cmu-uist-2026",
+      "notes": "Catalog visible papers, short papers, demos/posters read; full-paper expansion includes HIDAgent short paper. Full proceedings remain unscreened.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "uist:2026:awards-sample",
+      "url": "https://uist.acm.org/2026/awards/",
+      "notes": "18 full-paper award titles inspected; previously served identities excluded. GazeTune expanded via proceedings metadata; not whole conference.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "rss:2026:first28-sample",
+      "url": "https://www.roboticsproceedings.org/rss22/",
+      "notes": "First approximately28 entries inspected across imitation, control, manipulation and assistive robotics; activated unserved SID and RAG-Diff. July13–17 older fallback.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "npjdm:2026-11-20:homepage-sample",
+      "url": "https://www.nature.com/npjdigitalmed/",
+      "notes": "10 visible recent research titles; oversight and consumer EEG direct research connections fully reviewed.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "nmi:2026-11-20:homepage-sample",
+      "url": "https://www.nature.com/natmachintell/",
+      "notes": "Displayed latest research title batch plus deferred EdenGNN activated. Final publisher metadata verified; full author v2 read, final-only claims excluded.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "natsensors:2026-11-20:homepage-sample",
+      "url": "https://www.nature.com/natsensors/",
+      "notes": "Six visible research titles; no newly verified optical-health/motion match. Authorized prior implant route preserved; no repeated unchanged full-text failures.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "ncomms:2026-11-20:homepage-sample",
+      "url": "https://www.nature.com/ncomms/",
+      "notes": "20 visible latest research titles across mechanics, bubbles, soil, social science. Large remote PDFs inaccessible on bounded attempts; independent ecology fallback used.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "ncomms:2026:microbial-ecology-sample",
+      "url": "https://www.nature.com/subjects/microbial-ecology/ncomms",
+      "notes": "Approximately27 displayed titles into September screened; selected Sep25 permafrost soil-inoculation experiment under180day fallback. Not issue exhaustion.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "eccv:2026:tricam-optical-focus",
+      "url": "https://eccv.ecva.net/virtual/2026/papers.html",
+      "notes": "Accepted Tricam-rPPG identity verified and multispectral-health lead prioritized. Author19.56MB PDF exceeds remote-reader size; Springer preview not full text; deferred, no focus bonus.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "iclr:2027:public-score-inspection",
+      "url": "https://openreview.net/group?id=ICLR.cc/2027/Conference",
+      "notes": "Official active listing first25 titles partial. CoMP pJA2beWZvY formal reviews4,3,3 on four semantic categories; three reviews, ongoing discussion, modifiedNov11. No numeric /10 conversion. Unchanged inaccessible manuscript, no recommendation.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "arxiv:cs.AI:2026-11-20:first50",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "notes": "First50/252 listed titles screened; newest PlayCraft Nov19v1 fully read and quality6.8 rejected. 30day windowOct21–Nov20,90dayAug22–Nov20; sampled, not exhausted.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "media:2026-11-20:original-ai-sample",
+      "url": "https://www.jiqizhixin.com/",
+      "notes": "Machine Intelligence headlines/login-only not full article; Qbit timed out; Aiera datedSep30 listing within90days outside30days read, no eligible full original media. No guessed WeChat identity.",
+      "cursor": "Continue beyond the bounded scope in notes; retain unscreened entries",
+      "complete": false
+    },
+    {
+      "source_key": "uist:2026:gazetune-proceedings",
+      "url": "https://doi.org/10.1145/3830398.3830481",
+      "cursor": "Full proceedings beyond identified paper remain unscreened",
+      "complete": false,
+      "notes": "Non-award expansion via proceedings catalog and Crossref identity verification; arxiv author acceptance notice independently checked."
+    }
+  ],
+  "counts": {
+    "selected": 8,
+    "core": 3,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "other": 1,
+    "ai_frontier": 0,
+    "new_full_text_reviews": 9,
+    "below_quality_threshold": 1,
+    "reading_minutes": 47
+  },
+  "category_audit": {
+    "basis": "Exact retained review/decision counts for the listed bounded candidates; not totals of all title-only screening or whole venues. Cross-section access leads kept in access_attempts.",
+    "core": {
+      "reviewed": 3,
+      "selected": 3,
+      "access_blocked": 2,
+      "unfinished": 1,
+      "dedup_excluded": 2
+    },
+    "adjacent": {
+      "reviewed": 2,
+      "selected": 2,
+      "priority_access_blocked": [
+        "CoMP official manuscript",
+        "Tricam-rPPG author manuscript"
+      ]
+    },
+    "heavyweight": {
+      "reviewed": 2,
+      "selected": 2,
+      "direct_research_domains": [
+        "ai_robotics",
+        "hci_ubicomp_health"
+      ]
+    },
+    "other": {
+      "reviewed": 1,
+      "selected": 1,
+      "older_fallback_publication_date": "2026-09-25"
+    },
+    "ai_frontier": {
+      "reviewed": 1,
+      "selected": 0,
+      "scientifically_rejected": 1,
+      "quality": 6.8,
+      "windows": [
+        "2026-10-21/2026-11-20",
+        "2026-08-22/2026-11-20"
+      ],
+      "window_exhausted": false
+    }
+  },
+  "applied_focus_ids": [],
+  "focus_coverage": {
+    "optical_health_motion_2026w47_v2": "Prioritized Tricam multispectral human-health lead, full text blocked by remote reader size. Existing fabrication/color-correction papers not falsely matched. No bonus assigned.",
+    "iclr2027_high_score_2026w47": "Official listing first25 and CoMP forum checked; formal score4,3,3 (three semantic-category reviews), retrieved2026-11-20. No /10 normalization; full manuscript remains blocked, not selected."
+  },
+  "selection": {
+    "older_conference_dates": "RSS2026 July13-17, explicitly disclosed in both reviews",
+    "last_seven_editions_checked": true,
+    "topic_rotation": "Avoided rerecommending served beam tags, skin fabrication, wrist representation, wearable optical tracking, memory/harnesses. Core workflow, gaze dragging, hardware personal agents; adjacent assistive policy adaptation vs spatial few-demo alignment; independent ecology other.",
+    "remaining_required_gaps": [],
+    "optional_frontier_reason": "Newest inspected full manuscript PlayCraft fell below quality7; other recent feed and media screening remains partial."
+  },
+  "dedup_audit": {
+    "canonical_recommendation_ids_new_today": 8,
+    "canonical_served_rereads_excluded": [
+      "p_03676bb2caa6d0da",
+      "p_aeaaa26d7c3450a9"
+    ],
+    "prior_review_records_restored": true,
+    "new_duplicate_reread_files_removed": true
+  },
+  "verification": {
+    "prior_edition_hashes_unchanged": 14,
+    "committed_regeneration_idempotent": true,
+    "eight_cards_and_five_sections_checked": true,
+    "workspace_worker_and_hosted_checkout_validated": true,
+    "feedback_negative_path_log_expected": "validate-worker deliberately tests missing feedback table; returned503 as expected; live feedback read succeeded",
+    "browser_visual_qa": "Not performed; existing layout reused, static card/section checks and Worker/API/MCP validation passed.",
+    "pdfs_downloaded_or_retained": false
+  },
+  "publication": {
+    "status": "succeeded",
+    "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site",
+    "commit_sha": "e43cfa261d20d492b4cd7145b7e58ec1039b4455",
+    "deployment_id": "appgdep_6afffd0962008191933c06334011a0f8",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_d61e456649608191bd158acb19a227b0",
+    "audience": "owner-private preserved",
+    "source_checkout": "/private/tmp/rd-site-20261120/.sites-checkout",
+    "migration_journal_preserved": true,
+    "post_deploy_feedback_count": 42,
+    "post_deploy_latest_feedback_id": 42
+  },
+  "timestamp_correction": "Eight new review timestamps normalized to actual recording time; manually typed future draft timestamps were corrected before commit."
+}

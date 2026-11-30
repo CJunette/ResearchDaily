@@ -1,0 +1,198 @@
+{
+  "DOI": "10.3390/s26196311",
+  "title": [
+    "A Multi-Site Measurement System with Photoplethysmographic and Microwave Sensors for Synchronous and Continuous Cardiovascular Signal Acquisition"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-3393-7719",
+      "authenticated-orcid": false,
+      "given": "Adrian",
+      "family": "Nigot",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Faculty of Electronics, Military University of Technology, 00-908 Warsaw, Poland"
+        },
+        {
+          "name": "MediSensonic SA, 52-234 Wrocław, Poland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        },
+        {
+          "role": "investigation",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "methodology",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "validation",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "visualization",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "writing-original-draft",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "writing-review-editing",
+          "vocabulary": "credit"
+        }
+      ]
+    },
+    {
+      "given": "Weronika",
+      "family": "Giblewska",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "MediSensonic SA, 52-234 Wrocław, Poland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        },
+        {
+          "role": "writing-original-draft",
+          "vocabulary": "credit"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-4797-7524",
+      "authenticated-orcid": false,
+      "given": "Tadeusz",
+      "family": "Sondej",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculty of Electronics, Military University of Technology, 00-908 Warsaw, Poland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        },
+        {
+          "role": "conceptualization",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "funding-acquisition",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "investigation",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "methodology",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "project-administration",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "supervision",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "validation",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "writing-review-editing",
+          "vocabulary": "credit"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3789-8489",
+      "authenticated-orcid": false,
+      "given": "Zenon",
+      "family": "Szczepaniak",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculty of Electronics, Military University of Technology, 00-908 Warsaw, Poland"
+        },
+        {
+          "name": "MediSensonic SA, 52-234 Wrocław, Poland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        },
+        {
+          "role": "conceptualization",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "funding-acquisition",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "investigation",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "methodology",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "supervision",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "validation",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "writing-review-editing",
+          "vocabulary": "credit"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Sensors"
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        6
+      ]
+    ]
+  },
+  "published-print": null,
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        6
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "is-referenced-by-count": 0,
+  "update-to": null,
+  "relation": {}
+}

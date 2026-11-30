@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_0cd9bc62e3f1b730",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2611.26624v1",
+  "access_method": "open_access",
+  "read_at": "2026-11-20T07:54:08Z",
+  "plain_language_takeaway": "让AI反复玩游戏、记下困难，再据此改游戏，能提升部分AI玩家的练习进步，但尚不知道人是否会觉得更好玩。",
+  "problem": "怎样把代理试玩反馈用于可练习精通的游戏设计，而非只修复可玩性问题？",
+  "method": "10个2D/3D浏览器游戏，3轮试玩与改写，每轮10次各60秒活动时间。屏幕观测、推理时暂停游戏；对比只读代码和读取内部状态的固定策略控制器；3种模型设置、每组3次独立10局评价。",
+  "contributions": [
+    "把逐局经验报告接到游戏改写流程。",
+    "同时用初末局差和学习斜率评估修改后游戏。"
+  ],
+  "delta": "此前已有试玩反馈改游戏和按可学习性设计游戏 → 本文加入视觉基础模型的跨局经验与熟练度目标 → 中高设置平均学习增益改善 → 尚未证明人类投入感，组件贡献未隔离。",
+  "evidence": "中档初始/PlayCraft增益17.5/31.5个百分点，高档12.4/34.3；低档斜率1.96/1.95并未提高。每游戏每方法用自身90个结果最大值归一化，尺度依方法而变；没有置信区间或显著性检验，机器人手臂任务可能退步。",
+  "limitations": "人类与代理学习相似是假设，未验证；学得更多不等于更投入或更有趣。仅3次重复；同模型系生成与评价存在适配风险；未做记忆、经验报告、熟练度目标的独立消融。基线信息与控制方式不同。推理停表，未证明实时或成本优势。",
+  "why_read": "保留为AI应用候选，当前证据还不足以支持论文主打的投入感收益，不进入本期推荐。",
+  "sections_to_read": "3.2流程、4.1–4.2设置及归一化、Tables2–3、末尾Limitations。",
+  "reading_minutes": 5,
+  "quality_score": 6.8,
+  "relevance_score": 7.7,
+  "innovation_score": 6.9,
+  "reviewer_notes": "topic: agent_playtesting_game_mastery\npeer_review_status: unreviewed\nversion: arXiv2611.26624v1 2026-11-19\nprimary_contribution: ai_application\nfrontier_delta: visual memory-bearing player reports guide game revision for learning progression; prior playtest-driven revision and learnability objectives already exist.\nFull main methods results quantitative tables qualitative cases conclusion limitations and references appendix check read; no appendix beyond references. Official arxiv identity/date/single-author verified2026-11-20. Below unchanged quality gate7.0; no human engagement inference accepted. AI-frontier newest inspected manuscript, not a claim that rolling window exhausted."
+}

@@ -1,0 +1,12 @@
+{
+  "sources": [],
+  "decisions": [
+    {
+      "paper_id": "p_b11eb3135278f0f4",
+      "source_key": "ncs:2026-11-24:research-sample",
+      "topic": "llm_collective_behavior_cognitive_grounding",
+      "status": "reject",
+      "reason": "After user-authorized Cambridge institutional full-main access, completed review in data/reviews/2026-11-24-cognitive-grounding.json. Quality 7.4, relevance 8.0, innovation 7.3; novelty verdict incremental under the edition's first-three-section gate. Main human comparison is generated from parameters fitted to 11 historical human teams, not raw team order traces; cognitive-load prompt improves six of seven models too, and some inferred decision parameters are weakly identified. Already committed nine-item edition remains unchanged."
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "sources": [
+    {
+      "source_key": "uist:2026:awards",
+      "url": "https://uist.acm.org/2026/awards/",
+      "notes": "18 award titles inspected and CMU author publication list used to activate Contexty, Stickies and Sidekick. Session278187 XR titles revisited as separate direction; whole program remains partial.",
+      "cursor": "Continue after inspected title/sample scopes; retain unreviewed candidates.",
+      "complete": false
+    },
+    {
+      "source_key": "uist:2026:session278187",
+      "url": "https://programs.sigchi.org/uist/2026/program/session/278187",
+      "notes": "Seven XR session title scope revisited. Treellis project and author list do not expose a readable full manuscript after two routes. Retain other session candidates.",
+      "cursor": "Continue after inspected title/sample scopes; retain unreviewed candidates.",
+      "complete": false
+    },
+    {
+      "source_key": "rss:2026:catalog-sample-nov26",
+      "url": "https://roboticsproceedings.org/rss22/",
+      "notes": "Title sample through first47 entries; activated p003 DexImit and p047 feature-free VINS, official identities verified. Not entire catalog screened; July13 conference fallback within180 days.",
+      "cursor": "Continue after inspected title/sample scopes; retain unreviewed candidates.",
+      "complete": false
+    },
+    {
+      "source_key": "nmi:2026:research-fallback-nov26",
+      "url": "https://www.nature.com/natmachintell/research-articles",
+      "notes": "Research directory cookie redirect; indexed journal entries and registered180day fallback used. Confidence paper Sept7 full main/Methods read; SI-only claims excluded.",
+      "cursor": "Continue after inspected title/sample scopes; retain unreviewed candidates.",
+      "complete": false
+    },
+    {
+      "source_key": "nature-sensors:2026:oct29-muse",
+      "url": "https://www.nature.com/articles/s44460-026-00157-6",
+      "notes": "Direct HCI/sensing lane. Authorized existing institutional Chrome full main/Methods read. SI unread and not needed for selected narrow claims. Other journal entries unexhausted.",
+      "cursor": "Continue after inspected title/sample scopes; retain unreviewed candidates.",
+      "complete": false
+    },
+    {
+      "source_key": "nature:659:8141",
+      "url": "https://www.nature.com/nature/volumes/659/issues/8141",
+      "notes": "Independent-domain exploration chosen from official issue TOC. AT2025abao Nov18 author full manuscript/Methods/ExtendedData read. Other issue articles not fully screened.",
+      "cursor": "Continue after inspected title/sample scopes; retain unreviewed candidates.",
+      "complete": false
+    },
+    {
+      "source_key": "arxiv:cs.AI:2026-11-26:latest",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "notes": "Rolling30day2026-10-27 through2026-11-26. Latest first50 titles from displayed248-itemday/1499 overall inspected. KBGD Nov25v1 newest eligible among inspected items. Feed remains partial; qualified slot filled, no90day fallback invoked.",
+      "cursor": "Continue after inspected title/sample scopes; retain unreviewed candidates.",
+      "complete": false
+    },
+    {
+      "source_key": "media:jiqizhixin:2026-11-26",
+      "url": "https://www.jiqizhixin.com/",
+      "notes": "Original-media route homepage inspected; JS/login/membership leads, no complete original article read. Source not exhausted.",
+      "cursor": "Continue after inspected title/sample scopes; retain unreviewed candidates.",
+      "complete": false
+    },
+    {
+      "source_key": "media:qbitai:2026-11-26",
+      "url": "https://www.qbitai.com/",
+      "notes": "Homepage request timeout; no full original read, access gap rather than quality rejection.",
+      "cursor": "Continue after inspected title/sample scopes; retain unreviewed candidates.",
+      "complete": false
+    },
+    {
+      "source_key": "media:aiera:2026-11-26",
+      "url": "https://aiera.com.cn/",
+      "notes": "Visible official news list only throughSep30 outside30day window; no complete eligible original read. Catalog partial.",
+      "cursor": "Continue after inspected title/sample scopes; retain unreviewed candidates.",
+      "complete": false
+    },
+    {
+      "source_key": "focus:2026w48:optical-gap",
+      "url": "https://www.nature.com/articles/s41598-026-78614-y",
+      "notes": "Multispectral health/motion and NIRS queries conducted. NIRS abstract only, author PDF unread; Tricam/EMBC unchanged reader blockers retained. PolyPulseMay25 outside180day journal fallback. No full eligible focus match; no bonus forced. MuSE magnetic is not optical.",
+      "cursor": "Continue after inspected title/sample scopes; retain unreviewed candidates.",
+      "complete": false
+    },
+    {
+      "source_key": "ncomms:2026:health-gap-nov26",
+      "url": "https://www.nature.com/articles/s44488-026-00023-x",
+      "notes": "Visual exposome main/Methods partially inspected, novelty/multiple-testing concerns provisional; no full review or scientific rejection. SleepfoundationNCommsAug3 partial main only, unselected.",
+      "cursor": "Continue after inspected title/sample scopes; retain unreviewed candidates.",
+      "complete": false
+    }
+  ],
+  "decisions": [
+    {
+      "source_key": "uist:2026:awards",
+      "paper_id": "p_67edf9b3cb69ce09",
+      "topic": "See recorded specific review topic",
+      "status": "shortlist",
+      "reason": "Full manuscript inspected and eligible review saved. Selected for Nov26 after semantic diversity and historical deduplication checks.",
+      "retry_after": null
+    },
+    {
+      "source_key": "uist:2026:awards",
+      "paper_id": "p_8c40ddc64b844a84",
+      "topic": "See recorded specific review topic",
+      "status": "shortlist",
+      "reason": "Full manuscript inspected and eligible review saved. Selected for Nov26 after semantic diversity and historical deduplication checks.",
+      "retry_after": null
+    },
+    {
+      "source_key": "uist:2026:awards",
+      "paper_id": "p_2128c21b8b02093c",
+      "topic": "See recorded specific review topic",
+      "status": "shortlist",
+      "reason": "Full manuscript inspected and eligible review saved. Selected for Nov26 after semantic diversity and historical deduplication checks.",
+      "retry_after": null
+    },
+    {
+      "source_key": "rss:2026:catalog-sample-nov26",
+      "paper_id": "p_215e8e47cb01f591",
+      "topic": "See recorded specific review topic",
+      "status": "shortlist",
+      "reason": "Full manuscript inspected and eligible review saved. Selected for Nov26 after semantic diversity and historical deduplication checks.",
+      "retry_after": null
+    },
+    {
+      "source_key": "rss:2026:catalog-sample-nov26",
+      "paper_id": "p_b797f70851b6b15a",
+      "topic": "See recorded specific review topic",
+      "status": "shortlist",
+      "reason": "Full manuscript inspected and eligible review saved. Selected for Nov26 after semantic diversity and historical deduplication checks.",
+      "retry_after": null
+    },
+    {
+      "source_key": "nmi:2026:research-fallback-nov26",
+      "paper_id": "p_529d52b2b36b3020",
+      "topic": "See recorded specific review topic",
+      "status": "shortlist",
+      "reason": "Full manuscript inspected and eligible review saved. Selected for Nov26 after semantic diversity and historical deduplication checks.",
+      "retry_after": null
+    },
+    {
+      "source_key": "nature-sensors:2026:oct29-muse",
+      "paper_id": "p_fcf48b425e47cb1e",
+      "topic": "See recorded specific review topic",
+      "status": "shortlist",
+      "reason": "Full manuscript inspected and eligible review saved. Selected for Nov26 after semantic diversity and historical deduplication checks.",
+      "retry_after": null
+    },
+    {
+      "source_key": "nature:659:8141",
+      "paper_id": "p_8f242c7175a069bf",
+      "topic": "See recorded specific review topic",
+      "status": "shortlist",
+      "reason": "Full manuscript inspected and eligible review saved. Selected for Nov26 after semantic diversity and historical deduplication checks.",
+      "retry_after": null
+    },
+    {
+      "source_key": "arxiv:cs.AI:2026-11-26:latest",
+      "paper_id": "p_24225274d76aadc4",
+      "topic": "See recorded specific review topic",
+      "status": "shortlist",
+      "reason": "Full manuscript inspected and eligible review saved. Selected for Nov26 after semantic diversity and historical deduplication checks.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_f4a852abb00bb3d2",
+      "source_key": "uist:2026:session278187",
+      "topic": "in_situ_parametric_3d_editing",
+      "status": "access_blocked",
+      "reason": "Official project and author publication listing provide no readable full manuscript after two routes; no full review recorded.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_b7e8e84aed194015",
+      "source_key": "uist:2026:awards",
+      "topic": "physical_object_micro_agents",
+      "status": "access_blocked",
+      "reason": "Prior two routes unchanged;22MB author PDF reader blocker retained, not scientific rejection. No redundant retry.",
+      "retry_after": null
+    }
+  ],
+  "candidate_ids_by_section": {
+    "core": [
+      "p_67edf9b3cb69ce09",
+      "p_8c40ddc64b844a84",
+      "p_2128c21b8b02093c"
+    ],
+    "adjacent": [
+      "p_215e8e47cb01f591",
+      "p_b797f70851b6b15a"
+    ],
+    "heavyweight": [
+      "p_529d52b2b36b3020",
+      "p_fcf48b425e47cb1e"
+    ],
+    "serendipity": [
+      "p_8f242c7175a069bf"
+    ],
+    "ai_frontier": [
+      "p_24225274d76aadc4"
+    ]
+  },
+  "remaining_required_gaps": [],
+  "focus_matches": [],
+  "exploration_basis": "Independent Nature issue astronomy; core three different HCI/system problems, adjacent geometry estimation vs demonstration synthesis; heavy AI mechanism and neuromuscular sensing. Last7editions and68 prior recommendations inspected. All sources partial; no exhaustion claim.",
+  "screening_counts": {
+    "completed_full_text_reviews": 9,
+    "scientific_rejections": 0,
+    "selected_by_section": {
+      "core": 3,
+      "adjacent": 2,
+      "heavyweight": 2,
+      "serendipity": 1,
+      "ai_frontier": 1
+    }
+  },
+  "notes": "Counts refer to completed reviews, not all catalog titles. Access-pending and partially read leads remain outside reviews. No elapsed-time stopping rule."
+}

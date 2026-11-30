@@ -1,0 +1,58 @@
+{
+  "DOI": "10.1145/3830398.3830703",
+  "title": [
+    "CapFM: A Foundation Model for Capacitive Touch Sensing"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0009-0003-6005-9055",
+      "authenticated-orcid": false,
+      "given": "Rachel",
+      "family": "Schuchert",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science, ETH Zürich, Zurich, Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9655-9519",
+      "authenticated-orcid": false,
+      "given": "Christian",
+      "family": "Holz",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science, ETH Zürich, Zurich, Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "type": "proceedings-article",
+  "container-title": [
+    "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+  ],
+  "is-referenced-by-count": 0,
+  "update-to": null
+}

@@ -3,20 +3,21 @@
     "timezone": "Europe/London",
     "target_minutes": 30,
     "max_minutes": 35,
-    "max_items": 13,
+    "max_items": 8,
     "lookback_days": 45,
     "min_quality_score": 7.0,
     "enforce_max_minutes": false
   },
   "quotas": {
-    "core_min": 3,
-    "core_max": 4,
+    "core_min": 2,
+    "core_max": 2,
     "adjacent_min": 2,
-    "adjacent_max": 3,
+    "adjacent_max": 2,
     "heavyweight_target": 2,
-    "heavyweight_max": 3,
+    "heavyweight_max": 2,
     "serendipity_min": 1,
-    "serendipity_max": 2,
+    "serendipity_max": 1,
+    "ai_frontier_target": 1,
     "ai_frontier_max": 1
   },
   "diversity": {
@@ -24,8 +25,14 @@
     "max_same_topic_per_brief": 2,
     "heavyweight_preferred_domains": ["ai_robotics", "hci_ubicomp_health"],
     "heavyweight_prefer_distinct_domains": true,
-    "candidate_lookback_fallback_days": 180,
-    "generation_target_minutes": 45
+    "candidate_lookback_fallback_days": 180
+  },
+  "selection_quality": {
+    "strict_from": "2026-11-23",
+    "min_innovation_score": {"core": 7.5, "adjacent": 7.5, "heavyweight": 7.5},
+    "required_novelty_verdict": "substantive",
+    "required_review_fields": ["novelty_verdict", "novelty_evidence"],
+    "instructions": "前三栏只收录能明确说明相对主要既有工作的实质性增量、并有相应证据支持的工作。常规硬件实现、制造/封装优化、已有功能的直接复刻、小幅指标改进或仅替换组件，除非改变了可完成的健康/交互/感知任务并有对照验证，否则标为 incremental 或 unclear，不入选。"
   },
   "ranking": {
     "relevance": 0.35,
@@ -91,6 +98,55 @@
       ]
     }
   },
+  "temporary_focus": [
+    {
+      "id": "optical_health_motion_2026w47_v2",
+      "start_date": "2026-11-16",
+      "end_date": "2026-11-22",
+      "sections": ["core", "adjacent", "heavyweight", "ai_frontier"],
+      "ranking_bonus": 1.5,
+      "required_application_tags": ["health", "motion", "muscle_motion"],
+      "directions": [
+        "多光谱与健康/动作检测结合：须有明确的健康监测、人体活动、动作或康复任务，以及相关测量或验证证据",
+        "光学传感检测肌肉运动：肌肉形变、收缩、机械振动或与肌肉运动有明确对应验证的光学信号"
+      ],
+      "discovery_terms": ["multispectral wearable health monitoring", "multispectral human motion sensing", "multi-wavelength optical physiological sensing", "optical muscle motion sensing", "optical myography", "muscle deformation optical sensor", "多光谱 健康 动作检测", "光学肌肉运动检测"],
+      "reference_article": {"url":"https://mp.weixin.qq.com/s/f3y4wjv5TPgMyz4GRGX4-g", "status":"unread_access_blocked", "note":"用户给出的方向参考；尚未读到正文，不据此臆测标题、公众号或技术机制。"},
+      "instructions": "本周优先多光谱在健康或动作检测中的应用，以及光学肌肉运动检测；两条路线满足其一即可。多光谱健康方向可包含明确验证的生理指标测量，不必强制是肌肉运动；肌肉路线则须说明光学信号与肌肉收缩/形变/运动的验证关系。仅测血氧或血流不能自动冒充肌肉运动检测。纯感光材料、器件制造、集成电路、通用相机校色及无健康/动作任务验证的工程工作不匹配本次临时偏好；只有潜在可穿戴设想不够。读完全文后记录 focus_matches 为当前v2 ID、focus_application 为 health|motion|muscle_motion、focus_reason 说明测量信号→目标指标/动作→验证证据；不能沿用旧版宽泛多光谱标签。优先相关待评候选和目录，并允许本周缺口定向补充检索。保持全文、质量、去重、栏目及具体问题多样性；其他领域不受影响。仅11月16—22日生效，23日起忽略，不学成长期偏好。"
+    },
+    {
+      "id": "iclr2027_high_score_2026w47",
+      "start_date": "2026-11-16",
+      "end_date": "2026-11-22",
+      "sections": ["adjacent"],
+      "ranking_bonus": 1.5,
+      "preferred_section_items": {"adjacent": [1, 2]},
+      "directions": [
+        "查看 ICLR 2027 OpenReview 中已经公开评审结果的高分投稿；可用邻近领域的 1—2 个位置呈现",
+        "在高分候选之间优先选研究问题、方法机制和应用方向不同的论文，避免都落在同一 AI 主题"
+      ],
+      "source_requirements": {
+        "venue": "ICLR 2027",
+        "source": "OpenReview 官方投稿页",
+        "score_rule": "以页面当前可见的正式评审评分为准；优先平均分不低于 7/10 且至少有两份公开正式评审。若评分尺度、评审身份或汇总状态不同，须如实记录，不把非正式评论当作评分。"
+      },
+      "instructions": "本周仅在邻近领域优先挑选 ICLR 2027 已公开评分的高分投稿，目标为 1—2 篇，必要时可占满该栏的两个基础位置；这不是必须填满的配额，也不以此降低全文、质量、去重或栏目多样性标准。必须从 OpenReview 官方页面核验论文版本、当前评分、正式评审数、评审阶段与访问日期，并阅读全文；投稿仍属未同行评审定稿，须在元数据和解读中明确。全文确认后记录 focus_matches 为本 ID、focus_reason 说明 OpenReview 评分证据及论文的具体新意；并记录 openreview_score_snapshot、openreview_review_count、openreview_score_retrieved_at。评分只是本周排序信号，不能代替方法与证据审查；不要把尚无公开评分、仅靠热度或非正式评论的稿件算作高分。该偏好仅11月16—22日生效，23日起完全忽略，不写入长期个人偏好。"
+    },
+    {
+      "id": "optical_health_motion_2026w48_v1",
+      "start_date": "2026-11-23",
+      "end_date": "2026-11-29",
+      "sections": ["core", "adjacent", "heavyweight"],
+      "ranking_bonus": 1.5,
+      "required_application_tags": ["health", "motion", "muscle_motion"],
+      "exclude_implementation_roles": ["hardware_primary"],
+      "directions": [
+        "多光谱用于健康监测、人体动作或康复检测，且有对应的测量或任务验证",
+        "光学传感检测肌肉收缩、形变或运动，且有信号与目标状态的对应验证"
+      ],
+      "instructions": "下周在核心兴趣、邻近领域和重量级内容中继续优先上述两条路线。纯器件、材料、制造、封装、读出电路或通用成像/校色工作不作为本周这三栏的入选项；只有硬件是实现明确健康/动作/康复任务所必需的组成部分，并且论文的主要增量与验证在端到端测量或应用系统上，才可考虑。全文确认后写 focus_matches 为本 ID、focus_application 为 health|motion|muscle_motion、implementation_role 为 hardware_primary|system_method|application_evaluation，并在 focus_reason 中写明信号→目标指标/动作→验证证据。hardware_primary 会被本周前三栏选择器排除。此偏好仅11月23—29日生效，30日起完全忽略，不成为长期个人偏好。"
+    }
+  ],
   "preferences": {
     "real_world_deployment": "high",
     "novel_sensing_modalities": "high",

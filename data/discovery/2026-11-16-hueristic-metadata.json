@@ -1,0 +1,102 @@
+{
+  "DOI": "10.1145/3830398.3830544",
+  "title": [
+    "HueRistic: Optimizing Lighting for Live Video Color Design"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-4939-1087",
+      "authenticated-orcid": false,
+      "given": "Ticha",
+      "family": "Sethapakdi",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "MIT CSAIL, Cambridge, Massachusetts, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8070-4918",
+      "authenticated-orcid": false,
+      "given": "Mackenzie",
+      "family": "Leake",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Adobe Research, San Francisco, California, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6694-3381",
+      "authenticated-orcid": false,
+      "given": "Stephen",
+      "family": "DiVerdi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Adobe Research, San Francisco, California, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        2
+      ]
+    ]
+  },
+  "container-title": [
+    "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+  ],
+  "is-referenced-by-count": 0,
+  "update-to": null,
+  "relation": {},
+  "type": "proceedings-article",
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3830398.3830544",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ]
+}

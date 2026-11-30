@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-27",
+  "timezone": "Europe/London",
+  "status": "skipped",
+  "recorded_at": "2026-11-27T07:29:41.936579+00:00",
+  "reason": "Explicit instruction to skip the 2026-11-27 edition completely; no discovery, generation, publication or backfill.",
+  "thread_title": "每日学术早报 · 2026-11-27",
+  "thread_renamed": true,
+  "discovery_performed": false,
+  "generation_performed": false,
+  "publication_performed": false,
+  "backfill_allowed": false,
+  "next_scheduled_edition": "2026-11-28",
+  "next_edition_target_counts": {
+    "core": 2,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "other": 1,
+    "ai_frontier": 1
+  }
+}

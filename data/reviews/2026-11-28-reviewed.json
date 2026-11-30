@@ -1,0 +1,122 @@
+[
+  {
+    "paper_id": "p_942a725b49c04fc5",
+    "full_text_read": true,
+    "full_text_url": "https://www.nature.com/articles/s41467-026-74380-7",
+    "access_method": "open_access",
+    "read_at": "2026-11-28T07:46:25.021657+00:00",
+    "plain_language_takeaway": "光声成像用多种颜色的光照组织，再听吸光后产生的声波来估计血液含氧。此前研究对肤色造成高估还是低估结论不一；本文用人体数据与物理模型区分两条路径：光谱改变会推高估计，皮肤产生的反射声波伪影会拉低估计。它解释了相反趋势，尚未解决深色皮肤的校正。",
+    "problem": "此前已知光学测量受黑色素影响，光声研究却分别报告过含氧量被高估或低估。仅用肤色乘一个经验系数，可能把另一种误差混进校正。问题是光传播与声波反射各自贡献了多少。",
+    "method": "42名志愿者覆盖六类肤色和白癜风，1人因超声数据缺失排除。作者在手臂血管、肌肉等部位采集多波长光声、普通超声及色度数据，结合光传播模拟；皮肤黑色素吸光后先产生声波，声波再被深处组织反射，常规重建却把它误放成深处组织自身发声。作者按这一传播路径重新计算图像，检验伪影来源。",
+    "contributions": [
+      "用人体测量区分光谱改变与声波反射两种偏差，解释含氧估计随肤色变化不呈单一方向的原因。",
+      "结合局部肤色与光传播模拟，预先计算如何补偿不同波长的光损失；实测显示它只能修正其中一部分偏差。"
+    ],
+    "delta": "2022年人体研究已用肤色经验系数补偿低估，2023年模型、仿体和动物研究又预测高估。本文新增的是覆盖更广肤色和多个部位的人体证据：较低黑色素水平下，短波光被吸收更多导致含氧估计偏高；较高水平下，皮肤声波的反射伪影类似低氧血液的光谱，导致估计偏低。把同一数据重建成类似普通超声的解剖图像，为第二种来源提供了可检验的证据。",
+    "evidence": "主文图3、5显示不同肤色范围的变化趋势不同；校正后，较低黑色素组的桡动脉含氧估计与肤色的显著关系消失，但高黑色素组仍有偏差。图6中按反射模型重建的肌肉结构与普通超声更相似，支持反射解释。这里“关系不显著”不等于准确性已证实：参考是指夹血氧仪，研究没有诱导低氧，也没有动脉血检测作金标准。",
+    "limitations": "只有一种成像设备和健康志愿者；白癜风参与者原本肤色较浅，配对结果不能代表最深肤色。算法把伪影重建成超声图，并未成功分离掉它；跨设备需重算和验证校正表。主文及完整Methods已核读，未核读补充材料，不采纳仅在其中出现的额外部位或稳健性结论。",
+    "why_read": "这是2026年6月17日发表、此前未推荐的论文，作为180天窗口内的相关旧文补充。直接关系到多光谱健康测量的可信度：信号更强不一定测得更真，校色或提高信噪比也不等于消除了生理指标偏差。值得借鉴它怎样用另一个物理成像模型检查信号来源。",
+    "sections_to_read": "图3的非线性趋势、图5校正边界、图6反射来源；Discussion末段与Methods。",
+    "reading_minutes": 7,
+    "quality_score": 8.0,
+    "relevance_score": 9.2,
+    "innovation_score": 8.2,
+    "reviewer_notes": "topic: optical_acoustic_skin_bias_separation\ndomain: hci_ubicomp_health\nresearch_fit: direct\nresearch_connection: 直接评估多波长生理成像的含氧指标偏差、身体部位差异与校正失效，连接光学健康感知与测量验证。\npeer_review_status: peer_reviewed\nnovelty_verdict: substantive\nnovelty_evidence: 有具体新认识：既有经验校正和光学模型已分别得到低估与高估；本文用41名可分析志愿者的多部位光声/超声数据把两种趋势连起来，识别皮肤产生的反射声波在高黑色素水平下占主导。新意在误差机制的区分与验证，不是再次报道肤色有偏差；现有校正仍只解决光学部分。\nfocus_matches: optical_health_motion_2026w48_v1\nfocus_application: health\nimplementation_role: application_evaluation\nfocus_reason: 700–1110nm多波长光声信号→血管/肌肉血红蛋白与含氧估计→41名可分析志愿者、部位色度、共配准超声和光声传播模型验证偏差来源；不是肌肉收缩检测，也不是器件制造。\nFull publisher main and complete Methods read; SI inaccessible via publisher and PMC online readers after two routes, SI-only claims excluded. Public article HTML accessible by ordinary GET with no login or paywall bypass. Closest primary sources inspected: https://pmc.ncbi.nlm.nih.gov/articles/PMC8884230/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10732256/ . Complete9authors DOI date venue Crossref cited-by0/no update-to checked2026-11-28. June17 older unserved163day fallback explicitly disclosed."
+  },
+  {
+    "paper_id": "p_87ce5727ec0d3209",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2602.13579v1",
+    "access_method": "author_copy",
+    "read_at": "2026-11-28T07:46:25.021657+00:00",
+    "plain_language_takeaway": "用人的触觉示范教机器人时，两种手上不同传感器的读数通常对不上。TactAlign不要求人和机器人同时做出逐帧相同的动作，而是从各自示范中寻找手和物体运动相近的片段，学习怎样转换触觉表示，再训练机器人操作。它放宽了数据配对要求，但建立转换时仍需要相同任务的一批机器人示范。",
+    "problem": "把手套的触觉读数直接塞进机器人策略，可能把不同传感器的数值误当成同一种接触。已有跨手迁移可用严格成对数据做对齐；动态接触中收集这种同步数据很难。",
+    "method": "分别压缩手套和机器人指尖的触觉信号，再按指尖位置、物体位置与运动变化寻找近似对应片段，并排除接触状态不同的匹配。把动作相近片段中的人手触觉与机器人触觉视作近似配对，用这些带噪对应学习从人手到机器人触觉表示的转换；转换后的人类数据与机器人数据共同训练动作策略。用于学转换的流模型（逐步把一种表示变为另一种）和动作学习算法本身沿用已有方法。",
+    "contributions": [
+      "在同任务、同物体和相近起止状态的前提下，用运动对应替代严格同步的触觉数据配对。",
+      "检验这种对齐能否支持真实机器人的转动物体、插入和合盖，以及新物体上的操作。"
+    ],
+    "delta": "UniTacHand已能用约10分钟严格配对数据做跨传感器技能迁移。本文放宽为分开采集的示范，通过手与物体的运动找弱对应；所增能力是“不必逐帧配对也能利用人类触觉”，而不是首次从人学操作或首次使用流模型。仍须先有用于对齐的100条机器人和200条人类示范。",
+    "evidence": "单套手套—机械手组合的真实实验，每物体测试10次。主文表II给出三项任务跨物体平均成功率76%、72%、74%，移除对齐后明显下降；但总体汇总表I与逐物体表II的汇总数存在差异，不能混用。拧灯泡的策略只用该任务20条人类示范，10次测试均成功；先前其他任务的机器人数据仍用于传感器对齐，不能叫完全零机器人数据。",
+    "limitations": "只验证一套手套与一套机械手传感器，而且两者都基于磁感应，尚未证明跨到摄像式触觉。建立传感器转换的对齐阶段，需要相同任务、物体及起止状态来建立弱对应；之后迁到灯泡任务才不需要该任务的机器人示范；视觉估计错误会污染配对。对照主要是去触觉或去对齐，未证明优于所有替代对齐方法；10次试验的100%也不能代表稳定部署。",
+    "why_read": "这是2026年7月13日RSS发表、此前未推荐的旧文补充。可以具体讨论一个系统创新边界：现成算法的组合只有在放宽了原先不能满足的数据条件、并用任务表现验证时，才可能形成实质增量。它也清楚暴露了“无严格配对”仍有的条件。",
+    "sections_to_read": "第III-A、III-C节的数据前提；表II、III；附录B–E；对照UniTacHand原始配对要求。",
+    "reading_minutes": 7,
+    "quality_score": 7.7,
+    "relevance_score": 8.6,
+    "innovation_score": 7.8,
+    "reviewer_notes": "topic: weakly_paired_tactile_transfer\npeer_review_status: peer_reviewed\nversion: arXiv2602.13579v1 2026-02-14 author manuscript; formal RSS2026 identity verified\nnovelty_verdict: substantive\nnovelty_evidence: 有具体新能力，条件仍强：UniTacHand已有严格配对的触觉迁移；本文以手—物运动片段作弱对应，使分开采集的同任务示范也能迁移触觉。真实操作与去对齐对照支持这一放宽，但不是新流算法，也未验证任意手套或任意任务都能对齐。\nFull main and central appendices A–E inspected. Primary neighboring https://arxiv.org/abs/2512.21233 inspected. Formal8authors DOI date venue Crossref cited-by1/no update-to checked2026-11-28; July13 138day fallback. TableI avg79 differs from TableII/task prose76/72/74; do not quote overall +59/+51 percentages or count them as relative gains. Force random sample split not independent subjects; not used as universal force accuracy claim."
+  },
+  {
+    "paper_id": "p_2651ba09eca4c963",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2601.04194v1",
+    "access_method": "author_copy",
+    "read_at": "2026-11-28T07:46:25.021657+00:00",
+    "plain_language_takeaway": "给定几个静止的三维模型和“猫踩软垫”这样的文字，CHORD尝试生成从不同方向都能看的三维动作。已有视频模型只给出平面画面，逐帧拟合三维运动又容易扭曲；本文让相邻帧共享分层运动参数，再用视频模型提供的信号反复调整。生成更像样，但每个场景仍需约20小时。",
+    "problem": "物体模型可以制作出来，但多物体接触、形变和协调运动的数据很少。直接从视频生成三维动画，常出现各视角不一致、后半段动作崩坏或物体不动的问题。",
+    "method": "先把输入模型转换为能计算“参数怎样改变画面”的三维表示，再以粗、细两层控制点描述形变；时间上让一段帧共享位移变量，避免每帧单独优化。每轮把当前动画渲染成视频、加上噪声，让已有视频模型估计还原视频的方向，再把这一信号传回三维位移参数。反复优化后得到可从不同角度渲染的动作。",
+    "contributions": [
+      "提出在空间和时间两方面共享参数的运动表示，针对视频模型提供的不稳定监督改善长段运动优化。",
+      "调整从已有视频生成模型提取优化信号的计算方式，并展示多物体动画与少量机器人操作应用。"
+    ],
+    "delta": "SC-GS已有稀疏控制点，用视频模型指导三维动画也已有先例。本文的实质改变是加入粗细空间层级和按时间区间共享的累计运动结构，并配合与视频生成模型一致的优化目标；消融中去掉时间共享会使后段明显失真。不是因为把视频模型、三维表示和规划器接起来就自动算新意。",
+    "evidence": "6个多物体场景、99名参与者的最佳结果选择中，作者分别统计“符合文字要求”和“动作看着真实”的最佳选择票，CHORD得票率为87.71%和87.37%。基线含Animate3D、AnimateAnyMesh与视频重建路线；主要是偏好评价，不能当作物理正确率。分层表示与正则项有视觉消融。机器人部分展示抓取或推动等任务，没有系统成功率，不能据此宣称通用控制能力。",
+    "limitations": "一张H200上每场景约20小时，优化的基本片段仅41帧；较长序列通过接续生成。现有三维几何只能形变，不能凭空产生倒出的水等新物体，也没有完整物理仿真约束。比较只覆盖少量手选场景，部分单物体基线被合并模型后用于多物体任务，外推范围有限。",
+    "why_read": "这是2026年6月CVPR收录、此前未推荐的论文，正式出版日未能确认。值得看的是如何重新组织待学习的运动变量，使已有视频模型能够指导更复杂的三维变化；也适合讨论“看起来符合常识”和“真的满足接触物理”之间的距离。",
+    "sections_to_read": "图3、4的运动表示；图9消融；附录A.1的耗时、A.3的基线改编及C.3失败案例。",
+    "reading_minutes": 7,
+    "quality_score": 7.6,
+    "relevance_score": 8.2,
+    "innovation_score": 8.0,
+    "reviewer_notes": "topic: hierarchical_temporal_4d_motion\npeer_review_status: peer_reviewed\nversion: arXiv2601.04194v1 2026-01-07 author full main and appendices A–E; formal accepted CVPR2026 identity independently verified from CVF June7 catalog and official accepted PDF watermark\nnovelty_verdict: substantive\nnovelty_evidence: 有具体新表示：已有稀疏控制点和视频模型指导的三维优化；本文让粗细空间控制与时间区间累计运动共同约束优化，邻近帧共享变量。去掉时间结构会造成后段失真，支持方法增量；机器人演示和视频偏好尚不能证明物理正确性或通用控制。\nSC-GS primary CVF abstract/method description verified via indexed official CVPR2024 page; direct page403, indexed official text identifies sparse6DoF controls, no first-ever claim. Formal exact day/DOI unavailable, accepted June2026 proceedings and pages32647–32658 verified via https://openaccess.thecvf.com/CVPR2026?day=2026-06-07 . Canonical arXiv ID reused, OpenAlexW7119516649 citations9 checked2026-11-28. No final-only claims; older conference fallback disclosed. Main Table1 best-choice votes are not task success; source AppendixE says5methods but enumerates6 conditions."
+  },
+  {
+    "paper_id": "p_f51795cc0befab27",
+    "full_text_read": true,
+    "full_text_url": "https://www.nature.com/articles/s41586-026-11294-w",
+    "access_method": "open_access",
+    "read_at": "2026-11-28T07:46:25.021657+00:00",
+    "plain_language_takeaway": "普通导体加宽通常更容易通过电流；这篇测的却是极低温下的锂原子流动。作者用光改变两团超流体之间的通道宽度，发现中等宽度损失的能量最少，再加宽反而更耗散。它把通道几何与两种量子耗散机制联系起来，还不是一款低损耗电子器件。",
+    "problem": "窄通道主要允许原子沿通道方向流动，其量子态彼此的相位关系会在局部突然改变，称为相位滑移；加宽后还可能出现横向环流，即涡旋。两者都能耗散有序流动的能量。已有对应理论，但固体杂质和几何缺陷使“仅改变宽度会怎样”难以单独测试。",
+    "method": "把约27万个锂原子冷却到原子可协同流动的超流状态，用可编程光场形成宽约0.9–19.8微米的通道。先让两侧原子数不平衡，随后测原子流动和来回振荡如何衰减；分别用狭窄通道的相位滑移模型、宽通道的涡旋模型拟合，并另用振荡极值估计剩余能量。",
+    "contributions": [
+      "在同一个近乎无缺陷的原子实验中连续改变通道几何，分别检验窄、宽两端的耗散规律。",
+      "不预设具体耗散机制的能量分析，也显示一维到二维过渡附近存在损耗最低点。"
+    ],
+    "delta": "相位滑移和涡旋造成阻力都不是新理论。本文新增的是可控宽度扫描的实验证据：两端分别符合已有模型，而约4微米附近能量保留最多。尤其关键的是，最低损耗还出现在不依赖这两个机制模型的能量分析中，不能简单归因于挑选某个拟合公式。",
+    "evidence": "图2、3检验两个宽度区域各自的拟合与标度，超出对应范围时拟合变差。图4从原子数振荡极值平方估计剩余能量；每点通常4–5次测量，模拟估计该能量指标的典型正偏差约0.5%、统计误差小于2%。观察支持非单调损耗；“过渡处两种机制都受抑制”仍是结合模型的解释，没有直接拍到每次相位滑移或涡旋事件。",
+    "limitations": "“阻力”是中性原子输运的等效量，不是金属导线电阻。中间过渡区尚无完整微观模型；宽度约0.5微米的系统不确定度和局部温度影响拟合，最窄模型仍有系统残差。结论来自特定低温、几何和相互作用条件，不能直接推到日常流体或芯片。",
+    "why_read": "这是一道独立的物理问题：增加通道空间不总能减小能量损失。值得借鉴的是先隔离几何变量，再用较少模型假设的测量检查反直觉现象。",
+    "sections_to_read": "图1的两种耗散机制、图4的能量分析；Methods中系统误差和标度失效的检查。",
+    "reading_minutes": 6,
+    "quality_score": 8.1,
+    "relevance_score": 6.5,
+    "innovation_score": 8.1,
+    "reviewer_notes": "topic: dimensional_crossover_superfluid_dissipation\npeer_review_status: peer_reviewed\nnovelty_verdict: substantive\nnovelty_evidence: 有具体新现象：相位滑移与涡旋理论早已存在，本文在同一可调无缺陷原子通道中测出从一维到二维过渡时损耗先降后升，并用振荡能量分析独立检查最低点。新意在几何隔离下的实验发现，不是发明新的导体；中间机制仍待更完整理论。\nFull publisher main and complete Methods read including systematics, independent width fits and energy-error simulation; central Fig4 analysis fully in main Methods. Unread SI data/kinetic refinements not used. Closest primary theoretical precedent cited: Nakagawa & Kogan 2024 finite-width vortex model, DOI10.1088/1361-6668/ad3d11; prior phase-slip models not claimed new. Complete10authors DOI date venue Crossref cited-by0/no update-to checked2026-11-28. Independent physics route; no research relevance forced."
+  },
+  {
+    "paper_id": "p_0991571b60da8eff",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2611.34751v1",
+    "access_method": "author_copy",
+    "read_at": "2026-11-28T07:46:25.021657+00:00",
+    "plain_language_takeaway": "让语言模型先读一条解题规律，究竟是让它更会推理，还是省下重复计算？本文把规律、例题和无关文字做成同样长度，再用新设计的概率题测试。结果表明，正确规律常帮助模型在预算内完成；模型有时能从例题归纳规律，但也会写出看似合理、实际害人的规则。",
+    "problem": "“给模型知识就会变强”和“模型发现了新理论”很难核验：可能只是多给了文字，或者模型背过已有定理。需要把文本长度、解题预算和记忆污染分开测。",
+    "method": "作者比较同长度的人工正确规律、无关文字、通用提示、例题，以及模型从训练题自行归纳的规则。另设计三类带隐藏规律的概率过程：环上彩色珠子的三位置重排（F1）、受邻居影响的两珠交换（F2）、粒子碰撞消失或转化时的累计代价（F3）。约两成测试题刻意不满足规律的条件，用来检查模型会不会仍硬套公式；归纳模型必须先运行代码探索，再写规则，最后交给另一个固定解题模型测试。",
+    "contributions": [
+      "用长度相同的对照区分“提供正确规律”的价值与增加上下文的价值。",
+      "把归纳质量落到新题上的准确率与计算量，并展示“形式像对、但缺适用条件”的具体失败。"
+    ],
+    "delta": "Step-Back等既有工作已用抽象原则帮助解题，本文并非首次让模型总结规律。新意在更可检验的实验：人工设计未发表的规律、加入不适用的题，测归纳规则实际恢复了人工规则多少收益；由此分开“想到了某种形式”“知道什么时候能用”和“真的帮另一个模型答对”。",
+    "evidence": "在等待随机序列中特定模式出现的经典概率题、Qwen3-14B及1.2万词元预算（模型可输出的文本片段数量）下，正确规律使一次作答准确率从37%到83%，正确答案的中位输出从1.02万到6300词元，同长例题无同样收益。更长预算的第一类自设概率题（论文记作F1）中，已完成的作答各条件正确率98–100%，差别主要是能否在达到输出上限、被截断前给出答案。强归纳模型在F1恢复人工规则约60%的收益，第二类F2几乎为零；第三类F3平均约48%，且不胜通用提示。收益恢复比例＝（归纳规则准确率－无规则准确率）÷（人工规则准确率－无规则准确率），只算非陷阱新题；60%不是正确率。",
+    "limitations": "未同行评审，读的是2026-11-25的v1。仅少数合成题族、主要同一模型家族，每种归纳只重复3次，某次错误规则会大幅拉低成绩。新题仍沿用教科书证明工具，不能彻底排除方法层面的记忆；经典题还有8/160与训练题换符号重复。预注册原文和完整题目需向作者索取，本次未独立审计；没有证明一般科学发现能力。",
+    "why_read": "适合关注AI是否真正学到可复用方法：好的检查不是让另一个模型夸规则“有道理”，而是看它是否在新题和反例上确实有用，以及节省的是计算还是提高了可达能力。",
+    "sections_to_read": "表2与F2失败例；第6节计算预算分析；附录B–F的题目验证、提示词和评判限制。",
+    "reading_minutes": 6,
+    "quality_score": 7.8,
+    "relevance_score": 8.5,
+    "innovation_score": 7.8,
+    "reviewer_notes": "topic: theory_induction_compute_savings\npeer_review_status: unreviewed\nversion: arXiv2611.34751v1 2026-11-25\nprimary_contribution: ai_method\nfrontier_delta: 长度和预算受控的隐藏规律实验把理论归纳是否帮忙分解为新题收益恢复、适用条件与计算节省，揭示会写形式但不会确定参数的失败；不是首创原则提示或通用科学发现系统。\nnovelty_verdict: substantive\nnovelty_evidence: 有具体新检验思路：抽象原则提示已有先例；本文用新设计的隐藏规律、同长对照和不适用陷阱，降低背过原规律的可能，并区分“归纳到可用规律”和“只省计算”。三类自设题上归纳收益不同、错误规则甚至有害，说明该诊断能区分不同能力，但题族很少，尚无广泛外推证据。\nFull HTML main and central appendices A–F read. Official2authors/date/v1 verified; no acceptance notice, treated unreviewed. Primary neighboring https://arxiv.org/abs/2310.06117 inspected. OpenAlexW7240038537 citations0 checked2026-11-28. Preregistration documents not publicly inspected; reported by authors only. Newest eligible in screened distinct-question frontier shortlist, Oct29–Nov28 window; newer media-derived report access remains pending, memory-heavy items deferred for seven-edition rotation."
+  }
+]

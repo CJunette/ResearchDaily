@@ -1,0 +1,1264 @@
+{
+  "attribution": {
+    "title": [
+      "Attribution Gradients: Incrementally Unfolding Citations for Critical Examination of Attributed AI Answers"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-9620-1533",
+        "authenticated-orcid": false,
+        "given": "Hita",
+        "family": "Kambhamettu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Pennsylvania, Philadelphia, PA, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0006-4827-8505",
+        "authenticated-orcid": false,
+        "given": "Alyssa",
+        "family": "Hwang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Pennsylvania, Philadelphia, PA, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9685-3961",
+        "authenticated-orcid": false,
+        "given": "Philippe",
+        "family": "Laban",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Microsoft Research, New York, NY, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1523-3347",
+        "authenticated-orcid": false,
+        "given": "Andrew",
+        "family": "Head",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Pennsylvania, Philadelphia, PA, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "DOI": "10.1145/3830398.3830624",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          11
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          11
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          2
+        ]
+      ]
+    },
+    "container-title": [
+      "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+    ],
+    "type": "proceedings-article",
+    "is-referenced-by-count": 0,
+    "relation": null,
+    "update-to": null,
+    "link": [
+      {
+        "URL": "https://dl.acm.org/doi/pdf/10.1145/3830398.3830624",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ]
+  },
+  "xhinges": {
+    "title": [
+      "X-Hinges: 3D Printing Self-Sensing Compliant Mechanisms for Continuous and Multi-DOF Motion Sensing"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0007-7191-0326",
+        "authenticated-orcid": false,
+        "given": "Xiang",
+        "family": "Chang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "MIT CSAIL, Cambridge, USA and Tianjin University, Tianjin, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0004-8163-0385",
+        "authenticated-orcid": false,
+        "given": "Haiyang",
+        "family": "Yan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Tianjin University, Tianjin, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7743-7807",
+        "authenticated-orcid": false,
+        "given": "Stefanie",
+        "family": "Mueller",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "MIT CSAIL, Cambridge, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8864-2061",
+        "authenticated-orcid": false,
+        "given": "Jiaji",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "MIT CSAIL, Cambridge, USA and Zhejiang University, Hangzhou, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "DOI": "10.1145/3830398.3830598",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          11
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          11
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          2
+        ]
+      ]
+    },
+    "container-title": [
+      "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+    ],
+    "type": "proceedings-article",
+    "is-referenced-by-count": 0,
+    "relation": {},
+    "update-to": null
+  },
+  "collascope": {
+    "title": [
+      "Collascope: Supporting Serendipitous Asset Exploration for Collage-Based Storytelling"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-4669-4872",
+        "authenticated-orcid": false,
+        "given": "Jiayi",
+        "family": "Zhou",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "The Hong Kong University of Science and Technology, Hong Kong SAR, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0002-9932-9860",
+        "authenticated-orcid": false,
+        "given": "Longji",
+        "family": "Huang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "The Hong Kong University of Science and Technology (GZ), Guangzhou, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3503-5791",
+        "authenticated-orcid": false,
+        "given": "Lvmin",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Stanford University, Stanford, CA, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0468-4043",
+        "authenticated-orcid": false,
+        "given": "Yun",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Microsoft Research, Hong Kong SAR, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5374-6330",
+        "authenticated-orcid": false,
+        "given": "Zeyu",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "The Hong Kong University of Science and Technology (GZ), Guangzhou, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8996-7327",
+        "authenticated-orcid": false,
+        "given": "Maneesh",
+        "family": "Agrawala",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Stanford University, Stanford, CA, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3344-9694",
+        "authenticated-orcid": false,
+        "given": "Huamin",
+        "family": "Qu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "The Hong Kong University of Science and Technology, Hong Kong SAR, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1004-7753",
+        "authenticated-orcid": false,
+        "given": "Anyi",
+        "family": "Rao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "The Hong Kong University of Science and Technology, Hong Kong SAR, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "DOI": "10.1145/3830398.3830573",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          11
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          11
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          2
+        ]
+      ]
+    },
+    "container-title": [
+      "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+    ],
+    "type": "proceedings-article",
+    "is-referenced-by-count": 0,
+    "relation": {},
+    "update-to": null,
+    "link": [
+      {
+        "URL": "https://dl.acm.org/doi/pdf/10.1145/3830398.3830573",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ]
+  },
+  "bloodflow": {
+    "title": [
+      "Optimal closed-loop feedback control of blood flow after spinal cord injury with norepinephrine"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-7144-6347",
+        "authenticated-orcid": false,
+        "given": "Denis",
+        "family": "Routkevitch",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0635-0629",
+        "authenticated-orcid": false,
+        "given": "Patrick",
+        "family": "Kramer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4163-2915",
+        "authenticated-orcid": false,
+        "given": "Angelica F.",
+        "family": "Lopez",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Claire",
+        "family": "Hao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Emily C.",
+        "family": "Baca",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zoe",
+        "family": "Soulé",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0003-7290-130X",
+        "authenticated-orcid": false,
+        "given": "Nicholas",
+        "family": "Kats",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Carly",
+        "family": "Weber-Levine",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kelly",
+        "family": "Jiang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "A. Daniel",
+        "family": "Davidar",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Vikas N.",
+        "family": "Vattipally",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Meghana",
+        "family": "Bhimreddy",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Arjun K.",
+        "family": "Menta",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3061-7338",
+        "authenticated-orcid": false,
+        "given": "Ritvik R.",
+        "family": "Jillala",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0002-3231-2896",
+        "authenticated-orcid": false,
+        "given": "Ben",
+        "family": "Bykov",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Noah",
+        "family": "Lu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mitchell",
+        "family": "Pelline",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4182-5773",
+        "authenticated-orcid": false,
+        "given": "Ryan",
+        "family": "Bohluli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Neil A.",
+        "family": "Babu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Patrick",
+        "family": "Myers",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Max J.",
+        "family": "Kerensky",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrew M.",
+        "family": "Hersh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kimberly",
+        "family": "Ashayeri",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Constantin",
+        "family": "Smit",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0206-5230",
+        "authenticated-orcid": false,
+        "given": "Amir",
+        "family": "Manbachi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sridevi V.",
+        "family": "Sarma",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5355-2683",
+        "authenticated-orcid": false,
+        "given": "Nicholas",
+        "family": "Theodore",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9981-9395",
+        "authenticated-orcid": false,
+        "given": "Nitish V.",
+        "family": "Thakor",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "DOI": "10.1038/s41551-026-01777-6",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          29
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          29
+        ]
+      ]
+    },
+    "published-print": null,
+    "container-title": [
+      "Nature Biomedical Engineering"
+    ],
+    "type": "journal-article",
+    "is-referenced-by-count": 0,
+    "relation": {},
+    "update-to": null
+  },
+  "tecobot": {
+    "title": [
+      "Tensegrity continuum robots enable task-adaptive morphologies for cooperative behaviours"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-1874-5062",
+        "authenticated-orcid": false,
+        "given": "Mahmud Hasan",
+        "family": "Saikot",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sydney",
+        "family": "Spiegel",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sudheera Akalanka",
+        "family": "Kariyawasam",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrew",
+        "family": "Stefka",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Josh",
+        "family": "Chrisler",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0305-2597",
+        "authenticated-orcid": false,
+        "given": "Jianguo",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "DOI": "10.1038/s42256-026-01335-4",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          11
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          11
+        ]
+      ]
+    },
+    "published-print": null,
+    "container-title": [
+      "Nature Machine Intelligence"
+    ],
+    "type": "journal-article",
+    "is-referenced-by-count": 0,
+    "relation": {},
+    "update-to": null,
+    "link": [
+      {
+        "URL": "https://www.nature.com/articles/s42256-026-01335-4.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s42256-026-01335-4",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s42256-026-01335-4.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ]
+  },
+  "tactic": {
+    "title": [
+      "TACTIC: Tactile and Vision Conditioned Contact-Centric Control for Whole-Arm Manipulation"
+    ],
+    "author": [
+      {
+        "given": "Rishabh",
+        "family": "Madan",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Angchen",
+        "family": "Xie",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Samantha",
+        "family": "Saak",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andres",
+        "family": "Blanco",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dohyeok",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sarah",
+        "family": "Brown",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yunting",
+        "family": "Yan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mark",
+        "family": "Zolotas",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jose",
+        "family": "Barreiros",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tapomayukh",
+        "family": "Bhattacharjee",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "DOI": "10.15607/rss.2026.xxii.060",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          13
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          13
+        ]
+      ]
+    },
+    "published-print": null,
+    "container-title": [
+      "Robotics: Science and Systems XXII"
+    ],
+    "type": "proceedings-article",
+    "is-referenced-by-count": 0,
+    "update-to": null
+  },
+  "geo": {
+    "title": [
+      "Stone and water governed early human settlement of the desert"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-3784-0236",
+        "authenticated-orcid": false,
+        "given": "Rudolf W.",
+        "family": "Dellmour",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9200-8469",
+        "authenticated-orcid": false,
+        "given": "Emily",
+        "family": "Coco",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Osama",
+        "family": "Samawi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mohammed",
+        "family": "Al Kindi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ali",
+        "family": "Al Mahrooqi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6084-8420",
+        "authenticated-orcid": false,
+        "given": "Michelle R.",
+        "family": "Bebber",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Metin I.",
+        "family": "Eren",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4471-6655",
+        "authenticated-orcid": false,
+        "given": "Mathias",
+        "family": "Harzhauser",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8112-9428",
+        "authenticated-orcid": false,
+        "given": "Roman",
+        "family": "Garba",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0006-7064",
+        "authenticated-orcid": false,
+        "given": "Jeffrey I.",
+        "family": "Rose",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "DOI": "10.1038/s41586-026-11180-5",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          28
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          28
+        ]
+      ]
+    },
+    "published-print": null,
+    "container-title": [
+      "Nature"
+    ],
+    "type": "journal-article",
+    "is-referenced-by-count": 0,
+    "update-to": null
+  }
+}

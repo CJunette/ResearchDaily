@@ -1,0 +1,60 @@
+[
+  {
+    "title": "ArtScape: Detecting, Characterizing, and Interactively Exploring Urban Art at Scale Using Vision Language Models",
+    "authors": [
+      "Lucy Jiang",
+      "Jared Hwang",
+      "Jon E. Froehlich"
+    ],
+    "publication_year": 2026,
+    "venue": "ACM UIST 2026",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830557",
+    "source_url": "https://doi.org/10.1145/3830398.3830557",
+    "source_name": "Official venue/publisher; Crossref",
+    "track": "hci_ubicomp_sensing",
+    "citations": 1,
+    "citation_source": "Crossref",
+    "citation_checked_at": "2026-11-14"
+  },
+  {
+    "title": "CapFM: A Foundation Model for Capacitive Touch Sensing",
+    "authors": [
+      "Rachel Schuchert",
+      "Christian Holz"
+    ],
+    "publication_year": 2026,
+    "venue": "ACM UIST 2026",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830703",
+    "source_url": "https://doi.org/10.1145/3830398.3830703",
+    "source_name": "Official venue/publisher; Crossref",
+    "track": "hci_ubicomp_sensing",
+    "citations": 0,
+    "citation_source": "Crossref",
+    "citation_checked_at": "2026-11-14"
+  },
+  {
+    "title": "Multimodal cell foundation models require synergistic integration beyond alignment",
+    "authors": [
+      "Till Richter",
+      "Eric Zimmermann",
+      "James Hall",
+      "Fabian J. Theis",
+      "Srivatsan Raghavan",
+      "Peter S. Winter",
+      "Ava P. Amini",
+      "Lorin Crawford"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature Machine Intelligence",
+    "work_type": "journal-article",
+    "doi": "10.1038/s42256-026-01328-3",
+    "source_url": "https://doi.org/10.1038/s42256-026-01328-3",
+    "source_name": "Official venue/publisher; Crossref",
+    "track": "broad_impact",
+    "citations": 0,
+    "citation_source": "Crossref",
+    "citation_checked_at": "2026-11-14"
+  }
+]

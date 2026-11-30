@@ -1,0 +1,70 @@
+{
+  "DOI": "10.1038/s44434-026-00007-z",
+  "title": [
+    "Sublethal costs of infection reduce performance of collective tasks in social insects: a modelling study"
+  ],
+  "author": [
+    {
+      "given": "Supraja",
+      "family": "Rajagopal",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Takao",
+      "family": "Sasaki",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Richard J.",
+      "family": "Hall",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "npj Entomology"
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        5
+      ]
+    ]
+  },
+  "published-print": null,
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        5
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "is-referenced-by-count": 0,
+  "update-to": null,
+  "relation": {}
+}

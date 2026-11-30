@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research Daily · 2026-11-16</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700;900&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../styles.css"><style>.paper-section.ai-frontier{--accent:#126871}</style></head>
+<body><header class="masthead"><a class="brand" href="../"><span class="brand-mark">RD</span><span><strong>RESEARCH DAILY</strong><small>FULL-TEXT REVIEWED</small></span></a><div class="issue"><a class="archive-link" href="../">综合目录</a>&nbsp;&nbsp;·&nbsp;&nbsp;2026-11-16</div></header>
+<main><section class="hero archive-hero"><div class="hero-copy"><p class="eyebrow">PERMANENT DAILY EDITION</p><h1>2026-11-16<br><em>学术早报</em></h1><p class="dek">共 9 篇，建议阅读 55 分钟。此页面按日期永久保存，后续早报不会覆盖本期内容。</p><div class="hero-actions"><a class="primary" href="#core">开始阅读 <span>↓</span></a><a class="ghost archive-button" href="../">查看全部日期</a></div></div><aside class="reading-map"><div class="map-head"><span>ARCHIVED EDITION</span><strong>55<span>MIN</span></strong></div><p class="archive-count">9 篇全文核验论文<br>推荐记录已写入永久去重账本</p></aside></section>
+<section class="priority"><div class="priority-label"><span>IF YOU ONLY READ TWO</span><b>只读两篇</b></div><a href="#paper-p_6b0aeecc32f8d99e"><span>01</span><strong>同一小块芯片能先后拍紫外、可见和近红外图像，再把各层合起来；特别之处在低漏电读出电路，目前演示还不是同时分辨多个波段的实用相机。</strong><i>7 min ↗</i></a><a href="#paper-p_3687680d6a293ab6"><span>02</span><strong>手机相机旁的小型多光谱传感器，不必算完白平衡就被丢到一边；让它参与整个校色过程，能在合成测试里明显减少色偏，实机效果还待验证。</strong><i>6 min ↗</i></a></section><section class="paper-section core" id="core"><header class="section-head"><div><span class="section-no">01</span><p>PRIMARY SIGNAL</p></div><h2>核心兴趣</h2><p>已收录 3 篇 / 目标 3–4 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_0b25b900cb0e262c">
+          <div class="paper-index">01</div>
+          <div class="paper-main">
+            <div class="meta"><span>Advanced Intelligent Systems 8(2), 2026; topic revisit, first online 2025-09-02 · 2026</span><span>6 MIN</span><span>Crossref is-referenced-by-count (not global total) 引用 8 · 2026-11-16</span></div>
+            <h3>Optical Fiber‐Based Versatile Wearable Force Myography System: Application to Human–Robot Interaction</h3>
+            <p class="authors">Chongyoung Chung、Heeju Mun、Seyed Farokh Atashzar、Ki‐Uk Kyung</p>
+            
+            <div class="plain"><small>说人话</small><p>把光纤织进袖套，肌肉鼓起时会改变它旁边软材料的接触面积，让漏光多少变成手势信号；换个人仍明显掉准，日常佩戴还需验证。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>前臂肌肉的细小表面形变可用于控制设备，但低力范围的压力传感需要兼顾灵敏度、耐反复受压和紧凑佩戴。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>将250微米塑料光纤固定弯绕，令上方聚合物接触导致漏光，优化弯曲半径和绕次数。用负载传感器标定、1万次加载测试，再把4通道装进袖套，经蓝牙送到笔记本，以个体LSTM识别12手势，并用相机角度作连续估计参考。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把可变接触面积与固定光纤几何分开，减少直接反复拉弯光纤的负担。</p></li><li><span>02</span><p>给出袖套集成、力标定、手势识别及机器人手控制的完整受控验证。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>同组2024年的编织光纤概念验证已存在，光损耗原理不是首创；本篇细化几何优化、耐久与无线系统。5名参与者个体模型平均87.67%，两名新参与者降到70.83%，表明增量在器件和系统实现，而非已经获得通用肌肉解码。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>1万次受压输出变化小于3.18%；加载卸载滞后约3.6%—8.17%。负载标定相关约96.32%。个体模型训练每手势5次、独立测试10次，但前臂放在支架上。相机参考的整体开合角度RMSE约5.6度，单独食指约11.1度；不能当作所有关节精确重建。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>7名健康参与者，缺少长期佩戴、跨日重新穿戴及截肢人群验证；运动伪迹被支架减轻。约35毫秒延迟是计算和蓝牙的估计分解。汗液演示不是全面防水测试，进水可能改变光学接触。附加LSTM结构和汗液视频未独立核读，因此不据此推断日常鲁棒性。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>直接对应本周光学肌肉运动检测：实际测量的是肌肉表面形变产生的接触力，光在光纤中传播；可对照将光打入组织的近红外肌肉检测路线。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图2看接触漏光与几何优化；图3看力标定和耐久；图4—5看个体与跨人结果、相机角度验证。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500537" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500537" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>直接对应本周光学肌肉运动检测：实际测量的是肌肉表面形变产生的接触力，光在光纤中传播；可对照将光打入组织的近红外肌肉检测路线。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_78b6ed9582e760de">
+          <div class="paper-index">02</div>
+          <div class="paper-main">
+            <div class="meta"><span>Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology · 2026</span><span>6 MIN</span><span>Crossref is-referenced-by-count (not global total) 引用 1 · 2026-11-16</span></div>
+            <h3>Micro-Edits: Computational Support for Fine-Scale Edits in Film</h3>
+            <p class="authors">Nhan (Nathan) Tran、Hijung Valentina Shin、Abe Davis、Mackenzie Leake</p>
+            
+            <div class="plain"><small>说人话</small><p>剪片时想让停顿更长、早点看到听者反应，不必逐帧拖动轨道；这套工具先找可调整的片段，再让剪辑者挑，但实际编辑总时间没有缩短。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>对白粗剪已决定用哪些镜头，但调整几帧、将画面与声音的切换分开仍需反复查找，不同叙事目的也没有唯一正确剪法。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>先观察6名有经验的剪辑者，把音频、画面的切点分别表示为时间变量，用说话检测限制两者可分离的窗口，再提供节奏热键、角色出镜优化、动作衔接建议和反应镜头浏览。以47名在线观众及两轮共16名编辑者评估，第二轮9份有效操作日志。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把节奏与注意力目标转成可独立控制的时间变量及局部约束。</p></li><li><span>02</span><p>同一同步窗口既缩小模型搜索范围，也让人按剪辑理由比较多个建议。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>已有访谈剪辑工具能寻找合适切点；本文支持多人对白中画面、声音分别切换，并按角色、动作及反应展示方案。平均操作率从4.9降至1.4次/分钟；加入反应镜头探索后总用时从11.4增至13.1分钟，不能写成剪得更快。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>在线观众认为窗口内优化比固定窗口外偏移更自然，平均5.27对3.10/7；仍有32.4%报告同步问题。排除面部跟踪失败的Soup Spoon场景才降至19.9%，所以不是感知安全保证。9名有日志的编辑者操作率均降低，符号检验p=.004；这是操作代理指标，缺少成片质量盲评。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>短对白任务和小规模年轻参与者；上游跟踪失败会传入窗口。手动条件没有等量反应镜头浏览任务，操作率和时长受任务改变影响。约5分钟素材还需约5分钟离线预处理，未计入交互时间。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>核心价值是从专家工作中拆出可计算约束，再设计人能理解的选择空间，可借鉴到连续参数编辑任务。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图1、图4与第4—5节看核心表示；表2和第6.1节看效率及失败边界；附录B看预处理成本。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://arxiv.org/html/2610.40653v1" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2610.40653v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>核心价值是从专家工作中拆出可计算约束，再设计人能理解的选择空间，可借鉴到连续参数编辑任务。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_8149ea39762b1da1">
+          <div class="paper-index">03</div>
+          <div class="paper-main">
+            <div class="meta"><span>UIST 2026 · 2026</span><span>5 MIN</span><span>Crossref is-referenced-by-count (not global total) 引用 0 · 2026-11-16</span></div>
+            <h3>HueRistic: Optimizing Lighting for Live Video Color Design</h3>
+            <p class="authors">Ticha Sethapakdi、Mackenzie Leake、Stephen DiVerdi</p>
+            
+            <div class="plain"><small>说人话</small><p>想让直播画面的颜色更协调，可以先让相机量出每盏灯的作用，再由软件提供可预览的配光方案；它能帮助探索，但没有证明自动方案更好看。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>直播灯光会同时受灯色、物体反射、阴影和相机设置影响，手动试色难以预知整幅画面的变化。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>固定相机和场景，用熄灯基准及各灯的红绿蓝标定图建立可叠加的颜色预测模型；通过控制LED点亮数量改善线性。用数值优化搜索目标颜色与色彩协调方案，设计图库供人选择。评估100个随机灯光配置、优化成本及6人的配光任务。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把颜色目标转成实际灯具控制，并在操作前预测整幅画面的变化。</p></li><li><span>02</span><p>结合自动图库和手动调整，让用户比较不同配光方案而非只接收一个最优答案。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>已有灯光传输模型和颜色协调目标；本文把二者接到直播物理灯具与可浏览界面。预测颜色的平均CIELAB误差为3.34；优化比随机配置降低既定色彩代价，但代价降低并不等于观众觉得更美。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>100个随机配置预测误差均值3.34、标准差0.72、最差5.74；255个优化与200个随机配置比较支持优化目标可控。6人交叉体验手动、色彩协调和目标色模式，5人认为发现新设计；样本和主观报告只支持探索性可用性。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>改变相机曝光、白平衡或场景几何需重新标定；实际材料和灯光色域限制目标可达性。实验以静态场景和小样本为主，色彩协调规则不保证面部照明或普遍审美。优化存在局部最优和灯具离散控制限制。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>可借鉴的是把物理系统先标定为快速预测器，再让人通过候选图库探索连续参数；它解决配光搜索，区别于本期对白剪辑的时间约束。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>System Design的标定与优化；Technical Evaluation误差；User Evaluation及Discussion的人工配光偏好。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1145/3830398.3830544" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://tichaesque.github.io/hueristic.github.io/" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>可借鉴的是把物理系统先标定为快速预测器，再让人通过候选图库探索连续参数；它解决配光搜索，区别于本期对白剪辑的时间约束。</p></aside>
+        </article></section><section class="paper-section adjacent" id="adjacent"><header class="section-head"><div><span class="section-no">02</span><p>ADJACENT FIELD</p></div><h2>邻近领域</h2><p>已收录 2 篇 / 目标 2–3 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_3687680d6a293ab6">
+          <div class="paper-index">04</div>
+          <div class="paper-main">
+            <div class="meta"><span>CVPR 2026, June 2026 proceedings; preprint first posted 2025-12-09 · 2026</span><span>6 MIN</span><span>暂无可核验引用指标</span></div>
+            <h3>Leveraging Multispectral Sensors for Color Correction in Mobile Cameras</h3>
+            <p class="authors">Luca Cogo、Marco Buzzelli、Simone Bianco、Javier Vazquez-Corral、Raimondo Schettini</p>
+            
+            <div class="plain"><small>说人话</small><p>手机相机旁的小型多光谱传感器，不必算完白平衡就被丢到一边；让它参与整个校色过程，能在合成测试里明显减少色偏，实机效果还待验证。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>RGB三通道难分清照明和物体反射造成的颜色变化；多光谱信息常只用于估计照明，后续颜色变换仍沿用固定管线。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>把512×512的RGB图与64×64、15波段的辅助图输入同一校色网络，直接输出标准照明下的XYZ颜色。以两类既有网络实现，使用1,144个高光谱反射场景和102种照明合成训练测试，按场景划分，并分别训练7种RGB相机模型。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把多光谱特征保留到最终颜色变换，而非只替代白平衡估计。</p></li><li><span>02</span><p>构建按场景划分的双传感器模拟数据，并检查几何错位、曝光变化和移除多光谱的效果。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>WACV2024的Beyond RGB等已研究手机多光谱辅助，本文不是发明多光谱手机硬件。改变是端到端颜色映射；同一LPIENet骨干加多光谱后，手机模型平均ΔE00由3.29降至1.66，约减半。传统管线对照还同时改变了训练目标，不能把全部优势都归于额外波段。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>同骨干移除多光谱的消融直接支持光谱输入有用；两类网络、多个相机响应及曝光与错位实验增强可信度。116,688组是每种相机的合成组合，不是真实手机拍摄数量；错位来自真实配对数据估出的变换，再应用于合成图像。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>每种RGB相机单独训练，未证明跨新相机零样本泛化。未见真实双传感器端到端校色评测，也未核验补充材料的运行开销，因此不承诺手机实时性能。隐式输出缺少可解释的照明和反射中间量；低亮度会压低ΔE00，作者另用重现误差评估曝光。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>对应本周多光谱方向的算法与应用端：额外传感数据应该在哪一步进入处理管线，以及怎样用同骨干消融证明不是单纯换大网络。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图2—3看数据流与数据生成；表3看多光谱真实增量；表4和Limitations看曝光与部署边界。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2512.08441" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2512.08441v2" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>ADJACENT FIELD</span><p>对应本周多光谱方向的算法与应用端：额外传感数据应该在哪一步进入处理管线，以及怎样用同骨干消融证明不是单纯换大网络。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_6468b3c4413068bc">
+          <div class="paper-index">05</div>
+          <div class="paper-main">
+            <div class="meta"><span>Robotics: Science and Systems 2026 (2026-07-13) · 2026</span><span>6 MIN</span><span>Crossref is-referenced-by-count (not global total) 引用 0 · 2026-11-16</span></div>
+            <h3>UMI-Underwater: Learning Underwater Manipulation without Underwater Teleoperation</h3>
+            <p class="authors">Hao Li、Long Yin Chung、Jack Goler、Ryan Zhang、Xiaochi Xie、Huy Ha、Shuran Song、Mark Cutkosky</p>
+            
+            <div class="plain"><small>说人话</small><p>机器人先在泳池自动练抓取，人只在陆地演示哪里好抓，再把这份位置提示交给水下控制策略；这种分工能跨背景，但对照实验没有完全分离额外信息的作用。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>水下人工遥控示范成本高，颜色和背景变化又容易让视觉抓取策略失效；陆地示范怎样帮助水下系统，需要处理外观和相机几何差异。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>分阶段视觉伺服自动收集536次水下抓取，保留233次成功作为动作训练数据。陆地手持夹具收集800次、6类物体、8种背景，自动追踪接触点；基于单目预测深度的网络将当前和目标图转成可抓位置热图，再与深度、机器人状态一起输入扩散控制策略。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>用自动尝试、恢复和拖拽验收替代水下人工逐次遥控采集。</p></li><li><span>02</span><p>把陆地学到的抓取位置表示跨到水下，动作策略仍用水下轨迹训练。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>AquaBot已结合人类示范和水下自改进；本文减少的是水下遥控，并借陆地多样数据学习目标定位。换泳池背景后完整方法16/20次成功，RGB基线0/20；同样有热图和深度、再加RGB的消融也为0/20，支持这个有限场景中原始外观可能诱导过拟合。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>每方法每条件20次。原环境17/20对RGB13/20，新物体15/20对10/20。全部动作策略使用同一水下成功集，但RGB基线没有目标图，也没有陆地抓点监督，故差异不能全归因于深度或表示设计。保留目标条件的加RGB消融更具可比性；仍缺匹配目标和陆地数据的RGB强基线。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>小泳池、固定俯仰角、有限物体和背景，不是开放海域可靠性证明。约15小时自动运行仍需散布物体、处理卡住和缆线缠绕；不是完全无人维护。在线推理依赖桌面RTX5090，策略1Hz更新。过冲可能使热图转向干扰物；零样本仅指陆地位置模型下水，不是整套策略没用水下数据。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>适合看清表征迁移、动作数据和监督信息的分工，也能练习审查所谓公平基线中，任务目标和额外标注是否真的相同。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图3—7看采集与训练接口；IV-B的Goal inputs and fairness、监督说明；表II及失败分析。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://roboticsproceedings.org/rss22/p009.html" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2603.27012v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>ADJACENT FIELD</span><p>适合看清表征迁移、动作数据和监督信息的分工，也能练习审查所谓公平基线中，任务目标和额外标注是否真的相同。</p></aside>
+        </article></section><section class="paper-section landmark" id="heavyweight"><header class="section-head"><div><span class="section-no">03</span><p>LANDMARK READ</p></div><h2>重量级内容</h2><p>已收录 2 篇 / 目标 2–3 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_f068b0952224e0cf">
+          <div class="paper-index">06</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature Machine Intelligence 8:1523-1536 (2026-09-28) · 2026</span><span>7 MIN</span><span>Crossref is-referenced-by-count (not global total) 引用 0 · 2026-11-16</span></div>
+            <h3>Minute-scale training for microrobot navigation</h3>
+            <p class="authors">Yinghan Sun、Aoji Zhu、Xiang Ji、Yamei Li、Jiachi Zhao、Yun Wang、Li Zhang、Huijun Gao、Lidong Yang</p>
+            
+            <div class="plain"><small>说人话</small><p>把几千个虚拟血管里的导航训练一起算，微型机器人几分钟便能学会局部避障，并把同一策略用到两种磁控机器人；真实血管内导航仍未验证。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>微型机器人强化学习训练常被逐个场景模拟和反复调奖励拖慢，且换机器人或几何环境后容易失效。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>用PyTorch把运动、碰撞和图像几何射线测距批量化，在13,278个人工血管图训练PPO。输入机器人与目标位置、36条虚拟测距射线和前一步动作，输出磁场朝向。将任务终止、距离进展、平滑与避障分开评估，并在花粉微粒、螺旋机器人及血管模型上测试。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把简化运动与视觉几何统一为GPU并行训练管线，降低重复试验的计算等待。</p></li><li><span>02</span><p>用消融区分奖励加速学习与改变运动风格的作用，并展示跨两种实体的迁移。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>已有强化学习也能控制磁性微型机器人；本文主要改变模拟吞吐和输入表示，而非发明PPO。对照并行配置的吞吐约从每秒1.18万增至22.8万步；代表性困难转角194秒学会。这里主要是算得快，不能直接等同每条训练数据更有效。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>奖励比较每组10次独立训练，报告置信区间；正则项使动作变化指标降低约34%，几何安全指标改善约2%—2.5%。两类实体可直接使用训练策略，长程六组轨迹各15次在受控环境全部成功；不代表临床成功率。3D演示是平面策略加高度PD控制。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>训练血管是人工生成，运动模型简化，真实部署依赖外部相机分割和磁场设备。局部策略需上层规划解决复杂长程任务。距离差奖励的折扣1与PPO的0.99不同，不能援引标准势函数定理声称完全不改变最优策略。未在活体血管验证。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>直接展示机器人学习中的模拟系统、奖励设计与实体迁移如何各自贡献，可借鉴到需要频繁重训的具身系统。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图3看吞吐与训练速度；图4和方法4.3看奖励分工；图6及补充文本7、10看3D与真实重复实验边界。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://www.nature.com/articles/s42256-026-01305-w" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2608.00854v2" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>LANDMARK READ</span><p>直接展示机器人学习中的模拟系统、奖励设计与实体迁移如何各自贡献，可借鉴到需要频繁重训的具身系统。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_6b0aeecc32f8d99e">
+          <div class="paper-index">07</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature Communications 17:8937 (2026-07-22) · 2026</span><span>7 MIN</span><span>Crossref is-referenced-by-count (not global total) 引用 0 · 2026-11-16</span></div>
+            <h3>Multispectral image fusion via heterogeneous integration of broadband image sensor and sub‑Boltzmann Transistors on CMOS</h3>
+            <p class="authors">Anupom Devnath、Batyrbek Alimkhanuly、Junseong Bae、Minwoo Lee、Jinsu Choi、Gisung Lee、Taemin Sim、Seungwoo Moon、Hyunwoo Sohn、Donguk Seo、Sandeep Kumar Maurya、Yoonmyung Lee、Seunghyun Lee</p>
+            
+            <div class="plain"><small>说人话</small><p>同一小块芯片能先后拍紫外、可见和近红外图像，再把各层合起来；特别之处在低漏电读出电路，目前演示还不是同时分辨多个波段的实用相机。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>把宽波段感光材料接到硅读出电路时，暗电流和读出能耗会掩盖弱信号，多套探测器也带来配准负担。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>把PbS量子点增强的IGZO感光晶体管与陡峭开关、180纳米CMOS异质集成，制造32×32像素阵列。开关利用银导电细丝形成与消失改变内部电压，先后用不同波段照明，逐像素采电流并在外部加权融合。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>在CMOS平台上联合实现宽谱感光与低漏电开关读出，减少暗信号和像素开关能耗。</p></li><li><span>02</span><p>用同一像素位置先后采集不同波段，展示无需多相机几何配准的融合。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>宽谱感光材料和多光谱融合此前已有；这里的重点是把感光器件与陡峭开关及硅读出堆叠。最小开关斜率3.27毫伏/十倍电流，阵列平均暗电流约36飞安；约30飞焦/像素是开关读出指标，不能当作含ADC和照明的整机能耗。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>正文器件曲线、噪声测量、1024像素暗电流统计及有无开关对照支持低漏电读出的硬件增量。300—1200纳米响应和多波段图像得到展示；仿手指使用玻璃上不同材料图案模拟表层与深层结构，并非活体成像或医学诊断试验。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>阵列仅32×32，图像由仪器依次扫描像素重建；106千赫器件响应不能等同整机帧率。各波段顺序换照明，融合在外部完成，不具备同时识别波长的证据。关键高响应率与均匀性指标处于不同偏置条件；不把最高单器件数值推广整个阵列。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>直接研究多光谱传感器的能耗、暗电流和集成权衡，适合理解可穿戴或边缘光学系统为什么受读出电路而不只感光材料限制。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图1—3看开关与像素读出；图4—5看阵列与分波段演示；Characterization方法核对逐像素扫描。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://www.nature.com/articles/s41467-026-75707-0" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s41467-026-75707-0" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>LANDMARK READ</span><p>直接研究多光谱传感器的能耗、暗电流和集成权衡，适合理解可穿戴或边缘光学系统为什么受读出电路而不只感光材料限制。</p></aside>
+        </article></section><section class="paper-section random" id="serendipity"><header class="section-head"><div><span class="section-no">04</span><p>SERENDIPITY</p></div><h2>其他领域</h2><p>已收录 1 篇 / 目标 1–2 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_ab7d49cf534f53d7">
+          <div class="paper-index">08</div>
+          <div class="paper-main">
+            <div class="meta"><span>Science Advances 12(39), eaee7256 (2026-09-25) · 2026</span><span>7 MIN</span><span>Crossref is-referenced-by-count (not global total) 引用 2 · 2026-11-16</span></div>
+            <h3>Cassini CDA observes compositional segregation of Enceladus’ ice grains from slow freezing and fragmentation of oceanic spray</h3>
+            <p class="authors">Frank Postberg、Zenghui Zou、Yasuhito Sekine、Minori Koga、Jürgen Schmidt、Mark Fox-Powell、Fabian Klenner、Jon K. Hillier、Nozair Khawaja、Toshihiko Kadono、Melih Çakar、Sascha Kempf、Ralf Srama</p>
+            
+            <div class="plain"><small>说人话</small><p>土卫二喷出的冰粒各自偏爱不同盐，未必来自不同海水；同一滴水先慢慢结冰、再被撞碎，就可能把成分分装到不同小颗粒里。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>同一个地下海洋喷出的冰粒为何会有截然不同的盐组成？如果每颗粒不是一滴海水的原样快照，未来采样该怎样解释？</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>重分析Cassini在2004—2008年15段观测中7,353份E环颗粒质谱，识别961份富盐谱并细分组成，检查撞击速度影响。另将类海水液滴按不同尺寸和降温速度冻结，做元素成像，再用化学平衡和既有喷口流动模型比较可能机制。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>从平均海水成分转向单个颗粒的组成异质性，辨识盐类主要分居不同颗粒。</p></li><li><span>02</span><p>以可控冻结实验连接盐析顺序与空间分离，提出慢冻后碎裂的形成解释。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>既有工作已从富盐冰粒推断地下海洋，本文没有重新发现海洋。新变化是961个单粒数据揭示的分离规律；约858份可分类钠盐谱中仅12份同时呈氯化物和碳酸盐，促使作者放弃每粒都是直接速冻海水滴的解释。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>约200微米液滴在每分钟5—10K缓慢降温时出现盐类分区，快速冻结更混合；每条件多个液滴及热力学析出顺序与颗粒差异定性一致。喷口中先慢冻、再撞壁碎裂是与资料相容的机制推断，不是拍到了喷口内过程。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>实验液滴置于地球重力下的金属板上、形状扁平，非悬浮球滴；元素成像分辨率与二维积分限制分离程度判断，实验磷酸盐浓度也刻意提高。粒子撞击速度和尺寸依赖间接估计；氢氧化物的来源及部分钾盐现象仍未解释。模型不能唯一确定真实喷口结构，也不证明存在生命。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>有趣之处是采样过程会先把混合物分离：少量颗粒的异常高浓度，可能反映冻结和破碎历史，而不是海洋本身处处浓度很高。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>表1看单粒分类；图6—10看冻结与化学解释；图11—12及Experimental limitations区分观测与推断。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1126/sciadv.aee7256" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13614379/" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>SERENDIPITY</span><p>有趣之处是采样过程会先把混合物分离：少量颗粒的异常高浓度，可能反映冻结和破碎历史，而不是海洋本身处处浓度很高。</p></aside>
+        </article></section><section class="paper-section ai-frontier" id="ai_frontier"><header class="section-head"><div><span class="section-no">05</span><p>AI FRONTIER</p></div><h2>AI 新动向</h2><p>已收录 1 篇 / 目标 0–1 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_69ca59f40cdb74c4">
+          <div class="paper-index">09</div>
+          <div class="paper-main">
+            <div class="meta"><span>arXiv cs.AI / cs.MA · 2026</span><span>5 MIN</span><span>暂无可核验引用指标</span></div>
+            <h3>Imitation Bootstrapped Multi-Agent Reinforcement Learning</h3>
+            <p class="authors">Tony H. Zhang、Connor Mattson、Daniel S. Brown</p>
+            <p class="access-note">前沿预印本／技术报告 · 尚未经同行评审 · 阅读版本：arXiv2611.18543v1 (2026-11-13 18:50 UTC)</p>
+            <div class="plain"><small>说人话</small><p>一个人轮流教几个智能体后，训练时让“照着示范做”和“自己试”共同提建议，再学到能独立执行的策略；目前结果都来自模拟环境。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>单人很难同时遥控整个机器人团队，单靠模仿又容易停在示范者水平；训练时有集中裁判，部署时怎样让各智能体独立行动？</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>沿用R2BC轮流示范得到固定模仿策略，每个智能体同时提出模仿和强化学习动作，集中价值网络挑选组合。再用价值比较控制模仿损失，把有用动作教给独立策略。四个2—3智能体模拟任务各5个种子，另用一名作者的真实手柄示范复测一个任务。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把单智能体IBRL的动作提议扩展为团队成员分别混合的组合。</p></li><li><span>02</span><p>加入随状态变化的模仿约束，缩小训练时集中决策与部署时独立策略的表现差距。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>IBRL早已让模仿策略持续提议，R2BC也已解决轮流示范；本文把两者接起来，并针对独立执行加入有条件的模仿。导航任务超过初始模仿策略的中位步数47k，对照122k与198k；这是环境交互步数优势，未报告等算力墙钟速度。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>去掉模仿约束会使某些任务独立策略明显落后于集中策略；成员混合只在Transport明显有效，并非所有任务都需要。真人示范共24回合、4,800步，超越初始模仿策略平均约123k步，对照约286k和296k；数据给各示范方法相同，支持受控设置的改进。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>仅模拟、仅2—3智能体，动作组合数为2的智能体数量次方，扩展困难。只用一名作者示范一个任务；需要预先给定奖励。本文每智能体3个价值网络，而基线只有1个，算力与估值稳定性未匹配；两项消融不单独识别软门控优于其他模仿损失。没有策略必然超过示范者或完全等价集中裁判的证明。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>新意是把示范策略作为训练中的持续参与者，再把集中选择转成可独立执行的控制器；适合追问哪些增益来自数据、选择机制还是额外价值网络。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>图2与式8—9看训练和执行的区别；表1—2看不是处处占优的结果；第7—8节看单人示范和规模限制。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2611.18543" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2611.18543v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>AI FRONTIER</span><p>新意是把示范策略作为训练中的持续参与者，再把集中选择转成可独立执行的控制器；适合追问哪些增益来自数据、选择机制还是额外价值网络。</p></aside>
+        </article></section></main>
+<footer><div><span class="brand-mark">RD</span><p><strong>Research Daily</strong><br>读全文，讲人话，不重复。</p></div><p>9 PAPERS · 55 MINUTES<br>ARCHIVED · 2026-11-16</p><a href="#top">BACK TO TOP ↑</a></footer><script src="../../app.js"></script><script src="../../feedback.js"></script></body></html>

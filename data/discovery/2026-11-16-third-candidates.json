@@ -1,0 +1,112 @@
+[
+  {
+    "title": "HueRistic: Optimizing Lighting for Live Video Color Design",
+    "authors": [
+      "Ticha Sethapakdi",
+      "Mackenzie Leake",
+      "Stephen DiVerdi"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-02",
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830544",
+    "source_url": "https://doi.org/10.1145/3830398.3830544",
+    "source_name": "Official catalogs; public author/publisher full text",
+    "track": "hci_ubicomp_sensing",
+    "citations": 0,
+    "citation_source": "Crossref is-referenced-by-count (not global total)",
+    "citation_checked_at": "2026-11-16"
+  },
+  {
+    "title": "Optical Fiber‐Based Versatile Wearable Force Myography System: Application to Human–Robot Interaction",
+    "authors": [
+      "Chongyoung Chung",
+      "Heeju Mun",
+      "Seyed Farokh Atashzar",
+      "Ki‐Uk Kyung"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2025-09-02",
+    "venue": "Advanced Intelligent Systems 8(2), 2026; topic revisit, first online 2025-09-02",
+    "work_type": "journal-article",
+    "doi": "10.1002/aisy.202500537",
+    "source_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500537",
+    "source_name": "Official catalogs; public author/publisher full text",
+    "track": "hci_ubicomp_sensing",
+    "citations": 8,
+    "citation_source": "Crossref is-referenced-by-count (not global total)",
+    "citation_checked_at": "2026-11-16"
+  },
+  {
+    "title": "Cassini CDA observes compositional segregation of Enceladus’ ice grains from slow freezing and fragmentation of oceanic spray",
+    "authors": [
+      "Frank Postberg",
+      "Zenghui Zou",
+      "Yasuhito Sekine",
+      "Minori Koga",
+      "Jürgen Schmidt",
+      "Mark Fox-Powell",
+      "Fabian Klenner",
+      "Jon K. Hillier",
+      "Nozair Khawaja",
+      "Toshihiko Kadono",
+      "Melih Çakar",
+      "Sascha Kempf",
+      "Ralf Srama"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-09-25",
+    "venue": "Science Advances 12(39), eaee7256 (2026-09-25)",
+    "work_type": "journal-article",
+    "doi": "10.1126/sciadv.aee7256",
+    "source_url": "https://doi.org/10.1126/sciadv.aee7256",
+    "source_name": "Official catalogs; public author/publisher full text",
+    "track": "serendipity",
+    "citations": 2,
+    "citation_source": "Crossref is-referenced-by-count (not global total)",
+    "citation_checked_at": "2026-11-16"
+  },
+  {
+    "title": "Leveraging Multispectral Sensors for Color Correction in Mobile Cameras",
+    "authors": [
+      "Luca Cogo",
+      "Marco Buzzelli",
+      "Simone Bianco",
+      "Javier Vazquez-Corral",
+      "Raimondo Schettini"
+    ],
+    "publication_year": 2026,
+    "venue": "CVPR 2026, June 2026 proceedings; preprint first posted 2025-12-09",
+    "work_type": "proceedings-article",
+    "arxiv_id": "2512.08441",
+    "source_url": "https://arxiv.org/abs/2512.08441",
+    "source_name": "CVF CVPR 2026 catalog and accepted author manuscript",
+    "track": "ai_vision"
+  },
+  {
+    "title": "UMI-Underwater: Learning Underwater Manipulation without Underwater Teleoperation",
+    "authors": [
+      "Hao Li",
+      "Long Yin Chung",
+      "Jack Goler",
+      "Ryan Zhang",
+      "Xiaochi Xie",
+      "Huy Ha",
+      "Shuran Song",
+      "Mark Cutkosky"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-07-13",
+    "venue": "Robotics: Science and Systems 2026 (2026-07-13)",
+    "work_type": "proceedings-article",
+    "doi": "10.15607/RSS.2026.XXII.009",
+    "source_url": "https://roboticsproceedings.org/rss22/p009.html",
+    "source_name": "Official catalogs and documented OA fallback",
+    "track": "robotics_hri",
+    "citations": 0,
+    "citation_source": "Crossref is-referenced-by-count (not global total)",
+    "citation_checked_at": "2026-11-16",
+    "venue_score": 9
+  }
+]

@@ -20,6 +20,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 from typing import Any, Iterable
+from zoneinfo import ZoneInfo
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -166,6 +167,16 @@ def normalize_title(value: str) -> str:
 
 
 def canonical_key(item: dict[str, Any]) -> str:
+    if item.get("work_type") == "media-article":
+        parsed = urllib.parse.urlsplit(item["source_url"])
+        params = urllib.parse.parse_qsl(parsed.query, keep_blank_values=True)
+        if parsed.hostname == "mp.weixin.qq.com":
+            params = [(k, v) for k, v in params if k in {"__biz", "mid", "idx", "sn"}]
+        else:
+            params = [(k, v) for k, v in params if not k.startswith("utm_")]
+        url = urllib.parse.urlunsplit((parsed.scheme.lower(), parsed.netloc.lower(), parsed.path,
+                                       urllib.parse.urlencode(sorted(params)), ""))
+        return "media:" + url
     doi = normalize_doi(item.get("doi"))
     if doi:
         return f"doi:{doi}"
@@ -237,6 +248,9 @@ def validate_candidate(item: dict[str, Any]) -> None:
             raise ValueError(f"candidate missing required field: {field}")
     if not isinstance(item["authors"], list):
         raise ValueError("candidate authors must be a list")
+    if item.get("work_type") == "media-article":
+        if item["track"] != "ai_frontier" or item.get("doi") or item.get("arxiv_id"):
+            raise ValueError("Media articles use ai_frontier and must not borrow an underlying paper DOI/arXiv ID")
 
 
 def upsert_candidate(conn: sqlite3.Connection, item: dict[str, Any], sources: dict[str, Any]) -> str:
@@ -389,13 +403,29 @@ def validate_review(review: dict[str, Any]) -> None:
 
 def save_review(conn: sqlite3.Connection, review: dict[str, Any]) -> None:
     validate_review(review)
-    paper = conn.execute("SELECT track FROM papers WHERE id = ?", (review["paper_id"],)).fetchone()
+    paper = conn.execute("SELECT track, work_type, publication_date, venue FROM papers WHERE id = ?", (review["paper_id"],)).fetchone()
     if paper is None:
         raise ValueError(f"unknown paper_id: {review['paper_id']}")
+    notes = str(review.get("reviewer_notes") or "")
+    if paper["track"] == "broad_impact":
+        if note_field(notes, "research_fit") not in {"direct", "indirect", "outside"} or not note_field(notes, "research_connection") or not note_field(notes, "domain"):
+            raise ValueError("Heavyweight review requires domain, research_fit: direct|indirect|outside and research_connection in reviewer_notes")
     if paper["track"] == "ai_frontier":
         notes = str(review.get("reviewer_notes") or "")
-        if not re.search(r"(?m)^peer_review_status:\s*unreviewed\s*$", notes) or not re.search(r"(?m)^version:\s*\S[^\n]*$", notes):
+        if paper["work_type"] == "media-article":
+            if (note_field(notes, "content_type") != "media_article"
+                    or note_field(notes, "peer_review_status") != "not_applicable"
+                    or note_field(notes, "article_type") not in {"interview", "analysis", "application_report"}
+                    or not note_field(notes, "primary_sources")
+                    or not paper["publication_date"] or not paper["venue"]):
+                raise ValueError("Media review requires content_type: media_article, peer_review_status: not_applicable, article_type, primary_sources, date and outlet")
+        elif not re.search(r"(?m)^peer_review_status:\s*unreviewed\s*$", notes) or not re.search(r"(?m)^version:\s*\S[^\n]*$", notes):
             raise ValueError("AI frontier review requires peer_review_status: unreviewed and version: in reviewer_notes")
+        allowed = {"ai_method", "ai_capability", "ai_application", "interaction"}
+        if paper["work_type"] == "media-article":
+            allowed.add("ai_insight")
+        if note_field(notes, "primary_contribution") not in allowed or not note_field(notes, "frontier_delta"):
+            raise ValueError("AI frontier review requires primary_contribution and frontier_delta in reviewer_notes")
     conn.execute(
         """
         INSERT INTO reviews (
@@ -452,11 +482,28 @@ def track_role(track: str, interests: dict[str, Any]) -> str:
     return interests.get("tracks", {}).get(track, {}).get("role", "adjacent")
 
 
-def candidate_score(row: sqlite3.Row, interests: dict[str, Any]) -> float:
+def active_temporary_focus(interests: dict[str, Any], on_date: str | None = None) -> list[dict[str, Any]]:
+    day = dt.date.fromisoformat(on_date) if on_date else dt.datetime.now(
+        ZoneInfo(interests["brief"].get("timezone", "Europe/London"))
+    ).date()
+    return [focus for focus in interests.get("temporary_focus", [])
+            if dt.date.fromisoformat(focus["start_date"]) <= day <= dt.date.fromisoformat(focus["end_date"])]
+
+
+def candidate_score(row: sqlite3.Row, interests: dict[str, Any], on_date: str | None = None) -> float:
     weights = interests["ranking"]
     citations = max(int(row["citations"] or 0), 0)
     impact = min(10.0, math.log1p(citations) * 2.2)
-    return (
+    notes = dict(row).get("reviewer_notes") or ""
+    matches = set(note_field(notes, "focus_matches").split())
+    focus_bonus = sum(float(focus.get("ranking_bonus", 0))
+                      for focus in active_temporary_focus(interests, on_date)
+                      if focus["id"] in matches and note_field(notes, "focus_reason")
+                      and (not focus.get("required_application_tags") or
+                           note_field(notes, "focus_application") in focus["required_application_tags"])
+                      and editorial_role(row, interests) in focus["sections"]
+                      and row["work_type"] != "media-article")
+    return focus_bonus + (
         weights["relevance"] * row["relevance_score"]
         + weights["quality"] * row["quality_score"]
         + weights["innovation"] * row["innovation_score"]
@@ -551,13 +598,70 @@ def heavyweight_domain(row: sqlite3.Row) -> str:
     return "other"
 
 
-def select_rows(rows: list[sqlite3.Row], interests: dict[str, Any]) -> list[tuple[str, sqlite3.Row]]:
+def note_field(notes: str, name: str) -> str:
+    match = re.search(r"(?m)^" + re.escape(name) + r":\s*([^\n]+)$", notes)
+    return match.group(1).strip() if match else ""
+
+
+def editorial_role(row: sqlite3.Row, interests: dict[str, Any]) -> str:
+    role = track_role(row["track"], interests)
+    notes = row["reviewer_notes"] or ""
+    # A publisher/domain label alone cannot establish personal research relevance.
+    if role == "heavyweight":
+        if note_field(notes, "research_fit") != "direct" or not note_field(notes, "research_connection"):
+            return "serendipity"
+    if role == "ai_frontier":
+        contribution = note_field(notes, "primary_contribution")
+        if row["work_type"] == "media-article":
+            return "ai_frontier" if note_field(notes, "content_type") == "media_article" and note_field(notes, "frontier_delta") else "unclassified"
+        if contribution == "interaction":
+            return "core"
+        if contribution not in {"ai_method", "ai_capability", "ai_application"} or not note_field(notes, "frontier_delta"):
+            return "unclassified"
+    return role
+
+
+def passes_selection_quality_gate(row: sqlite3.Row, interests: dict[str, Any], on_date: str | None = None) -> bool:
+    """Keep ordinary implementation work from displacing substantive research after review."""
+    day = dt.date.fromisoformat(on_date) if on_date else dt.datetime.now(
+        ZoneInfo(interests["brief"].get("timezone", "Europe/London"))
+    ).date()
+    role = editorial_role(row, interests)
+    notes = row["reviewer_notes"] or ""
+    frontier_policy = load_config(SOURCES_PATH).get("ai_frontier", {})
+    if (role == "ai_frontier" and frontier_policy.get("selection_mode") == "media_only"
+            and day >= dt.date.fromisoformat(frontier_policy["media_only_from"])
+            and row["work_type"] != "media-article"):
+        return False
+    gate = interests.get("selection_quality", {})
+    strict_from = gate.get("strict_from")
+    # Committed editions always pass an explicit edition date. Keeping ad-hoc
+    # inspection backwards-compatible avoids silently hiding legacy reviews.
+    if on_date is not None and strict_from and day >= dt.date.fromisoformat(strict_from):
+        threshold = gate.get("min_innovation_score", {}).get(role)
+        if threshold is not None:
+            if float(row["innovation_score"]) < float(threshold):
+                return False
+            if note_field(notes, "novelty_verdict") != gate.get("required_novelty_verdict", "substantive"):
+                return False
+            if any(not note_field(notes, field) for field in gate.get("required_review_fields", [])):
+                return False
+    for focus in active_temporary_focus(interests, on_date):
+        if role in focus.get("sections", []) and note_field(notes, "implementation_role") in set(
+            focus.get("exclude_implementation_roles", [])
+        ):
+            return False
+    return True
+
+
+def select_rows(rows: list[sqlite3.Row], interests: dict[str, Any], on_date: str | None = None) -> list[tuple[str, sqlite3.Row]]:
     pools: dict[str, list[sqlite3.Row]] = {role: [] for role in BRIEF_ROLES}
     for row in rows:
-        role = track_role(row["track"], interests)
-        pools.setdefault(role, []).append(row)
+        role = editorial_role(row, interests)
+        if passes_selection_quality_gate(row, interests, on_date):
+            pools.setdefault(role, []).append(row)
     for pool in pools.values():
-        pool.sort(key=lambda row: (candidate_score(row, interests), row["publication_date"] or ""), reverse=True)
+        pool.sort(key=lambda row: (candidate_score(row, interests, on_date), row["publication_date"] or ""), reverse=True)
 
     brief = interests["brief"]
     quotas = interests["quotas"]
@@ -569,6 +673,11 @@ def select_rows(rows: list[sqlite3.Row], interests: dict[str, Any]) -> list[tupl
     def can_take(role: str, row: sqlite3.Row) -> bool:
         minutes = int(row["reading_minutes"])
         topic = topic_family(row)
+        heavy = [item for selected_role, item in selected if selected_role == "heavyweight"]
+        if role == "heavyweight" and heavy and not any(
+            heavyweight_domain(item) == "hci_ubicomp_health" for item in [*heavy, row]
+        ):
+            return False
         if sum(topic_family(item) == topic for _, item in selected) >= int(diversity.get("max_same_topic_per_brief", 2)):
             return False
         if sum(r == role and topic_family(item) == topic for r, item in selected) >= int(diversity.get("max_same_topic_per_section", 1)):
@@ -625,16 +734,16 @@ def select_rows(rows: list[sqlite3.Row], interests: dict[str, Any]) -> list[tupl
     take("adjacent", int(quotas["adjacent_min"]))
     take_heavyweight_diverse(int(quotas["heavyweight_target"]))
     take("serendipity", int(quotas.get("serendipity_min", 1)))
-    take("ai_frontier", int(quotas.get("ai_frontier_max", 0)))
+    take("ai_frontier", int(quotas.get("ai_frontier_target", quotas.get("ai_frontier_max", 0))))
 
     core_extra = max(0, int(quotas["core_max"]) - sum(1 for role, _ in selected if role == "core"))
     adjacent_extra = max(0, int(quotas["adjacent_max"]) - sum(1 for role, _ in selected if role == "adjacent"))
     while len(selected) < int(brief["max_items"]) and (core_extra or adjacent_extra):
         options: list[tuple[float, str]] = []
         if core_extra and pools["core"]:
-            options.append((candidate_score(pools["core"][0], interests), "core"))
+            options.append((candidate_score(pools["core"][0], interests, on_date), "core"))
         if adjacent_extra and pools["adjacent"]:
-            options.append((candidate_score(pools["adjacent"][0], interests), "adjacent"))
+            options.append((candidate_score(pools["adjacent"][0], interests, on_date), "adjacent"))
         if not options:
             break
         _, role = max(options)
@@ -652,33 +761,54 @@ def select_rows(rows: list[sqlite3.Row], interests: dict[str, Any]) -> list[tupl
     return selected
 
 
+def innovation_judgement(row: sqlite3.Row) -> tuple[str, str]:
+    notes = dict(row).get("reviewer_notes") or ""
+    verdict = note_field(notes, "novelty_verdict")
+    labels = {
+        "substantive": "有明确新意",
+        "incremental": "主要是工程整合或渐进改进",
+        "unclear": "新意尚不明确",
+    }
+    reason = note_field(notes, "novelty_evidence")
+    return labels.get(verdict, "尚未完成创新性判断"), reason or "需要核对最接近的既有工作及本文的实际增量。"
+
+
 def format_paper(index: int, role: str, row: sqlite3.Row) -> str:
     authors = "、".join(json.loads(row["authors_json"]))
     contributions = "\n".join(f"  - {item}" for item in json.loads(row["contributions_json"]))
     metric = "暂无可核验引用指标"
     if row["citations"] is not None:
         metric = f"{row['citation_source'] or '来源未注明'} 引用数 {row['citations']}（查询于 {row['citation_checked_at'] or '日期未记录'}）"
-    peer_status = "预印本/未确认同行评审" if (row["work_type"] or "").lower() in {"preprint", "posted-content"} else "正式发表或会议收录；早报已核对全文"
-    frontier_status = "\n- **状态：** 前沿预印本／技术报告，尚未经同行评审。" if role == "ai_frontier" else ""
-    if role == "ai_frontier":
+    media = row["work_type"] == "media-article"
+    peer_status = "媒体文章／非学术论文，已阅读全文；同行评审不适用" if media else ("预印本/未确认同行评审" if (row["work_type"] or "").lower() in {"preprint", "posted-content"} else "正式发表或会议收录；早报已核对全文")
+    frontier_status = "\n- **状态：** 前沿预印本／技术报告，尚未经同行评审。" if row["track"] == "ai_frontier" else ""
+    if row["track"] == "ai_frontier" and not media:
         version = re.search(r"(?m)^version:\s*(.+)$", row["reviewer_notes"] or "")
         frontier_status += f" 本次阅读版本：{version.group(1) if version else '未记录'}。"
+    if media:
+        frontier_status = "\n- **文章发布日期：** " + str(row["publication_date"]) + "\n- **核验来源：** " + note_field(row["reviewer_notes"] or "", "primary_sources")
+    link_label = "文章页面" if media else "论文页面"
+    method_label = "文章内容与论证方式" if media else "怎么做的"
+    contribution_label = "主要观点或新信息" if media else "主要贡献"
+    innovation_label, innovation_reason = innovation_judgement(row)
     return f"""### {index}. {row['title']}
 
 - **作者：** {authors}
 - **平台与年份：** {row['venue'] or '平台待核验'}，{row['publication_year'] or '年份待核验'}
 - **类型：** {row['work_type'] or '未注明'}；{peer_status}
-- **链接：** [论文页面]({row['source_url']}) · [本次阅读全文入口]({row['full_text_url']})
+- **链接：** [{link_label}]({row['source_url']}) · [本次阅读全文入口]({row['full_text_url']})
 - **影响力指标：** {metric}
 - **阅读时间：** 约 {row['reading_minutes']} 分钟{frontier_status}
 
 **说人话：** {row['plain_language_takeaway']}
 
+**新意判断：** {innovation_label}。{innovation_reason}
+
 **它在解决什么：** {row['problem']}
 
-**怎么做的：** {row['method']}
+**{method_label}：** {row['method']}
 
-**主要贡献：**
+**{contribution_label}：**
 {contributions}
 
 **相较以往工作的 delta：** {row['delta']}
@@ -709,7 +839,7 @@ def render_brief(selected: list[tuple[str, sqlite3.Row]], brief_date: str, inter
         "",
     ]
     if selected:
-        top = sorted(selected, key=lambda pair: candidate_score(pair[1], interests), reverse=True)[:2]
+        top = sorted(selected, key=lambda pair: candidate_score(pair[1], interests, brief_date), reverse=True)[:2]
         lines.extend(["## 如果今天只能读两篇", ""])
         for _, row in top:
             lines.append(f"- [{row['title']}]({row['source_url']})：{row['plain_language_takeaway']}")
@@ -749,7 +879,8 @@ def render_brief(selected: list[tuple[str, sqlite3.Row]], brief_date: str, inter
 
 
 def render_site_archive_page(
-    selected: list[tuple[str, sqlite3.Row]], brief_date: str, interests: dict[str, Any]
+    selected: list[tuple[str, sqlite3.Row]], brief_date: str, interests: dict[str, Any],
+    supplements: list[dict[str, Any]] | None = None,
 ) -> str:
     """Render one immutable, dated web edition from committed database records."""
     role_names = {
@@ -764,7 +895,7 @@ def render_site_archive_page(
         "adjacent": "ADJACENT FIELD",
         "heavyweight": "LANDMARK READ",
         "serendipity": "SERENDIPITY",
-        "ai_frontier": "AI FRONTIER · PREPRINT",
+        "ai_frontier": "AI FRONTIER",
     }
     role_classes = {
         "core": "core",
@@ -774,7 +905,8 @@ def render_site_archive_page(
         "ai_frontier": "ai-frontier",
     }
     total_minutes = sum(int(row["reading_minutes"]) for _, row in selected)
-    top = sorted(selected, key=lambda pair: candidate_score(pair[1], interests), reverse=True)[:2]
+    top = sorted(selected, key=lambda pair: candidate_score(pair[1], interests, brief_date), reverse=True)[:2]
+    count_label = "ITEMS" if any(row["work_type"] == "media-article" for _, row in selected) else "PAPERS"
     quotas = interests["quotas"]
     minimums = {"core": int(quotas["core_min"]), "adjacent": int(quotas["adjacent_min"]), "heavyweight": int(quotas["heavyweight_target"]), "serendipity": int(quotas.get("serendipity_min", 1))}
     maximums = {"core": int(quotas["core_max"]), "adjacent": int(quotas["adjacent_max"]), "heavyweight": int(quotas.get("heavyweight_max", 2)), "serendipity": int(quotas["serendipity_max"])}
@@ -782,9 +914,12 @@ def render_site_archive_page(
     maximums["ai_frontier"] = int(quotas.get("ai_frontier_max", 0))
 
     def esc(value: Any) -> str:
-        return html.escape(str(value or ""), quote=True)
+        # Review fields are prose, not Markdown; avoid leaking emphasis markers.
+        prose = re.sub(r"\*\*([^*\n]+)\*\*", r"\1", str(value or ""))
+        return html.escape(prose, quote=True)
 
     def paper_card(index: int, role: str, row: sqlite3.Row) -> str:
+        media = dict(row).get("work_type") == "media-article"
         authors = "、".join(json.loads(row["authors_json"]))
         contributions = "".join(
             f"<li><span>{number:02d}</span><p>{esc(item)}</p></li>"
@@ -794,9 +929,23 @@ def render_site_archive_page(
         if row["citations"] is not None:
             metric = f"{row['citation_source'] or '来源未注明'} 引用 {row['citations']} · {row['citation_checked_at'] or '日期未记录'}"
         frontier_badge = ""
-        if role == "ai_frontier":
+        if dict(row).get("track") == "ai_frontier":
             version = re.search(r"(?m)^version:\s*(.+)$", row["reviewer_notes"] or "")
             frontier_badge = '<p class="access-note">前沿预印本／技术报告 · 尚未经同行评审 · 阅读版本：' + esc(version.group(1) if version else "未记录") + '</p>'
+        if media:
+            frontier_badge = '<p class="access-note">媒体文章 · 非学术论文 · 同行评审不适用 · 已阅读全文 · ' + esc(row["publication_date"]) + '</p><p class="access-note">核验来源：' + esc(note_field(row["reviewer_notes"] or "", "primary_sources")) + '</p>'
+        pending = bool(dict(row).get("pending_verification"))
+        review_label = "展开补充阅读笔记（核验未完成）" if pending else "展开完整精读笔记"
+        evidence_label = "补充阅读记录；关键材料尚未核验，不计入正式篇数和配额。" if pending else "来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。"
+        if media:
+            evidence_label = "已阅读全文；区分媒体观点、被报道者陈述与可核验事实。"
+        link_label = "文章页面" if media else "论文页面"
+        method_label = "文章内容与论证方式" if media else "方法与样本"
+        contribution_label = "主要观点或新信息" if media else "主要贡献"
+        contribution_hint = "文章带来了什么值得思考的信息" if media else "作者实际交付了什么"
+        innovation_label, innovation_reason = innovation_judgement(row)
+        if pending:
+            frontier_badge += '<p class="access-note">补充笔记 · 核验未完成 · ' + esc(dict(row).get("pending_reason")) + '</p>'
         return f"""
         <article class="paper">
           <div class="paper-index">{index:02d}</div>
@@ -806,14 +955,15 @@ def render_site_archive_page(
             <p class="authors">{esc(authors)}</p>
             {frontier_badge}
             <div class="plain"><small>说人话</small><p>{esc(row['plain_language_takeaway'])}</p></div>
-            <details><summary>展开完整精读笔记 <span>+</span></summary>
+            <p class="innovation-note"><strong>新意判断：{esc(innovation_label)}</strong> · {esc(innovation_reason)}</p>
+            <details><summary>{review_label} <span>+</span></summary>
               <div class="review-sheet">
-                <div class="review-kicker"><span>FULL-TEXT NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-kicker"><span>READING NOTES</span><p>{evidence_label}</p></div>
                 <div class="review-pair">
                   <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>{esc(row['problem'])}</p></div></section>
-                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>{esc(row['method'])}</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>{method_label}</h4><p>{esc(row['method'])}</p></div></section>
                 </div>
-                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol>{contributions}</ol></section>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>{contribution_label}</h4><span>{contribution_hint}</span></div><ol>{contributions}</ol></section>
                 <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>{esc(row['delta'])}</p></section>
                 <div class="review-pair judgement">
                   <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>{esc(row['evidence'])}</p></div></section>
@@ -825,7 +975,7 @@ def render_site_archive_page(
                 </div>
               </div>
             </details>
-            <div class="paper-links"><a href="{esc(row['source_url'])}" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="{esc(row['full_text_url'])}" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+            <div class="paper-links"><a href="{esc(row['source_url'])}" target="_blank" rel="noreferrer">{link_label} ↗</a><a href="{esc(row['full_text_url'])}" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
           </div>
           <aside class="why"><span>{role_labels[role]}</span><p>{esc(row['why_read'])}</p></aside>
         </article>"""
@@ -849,17 +999,42 @@ def render_site_archive_page(
             f'<section class="paper-section {role_classes[role]}" id="{role}"><header class="section-head"><div><span class="section-no">{section_index:02d}</span><p>{role_labels[role]}</p></div><h2>{role_names[role]}</h2><p>已收录 {len(group)} 篇 / 目标 {minimums[role]}–{maximums[role]} 篇。' + (f'距最低配额仍缺 {minimums[role] - len(group)} 篇。' if len(group) < minimums[role] else '本栏最低配额已满足。') + f'</p></header>{"".join(cards)}</section>'
         )
 
+    # Authorized post-publication notes use the same card/feedback hooks as papers.
+    # They remain separate from selected records and never count toward quotas.
+    if supplements:
+        cards = []
+        for index, item in enumerate(supplements, start=len(selected) + 1):
+            row = {
+                "id": item["paper_id"], "title": item["title"],
+                "authors_json": json.dumps(item["authors"], ensure_ascii=False),
+                "venue": item["venue"], "publication_year": item["publication_date"][:4],
+                "reading_minutes": item.get("supplement_reading_minutes", 5),
+                "citations": None, "citation_source": None, "citation_checked_at": None,
+                "plain_language_takeaway": item["takeaway"],
+                "problem": item.get("problem", item["why_read"]), "method": item["mechanism"],
+                "contributions_json": json.dumps([item["delta"]], ensure_ascii=False),
+                "delta": item["delta"], "evidence": item["evidence"],
+                "limitations": item["limitations"], "why_read": item["why_read"],
+                "sections_to_read": item["reading_path"],
+                "source_url": "https://doi.org/" + item["doi"],
+                "full_text_url": "https://doi.org/" + item["doi"],
+                "pending_verification": True, "pending_reason": item["pending"],
+            }
+            cards.append(paper_card(index, "heavyweight", row).replace(
+                '<article class="paper">', f'<article class="paper" id="paper-{esc(row["id"])}">', 1))
+        sections.append('<section class="paper-section landmark" id="supplements"><header class="section-head"><h2>补充阅读笔记 · 核验未完成</h2><p>不计入正式入选篇数及配额。</p></header>' + "".join(cards) + '</section>')
+
     return f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research Daily · {brief_date}</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700;900&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../styles.css"><style>.paper-section.ai-frontier{{--accent:#126871}}</style></head>
 <body><header class="masthead"><a class="brand" href="../"><span class="brand-mark">RD</span><span><strong>RESEARCH DAILY</strong><small>FULL-TEXT REVIEWED</small></span></a><div class="issue"><a class="archive-link" href="../">综合目录</a>&nbsp;&nbsp;·&nbsp;&nbsp;{brief_date}</div></header>
 <main><section class="hero archive-hero"><div class="hero-copy"><p class="eyebrow">PERMANENT DAILY EDITION</p><h1>{brief_date}<br><em>学术早报</em></h1><p class="dek">共 {len(selected)} 篇，建议阅读 {total_minutes} 分钟。此页面按日期永久保存，后续早报不会覆盖本期内容。</p><div class="hero-actions"><a class="primary" href="#core">开始阅读 <span>↓</span></a><a class="ghost archive-button" href="../">查看全部日期</a></div></div><aside class="reading-map"><div class="map-head"><span>ARCHIVED EDITION</span><strong>{total_minutes}<span>MIN</span></strong></div><p class="archive-count">{len(selected)} 篇全文核验论文<br>推荐记录已写入永久去重账本</p></aside></section>
 <section class="priority"><div class="priority-label"><span>IF YOU ONLY READ TWO</span><b>只读两篇</b></div>{priority}</section>{''.join(sections)}</main>
-<footer><div><span class="brand-mark">RD</span><p><strong>Research Daily</strong><br>读全文，讲人话，不重复。</p></div><p>{len(selected)} PAPERS · {total_minutes} MINUTES<br>ARCHIVED · {brief_date}</p><a href="#top">BACK TO TOP ↑</a></footer><script src="../../app.js"></script><script src="../../feedback.js"></script></body></html>"""
+<footer><div><span class="brand-mark">RD</span><p><strong>Research Daily</strong><br>读全文，讲人话，不重复。</p></div><p>{len(selected)} {count_label} · {total_minutes} MINUTES<br>ARCHIVED · {brief_date}</p><a href="#top">BACK TO TOP ↑</a></footer><script src="../../app.js"></script><script src="../../feedback.js"></script></body></html>"""
 
 
 def render_site_archive_index(editions: list[sqlite3.Row]) -> str:
     cards = "".join(
-        f'<a class="archive-card" href="./{html.escape(str(row["brief_date"]))}/"><span>{html.escape(str(row["brief_date"]))}</span><strong>{row["item_count"]} 篇论文</strong><b>{row["total_minutes"]} min</b><i>打开本期 →</i></a>'
+        f'<a class="archive-card" href="./{html.escape(str(row["brief_date"]))}/"><span>{html.escape(str(row["brief_date"]))}</span><strong>{row["item_count"]} 篇内容</strong><b>{row["total_minutes"]} min</b><i>打开本期 →</i></a>'
         for row in editions
     )
     return f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research Daily · 综合目录</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700;900&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="../styles.css"></head><body><header class="masthead"><a class="brand" href="./"><span class="brand-mark">RD</span><span><strong>RESEARCH DAILY</strong><small>FULL-TEXT REVIEWED</small></span></a><div class="issue">PERMANENT ARCHIVE</div></header><main class="archive-home"><p class="eyebrow">EVERY EDITION, KEPT</p><h1>综合<br><em>早报目录</em></h1><p class="dek">每天的报告都按日期独立保存。旧内容不会被新一期覆盖，已经推荐过的论文也不会重新占用每日名额。</p><div class="archive-grid">{cards}</div></main><footer><div><span class="brand-mark">RD</span><p><strong>Research Daily</strong><br>读全文，讲人话，不重复。</p></div><p>{len(editions)} ARCHIVED EDITION{'S' if len(editions) != 1 else ''}</p><a href="./">返回目录顶部 ↑</a></footer></body></html>"""
@@ -1003,6 +1178,8 @@ def command_discovery_record(args: argparse.Namespace) -> None:
 
 def command_discovery_plan(args: argparse.Namespace) -> None:
     policy = load_config(DISCOVERY_PATH)
+    interests = load_config(INTERESTS_PATH)
+    focus = active_temporary_focus(interests, getattr(args, "date", None))
     skill = (ROOT / policy["skill"]).resolve()
     if not skill.is_file():
         raise ValueError(f"configured discovery skill not found: {skill}")
@@ -1011,7 +1188,7 @@ def command_discovery_plan(args: argparse.Namespace) -> None:
         counts = {row["status"]: row["n"] for row in conn.execute(
             "SELECT status, COUNT(*) AS n FROM discovery_decisions GROUP BY status")}
         result = {"skill": str(skill), "policy": policy, "database": str(args.db),
-                  "sources": sources, "annotation_counts": counts}
+                  "sources": sources, "annotation_counts": counts, "active_temporary_focus": focus}
         if args.source_key:
             result["decisions"] = [dict(row) for row in conn.execute(
                 "SELECT * FROM discovery_decisions WHERE source_key = ? ORDER BY updated_at", (args.source_key,))]
@@ -1033,7 +1210,7 @@ def command_generate(args: argparse.Namespace) -> None:
         output_path = args.output or ROOT / "briefs" / f"{args.date}.md"
         existing = committed_rows(conn, args.date)
         reused = bool(existing)
-        selected = existing or select_rows(eligible_rows(conn, interests), interests)
+        selected = existing or select_rows(eligible_rows(conn, interests), interests, args.date)
         if not (reused and output_path.exists()):
             content = render_brief(selected, args.date, interests)
             output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -1080,7 +1257,14 @@ def command_export_site(args: argparse.Namespace) -> None:
     reused = target.exists() and not args.replace
     if not reused:
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(render_site_archive_page(selected, args.date, interests), encoding="utf-8")
+        supplements = []
+        if getattr(args, "supplements", None):
+            payload = json.loads(args.supplements.read_text(encoding="utf-8"))
+            supplements = payload if isinstance(payload, list) else [payload]
+            ids = [item["paper_id"] for item in supplements]
+            if len(ids) != len(set(ids)) or set(ids) & {row["id"] for _, row in selected}:
+                raise ValueError("Supplement IDs must be unique and outside the formal edition")
+        target.write_text(render_site_archive_page(selected, args.date, interests, supplements), encoding="utf-8")
     archive_index = args.site_dist / "archive" / "index.html"
     archive_index.parent.mkdir(parents=True, exist_ok=True)
     archive_index.write_text(render_site_archive_index(editions), encoding="utf-8")
@@ -1124,6 +1308,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     plan = sub.add_parser("discovery-plan", help="Resolve the discovery skill and show saved catalog progress")
     plan.add_argument("--source-key")
+    plan.add_argument("--date", help="Edition date for temporary focus; defaults to project timezone today")
     plan.set_defaults(func=command_discovery_plan)
 
     discovery_record = sub.add_parser("record-discovery", help="Save catalog checkpoints and screening annotations")
@@ -1158,6 +1343,7 @@ def build_parser() -> argparse.ArgumentParser:
     export_site.add_argument("--date", default=dt.date.today().isoformat())
     export_site.add_argument("--site-dist", type=Path, default=SITE_DIST)
     export_site.add_argument("--replace", action="store_true", help="Replace an existing dated web edition")
+    export_site.add_argument("--supplements", type=Path, help="Explicitly authorized pending reading notes JSON; shared cards, outside formal quotas")
     export_site.set_defaults(func=command_export_site)
 
     feedback = sub.add_parser("feedback", help="Store reader feedback")

@@ -1,0 +1,74 @@
+[
+  {
+    "full_text_read": true,
+    "access_method": "author_copy",
+    "read_at": "2026-11-14T12:20:59.405680+00:00",
+    "paper_id": "p_353bf01a01efe4bc",
+    "full_text_url": "https://makeabilitylab.cs.washington.edu/media/publications/Jiang_ArtscapeDetectingCharacterizingAndInteractivelyExploringUrbanArtAtScaleUsingVisionLanguageModels_UIST2026.pdf",
+    "plain_language_takeaway": "让模型从街景里找出并描述城市艺术，再放进可搜索地图；最值得警惕的是，地图漏掉的作品可能被人误认为不存在。",
+    "problem": "城市艺术分散且经常变化，现有目录不全，盲人和低视力者还缺少可理解的作品描述。",
+    "method": "街景全景切成六个视角，经两轮视觉语言模型检测、描述和过滤，再用深度估计定位、图像匹配去重，组成可搜索地图；在西雅图49,859张街景上运行，并让12人在线试用。",
+    "contributions": [
+      "组合检测、定位、描述、去重和地图探索，构建可扩展城市艺术目录。",
+      "揭示自动目录怎样影响文化可见性和用户对完整性的信任。"
+    ],
+    "delta": "2024年作者的城市艺术无障碍研究已提出描述与AI方向；本文把需求做成城市尺度系统及评估。新增的是自动建目录与探索工作流，而非新的视觉模型；实际批处理配置也牺牲了召回率。",
+    "evidence": "六城704张图像由一位研究者标注并分开发和测试；完整配置F1为0.83，实际部署的批处理配置为0.74（精确率0.90、召回率0.62）。12人定性研究包含3位盲人或低视力者，支持探索价值；没有实地访问或对照试验证明出行、文化参与改善。",
+    "limitations": "检测采用宽松的位置匹配，错误类别仍可计入真阳性，不能当成标准目标检测成绩。抽查100个去重匹配有27个误合并，其中24个是涂鸦；没有完整街区人工真值。深度比例用20张图校准，不等于定位误差验证。描述评价和小样本主观评分有选择偏差。",
+    "why_read": "可迁移的研究问题是：AI整理现实世界时，哪些错误会改变人的判断？读其部署精度与信任的落差，比只看一个艺术地图应用更有价值。",
+    "sections_to_read": "第3节流程、第4节与附录A4/A5的不同配置成绩；第5—6节看用户信任和漏检的文化后果。",
+    "reading_minutes": 6,
+    "quality_score": 7.3,
+    "relevance_score": 8.6,
+    "innovation_score": 7.3,
+    "reviewer_notes": "topic: urban_art_accessibility\npeer_review_status: peer_reviewed\n主文全部及关键附录A2—A6已读；A1为演示例子。官方UIST获奖目录与作者稿核验正式身份。Crossref2026-11-14引用1、无update-to。日期2026-11为月精度。邻近工作独立核验：https://arxiv.org/abs/2410.20571 （2024工作坊，非同等级正式论文）。"
+  },
+  {
+    "full_text_read": true,
+    "access_method": "author_copy",
+    "read_at": "2026-11-14T12:20:59.405680+00:00",
+    "paper_id": "p_c979ab44c44902ab",
+    "full_text_url": "https://static.siplab.org/papers/uist2026-capfm.pdf",
+    "plain_language_takeaway": "先用大量没有标签的触屏原始信号学一个通用表示，再接小模型预测手指、接触区域和手姿；省去反复训练整套模型，但跨设备迁移并非处处领先。",
+    "problem": "电容触屏研究常为每个任务分别收集昂贵标签、训练模型，能力难以累积到同一个表示。",
+    "method": "统一七个数据集的428万帧电容图像，预训练遮挡重建及由输入自动生成的接触区域预测；固定编码器后连接八类任务头，分别比较留出用户、少标签及原论文协议，并区分预训练包含或排除目标数据。",
+    "contributions": [
+      "把不同触屏任务的数据整合为可复用编码器，八个输出共享计算。",
+      "用目标数据排除实验和少标签实验检验表示迁移的范围。"
+    ],
+    "delta": "TouchPose等已从电容图像恢复手姿和深度；CapFM把逐任务监督训练改为跨数据集自监督预训练。贡献在复用和标签效率，不是首次从触屏估计三维手，也不是全面替代时间序列模型。",
+    "evidence": "统一单帧、留出用户协议下，接触区域IoU约0.725对0.701，深度误差18.63对22.21毫米。原协议排除目标数据后，多项任务反而落后原方法；三维手姿约31.3毫米仍逊于原时间序列方法11.8毫米。少标签和随机初始化消融支持预训练有用，额外接触目标的优势主要在几何输出。",
+    "limitations": "只有单帧、平面手指触摸的窄分布，尚未验证曲面、柔性传感器和实物交互。统一比较去掉部分基线时间信息；原协议结果不能混为全面胜出。留出用户数较少，未见重复划分置信区间。附录KnuckleTouch正文称95胜92，但表中P1恰是原方法95、CapFM92，存在文字与表格冲突。",
+    "why_read": "适合思考感知系统如何把各任务的数据积累变为共享基础，以及评估中应怎样区分同分布预训练收益与真正跨设备迁移。",
+    "sections_to_read": "图2与第3节看输入和训练目标；第4.4节与P3结果看协议；第6节及附录表10看边界和报告冲突。",
+    "reading_minutes": 6,
+    "quality_score": 7.1,
+    "relevance_score": 9.0,
+    "innovation_score": 7.4,
+    "reviewer_notes": "topic: capacitive_representation_learning\npeer_review_status: peer_reviewed\n主文全读、附录A—C及表10—12已读。作者实验室正式列表及Crossref核验完整作者、UIST2026、DOI；2026-11月精度。Crossref2026-11-14引用0，无update-to。独立邻近论文：https://static.siplab.org/papers/uist2021-touchpose.pdf DOI10.1145/3472749.3474801。"
+  },
+  {
+    "full_text_read": true,
+    "access_method": "open_access",
+    "read_at": "2026-11-14T12:20:59.405680+00:00",
+    "paper_id": "p_79546eabda1a4316",
+    "full_text_url": "https://www.nature.com/articles/s42256-026-01328-3",
+    "plain_language_takeaway": "把两种数据的表示拉得相似，可能反而丢掉必须结合两者才能看出的信息；这篇用细胞图像和基因数据说明怎样检查这种损失。",
+    "problem": "多模态模型常用对齐目标让不同输入相似，但相似并不保证保留对下游任务有用的互补信息。",
+    "method": "固定已有图像与基因编码器，比较十种融合或对齐目标，在肺、乳腺及胸腺空间数据上进行五折评估；用融合结果相对最强单模态的增益度量任务上的额外价值，再用理论与合成实验说明线性对齐的限制。",
+    "contributions": [
+      "给出冻结编码器、线性读出及特定归一化条件下的对齐瓶颈分析。",
+      "把最强单模态和简单拼接设为必要参照，建立任务依赖的融合诊断。"
+    ],
+    "delta": "CoMM在ICLR2025已提出对融合表示做对比学习来保留互补信息；本文不是发明CoMM，而是把它等十种策略用于细胞基础表示，分析何时对齐有损、何时融合才带来额外收益。",
+    "evidence": "胸腺分类CoMM的F1为0.372，对最强图像单模态0.332和简单拼接0.356；肺细胞组成预测则最强基因单模态R²0.684，高于CoMM0.665。结果支持收益取决于任务，不能证明某个融合方法通胜。补充材料五折配对检验在多重校正后未达显著，细小名次应谨慎。",
+    "limitations": "指标度量的是超过最强单模态的任务增益，并非严格分离的信息论协同量；弱模态的独有信息也可能贡献增益。理论不能直接推广到端到端训练与非线性读出。五折不是五个独立临床队列，部分样本计数前后不一，精细排名和生物学外推有限。",
+    "why_read": "直接对应多传感器和健康AI中的方法选择：先验证两种输入是否互补，再选择融合目标，并用最强单路与简单拼接防止复杂模型制造虚假进步。",
+    "sections_to_read": "图1与表1先看单模态参照；Methods理论假设；补充材料第4—5节看不确定性与显著性。",
+    "reading_minutes": 6,
+    "quality_score": 7.6,
+    "relevance_score": 8.5,
+    "innovation_score": 7.5,
+    "reviewer_notes": "topic: multimodal_synergy_diagnostics\ndomain: ai_robotics\nresearch_fit: direct\nresearch_connection: 主贡献为多模态表示学习的融合目标与评估方法，直接共享多传感器/Health AI中对齐与互补信息的技术问题；依据主文十种方法、三组任务和理论假设，不把临床相关性当作唯一联系。\npeer_review_status: peer_reviewed\n主文、Methods、扩展数据及补充材料1—15关键实验与证明已读。2026-11-09正式发表，完整八位作者由出版社与Crossref核验。Crossref2026-11-14引用0、无update-to。独立邻近来源：https://proceedings.iclr.cc/paper_files/paper/2025/hash/108030643e640ac050e0ed5e6aace48f-Abstract-Conference.html。"
+  }
+]

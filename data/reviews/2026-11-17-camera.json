@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_6deb51658e9aa9a7",
+  "full_text_read": true,
+  "full_text_url": "https://www.nature.com/articles/s41377-026-02437-9?error=cookies_not_supported",
+  "access_method": "open_access",
+  "read_at": "2026-11-17T07:50:00+00:00",
+  "plain_language_takeaway": "同一颗相机芯片一边拍清手术部位，一边看到微弱的近红外荧光，不必为看荧光关暗手术灯；已做小规模患者成像，还没证明能减少复发或再次手术。",
+  "problem": "手术需要明亮的彩色视野，但肿瘤或淋巴示踪荧光很弱；两颗相机还可能叠不准。如何在同一光路兼顾明亮结构与弱荧光？",
+  "method": "在同一传感器上排列RGB与近红外滤光单元，同时保留高、低增益读出。用染料标准样品测试，再在20名肺癌患者的切下标本及35名乳腺癌患者的术中与标本成像中验证。",
+  "contributions": [
+    "将共光路彩色／近红外与双增益读出集成为用于手术流程的成像系统。",
+    "用真实患者样本检验弱信号可见性，并明确肺部标本与乳腺术中证据的区别。"
+  ],
+  "delta": "RGB–NIR相机和双增益读出均有前作；本文增量是将同片空间对应、弱荧光采集和开灯手术流程连起来。乳腺90个标本中，高增益相对同设备低增益的前哨淋巴结分类AUC为0.94对0.60。它不是与市售系统的全面优越性比较，也不是癌转移诊断AUC。",
+  "evidence": "肺部29病灶中20恶性，18检出；9良性中5也发荧光，提示假阳性。两设备在切下标本的二元荧光分类一致；肺部原型未直接决定术中操作。乳腺AUC以伽马探针的前哨结指定为参照，组织病理另确认组织和转移；统计未校正同一患者多个标本的相关性。",
+  "limitations": "小样本、无临床结局随机比较，不能声称降低复发或再手术率。每个光谱通道只占部分像素，有空间采样代价；仅一个近红外通道。补充PDF超出在线阅读器大小限制，未核验其HDR融合细节、深度测试和设备排行，因此这些不作为本条验证结论；临床AUC由正文明确的原始近红外通道计算。",
+  "why_read": "直接对应多光谱健康应用：真正的问题是明亮解剖结构和弱荧光如何同时可用。先看成像任务及患者证据，再决定是否深入器件结构。发表于2026-08-21，是180天窗口内的专题回看。",
+  "sections_to_read": "图2同次曝光的两种读出，图5—7患者成像；Methods的Image reconstruction和两项临床研究，Discussion最后的证据边界。",
+  "reading_minutes": 7,
+  "quality_score": 7.7,
+  "relevance_score": 9.2,
+  "innovation_score": 8.0,
+  "reviewer_notes": "topic: lights_on_coregistered_surgical_fluorescence\ndomain: hci_ubicomp_health\nresearch_fit: direct\nresearch_connection: RGB/NIR same-sensor medical sensing integrates weak fluorescence and anatomical visualization in actual surgical workflows, with55patients and specimen-based validation; directly connects optical health sensing and user-facing clinical imaging.\nfocus_matches: optical_health_motion_2026w47_v2\nfocus_application: health\nfocus_reason: 同片RGB反射／近红外荧光→术中解剖与示踪部位显示→20例肺部及35例乳腺患者采集、病理与伽马探针参照；不是仅提出医疗设想，也不称肌肉运动检测。\npeer_review_status: peer_reviewed\nversion: publisher version of record 2026-08-21\nRead complete main Introduction, all Results, Discussion and Materials/Methods plus ethics/data declarations. SI inaccessible through static and canonical media route (reader>10MiB), not downloaded; main explicitly states clinical statistics use raw dark-subtracted NIR without HDR enhancement. Recommendation deliberately concerns validated raw-channel clinical feasibility, not uninspected HDR fusion/phantom depths/device-superiority table. Complete20authors and Crossref cited-by0 checked2026-11-17; publisher7405accesses separately observed. Primary prior RGB/NIR sensor lineage inspected through main references; no first-ever RGB-NIR claim."
+}

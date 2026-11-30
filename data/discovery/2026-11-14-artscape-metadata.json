@@ -1,0 +1,76 @@
+{
+  "DOI": "10.1145/3830398.3830557",
+  "title": [
+    "ArtScape: Detecting, Characterizing, and Interactively Exploring Urban Art at Scale Using Vision Language Models"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0001-9582-9468",
+      "authenticated-orcid": false,
+      "given": "Lucy",
+      "family": "Jiang",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Human Centered Design and Engineering, University of Washington, Seattle, Washington, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0000-4769-1521",
+      "authenticated-orcid": false,
+      "given": "Jared",
+      "family": "Hwang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Paul G. Allen School of Computer Science &amp; Engineering, University of Washington, Seattle, Washington, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8291-3353",
+      "authenticated-orcid": false,
+      "given": "Jon E.",
+      "family": "Froehlich",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Paul G. Allen School of Computer Science &amp; Engineering, University of Washington, Seattle, Washington, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "type": "proceedings-article",
+  "container-title": [
+    "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+  ],
+  "is-referenced-by-count": 1,
+  "update-to": null
+}

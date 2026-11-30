@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research Daily · 2026-11-24</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700;900&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../styles.css"><style>.paper-section.ai-frontier{--accent:#126871}</style></head>
+<body><header class="masthead"><a class="brand" href="../"><span class="brand-mark">RD</span><span><strong>RESEARCH DAILY</strong><small>FULL-TEXT REVIEWED</small></span></a><div class="issue"><a class="archive-link" href="../">综合目录</a>&nbsp;&nbsp;·&nbsp;&nbsp;2026-11-24</div></header>
+<main><section class="hero archive-hero"><div class="hero-copy"><p class="eyebrow">PERMANENT DAILY EDITION</p><h1>2026-11-24<br><em>学术早报</em></h1><p class="dek">共 9 篇，建议阅读 58 分钟。此页面按日期永久保存，后续早报不会覆盖本期内容。</p><div class="hero-actions"><a class="primary" href="#core">开始阅读 <span>↓</span></a><a class="ghost archive-button" href="../">查看全部日期</a></div></div><aside class="reading-map"><div class="map-head"><span>ARCHIVED EDITION</span><strong>58<span>MIN</span></strong></div><p class="archive-count">9 篇全文核验论文<br>推荐记录已写入永久去重账本</p></aside></section>
+<section class="priority"><div class="priority-label"><span>IF YOU ONLY READ TWO</span><b>只读两篇</b></div><a href="#paper-p_5d8602920b726c64"><span>01</span><strong>让患者能和脑电监测系统双向交流，并把患者对警报的反馈用来改进发作检测。</strong><i>8 min ↗</i></a><a href="#paper-p_c6596419bcd00d3d"><span>02</span><strong>AI回答像不像人，与答得对不对是两种不同测量；连提问方式和裁判有没有训练，都能显著改变判断。</strong><i>8 min ↗</i></a></section><section class="paper-section core" id="core"><header class="section-head"><div><span class="section-no">01</span><p>PRIMARY SIGNAL</p></div><h2>核心兴趣</h2><p>已收录 3 篇 / 目标 3–3 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_dc3da8c6b17de1d0">
+          <div class="paper-index">01</div>
+          <div class="paper-main">
+            <div class="meta"><span>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems · 2026</span><span>7 MIN</span><span>Crossref https://api.crossref.org/works/10.1145/3772318.3790445 引用 0 · 2026-11-24</span></div>
+            <h3>LubDubDecoder: Bringing Micro-Mechanical Cardiac Monitoring to Hearables</h3>
+            <p class="authors">Siqi Zhang、Xiyuxing Zhang、Duc Nguyen Tien Vu、Tao Qiang、Clara Palacios、Jiangyifei Zhu、Yuntao Wang、Mayank Goel、Justin Chan</p>
+            
+            <div class="plain"><small>说人话</small><p>让耳机里原本很粗的心跳声，变成可估计心脏机械活动时序的波形；目前是静止健康人的可行性验证。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>已有耳内麦克风多测心率或心音，重建机械心脏信号的耳机方案依赖专用IMU。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>回溯CHI 2026四月正式版。用扬声器反向拾音或耳内麦克风采集心音，经质量筛选和个体校准的编码器—解码器重建胸部SCG/GCG；25名健康人、留一用户测试与5类耳机。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>以耳内声学信号重建机械心脏波形，并估计参考波形的关键事件时序。</p></li><li><span>02</span><p>用短配对校准及设备频响归一化支持跨人、跨耳机适配。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>把既有扬声器拾音用于机械心脏波形及事件时序重建，并用少量胸前手机IMU配对数据适配个体；新意在测量目标和跨设备校准系统，非发明扬声器当麦克风。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>留一用户再用5个心动周期校准，有线耳机SCG相关0.88；5类设备迁移仅3人，平均相关0.91；参考波形关键点误差中位0–4ms。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>参考是胸前手机IMU及算法标注，并非超声确认瓣膜；周期按峰对齐会限制绝对时序解释。运动片段被丢弃，运动分类训练只有1人；纵向/运动后测试仅2人。需外接声卡读取扬声器，不能称普通耳机纯软件升级；仅健康人，无诊断效用验证。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>值得关注从易测粗信号推断难测细信号时，如何验证模型没有只记住个体模板。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>回溯 CHI 2026 四月正式版；优先看图8系统流程、图11–14留一用户与时序误差，以及第7节运动限制。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1145/3772318.3790445" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2509.10764v3" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>值得关注从易测粗信号推断难测细信号时，如何验证模型没有只记住个体模板。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_d42c8df5b37d3439">
+          <div class="paper-index">02</div>
+          <div class="paper-main">
+            <div class="meta"><span>Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology · 2026</span><span>6 MIN</span><span>Crossref https://api.crossref.org/works/10.1145/3830398.3830593 引用 0 · 2026-11-24</span></div>
+            <h3>RegulAR: Graph-Grounded Error Recognition and Assistance for Procedural Tasks in AR</h3>
+            <p class="authors">Yi-Lin Ye、Jindu Wang、Hiu Tung Wong、Shuchang Xu、Huamin Qu、Wong Kam-Kwai</p>
+            
+            <div class="plain"><small>说人话</small><p>AR 助手不只提醒下一步，还用步骤依赖关系判断哪里做错、后面会受什么影响，以及该退回哪一步。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>合理换序容易被误判漏做，单次图像判断又容易忘记已完成步骤。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>从教程建立任务依赖图，用相同视觉语言模型结合图状态检测四类错误，再按后果给出恢复提示；12人交叉比较。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>用显式任务依赖图维护可解释的实时步骤状态。</p></li><li><span>02</span><p>将错误分类与风险、恢复路径联系起来，并与同模型提示助手比较。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>已有任务图和视觉提示→多用于离线识别或顺序指导→显式图状态约束在线误差识别并给恢复路径。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>动作识别0.90对0.69，遗漏F1为0.76对0.32；同模型/输入/间隔对照，主观结构理解和恢复支持更好。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>仅两项短任务；两条件实际经历的错误不完全相同；界面和推理同时改变，不能拆出各自贡献；完成时间未显著缩短，行为恢复证据弱于主观感受；5秒采样会漏短动作。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>为情境助手设计可查看的共同任务状态，而非只靠会话记忆。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>优先看任务依赖图、四类错误定义、同模型基线对照与12人研究；阅读版本为2026年8月作者稿。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1145/3830398.3830593" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2608.26715v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>为情境助手设计可查看的共同任务状态，而非只靠会话记忆。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_abb049a71e907f40">
+          <div class="paper-index">03</div>
+          <div class="paper-main">
+            <div class="meta"><span>Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology · 2026</span><span>6 MIN</span><span>Crossref https://api.crossref.org/works/10.1145/3830398.3830681 引用 0 · 2026-11-24</span></div>
+            <h3>SplatXR: A Toolkit for Multi-Layered Extended Reality via On-Headset 3D Gaussian Splatting</h3>
+            <p class="authors">Cyrus Vachha、Mohamed Kari、Parastoo Abtahi</p>
+            
+            <div class="plain"><small>说人话</small><p>让扫描得到的逼真三维物体能在独立头显里被抓起、碰撞并投下阴影，减少开发者手动连接不同表示的工作。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>高斯点表示缺少明确表面，不能直接使用游戏引擎的碰撞和阴影；既有渲染工具缺少完整AR交互流程。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>分离可见高斯点和不可见碰撞网格，自动生成并对齐；提供渲染、物理、特效和透视融合组件，做27配置性能测量与3人开发研究。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>提供自动对齐的高斯视觉表示与代理物理网格工作流。</p></li><li><span>02</span><p>量化独立头显性能边界，展示开发者制作的交互应用。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>相对仅渲染或需连电脑的工具，提供独立头显上同时可用的AR合成、碰撞、阴影与Unity开发流程；是系统能力增量，非新的3DGS算法。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>Quest3对象5万/10万点可72fps，密集室内20万点约36fps；3名开发者做出不同应用，证实基本可用但不是生产率对照。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>只有3名开发者，无受控效率基线；复杂场景卡顿/物理不稳；物体重建仍卸载到电脑，约2.38分钟；不支持真实动态高斯或随环境重照明。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>可迁移的设计点是把视觉、碰撞几何和语义绑定拆开并自动维护一致性。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>优先看双表示架构、27配置性能表和3人开发者研究；阅读版本为2026年10月作者稿。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1145/3830398.3830681" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2610.26338v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>可迁移的设计点是把视觉、碰撞几何和语义绑定拆开并自动维护一致性。</p></aside>
+        </article></section><section class="paper-section adjacent" id="adjacent"><header class="section-head"><div><span class="section-no">02</span><p>ADJACENT FIELD</p></div><h2>邻近领域</h2><p>已收录 2 篇 / 目标 2–2 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_056e4ab4e697ec29">
+          <div class="paper-index">04</div>
+          <div class="paper-main">
+            <div class="meta"><span>Robotics: Science and Systems XXII · 2026</span><span>6 MIN</span><span>Crossref https://api.crossref.org/works/10.15607/RSS.2026.XXII.029 引用 0 · 2026-11-24</span></div>
+            <h3>PRIME: Physically-consistent Robotic Inertial and Motion Estimation for Legged and Humanoid Robots</h3>
+            <p class="authors">Jiarong Kang、Kunzhao Ren、Tao Pang、Xiaobin Xiong</p>
+            
+            <div class="plain"><small>说人话</small><p>把机器人记录里看似合理却不符合接触物理的动作，连同受力和机身参数一起重新估计。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>仅估计运动轨迹或先固定接触顺序，会遗漏滚动接触和惯量误差。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>回溯RSS 2026七月会议版。联合估计轨迹、接触力和惯量，以平滑接触动力学和解析梯度求解；Go2和G1仿真及真机验证。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>在同一优化中联合恢复机器人轨迹、接触力和物理有效的惯量。</p></li><li><span>02</span><p>提供仿真、真机及同目标估计器的比较，显示离线日志修正的价值与代价。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>相对依赖预设接触顺序的估计器，能同时恢复多点接触变化与惯量；增量在联合接触建模，不在发明MAP或DDP。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>G1仿真接触力RMSE19.8N对73.1N；真机加识别24.5N对26.1N；10秒Go2数据需约200秒计算。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>对照还改变了接触几何，不能单独归因给平滑；接触松弛会产生隔空力；依赖动作激励和传感质量，尚无一般可识别性证明；是离线重建。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>理解机器人日志为何不能直接当作物理真实的训练数据。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>回溯 RSS 2026 七月正式会议版；优先看平滑接触动力学、附录E同目标对照和真机力误差。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.15607/RSS.2026.XXII.029" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2605.17681v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>ADJACENT FIELD</span><p>理解机器人日志为何不能直接当作物理真实的训练数据。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_05aa2d0d62c37b18">
+          <div class="paper-index">05</div>
+          <div class="paper-main">
+            <div class="meta"><span>Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers) · 2026</span><span>6 MIN</span><span>Crossref https://api.crossref.org/works/10.18653/v1/2026.acl-long.2159 引用 0 · 2026-11-24</span></div>
+            <h3>GrAInS: Gradient-based Attribution for Inference-Time Steering of LLMs and VLMs</h3>
+            <p class="authors">Duy Nguyen、Archiki Prasad、Elias Stengel-Eskin、Mohit Bansal</p>
+            
+            <div class="plain"><small>说人话</small><p>先找出训练样例中哪些输入最影响好坏回答，再把它们汇成方向，在生成时轻推模型；不用更新模型权重。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>直接平均整段激活来干预模型，会混入与目标行为无关的信息，也可能损伤其他能力。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>回溯ACL 2026七月会议版。在50个偏好成对样例上计算积分梯度，选正负关键token、逐层PCA聚合成固定方向；生成时在所有位置加入方向并保持激活范数。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>用偏好目标下的输入归因筛选构建干预向量的token。</p></li><li><span>02</span><p>将同一机制用于语言与视觉语言模型，以消融检验选择和归一化的作用。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>相对CAA平均正负回答激活及VTI等模态特定方向，增加偏好损失驱动的输入token归因选择；随机/梯度/模态/归一化消融支持选择机制有用。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>Llama TruthfulQA准确率34.15→47.37%，比CAA44.62%再高2.75个百分点；IG平均59.75%对随机52.81%；Qwen跨数据POPE准确率79.85→84.06%。推理吞吐约降3.6%。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>需要白盒梯度和偏好数据；方向离线构建，运行时并不逐输入重新归因。LoRA仅10次迭代，不宜据此宣称胜过充分微调；Qwen-VL幻觉率LoRA0.461优于本文0.473。偏好似然、BLEU和GPT裁判并不等于真实部署安全；少量模型无形式保证。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>把解释信号用于可干预实验，而不是把显著性图直接当因果证明。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>回溯 ACL 2026 七月会议版；优先看方法式(3)–(5)、表1–2及附录A.1划分、A.3消融。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.18653/v1/2026.acl-long.2159" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2507.18043v2" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>ADJACENT FIELD</span><p>把解释信号用于可干预实验，而不是把显著性图直接当因果证明。</p></aside>
+        </article></section><section class="paper-section landmark" id="heavyweight"><header class="section-head"><div><span class="section-no">03</span><p>LANDMARK READ</p></div><h2>重量级内容</h2><p>已收录 2 篇 / 目标 2–2 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_c6596419bcd00d3d">
+          <div class="paper-index">06</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature Human Behaviour · 2026</span><span>8 MIN</span><span>Crossref https://api.crossref.org/works/10.1038/s41562-026-02590-6 引用 1 · 2026-11-24</span></div>
+            <h3>Turing-like tests for language and vision demonstrate a narrowing gap between humans and AI</h3>
+            <p class="authors">Mengmi Zhang、Elisa Pavarino、Xiao Liu、Giorgia Dellaferrera、Ankur Sikarwar、Caishun Chen、Marcelo Armendariz、Noga Mudrik、Prachi Agrawal、Spandan Madan、Mranmay Shetty、Andrei Barbu、Haochen Yang、Tanishq Kumar、Shui’Er Han、Aman Raj Singh、Meghna Sadwani、Stella Dellaferrera、Michele Pizzochero、Brandon Tang、Yew-Soon Ong、Hanspeter Pfister、Gabriel Kreiman</p>
+            
+            <div class="plain"><small>说人话</small><p>AI回答像不像人，与答得对不对是两种不同测量；连提问方式和裁判有没有训练，都能显著改变判断。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>传统任务准确率和单一聊天图灵测试无法覆盖机器在不同任务中模仿人的程度。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>在图片描述、词联想、对话、颜色、物体识别和注视轨迹6任务收集人机回答；636人类答题者、37种机器代理、1916人类裁判，另比较机器裁判、反馈和互动测试。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>提供六种语言/视觉任务的人机回答与判断数据。</p></li><li><span>02</span><p>分别控制裁判训练、反馈和互动形式，检验何时人类或机器更会辨别。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>把模仿程度从单一聊天扩展成跨任务、跨裁判的受控评估，区分答题能力、可辨识度、裁判训练与测试交互形式。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>共72191次判断；离线语言任务平均辨识度约0.53–0.57，接近随机；互动对话与离线结果不同。完整监督训练的SVM往往强，但匹配少量反馈后人类可在部分任务超过它。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>多数基础模型较旧，少量补测GPT-4o/Claude3.7/Llama3.3，不代表2026前沿模型。部分机器对话截短/重采样，人工文本不做同样处理；SVM监督训练与未训练人类不公平，控制后结论依任务而异。英语人群、受限任务和判断偏置限制推广；不像人不等于不智能，像人也不证明意识。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>适合设计人机评估：把任务、输出处理、裁判经验和交互协议当作实验因素。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>发表于2026-10-26；优先看图6匹配反馈控制、互动与离线对话对照，以及Methods的输出筛选规则。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1038/s41562-026-02590-6" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s41562-026-02590-6" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>LANDMARK READ</span><p>适合设计人机评估：把任务、输出处理、裁判经验和交互协议当作实验因素。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_5d8602920b726c64">
+          <div class="paper-index">07</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature Medicine · 2026</span><span>8 MIN</span><span>Crossref https://api.crossref.org/works/10.1038/s41591-026-04680-4 引用 1 · 2026-11-24</span></div>
+            <h3>Human–artificial intelligence collaboration for comanaging epilepsy in real time</h3>
+            <p class="authors">Zack Goldblum、Haoer Shi、Zhongchuan Xu、William K. S. Ojemann、Carlos A. Aguila、Kevin Long、Kevin Xie、Kerry C. Nix、Katherine G. Walsh、Ellie Chang、Sarah B. Lavelle、Brandon Bach、Kathryn A. Davis、Nishant Sinha、Lauren H. Hammer、Erin C. Conrad、Brian Litt</p>
+            
+            <div class="plain"><small>说人话</small><p>让患者能和脑电监测系统双向交流，并把患者对警报的反馈用来改进发作检测。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>现有设备可发现事件，却通常只单向报警，患者无法顺畅查询数据或给模型提供反馈。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>连接住院脑电、受限数据查询AI和手机；13人真实住院使用；按时间顺序模拟每3小时用患者弱标签微调检测器。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>在真实住院监测中接通患者查询、警报确认与反馈收集。</p></li><li><span>02</span><p>用未来时间段评估患者弱标签适配检测器的潜在收益。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>相对单向预警与数月一次人工重训，新增患者查询—事件确认—算法适配闭环；临床交互是真实运行，更新模型收益只在伪前瞻分析验证。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>13人1307条消息；平台标签可用于微调者6人，后续数据误报约降80%，F1从0.021到0.143；35/38数据查询正确。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>单中心短住院，无随机对照或减少发作/改善生活的结论；推送原始敏感度低，F1仍低且需专家兜底；SUS仅5人；未证明LLM比结构化界面更好，技术依赖既有检测器。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>直接连接HCI、脑电监测、患者反馈和个性化健康AI，值得借鉴闭环评估的边界划分。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>发表于2026-10-13；优先看患者交互流程、按时间微调评估和Methods。实际推送始终来自基线模型。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1038/s41591-026-04680-4" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s41591-026-04680-4" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>LANDMARK READ</span><p>直接连接HCI、脑电监测、患者反馈和个性化健康AI，值得借鉴闭环评估的边界划分。</p></aside>
+        </article></section><section class="paper-section random" id="serendipity"><header class="section-head"><div><span class="section-no">04</span><p>SERENDIPITY</p></div><h2>其他领域</h2><p>已收录 1 篇 / 目标 1–1 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_871bfe79d602a60e">
+          <div class="paper-index">08</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature Computational Science · 2026</span><span>6 MIN</span><span>Crossref https://api.crossref.org/works/10.1038/s43588-026-01058-x 引用 0 · 2026-11-24</span></div>
+            <h3>System of agentic AI for the discovery of metal–organic frameworks</h3>
+            <p class="authors">Théo Jaffrelot Inizan、Sherry Yang、Aaron Kaplan、Yen-hsu Lin、Jian Yin、Saber Mirzaei、Mona Abdelgaid、Ali H. Alawadhi、KwangHwan Cho、Zhiling Zheng、Ekin Dogus Cubuk、Christian Borgs、Jennifer T. Chayes、Kristin A. Persson、Omar M. Yaghi</p>
+            
+            <div class="plain"><small>说人话</small><p>电脑设计出的多孔晶体能否真的做出来，比生成多少候选更重要；这项工作把生成、化学筛选与人工参与的合成接起来。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>很多生成材料只证明计算稳定，没有证明实验可合成；大晶胞MOF也难直接做全原子生成。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>LLM提出配方，最多256原子的扩散模型生成晶体，经过几何/孔隙/量子计算及可合成性筛选，实验人员选择和修改候选，用机器人液体处理筛选条件，再用X射线表征。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把全原子结构生成与可合成性筛选、人工参与的实验连接。</p></li><li><span>02</span><p>以真实晶体和衍射证据检验四个主要候选，揭示预测到实验之间的筛选成本。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>从大量预测结构推进到4种主要MOF样品的实验验证；重点是化学可实现性的层层约束，而非agent数量。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>生成259559种候选，最终挑出小部分进入合成；论文主图4展示4种主要AI-MOF与衍射证据，其中AI-MOF-4有单晶结构，其他主要依赖粉末衍射。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>没有等预算人工/普通筛选对照，无法量化加速多少。人工设计条件、修改配体且验证集中锌与MOF-5拓扑；不能称自主实验室。ML可合成性估计比专家乐观；部分所谓新配体本来可商业购买。未证明碳捕集/集水性能，数十万预测不能算数十万发现。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>跨出日常研究，观察化学界怎样把生成模型的可信度落到真实样品上。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>发表于2026-11-20；优先看图1筛选链、图4四种主要样品和Methods人工设计实验条件的描述。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1038/s43588-026-01058-x" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s43588-026-01058-x" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>SERENDIPITY</span><p>跨出日常研究，观察化学界怎样把生成模型的可信度落到真实样品上。</p></aside>
+        </article></section><section class="paper-section ai-frontier" id="ai_frontier"><header class="section-head"><div><span class="section-no">05</span><p>AI FRONTIER</p></div><h2>AI 新动向</h2><p>已收录 1 篇 / 目标 0–1 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_026affb16e868769">
+          <div class="paper-index">09</div>
+          <div class="paper-main">
+            <div class="meta"><span>arXiv · 2026</span><span>5 MIN</span><span>暂无可核验引用指标</span></div>
+            <h3>Functional Depth Is Learned: Isolating the Computation That Layers Produce Only Together</h3>
+            <p class="authors">JaeSeong Kim、KyungTae Lim</p>
+            <p class="access-note">前沿预印本／技术报告 · 尚未经同行评审 · 阅读版本：arXiv2611.27911v1,2026-11-20</p>
+            <div class="plain"><small>说人话</small><p>模型堆了很多层，不等于各层已经学会合作；这项工作测量训练如何让多层形成相互依赖的计算。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>表征相似度和单层删除无法隔离只有多层一起才出现的计算。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>用包含排除分解，逐个绕过相邻层的子集，再删除联合分量与同长度随机方向比较；7个模型、3个家族，层组大小2至6。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把层间协作定义为可单独删除的联合计算分量。</p></li><li><span>02</span><p>用等范数随机删除比较，而非仅靠表征相似性支持其功能相关性。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>把输入特征交互分解改成有顺序的层函数分解，获得可干预的多层联合计算量。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>35个模型×阶数格中，联合分量删除均比等范数随机删除更伤困惑度；训练中该指标增强，CKA不能替代它。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>只有WikiText103及相邻层；绕层产生反事实状态；计算量随层数组合指数增长；没有证明增强协作能提升能力，归一化值也不是贡献百分比。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>为剪层和模型机制分析提供一个比“看起来相似”更可检验的问题。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>优先看层函数的包含排除分解、等范数删除结果、讨论和局限；读的是2026-11-20 v1未审稿。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2611.27911" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2611.27911v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>AI FRONTIER</span><p>为剪层和模型机制分析提供一个比“看起来相似”更可检验的问题。</p></aside>
+        </article></section></main>
+<footer><div><span class="brand-mark">RD</span><p><strong>Research Daily</strong><br>读全文，讲人话，不重复。</p></div><p>9 PAPERS · 58 MINUTES<br>ARCHIVED · 2026-11-24</p><a href="#top">BACK TO TOP ↑</a></footer><script src="../../app.js"></script><script src="../../feedback.js"></script></body></html>

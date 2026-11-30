@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_cc25362fd060595d",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2603.09072v1",
+  "access_method": "author_copy",
+  "read_at": "2026-11-14T08:30:09.567951+00:00",
+  "plain_language_takeaway": "把故事、角色设定和生成的镜头放进同一份可编辑文档，修改角色时能找到受影响的镜头；代价是音乐重叠、转场和精确节奏仍难表达。",
+  "problem": "做多镜头生成视频，要在剧本、角色图、提示词和剪辑软件之间反复搬运内容，修改一处也难追踪影响。",
+  "method": "文档对应整片、段落对应序列、镜头标记后的文字对应一个镜头；角色和风格可命名复用。程序解析引用与依赖，模型改写提示词，先生成图再生成视频；AI代理与人都修改同一份文档。",
+  "contributions": [
+    "把可复用定义、作用范围和镜头依赖组合成能执行的视频文档。",
+    "用一周日记研究呈现低门槛创作与精确时间控制之间的取舍。"
+  ],
+  "delta": "文字驱动剪辑、文档生成视频和动态文档都有先例；本文把参数定义、依赖更新与多镜头生成放在同一可编辑表示中。并非新的视频生成模型，也未证明优于现有编辑器。",
+  "evidence": "10人一周研究提交46个视频，平均67秒，SUS均值81.2；日志和访谈支持工具可用及实际工作流。没有对照组，所谓更快主要来自自述，无法分离界面与底层生成模型的作用。",
+  "limitations": "4人来自作者所在组织；任务开放、要求每日使用，不能推断长期采用。9人报告输出不符预期；文本难表达跨段音乐及并发时间关系，生成一致性没有独立量化验证。文中每日最低时长有50分钟/1小时表述差异。",
+  "why_read": "值得研究的是一个共享表示怎样减少修改传播的混乱，以及简化界面会牺牲哪些控制能力。可读其评估取舍，但不要把满意度当成创作质量提升。",
+  "sections_to_read": "图10与第4.2—4.4节理解执行链；第5—7节看研究设计和时间表达限制；附录9.2看编辑API。",
+  "reading_minutes": 5,
+  "quality_score": 7.2,
+  "relevance_score": 8.3,
+  "innovation_score": 7.1,
+  "reviewer_notes": "topic: executable_video_documents\npeer_review_status: peer_reviewed\nversion: arXiv2603.09072v1,2026-03-10; UIST2026正式会议身份单独核验\n主文全部及附录9.1—9.4已读。UIST官方获奖目录与Crossref核验DOI10.1145/3830398.3830715、正式题名与2026-11出版（月精度，未虚构日）。完整姓名按作者稿，Crossref用Bruce Liu和Ding Li简称。Crossref2026-11-14引用计数0、无update-to，非全球零引用保证；官方目录未见撤稿提示。原稿保留2025占位会议信息，正式身份不据此判断。\n独立邻近工作已核验：Potluck，LIVE2022官方条目 https://2022.splashcon.org/details/live-2022-papers/5/Potluck-dynamic-documents-as-personal-software ，支持动态文档本身有先例。"
+}

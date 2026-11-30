@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_24225274d76aadc4",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2611.34841v1",
+  "access_method": "open_access",
+  "read_at": "2026-11-26T10:19:00+00:00",
+  "plain_language_takeaway": "让系统根据答错的问题重整知识库：机器出的新题上有进步，但真人问题上仍不如直接检索原文。",
+  "problem": "知识库内容即使正确，拆分和连接方式也可能使问答系统取不到完整证据。",
+  "method": "五组各十篇Qasper论文；每组40道生成题用于五轮诊断、重建与接受编辑，另用10道生成题和共293道真人题检验知识卡及图谱。",
+  "contributions": [
+    "把问答误差用于持久知识结构编辑，同时检查修复与破坏的答案。",
+    "用真人与生成问题分开揭示结构优化的适配边界。"
+  ],
+  "delta": "GraphRAG、AutoSchemaKG从文本建结构；本文根据回答失败诊断结构，按完整重建后的损失接受编辑。所谓梯度是候选混合概率的损失差，并非神经网络反向传播。",
+  "evidence": "真人题图谱F1为28.97→30.07，知识卡35.56→32.67，原文段落基线37.03；生成题图谱35.33→48.24。多数真人题改善区间跨零，不支持普遍优于普通RAG。",
+  "limitations": "只有五组文档和单套模型；同源新题不是跨文档泛化。缺随机编辑等强机制消融，F1受连字符影响，重建成本未充分比较。",
+  "why_read": "可借鉴其真人与生成题分开评估的设计，识别知识库与agent记忆优化是否只是迎合训练问题。",
+  "sections_to_read": "第3节接受规则、表1及第4.6节退化例子、附录A联合编辑与B设置。",
+  "reading_minutes": 5,
+  "quality_score": 7.1,
+  "relevance_score": 7.7,
+  "innovation_score": 7.2,
+  "reviewer_notes": "topic: question_conditioned_knowledge_structure\npeer_review_status: unreviewed\nversion: arXiv2611.34841v1 2026-11-25\nprimary_contribution: ai_method\nfrontier_delta: 以应用问答误差驱动持久知识结构重建，并揭示真人问题的泛化边界；不是证明新梯度优化器优于RAG。\nMain sections1–5 and appendicesA–C inspected; public author and version verified2026-11-26. Citation metrics unavailable, not zero.\nPrimary neighbor checked https://aclanthology.org/2026.acl-long.942/ , confirms schema induction directly from text."
+}

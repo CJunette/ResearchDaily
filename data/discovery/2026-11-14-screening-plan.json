@@ -1,0 +1,242 @@
+{
+  "initial_batch_size": 24,
+  "seed": "2026-11-14-source-topic-rotation",
+  "initial_scopes": [
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "url": "https://uist.acm.org/2026/awards/",
+      "titles": [
+        "Kneadix: A Multi-Process Textile Loom with Dynamic Warp-Weft Assignment",
+        "Print & Place: Using a 3D printer for Continuous Assembly of Electronic Devices",
+        "SpeLL: A Generative Framework for Synthesizing 3D Visual Effects from Text Prompts with Large Language Models",
+        "Treellis: Creating In-Situ Parametric Editing Tools to Progressively Design AI-Generated 3D Models",
+        "ArtScape: Detecting, Characterizing, and Interactively Exploring Urban Art at Scale Using Vision Language Models",
+        "Integrating Visual and Acoustic Modalities for Near-Eye Gaze Tracking",
+        "HueRistic: Optimizing Lighting for Live Video Color Design",
+        "Micro-Edits: Computational Support for Fine-Scale Edits in Film",
+        "OmniTex: Omnidirectional Haptic Rendering of Surface Texture on VR Handheld Controller using 3-DOF Motion Mechanism",
+        "Sketch, Edit, Flatten: Bridging the Gap in Fashion Design",
+        "TeethMark: Enabling Tongue-Tooth Interaction with Capacitive Sensing and Electrotactile Feedback using an Intraoral Wearable",
+        "A Text-Native Interface for Generative Video Authoring"
+      ],
+      "notes": "Continue six deferred independent directions plus six previously unscreened full-paper award entries. Full program requires JS and ACM proceedings listing403. Awards are discovery leads only. Actual DOI/title reconciliation required before review."
+    },
+    {
+      "source_key": "natelectron:2026-11-14:homepage-research6",
+      "url": "https://www.nature.com/natelectron/",
+      "titles": [
+        "A high-polarity molecular-anchor design for stable high-mobility perovskite transistors",
+        "A nonlinear superinductor in a deep-submicrometre integrated circuit",
+        "Electric-field-controlled spin transport in a vertical organic spin–field device for room-temperature spin logic",
+        "Analogue fast Fourier transforms for scalable and efficient signal processing",
+        "Horizontal-up microfluidics for embedded chip cooling with a dielectric fluid",
+        "Temperature-stable high-κ oxides for miniaturized capacitors"
+      ],
+      "notes": "Six displayed latest research titles read; no News/Comment counted. Primary registry rotation toward electronics; listing beyond homepage remains."
+    },
+    {
+      "source_key": "arxiv:cs.AI:2026-11-13:first6",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "ids": [
+        "2611.17323",
+        "2611.17316",
+        "2611.17309",
+        "2611.17267",
+        "2611.17241",
+        "2611.17235"
+      ],
+      "notes": "Newest six displayed entries; rolling30-day window2026-10-15–2026-11-14. AgentSSL accepted NeurIPS2026, therefore excluded from unreviewed frontier. CoReMem newest unreviewed lead in inspected batch; whole listing not exhausted."
+    }
+  ],
+  "extended_scopes": [
+    {
+      "source_key": "ncomms:2026-11-14:homepage-gap-fill",
+      "url": "https://www.nature.com/ncomms/",
+      "notes": "Browse independent physical/earth/biological/health/social latest groups. Shortlist digital-usage divide for direct HCI heavyweight; UniRG for established Health AI; plastic aromatization for independent chemistry. Preserve accepted-manuscript early-publication status. No field-wide exhaustion claim."
+    },
+    {
+      "source_key": "nmi:2026-11-12:homepage-sample",
+      "url": "https://www.nature.com/natmachintell/",
+      "notes": "Promote deferred multimodal cell synergy from queue to active full-text review for AI-method heavyweight lane. TeCoBot unchanged missing critical supplement, do not repeat access attempts."
+    },
+    {
+      "source_key": "natsensors:2026-11-13:homepage-sample",
+      "url": "https://www.nature.com/natsensors/",
+      "notes": "Promote deferred olfaction and magnetic muscle-sensing candidates. Publisher previews only; legitimate author search found old medRxiv muscle manuscript. Institutional authorization pending for these two only; continue open alternatives."
+    },
+    {
+      "source_key": "uist:2026:official-proceedings-sensing-gap",
+      "url": "https://dl.acm.org/doi/proceedings/10.1145/3830398",
+      "notes": "Official listing403; use author laboratory publication lists and Crossref scoped identities as documented catalog fallback for sensing gap. InvisiSpeech/CapFM are same actual UIST2026 edition; no keyword daily sweep."
+    },
+    {
+      "source_key": "rss:2026:catalog-sample",
+      "url": "https://roboticsproceedings.org/rss22/",
+      "cursor": "p001–p013 title sample read; p007 reviewed, p009 abstract read; remaining catalog and twelve sampled full texts pending",
+      "complete": false,
+      "notes": "Root accessible this run. p007 canonical DOI metadata and arXiv full text reviewed. July13 edition used for independent robotics coverage within180-day fallback. Previous p060 TACTIC retained."
+    }
+  ],
+  "decisions": [
+    {
+      "paper_id": "p_ccef6437fc86664a",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "textile_fabrication",
+      "status": "access_blocked",
+      "reason": "ACM unavailable; author site links ACM only, no readable author copy located. Access blocker, not scientific rejection.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_f02ea1c2451bcf07",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "electronics_fabrication",
+      "status": "access_blocked",
+      "reason": "ACM route unavailable; lawful HPI author PDF exceeds remote reader size limit; no download retained. Access blocker, not scientific rejection.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_f4a852abb00bb3d2",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "parametric_editing",
+      "status": "access_blocked",
+      "reason": "ACM inaccessible and project page lacks readable manuscript; title reconciliation also pending. Access blocker, not scientific rejection.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_f10335749911cbea",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "gaze_sensing",
+      "status": "access_blocked",
+      "reason": "ACM full/epdf403; author-copy search unsuccessful; replaced after two routes. Access blocker, not scientific rejection.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_08077a100dedfa5d",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "visual_effect_authoring",
+      "status": "defer",
+      "reason": "Title scoped; full-text review unfinished. Requirements satisfied with other independent topics. No scientific rejection and priority retry cannot block future gap filling.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_89e2ba155cb0e927",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "urban_art_accessibility",
+      "status": "reject",
+      "reason": "Duplicate title placeholder; canonical DOI record p_353bf01a01efe4bc reviewed. Identity deduplication only, not scientific rejection.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_cc25362fd060595d",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "executable_video_documents",
+      "status": "shortlist",
+      "reason": "Canonical metadata verified; genuine full-text review completed and persisted.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_353bf01a01efe4bc",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "urban_art_accessibility",
+      "status": "shortlist",
+      "reason": "Canonical metadata verified; genuine full-text review completed and persisted.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_c979ab44c44902ab",
+      "source_key": "uist:2026:official-proceedings-sensing-gap",
+      "topic": "capacitive_representation_learning",
+      "status": "shortlist",
+      "reason": "Official proceedings403; author laboratory list and DOI identity verified; complete author manuscript read.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_79546eabda1a4316",
+      "source_key": "nmi:2026-11-12:homepage-sample",
+      "topic": "multimodal_synergy_diagnostics",
+      "status": "shortlist",
+      "reason": "Deferred candidate actively reviewed with full OA main text and supplement; direct AI-method fit.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_de6e194988b9a49a",
+      "source_key": "natsensors:2026-11-13:homepage-sample",
+      "topic": "olfactory_in_sensor_computing",
+      "status": "access_blocked",
+      "reason": "Two public routes failed; authorized institutional Chrome preview explicitly says Cambridge access unavailable. No review.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_fcf48b425e47cb1e",
+      "source_key": "natsensors:2026-11-13:homepage-sample",
+      "topic": "neuromuscular_magnetic_sensing",
+      "status": "defer",
+      "reason": "Authorized Chrome now exposes full text; reading incomplete, no review. No local saving authorized; keep as next direct-fit pending review. Requirements met via OA alternative.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_ab2d5a102a63fe84",
+      "source_key": "ncomms:2026-11-14:homepage-gap-fill",
+      "topic": "digital_usage_inequality",
+      "status": "shortlist",
+      "reason": "Independent subject selected from official current research; main text, critical supplement and metadata verified; review persisted.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_afa86f79aaf0379f",
+      "source_key": "ncomms:2026-11-14:homepage-gap-fill",
+      "topic": "radiology_report_reward_design",
+      "status": "shortlist",
+      "reason": "Independent subject selected from official current research; main text, critical supplement and metadata verified; review persisted.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_1c03dcd14aa886a0",
+      "source_key": "ncomms:2026-11-14:homepage-gap-fill",
+      "topic": "plastic_catalytic_upcycling",
+      "status": "shortlist",
+      "reason": "Independent subject selected from official current research; main text, critical supplement and metadata verified; review persisted.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_ea031b77e810eac6",
+      "source_key": "rss:2026:catalog-sample",
+      "topic": "robot_cotraining_data",
+      "status": "shortlist",
+      "reason": "p007 official RSS identity verified; author arXiv full text+appendices read; older edition date disclosed.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_0be73fb3448eb344",
+      "source_key": "arxiv:cs.AI:2026-11-13:first6",
+      "topic": "successive_coding_memory",
+      "status": "shortlist",
+      "reason": "Newest eligible unreviewed lead in inspected category batch; v1 full text+appendices read, substantive AI-method delta verified. Prior newer AgentSSL is accepted, so ineligible for optional unreviewed section.",
+      "retry_after": null
+    }
+  ],
+  "handoff": {
+    "core_directions": [
+      "fabrication",
+      "sensing/input",
+      "accessibility/urban exploration",
+      "authoring representation"
+    ],
+    "adjacent_directions": [
+      "robotics",
+      "health_ai"
+    ],
+    "heavyweight_lanes": [
+      "ai_robotics: multimodal representation diagnostics",
+      "hci_ubicomp_health: digital inequality measurement; neuromuscular sensing"
+    ],
+    "other_directions": [
+      "chemistry",
+      "physical science"
+    ],
+    "ai_frontier": [
+      "successive-task memory"
+    ],
+    "unfinished": "Unreviewed work retained: UIST five deferred/title-only (SpeLL,HueRistic,Micro-Edits,OmniTex,SketchEditFlatten), access-blocked fabrication/gaze/TeethMark/InvisiSpeech; six electronics titles; Nature Sensors muscle incomplete; twelve RSS sampled items; four later arXiv leads. No catalog exhausted. Required counts and coverage plus optional AI fulfilled."
+  }
+}

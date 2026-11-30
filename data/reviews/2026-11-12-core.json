@@ -1,0 +1,50 @@
+[
+  {
+    "paper_id": "p_00bb78d360df7b47",
+    "full_text_read": true,
+    "full_text_url": "https://declarative-dragging.github.io/D2.pdf",
+    "access_method": "author_copy",
+    "read_at": "2026-11-12T07:48:12.027762+00:00",
+    "plain_language_takeaway": "开发者只需说明物体拖动后可以变成哪些状态，系统就能自动算出落点、预览和动画；难点转到了如何列清这些状态。",
+    "problem": "复杂拖拽要同时维护坐标、临时状态和动画，通用库难兼顾特殊交互与少量代码。",
+    "method": "Dragology先渲染可能的结果，读取被拖物体的位置，再组合吸附、插值及连续参数求解。作者用示例库和13名开发者的90–120分钟引导访谈评估。",
+    "contributions": [
+      "把拖拽描述为可达状态与可组合行为，并实现React/SVG原型。",
+      "给出多种结构编辑示例及开发者学习障碍的定性证据。"
+    ],
+    "delta": "传统事件处理或专用拖拽库需要手写几何与过渡；本文从结果状态反推这些行为。示例和访谈支持表达简洁，尚未量化真人开发效率。",
+    "evidence": "13人访谈认可动画与试改便利，也暴露状态枚举的学习陡坡。附录C仅用一个任务、每库5次编码代理试验：本库4/5完全成功；这是探索性补充，不能当成人类效率实验。",
+    "limitations": "作者现场指导且样本偏向HCI/编程语言；未测独立学习和长期采用。原型依赖纯函数SVG视图，重合目标会歧义，单点触控，复杂状态枚举增加启动成本。",
+    "why_read": "适合看交互工具如何通过改变开发者描述问题的方式减少工程负担，并检查表达能力证据与效率证据的区别。",
+    "sections_to_read": "Fig.1和§3–5看机制；§7–9看学习成本；附录C看代理比较的边界。",
+    "reading_minutes": 6,
+    "quality_score": 8.0,
+    "relevance_score": 9.0,
+    "innovation_score": 8.5,
+    "reviewer_notes": "topic: interaction_authoring\npeer_review_status: peer_reviewed\nversion: author manuscript accessed 2026-11-12; PDF retains placeholder proceedings fields, DOI and UIST 2026 identity independently verified via Crossref and official awards. Crossref publication precision is 2026-11; exact day not asserted. Read complete main paper and appendices A–E through remote viewer; no PDF saved. Neighboring primary implementation inspected: https://aprt.us/ . Award is discovery provenance, not quality evidence."
+  },
+  {
+    "paper_id": "p_aeaaa26d7c3450a9",
+    "full_text_read": true,
+    "full_text_url": "https://arxiv.org/html/2607.20835v2",
+    "access_method": "author_copy",
+    "read_at": "2026-11-12T07:48:12.027762+00:00",
+    "plain_language_takeaway": "把人物的位置和动作变成耳机里的声音，能让盲人在密集对白中跟上画面；实验改善的是短片信息回忆，还没证明能理解完整剧情。",
+    "problem": "常规口述影像要避开对白，人物一直说话时，动作与位置容易被漏掉。",
+    "method": "系统重建跨镜头共享的三维场景，把对白和补充音效放到人物位置，支持点击听简短描述。16段视频做技术检查，12名盲/低视力者对比一个按SPICA实现的探索界面。",
+    "contributions": [
+      "在镜头切换时维持声音位置连贯，并把对白、动作音效与按需描述组合。",
+      "通过用户内对照，同时测事实回忆和体验；每分钟视频平均预处理8.2分钟。"
+    ],
+    "delta": "SPICA已有暂停、关键帧和物体探索；本文把空间信息持续放进声音，并优先描述对白相关内容。位置回忆89%对44%、移动86%对18%，代价是复杂预处理和场景假设。",
+    "evidence": "12人、6段用户测试视频，位置、移动、动作、细节回忆均改善；对白回忆差异不显著。三维定位、行内提示和描述筛选一起改变，没有组件消融，不能把收益单独归给三维重建。",
+    "limitations": "短片、普通听力的中文使用者；不支持重叠讲话和跨场景故事。技术标注仍有轨迹和描述错误；未测长片疲劳、深层剧情理解或广泛人群。对照是重实现系统。",
+    "why_read": "展示无障碍系统如何把信息放到合适的时间与通道；特别值得检查完整系统对照和单组件因果证据之间的距离。",
+    "sections_to_read": "§3看流水线；Table2及附录A.4看对照；Fig.5–6和§7.2、7.6看结果边界。",
+    "reading_minutes": 6,
+    "quality_score": 7.8,
+    "relevance_score": 8.8,
+    "innovation_score": 8.0,
+    "reviewer_notes": "topic: accessible_video\npeer_review_status: peer_reviewed\nversion: arXiv 2607.20835v2, 2026-07-30; reviewed as UIST 2026 proceedings article, not AI frontier. Crossref title uses Automatically, manuscript uses Auto-Generating; same DOI and authors. UIST meeting November 2–5; Crossref publication precision month only. Read all main sections and appendix A.1–A.5. Neighboring primary paper inspected: https://arxiv.org/html/2402.07300 . Prior CHI 2026 extended abstract identified as same system, not counted as a distinct candidate."
+  }
+]

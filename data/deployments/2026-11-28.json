@@ -1,0 +1,35 @@
+{
+  "opened": {
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "checkout_path": "/private/tmp/rd-site28/.sites-checkout",
+    "commit_sha": "6549721b168defa446302e2049a7b3a4fe5e7325"
+  },
+  "packaged": {
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "checkout_path": "/private/tmp/rd-site28/.sites-checkout",
+    "commit_sha": "224fddd8cee6a5dde0663e76cb0cd1bee69dd676",
+    "archive": "/private/tmp/rd-site28/deployment.tar.gz"
+  },
+  "deployment": {
+    "id": "appgprj_6af30d47f760819190d37611f66f6371~appgdep_adf91435b8a081919c83bff1aea3e440",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "title": "Research Daily · 学术早报",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_d5c7fc2fd3608191816f0d190761f732",
+    "type": "publish",
+    "status": "pending",
+    "publication_stage": "publishing",
+    "is_async_publication": true,
+    "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site",
+    "has_mcp": null,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": null,
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-11-28T08:00:56.405374+00:00"
+  },
+  "feedback": {
+    "readable": true,
+    "count": 50,
+    "latest_id": 72
+  }
+}

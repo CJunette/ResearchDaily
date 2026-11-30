@@ -1,0 +1,31 @@
+[
+  {
+    "title": "A Systematic Study of Data Modalities and Strategies for Co-training Large Behavior Models for Robot Manipulation",
+    "authors": [
+      "Fanqi Lin",
+      "Kushal Arora",
+      "Jean Mercat",
+      "Haruki Nishimura",
+      "Paarth Shah",
+      "Chen Xu",
+      "Mengchao Zhang",
+      "Mark Zolotas",
+      "Maya Angeles",
+      "Owen Pfannenstiehl",
+      "Andrew Beaulieu",
+      "Jose Barreiros"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-07-13",
+    "venue": "RSS 2026",
+    "work_type": "proceedings-article",
+    "doi": "10.15607/rss.2026.xxii.007",
+    "arxiv_id": "2602.01067",
+    "source_url": "https://roboticsproceedings.org/rss22/p007.html",
+    "source_name": "RSS2026 official proceedings; Crossref",
+    "track": "robotics_hri",
+    "citations": 0,
+    "citation_source": "Crossref",
+    "citation_checked_at": "2026-11-14"
+  }
+]

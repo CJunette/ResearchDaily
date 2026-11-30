@@ -1,0 +1,138 @@
+{
+  "DOI": "10.1145/3830398.3830646",
+  "title": [
+    "TeethMark: Enabling Tongue-Tooth Interaction with Capacitive Sensing and Electrotactile Feedback using an Intraoral Wearable"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-3680-9579",
+      "authenticated-orcid": false,
+      "given": "Yijing",
+      "family": "Jiang",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Aarhus University, Aarhus, Denmark"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0000-6459-6905",
+      "authenticated-orcid": false,
+      "given": "Yunhui",
+      "family": "Song",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Aarhus University, Aarhus, Denmark"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0001-6445-3207",
+      "authenticated-orcid": false,
+      "given": "Haiyang",
+      "family": "Xu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Aarhus University, Aarhus, Denmark"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0000-8663-8782",
+      "authenticated-orcid": false,
+      "given": "Maria",
+      "family": "Perdices Segui",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Aarhus University, Aarhus, Denmark"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4839-549X",
+      "authenticated-orcid": false,
+      "given": "Himani",
+      "family": "Deshpande",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Aarhus University, Aarhus, Denmark"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0597-4659",
+      "authenticated-orcid": false,
+      "given": "Michael",
+      "family": "Wessely",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Aarhus University, Aarhus, Denmark"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "type": "proceedings-article",
+  "container-title": [
+    "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+  ],
+  "is-referenced-by-count": 1,
+  "update-to": null,
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3830398.3830646",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_7b7beb1eb8330258",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2609.37725v1",
+  "access_method": "author_copy",
+  "read_at": "2026-11-17T09:50:53+00:00",
+  "plain_language_takeaway": "做长任务的AI不必等系统替它总结历史：它可以像改文件一样，自己删除、重排和保留下一轮要看的内容。强模型在一些任务上更省计算，但小模型未必能直接用好。",
+  "problem": "长期搜索和编程会积累大量历史。固定摘要容易丢细节，预先规定的压缩工具又限制了模型如何组织信息；能否把上下文整理本身交给模型学习？",
+  "method": "把下一次调用实际读到的历史映射为一个可编辑文件，允许模型用普通代码修改，后台同步到下一轮输入。再用任务反馈优化整理技巧或模型参数；另设计复用未改动后缀缓存的服务机制，减少重新计算。",
+  "contributions": [
+    "让模型直接编辑实际上下文，超出只保存外部笔记或调用固定摘要工具的范围。",
+    "建立四类精确保留与更新任务，分别检查直接使用、技巧优化、强化学习和缓存复用。"
+  ],
+  "delta": "ACM等已有模型主动压缩、移出与取回信息；这里把操作空间放宽为直接编辑完整历史。作者稿中，27B模型在830题BrowseComp-Plus上达到59.4%，相对最强摘要基线提高11.4%，并减少21.5%的理论推理计算量。11.4%是相对提升，不是11.4个百分点。",
+  "evidence": "9B模型强化学习后从28.8%到42.5%；同样训练的摘要基线为42.1%，准确率基本相当，主要优势是计算量1.34对2.19 PFLOPs／题。12小时仓库任务按每任务3次中的最好成绩汇总，不能读作平均可靠性。2026年11月17日核实官方页3份正式评分均为4（Clear acceptance）；评分采用四档语义，不换算十分制，也不代表已录用。",
+  "limitations": "稿件仍在评审讨论中。所读全文是arXiv v1，官方投稿页已于11月14日修改；新增回应不能替代完整修订稿核验，本条量化结论限已读作者稿。理论FLOPs不等于实际时延或费用，且省略部分运算。实验的编辑轮数、预算与回滚规则有不对称之处；小模型有条件下弱于摘要。缓存复用保留旧前缀影响，属于近似，也不能保证删掉文本就抹除了内部信息。",
+  "why_read": "适合把长任务系统拆成三个问题：允许怎样整理历史、怎样学会整理、整理后如何高效服务。与本期ModHarness不同：后者学习执行时固定的小程序，CLM让模型在每次任务中直接编辑历史。作为本周ICLR高分投稿加入邻近领域；公开评分只是筛选线索。",
+  "sections_to_read": "第4节文件同步、学习目标与缓存；表2与附录E训练公平性；附录B缓存近似、C计算口径、D诊断任务及F—G弱模型和预算分析。",
+  "reading_minutes": 7,
+  "quality_score": 7.7,
+  "relevance_score": 8.4,
+  "innovation_score": 8.1,
+  "reviewer_notes": "topic: model_controlled_live_context\npeer_review_status: unreviewed\nversion: arXiv2609.37725v1 2026-09-29 fully read; official ICLR2027 submission modified2026-11-14, revised manuscript not fully verified\nfocus_matches: iclr2027_high_score_2026w47\nfocus_reason: Official browser DOM shows three formal reviews each4 Clear acceptance; strong semantic acceptance ratings on actual four-category scale, not normalized7/10. Live-context editing differs from fixed learned harness programs; full v1 main1–6 and appendicesA–G inspected.\nopenreview_score_snapshot: 4,4,4; mean4.00 on displayed four-category rating scheme; each Clear acceptance; public review/discussion stage, no acceptance decision.\nopenreview_review_count: 3\nopenreview_score_retrieved_at: 2026-11-17T09:50:53+00:00\nFull13author identity verified from author manuscript. Primary neighbor ACM arXiv2607.23809 checked. No citations invented; no retraction/correction indicator observed. Current revision replies read selectively for qualification, H appendix itself not claimed read. Adjacent temporary-focus slot, not an extra frontier slot. No PDF downloaded or retained."
+}

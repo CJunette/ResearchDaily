@@ -1,0 +1,31 @@
+{
+  "paper_id": "p_61c548600a5cf211",
+  "doi": "10.1038/s42256-026-01335-4",
+  "completed_at": "2026-11-13T11:04:59.555203+00:00",
+  "authorization": {
+    "scope": "Existing signed-in institutional/publisher browser session for this specific paper",
+    "user_reply": "授权使用现有登录会话",
+    "credentials_requested_or_extracted": false
+  },
+  "applied_preference_ids": [],
+  "access_method": "institutional",
+  "full_text_url": "https://www.nature.com/articles/s42256-026-01335-4",
+  "full_text_read": false,
+  "observations": [
+    "Publisher visibly confirmed full article access through the existing institution session; article main Results/Discussion/Methods available in accessibility tree.",
+    "Some long paragraphs were truncated by accessibility output; native scroll/find could not reliably expose the missing text.",
+    "Core comparison rationale and quantitative validation are delegated to Supplementary Notes1–11, Tables1–3, Figures1–29.",
+    "Official supplementary PDF opened to blank browser page, reload unsuccessful; independent public reader also failed. No PDF saved."
+  ],
+  "supplement_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42256-026-01335-4/MediaObjects/42256_2026_1335_MOESM1_ESM.pdf",
+  "status": "access_blocked",
+  "reason": "Institutional main access resolved, but complete text and central supplementary evidence not fully inspected. No genuine review recorded; remains a future candidate.",
+  "preliminary_focus": "Separate teleoperated task-adaptive reconfiguration from the separately demonstrated autonomous docking; do not claim autonomous morphology selection.",
+  "new_reviews": 0,
+  "published_edition_unchanged": {
+    "briefs/2026-11-13.md": "0daabf33d5de4066e9b9455352b0880bf26eb12840604341c41633738f8732b4",
+    "sites/research-daily/site/archive/2026-11-13/index.html": "001a31e37b02cd64794820144da59c702a330aba0ca1cf97ae36f10ab763c9e8"
+  },
+  "no_republication": true,
+  "first_clock_observation_at": "2026-11-13T11:00:53+00:00"
+}

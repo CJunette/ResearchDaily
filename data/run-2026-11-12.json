@@ -1,0 +1,291 @@
+{
+  "date": "2026-11-12",
+  "started_at_utc": "2026-11-12T07:36:21.841550+00:00",
+  "applied_preference_ids": [],
+  "discovery": {
+    "skill": "/Users/changliu/Desktop/LiuChang/2026.11.10 ResearchDaily/.agents/skills/literature-discovery/SKILL.md",
+    "started_at_utc": "2026-11-12T07:36:21.841590+00:00",
+    "initial_screen_batch": 24,
+    "exploration_basis": "Deterministic rotation away from prior 2 editions sensing/health; 6/24 exploratory fabrication, arts, physics, chemistry and supply chains; award sample is not catalog-wide coverage",
+    "sources": [
+      {
+        "source_key": "uist:2026:official-awards-sample",
+        "url": "https://uist.acm.org/2026/awards/",
+        "cursor": "Continue unscreened entries beyond recorded sampled IDs",
+        "complete": false,
+        "notes": "12 full-paper award entries sampled; remaining program entries not enumerated; sample includes interaction authoring, accessibility, fabrication, AI authoring and sensing"
+      },
+      {
+        "source_key": "nature:2026-11-11:homepage-research",
+        "url": "https://www.nature.com/",
+        "cursor": "Continue unscreened entries beyond recorded sampled IDs",
+        "complete": false,
+        "notes": "5 latest research entries sampled, separate from news/research briefings; chemistry entry not screened; rotation social science, biology, ecology"
+      },
+      {
+        "source_key": "ncomms:2026-11-12:homepage-sample",
+        "url": "https://www.nature.com/ncomms/",
+        "cursor": "Continue unscreened entries beyond recorded sampled IDs",
+        "complete": false,
+        "notes": "4 entries sampled across physical science and supply-chain modeling; remaining homepage subjects not fully screened"
+      },
+      {
+        "source_key": "rss:2026:catalog-sample",
+        "url": "https://www.roboticsproceedings.org/rss22/",
+        "cursor": "Continue unscreened entries beyond recorded sampled IDs",
+        "complete": false,
+        "notes": "2 independent directions sampled: policy evaluation and contact control; July 2026 edition used as 180-day fallback, not newly published"
+      },
+      {
+        "source_key": "arxiv:cs.HC:2026-11-11:page1-sample",
+        "url": "https://arxiv.org/list/cs.HC/recent",
+        "cursor": "Continue unscreened entries beyond recorded sampled IDs",
+        "complete": false,
+        "notes": "Page 1 entries inspected; one working paper prioritized; page 2 onward remain; no arXiv endorsement implied"
+      },
+      {
+        "source_key": "nmi:2026-11-12:homepage-sample",
+        "url": "https://www.nature.com/natmachintell/",
+        "cursor": "Continue other unscreened latest-research entries",
+        "complete": false,
+        "notes": "One theory/reproducibility candidate enriched and reviewed; not full catalog coverage"
+      },
+      {
+        "source_key": "ncs:2026-11-12:homepage-sample",
+        "url": "https://www.nature.com/natcomputsci/",
+        "cursor": "Continue other unscreened latest-research entries",
+        "complete": false,
+        "notes": "One material-property candidate enriched and reviewed; subject rotation away from health"
+      }
+    ],
+    "prior_7_editions_available": [
+      "2026-11-10",
+      "2026-11-11"
+    ],
+    "counts_by_section": {
+      "core": 12,
+      "adjacent": 3,
+      "heavyweight": 5,
+      "serendipity": 5,
+      "ai_frontier": 1
+    },
+    "supplement_queries": [
+      {
+        "query": "Declarative Dragging / Sonic Stage exact titles",
+        "reason": "Official ACM program is JavaScript-only and proceedings HTTP403; author OA copies sought after official awards sample"
+      },
+      {
+        "query": "Beyond Binary Success exact title",
+        "reason": "RSS latest edition fallback and author full-text identity enrichment"
+      },
+      {
+        "query": "Nature Machine Intelligence / Nature Computational Science official latest-research catalog rotation",
+        "reason": "Replace inaccessible Nature/Science and Nature Communications candidates, preserve independent theory and materials topics; no daily keyword sweep"
+      }
+    ],
+    "gaps": "Original minimums 2+1+1+1 covered by five complete reviews; AI optional empty due to no completed eligible review.",
+    "access_failures_additional": [
+      "ACM official full proceedings HTTP403; used official awards identity plus lawful author full text",
+      "Science catalog HTTP403; Nature/Science-first route attempted before research-journal replacements"
+    ]
+  },
+  "review_stage": {
+    "started_at_utc": "2026-11-12T07:43:09.422571+00:00",
+    "completed_at_utc": "2026-11-12T07:59:50.616600+00:00",
+    "counts_by_section": {
+      "core": {
+        "candidates": 12,
+        "full_text_attempted": 2,
+        "access_blocked": 0,
+        "quality_rejected": 0,
+        "full_reviews": 2,
+        "selected_target": 2
+      },
+      "adjacent": {
+        "candidates": 3,
+        "full_text_attempted": 1,
+        "access_blocked": 0,
+        "quality_rejected": 0,
+        "full_reviews": 1,
+        "selected_target": 1
+      },
+      "heavyweight": {
+        "candidates": 5,
+        "full_text_attempted": 3,
+        "access_blocked": 2,
+        "quality_rejected": 0,
+        "full_reviews": 1,
+        "selected_target": 1
+      },
+      "serendipity": {
+        "candidates": 5,
+        "full_text_attempted": 3,
+        "access_blocked": 2,
+        "quality_rejected": 0,
+        "full_reviews": 1,
+        "selected_target": 1
+      },
+      "ai_frontier": {
+        "candidates": 1,
+        "full_text_attempted": 0,
+        "access_blocked": 0,
+        "quality_rejected": 0,
+        "full_reviews": 0,
+        "selected_target": 0,
+        "deferred_incomplete_review": 1
+      }
+    },
+    "access_notes": [
+      {
+        "paper_id": "p_e80c8a90630c97fc",
+        "reason": "Published main read; key published supplementary appendix unavailable via publisher static-content and author/public copy route. Earlier 2025 author paper differs in results; no review recorded."
+      },
+      {
+        "paper_id": "p_b7b95f7b5d1d193f",
+        "reason": "Publisher full text paywall; targeted lawful OA lookup failed. Optional authorization request sent for signed-in browser; not blocking this edition."
+      },
+      {
+        "paper_id": "p_4061ad68ef08b6a5",
+        "reason": "Main article read; essential supply-model supplement inaccessible via publisher and alternate access lookup. Replaced; no full review stored."
+      },
+      {
+        "paper_id": "p_e7b3017eb5a60a74",
+        "reason": "Main paper read; critical supplementary structural validation inaccessible through publisher and remote viewer. Replaced; no full review stored."
+      }
+    ]
+  },
+  "feedback": {
+    "retrieved_at_utc": "2026-11-12T07:47:16.250171+00:00",
+    "ids_read": [
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "classification_basis": "Read every full freeform note, separate identifiable user questions from assistant answers; stored signal ignored",
+    "signals": [
+      {
+        "id": 7,
+        "summary": "用户询问实际传感方案，确认是否检测特定化学物质及含量；偏向解释测量对象。"
+      },
+      {
+        "id": 6,
+        "summary": "用户质疑创新、无标签预训练如何接上血压标签、ACC消融及BCG机制，要求说人话；转录内助手反复混用分类/绝对血压和50,000/500,000小时，不视为事实。"
+      },
+      {
+        "id": 5,
+        "summary": "用户追问光声定义、直接测量对象、器件与系统贡献、鲁棒性是否能迁移；未表达拒绝器件论文。"
+      },
+      {
+        "id": 4,
+        "summary": "明确用户请求为说人话且内容均有原文出处；大部分后续内容是助手注释，不从这些解释推断用户性格或已成立偏好。"
+      },
+      {
+        "id": 3,
+        "summary": "用户询问留一用户是否覆盖全部轮次、结果、真值和压力预处理流程；关注评估单位与监督来源。"
+      },
+      {
+        "id": 2,
+        "summary": "用户询问舌控对象、腱传动、软手套选择理由及评估方式；希望具体机制和任务解释。"
+      },
+      {
+        "id": 1,
+        "summary": "用户追问图谱来源、底座型号与替换实验、评分解读及with/without图谱证据；对增量与规模有疑问，同时认为24.9%高分可能不错，保留这种开放判断。"
+      }
+    ],
+    "use": "本期解释优先说明实际改变、比较对象和结论边界；不把问题升级为长期负面主题偏好，不用反馈作科学证据",
+    "preferences_promoted": false,
+    "gemini_history_scraped": false,
+    "post_publish_verified_at_utc": "2026-11-12T08:02:41.011621+00:00",
+    "post_publish_ids": [
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "post_publish_status": "success; same seven feedback entries, no new notes"
+  },
+  "publication": {
+    "audience": "owner-private; preserve existing allowlist",
+    "opened_checkout": "/private/tmp/rd-site-20261112/.sites-checkout",
+    "opening_commit": "1af376f0087bbdeb00a85f3e80472d7b34b24fa5",
+    "status": "succeeded",
+    "commit_sha": "c98d03a87a3ba999fa89713e23c276d21c724986",
+    "deployment_id": "appgdep_6af57259e3408191ae3dc29cd72bec11",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_2cf3cbd7213c8191b2e74c1ff3493e27",
+    "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/archive/2026-11-12/",
+    "published_at_utc": "2026-11-12T08:01:38.333073+00:00",
+    "copied_files": [
+      "site/archive/2026-11-12/index.html",
+      "site/archive/index.html"
+    ],
+    "migrations": "existing drizzle/meta/_journal.json and drizzle SQL retained",
+    "credential_retry": "expired opening credential renewed once; no credentials written to disk"
+  },
+  "preservation_hashes_before": {
+    "briefs/2026-11-10.md": "9be715477cdc7d759377032472c8f85488c7b5dfc1fa7b2a27a1a1baff0321e4",
+    "briefs/2026-11-11.md": "9d98f5c4c8610cc0274ab54988a8c4c5d84aa7ca183da1b27512b97e85d79131",
+    "sites/research-daily/site/archive/2026-11-10/index.html": "55cf70ef1ab8399c64b5d7eeffb9dfd63d7a151078a1eb7ece09b4604afe62c2",
+    "sites/research-daily/site/archive/2026-11-11/index.html": "08dcab74c0caf0449133a0f97597d03a0612416f0cc93e1f94c3924970c2651d"
+  },
+  "selected": [
+    {
+      "paper_id": "p_00bb78d360df7b47",
+      "section": "core"
+    },
+    {
+      "paper_id": "p_aeaaa26d7c3450a9",
+      "section": "core"
+    },
+    {
+      "paper_id": "p_6485decc06defc1d",
+      "section": "adjacent"
+    },
+    {
+      "paper_id": "p_a8a7568bd5b213c4",
+      "section": "heavyweight"
+    },
+    {
+      "paper_id": "p_7d142132d54434d3",
+      "section": "serendipity"
+    }
+  ],
+  "reader_minutes": 30,
+  "original_quota_shortages": {},
+  "optional_ai_frontier": "Visible and empty: no completed eligible full-text review; not an original-quota shortage.",
+  "validation": {
+    "python_tests": "19 passed",
+    "worker": "local and hosted checkout build/validate passed",
+    "negative_fixture_note": "missing feedback table stderr is the intentional broken-DB test; production feedback verified separately",
+    "archive_cards": 5,
+    "archive_sections": 5,
+    "prior_edition_hashes_unchanged": true,
+    "same_date_committed_rerun": "reused 5 existing recommendations without overwriting Markdown"
+  },
+  "completed_at_utc": "2026-11-12T08:02:41.011621+00:00",
+  "elapsed_minutes_from_logged_start": 26.3,
+  "followups": [
+    {
+      "at_utc": "2026-11-12T12:00:18.982595+00:00",
+      "trigger": "User reply authorizing existing logged-in browser session for cactus paper",
+      "paper_id": "p_b7b95f7b5d1d193f",
+      "access_status": "institutional access confirmed",
+      "full_review_saved_to": "data/reviews/2026-11-12-cactus-authorized.json",
+      "applied_preference_ids": [],
+      "candidate_count": 1,
+      "access_resolved": 1,
+      "quality_rejected": 0,
+      "full_reviews_completed": 1,
+      "recommended": 0,
+      "today_edition_changed": false,
+      "pdf_downloaded": false,
+      "citation_metric": "unavailable; OpenAlex404"
+    }
+  ]
+}

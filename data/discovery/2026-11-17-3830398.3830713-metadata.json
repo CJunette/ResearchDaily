@@ -1,0 +1,76 @@
+{
+  "DOI": "10.1145/3830398.3830713",
+  "title": [
+    "Camera-Free Object Discovery and Interaction with GazeTags"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-9085-8830",
+      "authenticated-orcid": false,
+      "given": "Vimal",
+      "family": "Mollyn",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Carnegie Mellon University, Pittsburgh, Pennsylvania, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5312-3619",
+      "authenticated-orcid": false,
+      "given": "Chris",
+      "family": "Harrison",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Carnegie Mellon University, Pittsburgh, Pennsylvania, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        2
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "type": "proceedings-article",
+  "is-referenced-by-count": 0,
+  "update-to": null,
+  "relation": {}
+}

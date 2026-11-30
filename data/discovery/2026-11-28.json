@@ -1,0 +1,181 @@
+{
+  "sources": [
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "url": "https://uist.acm.org/2026/awards/",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "All18award titles revisited across programming, accessibility, creative support, fabrication and sensing. DOI/title reconciliation found D2,Sonic,Attribution,ArtScape,Collascope already served; excluded. Treellis new official title/DOI but publisher403/no author fulltext found. Awards only, not full program."
+    },
+    {
+      "source_key": "uist:2026:program-thermal-oral",
+      "url": "https://uist.acm.org/2026/schedule/",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "New independent thermal scheduling and oral input candidates promoted via official program/author pages, both full main+appendix read. Not full program/session census."
+    },
+    {
+      "source_key": "rss:2026:catalog",
+      "url": "https://www.roboticsproceedings.org/rss22/",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Official catalog bounded title windows p001–035, aroundp038–085,p100–139 viewed. TactAlignp006 complete main+appendixA–E reviewed. PGOp032 text fetched but reading unfinished; not rejected."
+    },
+    {
+      "source_key": "cvpr:2026:chord-revisit",
+      "url": "https://openaccess.thecvf.com/CVPR2026?day=2026-06-07",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Deferred CHORD full main+appendicesA–E now read. Official indexed CVF accepted title/authors/pages32647–32658 verified. CVFdirect403/authorPDFoversized then author arXivHTMLsuccess. Formal June exactday unknown, January author date not conference date. SC-GS official indexed predecessor description checked."
+    },
+    {
+      "source_key": "nature:2026:659-8142",
+      "url": "https://www.nature.com/nature/volumes/659/issues/8142",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Nov26 issue research title block read across physical/biological/independent directions. Quantum resistance Nov18 full main+Methods reviewed. Not all fulltexts or field exhausted."
+    },
+    {
+      "source_key": "nmi:2026-11-28:homepage",
+      "url": "https://www.nature.com/natmachintell/",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Latest6research plus visible review/comment titles read. Nov27 eBert full main+Methods and central author AppendixA-A–A-E reviewed. Nov5fractal reread but Nov12served; restored historical review. Other protein/RNA/material/cellular/gene titles remain provisional screening."
+    },
+    {
+      "source_key": "natsensors:2026-11-28:homepage",
+      "url": "https://www.nature.com/natsensors/",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Visible9browseentries inspected, research separated from commentary. Magnetic implant alreadyNov26served; olfaction unchanged blocker. Generic vision/battery/ion hardware not active optical-health/motion focus. Deeper catalog remains."
+    },
+    {
+      "source_key": "ncomms:2026:optical-health-fallback",
+      "url": "https://www.nature.com/articles/s41467-026-74380-7",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "SkinJun17 unserved163day fallback complete main+Methods reviewed and focusconfirmed. Sleep-riskAug3 main+Methods read but central SI/external-validation inconsistency unresolved, not full review or scientific rejection. No SI-only claims adopted."
+    },
+    {
+      "source_key": "nature:2026-11-28:optical-subject",
+      "url": "https://www.nature.com/subjects/optical-techniques",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "6 displayed titles inspected: gasBrillouinNov27,PdNov19,waveguideReviewNov12,electroactivefiberNov9,speckleedgeNov4,fiberendomicroscopeOct30. Initial relevance exclusions only. Focus supplementation checked Tricam project (prior PDF sizeblock unchanged), EMBC priorblock unchanged; no forced muscle-motion tag."
+    },
+    {
+      "source_key": "arxiv:2026-11-28:frontier-bounded",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Rolling30daysOct29–Nov28. cs.AIrecentfirst50,cs.AInewpartial,cs.ROrecentinitialtitles,cs.LGrecentfirst24 titles inspected. Accepted items outside frontier. TheoryNov25 newest fully qualified distinct-question manuscript in inspected shortlist. Newer visual/agent/memory titles deferred for seven-edition rotation or pending quality. Not a claim all newer works failed or feed exhausted."
+    },
+    {
+      "source_key": "qbitai:2026-11-28:media",
+      "url": "https://www.qbitai.com/2026/11/513227.html",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "FullNov27 LingBot report body read. Original technical-report lead, not standalone analysis. Official Mapv2 repo says base excludesGCR/weightsprivate, releaseNov21benchNov23. GitHubPDF36MB UIonly; rawPDFreader unsupportedoctet-stream. NaviGitHubUI/raw same blocker. No full-paper review, report claims not used as scientific proof."
+    },
+    {
+      "source_key": "jiqizhixin:2026-11-28:media",
+      "url": "https://www.jiqizhixin.com/",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Homepage currenttitles inspected; Muse interview original page15lines logintruncated, not fullarticle read."
+    },
+    {
+      "source_key": "aiera:2026-11-28:media",
+      "url": "https://aiera.com.cn/",
+      "cursor": "Continue beyond the explicitly recorded bounded scope and pending full texts",
+      "complete": false,
+      "notes": "Visible137linefeed read, latestSep30 outside30daywindow within90. Frontier qualified in initialwindow; no empty-section fallback required."
+    }
+  ],
+  "decisions": [
+    {
+      "paper_id": "p_313a7e41709b31a6",
+      "source_key": "uist:2026:program-thermal-oral",
+      "status": "shortlist",
+      "topic": "category_preserving_thermal_preconditioning",
+      "reason": "Full main and necessary central appendix reviewed; specific novelty/evidence limits recorded; no previous recommendation."
+    },
+    {
+      "paper_id": "p_35b7e13aca812d5d",
+      "source_key": "uist:2026:program-thermal-oral",
+      "status": "shortlist",
+      "topic": "tooth_coupled_silent_speech_commands",
+      "reason": "Full main and necessary central appendix reviewed; specific novelty/evidence limits recorded; no previous recommendation."
+    },
+    {
+      "paper_id": "p_2651ba09eca4c963",
+      "source_key": "cvpr:2026:chord-revisit",
+      "status": "shortlist",
+      "topic": "hierarchical_temporal_4d_motion",
+      "reason": "Full main and necessary central appendix reviewed; specific novelty/evidence limits recorded; no previous recommendation."
+    },
+    {
+      "paper_id": "p_87ce5727ec0d3209",
+      "source_key": "rss:2026:catalog",
+      "status": "shortlist",
+      "topic": "weakly_paired_tactile_transfer",
+      "reason": "Full main and necessary central appendix reviewed; specific novelty/evidence limits recorded; no previous recommendation."
+    },
+    {
+      "paper_id": "p_2d871e2cd8d92dd0",
+      "source_key": "nmi:2026-11-28:homepage",
+      "status": "shortlist",
+      "topic": "nonlinear_body_modes_multigait_locomotion",
+      "reason": "Full main and necessary central appendix reviewed; specific novelty/evidence limits recorded; no previous recommendation."
+    },
+    {
+      "paper_id": "p_942a725b49c04fc5",
+      "source_key": "ncomms:2026:optical-health-fallback",
+      "status": "shortlist",
+      "topic": "optical_acoustic_skin_bias_separation",
+      "reason": "Full main and necessary central appendix reviewed; specific novelty/evidence limits recorded; no previous recommendation."
+    },
+    {
+      "paper_id": "p_f51795cc0befab27",
+      "source_key": "nature:2026:659-8142",
+      "status": "shortlist",
+      "topic": "dimensional_crossover_superfluid_dissipation",
+      "reason": "Full main and necessary central appendix reviewed; specific novelty/evidence limits recorded; no previous recommendation."
+    },
+    {
+      "paper_id": "p_0991571b60da8eff",
+      "source_key": "arxiv:2026-11-28:frontier-bounded",
+      "status": "shortlist",
+      "topic": "theory_induction_compute_savings",
+      "reason": "Full main and necessary central appendix reviewed; specific novelty/evidence limits recorded; no previous recommendation."
+    },
+    {
+      "paper_id": "p_b11e0ebf7f439814",
+      "source_key": "uist:2026:official-awards-sample",
+      "status": "defer",
+      "topic": "canonical_duplicate_alias",
+      "reason": "Already served same work under canonical p_5d65f89d41e872ea; title-key alias is not a new paper."
+    },
+    {
+      "paper_id": "p_89e2ba155cb0e927",
+      "source_key": "uist:2026:official-awards-sample",
+      "status": "defer",
+      "topic": "canonical_duplicate_alias",
+      "reason": "Already served same work under canonical ArtScape served DOI; title-key alias is not a new paper."
+    },
+    {
+      "paper_id": "p_723ee941bbc0f5f7",
+      "source_key": "uist:2026:official-awards-sample",
+      "status": "defer",
+      "topic": "canonical_duplicate_alias",
+      "reason": "Already served same work under canonical p_03676bb2caa6d0da; title-key alias is not a new paper."
+    },
+    {
+      "paper_id": "p_f4a852abb00bb3d2",
+      "source_key": "uist:2026:official-awards-sample",
+      "status": "access_blocked",
+      "topic": "structured_3d_coauthoring",
+      "reason": "Updated title/DOI3830694 verified, publisher403 and no author fulltext found; no review."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_d80e6b39eb21ef34",
+  "full_text_read": true,
+  "full_text_url": "https://www.nature.com/articles/s41746-026-03424-5",
+  "access_method": "open_access",
+  "read_at": "2026-11-20T07:53:46.342647+00:00",
+  "plain_language_takeaway": "便携的两通道脑电头戴设备能较稳定地重复测量部分脑电特征，但测出的数值不能直接替代研究级设备。",
+  "problem": "居家神经反馈需要知道便携脑电设备是否测得稳定，既有消费设备在中央头皮、睁闭眼和跨设备对照上的证据不足。",
+  "method": "80名健康成人用C1/C2两通道PainWaive与64通道LiveAmp，在同一天重复睁眼和闭眼静息记录；另分析8名慢性疼痛参与者160次居家训练中的同次多轮记录。以测量误差、组内相关和谱形相关评价。",
+  "contributions": [
+    "在同一有功效设计的样本中同时检查重测稳定性与跨设备一致性。",
+    "区分同设备纵向跟踪、跨设备替换和居家临床记录稳定性三个问题。"
+  ],
+  "delta": "以往消费脑电多在额颞部、单条件或不同样本评价 → 难判断中央头皮居家设备 → 统一样本多条件对照，加阻抗检查与湿电极 → alpha及峰频较稳定 → beta/theta跨设备一致性较弱，湿电极优势未直接对照验证。",
+  "evidence": "alpha功率和峰频重测ICC0.72–0.93；跨设备对应ICC0.53–0.74，beta/theta仅0.16–0.51。谱形r>0.91不代表数值可替换。8人160次会话中ICC0.72–0.88主要比较每次会话的五轮记录，不等于跨天稳定或160名患者。",
+  "limitations": "80人主要年轻健康，临床只有8人；同日静息不能代表任务诱发与长期漂移。参考电极及预处理不同会影响一致性；头皮C1/C2不是特定皮层源，稳定可能包含非神经信号。没有真正脑电真值，未验证镇痛效果。",
+  "why_read": "与可穿戴和居家健康感知直接相关，可学习怎样防止把相关性、重复性与测量准确性混为一谈。",
+  "sections_to_read": "Fig1–6、Statistical analysis clinical sample、Discussion中互换性与源定位局限。",
+  "reading_minutes": 7,
+  "quality_score": 8,
+  "relevance_score": 9,
+  "innovation_score": 7.2,
+  "reviewer_notes": "topic: home_eeg_measurement_validation\ndomain: hci_ubicomp_health\nresearch_fit: direct\nresearch_connection: Central-scalp wearable hardware for home neurofeedback; validates recording stability, cross-device agreement and home use, directly shared sensing and digital health measurement problem.\npeer_review_status: peer_reviewed\nFull main results/discussion/methods read. Main figures and reported primary estimates inspected. Supplement-only sensitivity claims not independently checked, excluded as decisive evidence. Final Crossref full16authors verified2026-11-20 cited-by0; publisher2456Accesses. Not optical focus. Home pooled ICC is within-session repeatability."
+}

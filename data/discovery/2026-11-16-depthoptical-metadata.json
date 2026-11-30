@@ -1,0 +1,98 @@
+{
+  "DOI": "10.3390/s26134172",
+  "title": [
+    "Depth-Sensitive Optical Sensing for Non-Invasive Measurement of Human Muscle Activity"
+  ],
+  "author": [
+    {
+      "given": "Kazunari",
+      "family": "Matsuo",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Faculty of Engineering, Kyushu University, 744 Moto-o ka, Nishi-ku, Fukuoka 819-0395, Japan"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "D. S. V.",
+      "family": "Bandara",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculty of Engineering, Kyushu University, 744 Moto-o ka, Nishi-ku, Fukuoka 819-0395, Japan"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hirofumi",
+      "family": "Nogami",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculty of Engineering, Sojo University, 4-22-1, Ikeda, Nishi-ku, Kumamoto 860-0082, Japan"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jumpei",
+      "family": "Arata",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculty of Engineering, Kyushu University, 744 Moto-o ka, Nishi-ku, Fukuoka 819-0395, Japan"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Sensors"
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        7,
+        2
+      ]
+    ]
+  },
+  "published-print": null,
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        7,
+        2
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "is-referenced-by-count": 0,
+  "update-to": null,
+  "relation": {}
+}

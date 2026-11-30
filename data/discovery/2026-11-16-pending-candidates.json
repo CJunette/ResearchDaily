@@ -1,0 +1,80 @@
+[
+  {
+    "title": "High-resolution polarization-hyperspectral image sensor for complex intelligent sensing",
+    "authors": [
+      "Zhen Wang",
+      "Pengming Peng",
+      "Zhengyi Zhao",
+      "Chengfu Zhao",
+      "Rong Yan",
+      "Yibo Feng",
+      "Hanwen Xu",
+      "Jiadong Zhou",
+      "Jun Zhang",
+      "Liheng Bian"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-08-25",
+    "venue": "Nature Communications",
+    "work_type": "journal-article",
+    "doi": "10.1038/s41467-026-76971-w",
+    "source_url": "https://www.nature.com/articles/s41467-026-76971-w",
+    "source_name": "Official publisher research catalog; active-focus supplementary query",
+    "track": "broad_impact"
+  },
+  {
+    "title": "AirPalm: Exploring Airborne Haptic Feedback from Phone-Back Airflow on the Palm",
+    "authors": [
+      "Yibin Huai",
+      "Lina Zhang",
+      "Zeshui Li",
+      "Kening Zhu"
+    ],
+    "publication_year": 2026,
+    "venue": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies 10(3), 109",
+    "work_type": "journal-article",
+    "doi": "10.1145/3832045",
+    "source_url": "https://doi.org/10.1145/3832045",
+    "source_name": "IMWUT specialist catalog and CityU author repository",
+    "track": "hci_ubicomp_sensing",
+    "publication_date": "2026-09-30"
+  },
+  {
+    "title": "Decoding Multi-Finger Motions and Grasp Types with Grasp-Specific Models and Lightmyography Based Muscle-Machine Interfaces",
+    "authors": [
+      "Zhe Wang",
+      "Bonnie Guan",
+      "Shifei Duan",
+      "Kean C. Aw",
+      "Minas Liarokapis"
+    ],
+    "publication_year": 2026,
+    "venue": "ICRA 2026, pp18530–18537",
+    "work_type": "proceedings-article",
+    "doi": "10.1109/icra57385.2026.11696457",
+    "source_url": "https://doi.org/10.1109/ICRA57385.2026.11696457",
+    "source_name": "ICRA 2026 official program; focused optical-muscle query",
+    "track": "hci_ubicomp_sensing"
+  },
+  {
+    "title": "ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs for Agentic RL",
+    "authors": [
+      "Zelin He",
+      "Siyu Zhu",
+      "Jacob Helwig",
+      "Yujian Liu",
+      "Li An",
+      "Rohit Jain",
+      "Shiyu Chang",
+      "Alborz Geramifard"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-13",
+    "venue": "arXiv",
+    "work_type": "preprint",
+    "arxiv_id": "2611.18533",
+    "source_url": "https://arxiv.org/abs/2611.18533",
+    "source_name": "arXiv cs.AI recent 2026-11-16 bounded title/abstract sample",
+    "track": "ai_frontier"
+  }
+]

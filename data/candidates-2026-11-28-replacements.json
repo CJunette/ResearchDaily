@@ -1,0 +1,78 @@
+[
+  {
+    "title": "Attribution Gradients: Incrementally Unfolding Citations for Critical Examination of Attributed AI Answers",
+    "authors": [
+      "Hita Kambhamettu",
+      "Alyssa Hwang",
+      "Philippe Laban",
+      "Andrew Head"
+    ],
+    "publication_year": 2026,
+    "venue": "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830624",
+    "source_url": "https://doi.org/10.1145/3830398.3830624",
+    "source_name": "Official publisher and Crossref",
+    "track": "hci_ubicomp_sensing",
+    "citations": 1,
+    "citation_source": "Crossref cited-by count",
+    "citation_checked_at": "2026-11-28T07:49:47.953825+00:00",
+    "venue_score": 10
+  },
+  {
+    "title": "InvisiSpeech: Making Silent Speech Invisible through a Miniature Intraoral Sensor",
+    "authors": [
+      "Yijing Jiang",
+      "Taiting Lu",
+      "Berken Utku Demirel",
+      "Zhipeng Li",
+      "Mahanth Gowda",
+      "Michael Wessely",
+      "Christian Holz"
+    ],
+    "publication_year": 2026,
+    "venue": "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830550",
+    "source_url": "https://doi.org/10.1145/3830398.3830550",
+    "source_name": "Official publisher and Crossref",
+    "track": "hci_ubicomp_sensing",
+    "citations": 4,
+    "citation_source": "Crossref cited-by count",
+    "citation_checked_at": "2026-11-28T07:49:48.404127+00:00",
+    "venue_score": 10
+  },
+  {
+    "title": "Exploring nonlinear body oscillations for natural quadruped gaits",
+    "authors": [
+      "Annika Schmidt",
+      "Davide Calzolari",
+      "Arne Sachtler",
+      "Florian Christoph Loeffl",
+      "Daniel Seidel",
+      "Milan Hermann",
+      "Robert Burger",
+      "Thomas Gumpert",
+      "Antonin Raffin",
+      "Tristan Ehlert",
+      "Maximilian Pries",
+      "David Wandinger",
+      "Florian Schmidt",
+      "Manuel Keppler",
+      "Jinoh Lee",
+      "Alin Albu-Schäffer"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature Machine Intelligence",
+    "work_type": "journal-article",
+    "doi": "10.1038/s42256-026-01320-x",
+    "source_url": "https://doi.org/10.1038/s42256-026-01320-x",
+    "source_name": "Official publisher and Crossref",
+    "track": "broad_impact",
+    "citations": 0,
+    "citation_source": "Crossref cited-by count",
+    "citation_checked_at": "2026-11-28T07:49:48.861287+00:00",
+    "venue_score": 10,
+    "publication_date": "2026-11-27"
+  }
+]

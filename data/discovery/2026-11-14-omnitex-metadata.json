@@ -1,0 +1,102 @@
+{
+  "DOI": "10.1145/3830398.3830620",
+  "title": [
+    "OmniTex: Omnidirectional Haptic Rendering of Surface Texture on VR Handheld Controller using 3-DOF Motion Mechanism"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0009-0006-0599-3664",
+      "authenticated-orcid": false,
+      "given": "Tianrui",
+      "family": "Hu",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "City University of Hong Kong, Hong Kong, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6194-3094",
+      "authenticated-orcid": false,
+      "given": "Haichen",
+      "family": "Gao",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Creative Media, City University of Hong Kong, Hong Kong, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0009-0939-4177",
+      "authenticated-orcid": false,
+      "given": "Zeshui",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "MEI Lab, School of Creative Media, Hong Kong, Hong Kong, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6740-4921",
+      "authenticated-orcid": false,
+      "given": "Kening",
+      "family": "Zhu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Creative Media, City University of Hong Kong, HongKong, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "type": "proceedings-article",
+  "container-title": [
+    "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+  ],
+  "is-referenced-by-count": 0,
+  "update-to": null,
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3830398.3830620",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ]
+}

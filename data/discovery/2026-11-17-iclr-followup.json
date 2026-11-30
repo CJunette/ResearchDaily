@@ -1,0 +1,21 @@
+{
+  "sources": [
+    {
+      "source_key": "iclr:2027:official-review-focus",
+      "url": "https://openreview.net/group?id=ICLR.cc/2027/Conference",
+      "cursor": "Browser access restored. First25 listing titles and3 targeted forums checked; remaining submissions unscreened. CoMP full manuscript pending readable access.",
+      "complete": false,
+      "notes": "Official browser DOM read: CLM three formal reviews4,4,4 (Clear acceptance); CoMP4,3,3; Pulse2View2,2,1. Four semantic rating categories, no conversion to10. CLM full arXivv1 read; official page revisionNov14, revised-only claims excluded. User authorized continuation/addition."
+    }
+  ],
+  "decisions": [
+    {
+      "paper_id": "p_7b7beb1eb8330258",
+      "source_key": "iclr:2027:official-review-focus",
+      "topic": "model_controlled_live_context",
+      "status": "shortlist",
+      "reason": "Full main and appendicesA-G read; official3formal reviews all4 Clear acceptance, qualified with actual scale and version boundary. Added to existing edition third adjacent slot.",
+      "retry_after": null
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "appgprj_6af30d47f760819190d37611f66f6371~appgdep_0354369fdf408191a4050723dbb892b5",
+  "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+  "title": "Research Daily · 学术早报",
+  "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_6909748be1b481918fd75506d6a84ed2",
+  "type": "publish",
+  "status": "pending",
+  "publication_stage": "publishing",
+  "is_async_publication": true,
+  "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site",
+  "has_mcp": null,
+  "screenshot_asset_pointer": null,
+  "provider_deployment_id": null,
+  "failure_message": null,
+  "env_set_revision": 0,
+  "updated_at": "2026-11-26T10:26:28.592247+00:00",
+  "commit_sha": "6549721b168defa446302e2049a7b3a4fe5e7325",
+  "archive": "/private/tmp/research-daily-2026-11-26.zip",
+  "edition_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/archive/2026-11-26/",
+  "audience": "owner-private"
+}

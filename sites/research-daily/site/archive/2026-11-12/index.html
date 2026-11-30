@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research Daily · 2026-11-12</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700;900&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../styles.css"><style>.paper-section.ai-frontier{--accent:#126871}</style></head>
+<body><header class="masthead"><a class="brand" href="../"><span class="brand-mark">RD</span><span><strong>RESEARCH DAILY</strong><small>FULL-TEXT REVIEWED</small></span></a><div class="issue"><a class="archive-link" href="../">综合目录</a>&nbsp;&nbsp;·&nbsp;&nbsp;2026-11-12</div></header>
+<main><section class="hero archive-hero"><div class="hero-copy"><p class="eyebrow">PERMANENT DAILY EDITION</p><h1>2026-11-12<br><em>学术早报</em></h1><p class="dek">共 5 篇，建议阅读 30 分钟。此页面按日期永久保存，后续早报不会覆盖本期内容。</p><div class="hero-actions"><a class="primary" href="#core">开始阅读 <span>↓</span></a><a class="ghost archive-button" href="../">查看全部日期</a></div></div><aside class="reading-map"><div class="map-head"><span>ARCHIVED EDITION</span><strong>30<span>MIN</span></strong></div><p class="archive-count">5 篇全文核验论文<br>推荐记录已写入永久去重账本</p></aside></section>
+<section class="priority"><div class="priority-label"><span>IF YOU ONLY READ TWO</span><b>只读两篇</b></div><a href="#paper-p_6485decc06defc1d"><span>01</span><strong>比较两个机器人时，把做到哪一步也算进成绩，并在证据足够时停止测试，可以少做许多轮；但前提是评分和取样方式可靠。</strong><i>6 min ↗</i></a><a href="#paper-p_7d142132d54434d3"><span>02</span><strong>把晶体坐标写成文字喂给语言模型，它可能主要记住有哪些元素，却没学会原子怎样摆放；预测材料性质时，专门处理几何的模型仍更可靠。</strong><i>6 min ↗</i></a></section><section class="paper-section core" id="core"><header class="section-head"><div><span class="section-no">01</span><p>PRIMARY SIGNAL</p></div><h2>核心兴趣</h2><p>已收录 2 篇 / 目标 2–3 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_00bb78d360df7b47">
+          <div class="paper-index">01</div>
+          <div class="paper-main">
+            <div class="meta"><span>UIST 2026 · 2026</span><span>6 MIN</span><span>OpenAlex 引用 0 · 2026-11-12</span></div>
+            <h3>Declarative Dragging</h3>
+            <p class="authors">Joshua Horowitz、Andrew Blinn、Jeffrey Heer</p>
+            
+            <div class="plain"><small>说人话</small><p>开发者只需说明物体拖动后可以变成哪些状态，系统就能自动算出落点、预览和动画；难点转到了如何列清这些状态。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>FULL-TEXT NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>复杂拖拽要同时维护坐标、临时状态和动画，通用库难兼顾特殊交互与少量代码。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>Dragology先渲染可能的结果，读取被拖物体的位置，再组合吸附、插值及连续参数求解。作者用示例库和13名开发者的90–120分钟引导访谈评估。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把拖拽描述为可达状态与可组合行为，并实现React/SVG原型。</p></li><li><span>02</span><p>给出多种结构编辑示例及开发者学习障碍的定性证据。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>传统事件处理或专用拖拽库需要手写几何与过渡；本文从结果状态反推这些行为。示例和访谈支持表达简洁，尚未量化真人开发效率。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>13人访谈认可动画与试改便利，也暴露状态枚举的学习陡坡。附录C仅用一个任务、每库5次编码代理试验：本库4/5完全成功；这是探索性补充，不能当成人类效率实验。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>作者现场指导且样本偏向HCI/编程语言；未测独立学习和长期采用。原型依赖纯函数SVG视图，重合目标会歧义，单点触控，复杂状态枚举增加启动成本。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>适合看交互工具如何通过改变开发者描述问题的方式减少工程负担，并检查表达能力证据与效率证据的区别。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>Fig.1和§3–5看机制；§7–9看学习成本；附录C看代理比较的边界。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1145/3830398.3830556" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://declarative-dragging.github.io/D2.pdf" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>适合看交互工具如何通过改变开发者描述问题的方式减少工程负担，并检查表达能力证据与效率证据的区别。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_aeaaa26d7c3450a9">
+          <div class="paper-index">02</div>
+          <div class="paper-main">
+            <div class="meta"><span>UIST 2026 · 2026</span><span>6 MIN</span><span>OpenAlex 引用 0 · 2026-11-12</span></div>
+            <h3>Sonic Stage: Automatically Generating Interactive Spatial Soundscapes to Facilitate Dialogue Video Comprehension for Blind Viewers</h3>
+            <p class="authors">Shuchang Xu、Xiaofu Jin、Gaurav Jain、Wenshuo Zhang、Huamin Qu、Brian A. Smith、Yukang Yan</p>
+            
+            <div class="plain"><small>说人话</small><p>把人物的位置和动作变成耳机里的声音，能让盲人在密集对白中跟上画面；实验改善的是短片信息回忆，还没证明能理解完整剧情。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>FULL-TEXT NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>常规口述影像要避开对白，人物一直说话时，动作与位置容易被漏掉。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>系统重建跨镜头共享的三维场景，把对白和补充音效放到人物位置，支持点击听简短描述。16段视频做技术检查，12名盲/低视力者对比一个按SPICA实现的探索界面。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>在镜头切换时维持声音位置连贯，并把对白、动作音效与按需描述组合。</p></li><li><span>02</span><p>通过用户内对照，同时测事实回忆和体验；每分钟视频平均预处理8.2分钟。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>SPICA已有暂停、关键帧和物体探索；本文把空间信息持续放进声音，并优先描述对白相关内容。位置回忆89%对44%、移动86%对18%，代价是复杂预处理和场景假设。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>12人、6段用户测试视频，位置、移动、动作、细节回忆均改善；对白回忆差异不显著。三维定位、行内提示和描述筛选一起改变，没有组件消融，不能把收益单独归给三维重建。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>短片、普通听力的中文使用者；不支持重叠讲话和跨场景故事。技术标注仍有轨迹和描述错误；未测长片疲劳、深层剧情理解或广泛人群。对照是重实现系统。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>展示无障碍系统如何把信息放到合适的时间与通道；特别值得检查完整系统对照和单组件因果证据之间的距离。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>§3看流水线；Table2及附录A.4看对照；Fig.5–6和§7.2、7.6看结果边界。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1145/3830398.3830486" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2607.20835v2" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>展示无障碍系统如何把信息放到合适的时间与通道；特别值得检查完整系统对照和单组件因果证据之间的距离。</p></aside>
+        </article></section><section class="paper-section adjacent" id="adjacent"><header class="section-head"><div><span class="section-no">02</span><p>ADJACENT FIELD</p></div><h2>邻近领域</h2><p>已收录 1 篇 / 目标 1–2 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_6485decc06defc1d">
+          <div class="paper-index">03</div>
+          <div class="paper-main">
+            <div class="meta"><span>Robotics: Science and Systems 2026 · 2026</span><span>6 MIN</span><span>OpenAlex 引用 12 · 2026-11-12</span></div>
+            <h3>Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison</h3>
+            <p class="authors">David Snyder、Apurva Badithela、Nikolai Matni、George J. Pappas、Anirudha Majumdar、Masha Itkina、Haruki Nishimura</p>
+            
+            <div class="plain"><small>说人话</small><p>比较两个机器人时，把做到哪一步也算进成绩，并在证据足够时停止测试，可以少做许多轮；但前提是评分和取样方式可靠。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>FULL-TEXT NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>真机测试昂贵，只记成功或失败会丢失过程信息；反复看普通显著性检验再决定何时停止，也会增加误报。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>N-SCORE把每轮两种策略的分数差积累为检验量，用历史分数调整更新幅度。方法接受有界连续成绩，理论控制提前停止的误报，并在模拟、LBM和RoboArena已有测试数据上比较。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把已有顺序检验扩展到更一般的任务进度分数，并优化比较效率。</p></li><li><span>02</span><p>把顺序停止、细粒度评分和新算法各自的收益分开与基线比较。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>STEP已能对二元成败提前停止；本文扩大可用指标范围。LBM仿真用进度评分时共需598轮，固定批次为2000、二元STEP为1280；但同一数据上的WSR为604，不能把全部节省归给新算法。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>TableII真机进度评分N-SCORE需286轮，WSR反而为260；RoboArena上新算法优于WSR。支持更一般指标和部分场景效率收益，不支持全面领先。未拒绝原假设不等于证明两策略等效。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>理论依赖独立同分布等条件；附录C.3承认复用数据存在配对/分层取样问题，主要实验未作最坏情况修正。评分是否代表真实任务价值也需另验。百分比是特定任务结果。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>适合借鉴如何给机器人或感知系统设计更有信息量的评估。发表于2026-07-13（RSS 2026），本期按180天回溯政策补充，不是今日新论文。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>TableII先拆分评分与算法收益；Algorithm1、附录A看保证；附录C.3看取样条件。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://www.roboticsproceedings.org/rss22/p076.html" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2603.13616v1" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>ADJACENT FIELD</span><p>适合借鉴如何给机器人或感知系统设计更有信息量的评估。发表于2026-07-13（RSS 2026），本期按180天回溯政策补充，不是今日新论文。</p></aside>
+        </article></section><section class="paper-section landmark" id="heavyweight"><header class="section-head"><div><span class="section-no">03</span><p>LANDMARK READ</p></div><h2>重量级内容</h2><p>已收录 1 篇 / 目标 1–2 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_a8a7568bd5b213c4">
+          <div class="paper-index">04</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature Machine Intelligence · 2026</span><span>6 MIN</span><span>OpenAlex 引用 0 · 2026-11-12</span></div>
+            <h3>Fractal basin geometry and the limits to predictability and reproducibility in deep learning</h3>
+            <p class="authors">Andrew Ly、Pulin Gong</p>
+            
+            <div class="plain"><small>说人话</small><p>某些神经网络训练时，起点只差极小一点，最后也可能学出不同答案；单纯提高计算精度未必能解决。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>FULL-TEXT NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>训练差异通常归因于随机取样或硬件噪声，但即使固定这些因素，为什么仍可能对微小扰动敏感？</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>作者先用四参数小网络解释：通向不同训练结局的起点彼此穿插；再用约50万次训练，在VGG、ResNet和BERT等设置中测量参数及预测结果对扰动的敏感程度。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>把训练结局的敏感性与吸引域内部的细碎穿插联系起来，提出可测量的诊断。</p></li><li><span>02</span><p>同时检验参数差异和预测差异，避免把两套不同权重直接当成两种不同功能。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>此前工作已发现学习率等超参数空间的成败边界呈分形；本文进一步研究固定训练设置下，参数起点空间内部的不同结局如何穿插，并检查预测是否真的改变。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>在受控VGG实验中，固定CPU与批次顺序后，扰动缩小多个数量级仍留下约2.9%的预测分歧。小模型给出动力学机制，多个网络配置出现相似诊断；证据支持特定训练区域存在敏感性。约50万次是合计训练运行数，并非50万个大模型。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>吸引域由有限训练近似；补充§2、§9承认长暂态会让结局被误分。部分设置使用标签噪声、窄网络或特殊参数切片；性能与复现性的取舍并非所有配置都有。不是任意大模型都无法复现的证明，也不表示完全相同的确定性程序每次必然给不同输出。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>2026-11-05发表于Nature Machine Intelligence。适合借鉴如何把一个宏大的“复现困难”说法拆成可检验机制；本期期刊轮换由Nature/Science优先路线转入可完整核验的研究期刊。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>Fig.1–2看机制；Fig.5看参数与预测区别；Methods及补充§2、§6–9看诊断条件与反例。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1038/s42256-026-01336-3" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s42256-026-01336-3" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>LANDMARK READ</span><p>2026-11-05发表于Nature Machine Intelligence。适合借鉴如何把一个宏大的“复现困难”说法拆成可检验机制；本期期刊轮换由Nature/Science优先路线转入可完整核验的研究期刊。</p></aside>
+        </article></section><section class="paper-section random" id="serendipity"><header class="section-head"><div><span class="section-no">04</span><p>SERENDIPITY</p></div><h2>其他领域</h2><p>已收录 1 篇 / 目标 1–2 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_7d142132d54434d3">
+          <div class="paper-index">05</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature Computational Science · 2026</span><span>6 MIN</span><span>OpenAlex 引用 32 · 2026-11-12</span></div>
+            <h3>Less can be more for predicting properties with large language models</h3>
+            <p class="authors">Nawaf Alampara、Santiago Miret、Kevin Maik Jablonka</p>
+            
+            <div class="plain"><small>说人话</small><p>把晶体坐标写成文字喂给语言模型，它可能主要记住有哪些元素，却没学会原子怎样摆放；预测材料性质时，专门处理几何的模型仍更可靠。</p></div>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>FULL-TEXT NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>材料预测做得好，究竟是学到了原子几何，还是仅凭元素组成就能猜中？真实数据中两者相关，单看总误差难以区分。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>用可调节“元素种类”和“坐标”贡献的合成任务分离两种能力；MatText再比较多种晶体文字表示，测试BERT预训练数据从3万到200万结构、Llama-2从7B到70B的低秩微调，并以五折交叉验证报告误差。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>用受控任务检验模型实际利用哪类信息，而不只比较最终排名。</p></li><li><span>02</span><p>提供多种表示的统一工具，并检查分词、数据量与模型大小是否能弥补坐标学习差距。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>此前LLM-Prop等已把晶体文字用于性质预测；本文重点不是再提出一个更大的预测器，而是把组成与坐标贡献拆开，说明较好分数未必代表理解几何。其GNN比较是选定基准上的经验结果。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>三类材料性质和合成任务中，显式加入坐标通常没有稳定收益，几何专用模型总体更强。放大数据或模型并非完全无效：部分形成能实验误差下降可达约50%，但仍未追平所比较的GNN；不能写成“扩规模毫无帮助”。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>只覆盖有限材料基准、BERT和Llama-2设置；70B实验为量化低秩微调，并未检验所有全量训练、几何嵌入或多模态模型。注意力分析是相关证据，不能单独证明因果机制。排行榜比较也不等同于统一算力预算下的严格架构消融。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>2026-10-12发表于Nature Computational Science，属于45天近期窗口。它把材料问题中的一种常见误判讲清楚：预测准确不等于模型学到了你以为它学到的物理关系。OpenAlex的32次引用可能合并较早预印本，不作为当月论文影响力或质量证明。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>Fig.2看组成与坐标分离；Fig.5–6看表示和扩规模；Methods及Limitations看训练范围。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1038/s43588-026-01045-2" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s43588-026-01045-2" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>SERENDIPITY</span><p>2026-10-12发表于Nature Computational Science，属于45天近期窗口。它把材料问题中的一种常见误判讲清楚：预测准确不等于模型学到了你以为它学到的物理关系。OpenAlex的32次引用可能合并较早预印本，不作为当月论文影响力或质量证明。</p></aside>
+        </article></section><section class="paper-section ai-frontier" id="ai_frontier"><header class="section-head"><div><span class="section-no">05</span><p>AI FRONTIER · PREPRINT</p></div><h2>AI 新动向</h2><p>已收录 0 篇 / 目标 0–1 篇。本栏最低配额已满足。</p></header><p class="dek">可选栏目：本期尚无完成全文核验且达到质量门槛的入选候选；不计入原四栏缺口。</p></section></main>
+<footer><div><span class="brand-mark">RD</span><p><strong>Research Daily</strong><br>读全文，讲人话，不重复。</p></div><p>5 PAPERS · 30 MINUTES<br>ARCHIVED · 2026-11-12</p><a href="#top">BACK TO TOP ↑</a></footer><script src="../../app.js"></script><script src="../../feedback.js"></script></body></html>

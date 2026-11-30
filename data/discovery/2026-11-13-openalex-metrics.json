@@ -1,0 +1,83 @@
+{
+  "attribution": {
+    "id": "https://openalex.org/W7084396845",
+    "title": "Attribution Gradients: Incrementally Unfolding Citations for Critical Examination of Attributed AI Answers",
+    "citations": 4,
+    "is_retracted": false,
+    "date": "2026-10-31",
+    "source": "https://api.openalex.org/works/https://doi.org/10.1145/3830398.3830624",
+    "checked_at": "2026-11-13"
+  },
+  "xhinges": {
+    "id": "https://openalex.org/W7212310907",
+    "title": "X-Hinges: 3D Printing Self-Sensing Compliant Mechanisms for Continuous and Multi-DOF Motion Sensing",
+    "citations": 0,
+    "is_retracted": false,
+    "date": "2026-10-31",
+    "source": "https://api.openalex.org/works/https://doi.org/10.1145/3830398.3830598",
+    "checked_at": "2026-11-13"
+  },
+  "collascope": {
+    "id": "https://openalex.org/W7172440752",
+    "title": "Collascope: Supporting Serendipitous Asset Exploration for Collage-Based Storytelling",
+    "citations": 0,
+    "is_retracted": false,
+    "date": "2026-10-31",
+    "source": "https://api.openalex.org/works/https://doi.org/10.1145/3830398.3830573",
+    "checked_at": "2026-11-13"
+  },
+  "tactic": {
+    "id": "https://openalex.org/W7168433041",
+    "title": "TACTIC: Tactile and Vision Conditioned Contact-Centric Control for Whole-Arm Manipulation",
+    "citations": 1,
+    "is_retracted": false,
+    "date": "2026-07-13",
+    "source": "https://api.openalex.org/works/https://doi.org/10.15607/RSS.2026.XXII.060",
+    "checked_at": "2026-11-13"
+  },
+  "bloodflow": {
+    "id": "https://openalex.org/W7224616100",
+    "title": "Optimal closed-loop feedback control of blood flow after spinal cord injury with norepinephrine",
+    "citations": 0,
+    "is_retracted": false,
+    "date": "2026-10-29",
+    "source": "https://api.openalex.org/works/https://doi.org/10.1038/s41551-026-01777-6",
+    "checked_at": "2026-11-13"
+  },
+  "geo": {
+    "id": "https://openalex.org/W7163048518",
+    "title": "Stone and water governed early human settlement of the desert",
+    "citations": 2,
+    "is_retracted": false,
+    "date": "2026-10-28",
+    "source": "https://api.openalex.org/works/https://doi.org/10.1038/s41586-026-11180-5",
+    "checked_at": "2026-11-13"
+  },
+  "cacti": {
+    "id": "https://openalex.org/W7225780888",
+    "title": "Severe drought and warming increase the extinction risk of cacti",
+    "citations": 0,
+    "is_retracted": false,
+    "date": "2026-11-11",
+    "source": "https://api.openalex.org/works/https://doi.org/10.1038/s41586-026-11265-1",
+    "checked_at": "2026-11-13"
+  },
+  "fisheye": {
+    "id": "https://openalex.org/W7148459373",
+    "title": "DirectFisheye-GS: Enabling Native Fisheye Input in Gaussian Splatting with Cross-View Joint Optimization",
+    "citations": 1,
+    "is_retracted": false,
+    "date": "2026-04-01",
+    "source": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2604.00648",
+    "checked_at": "2026-11-13"
+  },
+  "retrace": {
+    "id": "https://openalex.org/W7225820538",
+    "title": "ReTrace: Distilling Tool-Using Agents into Planner-Free Workflows",
+    "citations": 0,
+    "is_retracted": false,
+    "date": "2026-11-10",
+    "source": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2611.14492",
+    "checked_at": "2026-11-13"
+  }
+}

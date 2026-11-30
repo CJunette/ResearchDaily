@@ -32,12 +32,19 @@
     {"name":"The Lancet Digital Health", "url":"https://www.thelancet.com/journals/landig/home", "subjects":["digital_health"], "rotation":"rotating"}
   ],
   "ai_frontier": {
+    "selection_mode": "media_only",
+    "media_only_from": "2026-11-29",
+    "pending_media_sources": [
+      {"reference_url":"https://mp.weixin.qq.com/s/f3y4wjv5TPgMyz4GRGX4-g", "status":"awaiting_identity", "note":"用户要求加入该公众号。站点安全策略阻止读取，公众号名称及文章标题待用户提供；确认前不猜测身份、不视为已读。"}
+    ],
+    "media_sources": [
+      {"name":"机器之心", "url":"https://www.jiqizhixin.com/", "platform":"微信公众号及官方同文网站"},
+      {"name":"量子位", "url":"https://www.qbitai.com/", "platform":"微信公众号及官方同文网站"},
+      {"name":"新智元", "url":"https://aiera.com.cn/", "platform":"微信公众号及官方同文网站"}
+    ],
+    "media_policy": "AI 新动向目前只选已阅读全文的公众号原创访谈、分析或有实质信息的应用报道，可使用公众号官方同文网站。论文报道只作其他栏目的发现线索，不直接占第五栏；不按标题或热度评选。",
     "lookback_days": 30,
-    "fallback_days": 90,
-    "arxiv_categories": ["cs.AI","cs.LG","cs.CL","cs.CV","cs.HC","cs.RO","cs.MA"],
-    "rss_base": "https://rss.arxiv.org/rss/",
-    "labs_discovery": "https://info.arxiv.org/labs/showcase.html",
-    "recommendation_policy": "Third-party recommendations supplement category updates; popularity is not scientific evidence or arXiv endorsement. Use the newest available items in the rolling window, not only items posted on the run date."
+    "fallback_days": 90
   },
   "searches": [
     {"track": "hci_ubicomp_sensing", "query": "tangible interaction user interface", "topic": "interaction_techniques"},

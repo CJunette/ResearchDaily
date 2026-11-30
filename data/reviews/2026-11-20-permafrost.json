@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_ab043dcf5da928af",
+  "full_text_read": true,
+  "full_text_url": "https://www.nature.com/articles/s41467-026-78060-4",
+  "access_method": "open_access",
+  "read_at": "2026-11-20T07:53:46.342647+00:00",
+  "plain_language_takeaway": "冻土融化后的排放，不只取决于土里有什么碳；表层搬进来的微生物也可能让原本缓慢的产气过程加快。",
+  "problem": "冻土培养实验常只测原有微生物，忽略融化后来自上层土壤的群落能否补上缺失的代谢功能。",
+  "method": "四类冻土在10°C有氧培养389天，每处理4瓶；比较本地表层接种、功能丰富草地接种和水对照。另对palsa泥炭做175天厌氧培养，各8瓶，活接种与辐照灭活接种对照，测气体、群落与功能基因。",
+  "contributions": [
+    "把此前古老Yedoma冻土的功能限制问题扩展到多类较年轻冻土。",
+    "区分微生物具备功能与能在新土壤成功定殖，发现本地表层群落并不总能恢复产气。"
+  ],
+  "delta": "已有冻土微生物与气候研究及Yedoma接种实验证据 → 年轻冻土和本地群落是否同样受限不清楚 → 跨四土类与有氧/厌氧接种 → 部分排放明显改变 → 不能直接外推整个北极排放预算。",
+  "evidence": "功能丰富接种使四类土累计CO2提高20%–60%，本地接种效果依土类而变。厌氧palsa活接种CH4累计约5倍，CO2反而下降，采用100年甲烷增温系数27后总CO2当量约增35%。这是实验瓶中的产气，不是实地通量；N2O多次低于检出限，不能宣传普遍大增。",
+  "limitations": "每土类有限来源、恒温无植物和动物，受样品存储及人工混匀影响。氧实验水对照未等量引入灭活接种物，附加化学效应须谨慎；主文指向的补充控制未独立核验，不能断言排除一切混杂。厌氧辐照对照更有说服力。菌群相关与随机森林结果不是特定菌导致排放的证明。",
+  "why_read": "这是2026年9月25日发表的较早论文回看。独立生态探索：同样的环境与资源，因为缺少能完成某一步的成员，系统结果可能完全不同。",
+  "sections_to_read": "Fig1设计、Fig4厌氧气体、Discussion定殖失败与Methods对照制备。",
+  "reading_minutes": 6,
+  "quality_score": 7.7,
+  "relevance_score": 4,
+  "innovation_score": 7.8,
+  "reviewer_notes": "topic: permafrost_microbiome_functional_limits\npeer_review_status: peer_reviewed\ndomain: environment\nFull main Results Discussion Methods read. Sep25 publication is explicit180dayfallback (56days old); no optical or long-term astronomy preference applied. Crossref full12authors DOI verified2026-11-20 cited-by0; publisher3987Accesses. Main anaerobic irradiated-inoculum control and stated protocol inspected; supplement chemical-artifact analysis unread, no claim fully controls oxic inoculum chemistry. Scientific inference restricted to measured experiments."
+}

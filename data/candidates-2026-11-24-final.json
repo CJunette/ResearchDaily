@@ -1,0 +1,45 @@
+[
+  {
+    "title": "GrAInS: Gradient-based Attribution for Inference-Time Steering of LLMs and VLMs",
+    "authors": [
+      "Duy Nguyen",
+      "Archiki Prasad",
+      "Elias Stengel-Eskin",
+      "Mohit Bansal"
+    ],
+    "publication_year": 2026,
+    "publication_date": null,
+    "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "work_type": "proceedings-article",
+    "doi": "10.18653/v1/2026.acl-long.2159",
+    "arxiv_id": "2507.18043",
+    "source_url": "https://doi.org/10.18653/v1/2026.acl-long.2159",
+    "source_name": "Official catalog and Crossref identity verified 2026-11-24",
+    "track": "ai_vision",
+    "citations": 0,
+    "citation_source": "Crossref https://api.crossref.org/works/10.18653/v1/2026.acl-long.2159",
+    "citation_checked_at": "2026-11-24"
+  },
+  {
+    "title": "Non Hermitian synthetic phase shifter with topologically protected phase control via tunable losses",
+    "authors": [
+      "Kevin Zelaya",
+      "Jonathan Friedman",
+      "Hector A. Rubio Rivera",
+      "Stefan Preble",
+      "Mohammad-Ali Miri"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-23",
+    "venue": "Nature Communications",
+    "work_type": "journal-article",
+    "doi": "10.1038/s41467-026-79534-1",
+    "arxiv_id": "2604.24025",
+    "source_url": "https://doi.org/10.1038/s41467-026-79534-1",
+    "source_name": "Official catalog and Crossref identity verified 2026-11-24",
+    "track": "serendipity",
+    "citations": 0,
+    "citation_source": "Crossref https://api.crossref.org/works/10.1038/s41467-026-79534-1",
+    "citation_checked_at": "2026-11-24"
+  }
+]

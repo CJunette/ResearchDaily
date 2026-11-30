@@ -1,0 +1,183 @@
+[
+  {
+    "title": "Declarative Dragging",
+    "authors": [
+      "Joshua Horowitz",
+      "Andrew Blinn",
+      "Jeffrey Heer"
+    ],
+    "publication_year": 2026,
+    "venue": "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830556",
+    "source_url": "https://doi.org/10.1145/3830398.3830556",
+    "source_name": "UIST official awards / Crossref",
+    "track": "hci_ubicomp_sensing",
+    "citations": 0,
+    "citation_source": "Crossref cited-by count",
+    "citation_checked_at": "2026-11-28T07:31:22.631151+00:00",
+    "venue_score": 10
+  },
+  {
+    "title": "Sonic Stage: Automatically Generating Interactive Spatial Soundscapes to Facilitate Dialogue Video Comprehension for Blind Viewers",
+    "authors": [
+      "Shuchang Xu",
+      "Xiaofu Jin",
+      "Gaurav Jain",
+      "Wenshuo Zhang",
+      "Huamin Qu",
+      "Brian A. Smith",
+      "Yukang Yan"
+    ],
+    "publication_year": 2026,
+    "venue": "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830486",
+    "source_url": "https://doi.org/10.1145/3830398.3830486",
+    "source_name": "UIST official awards / Crossref",
+    "track": "hci_ubicomp_sensing",
+    "citations": 0,
+    "citation_source": "Crossref cited-by count",
+    "citation_checked_at": "2026-11-28T07:31:23.120920+00:00",
+    "venue_score": 10
+  },
+  {
+    "title": "The confounding effects of skin colour in photoacoustic imaging",
+    "authors": [
+      "Thomas R. Else",
+      "Christine Loreno",
+      "Alice Groves",
+      "Benjamin T. Cox",
+      "Evangelia Vetsiou",
+      "Janek Gröhl",
+      "Inés Modolell",
+      "Sarah E. Bohndiek",
+      "Amit Roshan"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature Communications",
+    "work_type": "journal-article",
+    "doi": "10.1038/s41467-026-74380-7",
+    "source_url": "https://doi.org/10.1038/s41467-026-74380-7",
+    "source_name": "official catalog / Crossref",
+    "track": "broad_impact",
+    "citations": 0,
+    "citation_source": "Crossref cited-by count",
+    "citation_checked_at": "2026-11-28T07:35:06.099866+00:00",
+    "venue_score": 10,
+    "publication_date": "2026-06-17"
+  },
+  {
+    "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+    "authors": [
+      "Andrew Ly",
+      "Pulin Gong"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature Machine Intelligence",
+    "work_type": "journal-article",
+    "doi": "10.1038/s42256-026-01336-3",
+    "source_url": "https://doi.org/10.1038/s42256-026-01336-3",
+    "source_name": "official catalog / Crossref",
+    "track": "broad_impact",
+    "citations": 0,
+    "citation_source": "Crossref cited-by count",
+    "citation_checked_at": "2026-11-28T07:35:07.946236+00:00",
+    "venue_score": 10,
+    "publication_date": "2026-11-05"
+  },
+  {
+    "title": "Quantum resistance paradox of low-dimensional superfluids",
+    "authors": [
+      "Simon Wili",
+      "Meng-Zi Huang",
+      "Tommaso Bonaccorsi",
+      "Michael U. Mühlematter",
+      "Mohsen Talebi",
+      "Yaakov Yudkin",
+      "Alex Gómez-Salvador",
+      "Filip Marijanovic",
+      "Eugene Demler",
+      "Tilman Esslinger"
+    ],
+    "publication_year": 2026,
+    "venue": "Nature",
+    "work_type": "journal-article",
+    "doi": "10.1038/s41586-026-11294-w",
+    "source_url": "https://doi.org/10.1038/s41586-026-11294-w",
+    "source_name": "official catalog / Crossref",
+    "track": "serendipity",
+    "citations": 0,
+    "citation_source": "Crossref cited-by count",
+    "citation_checked_at": "2026-11-28T07:35:11.207190+00:00",
+    "venue_score": 10,
+    "publication_date": "2026-11-18"
+  },
+  {
+    "title": "TactAlign: Human-to-Robot Policy Transfer via Tactile Alignment",
+    "authors": [
+      "Youngsun Wi",
+      "Jessica Yin",
+      "Elvis Xiang",
+      "Akash Sharma",
+      "Jitendra Malik",
+      "Mustafa Mukadam",
+      "Nima Fazeli",
+      "Tess Hellebrekers"
+    ],
+    "publication_year": 2026,
+    "venue": "Robotics: Science and Systems XXII",
+    "work_type": "proceedings-article",
+    "doi": "10.15607/RSS.2026.XXII.006",
+    "source_url": "https://doi.org/10.15607/RSS.2026.XXII.006",
+    "source_name": "official catalog / Crossref",
+    "track": "robotics_hri",
+    "citations": 1,
+    "citation_source": "Crossref cited-by count",
+    "citation_checked_at": "2026-11-28T07:35:14.757221+00:00",
+    "venue_score": 10,
+    "publication_date": "2026-07-13"
+  },
+  {
+    "title": "Choreographing a World of Dynamic Objects",
+    "authors": [
+      "Yanzhe Lyu",
+      "Chen Geng",
+      "Karthik Dharmarajan",
+      "Yunzhi Zhang",
+      "Hadi Alzayer",
+      "Shangzhe Wu",
+      "Jiajun Wu"
+    ],
+    "publication_year": 2026,
+    "venue": "IEEE/CVF CVPR 2026",
+    "work_type": "proceedings-article",
+    "arxiv_id": "2601.04194",
+    "source_url": "https://arxiv.org/abs/2601.04194",
+    "source_name": "Official CVF accepted catalog 2026-06-07 and author page",
+    "track": "ai_vision",
+    "citations": 9,
+    "citation_source": "OpenAlex https://openalex.org/W7119516649",
+    "citation_checked_at": "2026-11-28T07:38:49.491421+00:00",
+    "venue_score": 9
+  },
+  {
+    "title": "What Is a Theory Worth to an LLM Solver? Measuring, Inducing, and Merging Theories in Context",
+    "authors": [
+      "Jun Gao",
+      "Shuchao Bi"
+    ],
+    "publication_year": 2026,
+    "venue": "arXiv",
+    "work_type": "preprint",
+    "arxiv_id": "2611.34751",
+    "source_url": "https://arxiv.org/abs/2611.34751",
+    "source_name": "arXiv cs.AI category updates",
+    "track": "ai_frontier",
+    "citations": 0,
+    "citation_source": "OpenAlex https://openalex.org/W7240038537",
+    "citation_checked_at": "2026-11-28T07:38:49.491421+00:00",
+    "venue_score": 0,
+    "publication_date": "2026-11-25"
+  }
+]

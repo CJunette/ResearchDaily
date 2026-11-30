@@ -1,0 +1,74 @@
+[
+  {
+    "full_text_read": true,
+    "access_method": "open_access",
+    "read_at": "2026-11-26T10:23:52.262422+00:00",
+    "paper_id": "p_215e8e47cb01f591",
+    "full_text_url": "https://arxiv.org/html/2605.17327",
+    "plain_language_takeaway": "让定位系统直接利用预测的三维场景启动，减少对逐帧找同一图像特征的依赖；启动更容易，但需要额外模型计算。",
+    "problem": "单目相机与IMU启动要恢复尺度、重力和速度，短时间或少纹理图像常难匹配足够特征。",
+    "method": "用VGGT输出同一坐标系点云，把大量特征位置未知量改成尺度、速度与重力的七维线性问题，再用不依赖跨帧特征匹配的优化细化；比较EuRoC、TUM-VI与自采数据并消融模型、点数及RANSAC。",
+    "contributions": [
+      "推导可免特征匹配的视觉惯性初始化与紧凑优化。",
+      "区分数据积累时间、单次计算时间、初始化误差与后续轨迹质量。"
+    ],
+    "delta": "Merrill等已把学习深度用于启动，但仍需跨帧特征对应；本文利用共同坐标点云去掉该依赖。TUM-VI更易成功，代价是GPU预测和部分精度损失，而非换用一个更大模型就自然得到结果。",
+    "evidence": "0.5秒窗口设置中TUM-VI成功率94.7%、累计所需数据1.10秒；EuRoC为81.2%，不能统称超过90%。TUM-VI后续平移误差0.068米高于Dong-Si的0.022米，成功率与精度有取舍。",
+    "limitations": "VGGT五帧约0.24秒在RTX6000Ada上测得，1.1秒是累计传感数据时长而非端到端延迟。自采10段没有真值；白墙、天空仍会失败。基线部分为复现，额外几何先验也改变比较条件。",
+    "why_read": "RSS于2026-07-13发表，属于180天内的较早会议补充。适合了解三维基础模型怎样改变传统估计问题的未知量和依赖条件，而非只看启动时间数字。",
+    "sections_to_read": "第IV节七维系统与区域尺度，表II/IV成功率和精度，第VII节三帧条件及VIII节消融。",
+    "reading_minutes": 6,
+    "quality_score": 7.8,
+    "relevance_score": 8,
+    "innovation_score": 8,
+    "reviewer_notes": "topic: correspondence_free_visual_inertial_initialization\npeer_review_status: peer_reviewed\nnovelty_verdict: substantive\nnovelty_evidence: learned single-view depth initialization仍靠特征匹配→共同参考系点云及尺度参数化构成免匹配线性/非线性系统；短窗口成功率和消融支持依赖改变，精度与算力代价保留。\nOfficial RSS2026p047 identity complete8authors. July13 older conference fallback within180days; author HTML mainI–VI and supplementVII–IX fully read. No PDF saved; citation metrics not independently verified.\nPrimary neighbor checked: https://roboticsproceedings.org/rss19/p072.html . Crossref0citations2026-11-26 supersedes unavailable metrics note."
+  },
+  {
+    "full_text_read": true,
+    "access_method": "open_access",
+    "read_at": "2026-11-26T10:23:52.262422+00:00",
+    "paper_id": "p_b797f70851b6b15a",
+    "full_text_url": "https://arxiv.org/html/2602.10105v1",
+    "plain_language_takeaway": "把普通人操作物体的视频变成双手机器人的训练示范，但复杂长视频仍可能需要人工修正。",
+    "problem": "双手多指机器人难遥操作采数据；直接用人类视频又存在形态、尺度与接触差异。",
+    "method": "重建手和物体，以手部大小估尺度，再分解与调度两手动作，通过稳定抓握和运动规划生成轨迹，随机化物体与视觉观测，训练DP3策略并测试四类实机任务。",
+    "contributions": [
+      "把单目重建、两手任务调度和接触稳定动作合成贯通为可训练数据。",
+      "用不同视频质量、任务难度和实机增强消融揭示可扩展边界。"
+    ],
+    "delta": "RigVid主要为单臂夹爪，DexMan用强化学习跟踪重建轨迹；本文以抓握稳定性和关键帧规划减少逐帧误差累积，并调度并行两手。仿真堆六杯成功率52%，复杂动作并未完全解决。",
+    "evidence": "六类仿真任务中本文成功率100/100/100/100/78/52；基线经过双手适配或复现。实机只测试四类相对短任务，不能把长时调饮料等仿真演示当作实机结果。",
+    "limitations": "长视频可能人工标注或修正；基于刚体与桌面，不支持柔性、关节物体或手内操作。生成输入无深度，但实机使用深度相机。附录增强比例与主文表述不同；实机重复与不确定性报告不足。",
+    "why_read": "RSS于2026-07-13发表；本次读2026-02-10作者v1，属于较早会议补充，未假定其与终稿完全相同。重点看从视频姿态到物理可执行动作之间增加了哪些约束，以及人力是否真正省掉。",
+    "sections_to_read": "第III节动作调度/抓握，第IV-A视频质量矩阵、IV-D实机范围及附录C人工干预限制。",
+    "reading_minutes": 6,
+    "quality_score": 7.6,
+    "relevance_score": 8,
+    "innovation_score": 8.1,
+    "reviewer_notes": "topic: monocular_video_bimanual_demonstration_synthesis\npeer_review_status: peer_reviewed\nnovelty_verdict: substantive\nnovelty_evidence: RigVid单臂规划与DexMan逐帧RL→双手动作级调度+稳定抓握合成，可覆盖原方法失败的双手长任务；六任务仿真和四类实机支持，长任务人工修正及仿真/实机边界明确。\nOfficial RSSp003 DOI and full9authors verified, July13 fallback disclosed. Read authorv1Feb10 full main and appendicesA–C; final-text differences not assumed absent. Crossref cited-by0 retrieved2026-11-26, not quality evidence.\nPrimary DexMan checked https://arxiv.org/abs/2510.08475 , confirms residual RL and noisy hand/object priors."
+  },
+  {
+    "full_text_read": true,
+    "access_method": "open_access",
+    "read_at": "2026-11-26T10:23:52.262422+00:00",
+    "paper_id": "p_2128c21b8b02093c",
+    "full_text_url": "https://arxiv.org/html/2607.17527v1",
+    "plain_language_takeaway": "让后台操作电脑的AI用状态提示和动作回放说明进度，帮助人回来时更快发现并纠正填表错误。",
+    "problem": "用户一边做自己的任务一边监督电脑操作agent，密集文字记录很难支持快速恢复上下文。",
+    "method": "把后台状态、返回时语音加截图回放、前台动作解释连接起来；30人完成算术与agent填表双任务，对照手动、聊天和外围文字提示，agent被要求注入错误。",
+    "contributions": [
+      "按后台、返回和前台三阶段设计连续监督与恢复上下文的沟通机制。",
+      "用真实运行agent与可重复错误任务测试干预效果，保留两种文字反馈对照。"
+    ],
+    "delta": "外围状态显示与历史回放已有研究；本文把它们连接至持续变化的agent GUI动作及逐步解释。填表错误少于两种文字基线，但总成绩对普通聊天仅有非显著趋势。",
+    "evidence": "平均错误为Sidekick1.31、聊天2.51、外围文字2.32；总分162.6对聊天148.32，校正后p=.079，不能写为总表现显著优于所有基线。算术和监控时间未检出差异，不等于证明完全没有干扰。",
+    "limitations": "8分钟填表任务、人工要求agent注错且重罚错误；组件未单独消融。VLM判错器自身可能错，回放解释不是内部推理忠实性的证明；多agent与长时工作尚未验证。",
+    "why_read": "UIST 2026；本次读2026-07-20作者v1，正式出版精确日未确认。直接关联如何让agent保持可监督，尤其可借鉴切回任务时的行动摘要与对照实验。",
+    "sections_to_read": "第4节三阶段反馈，第5.1节错误与评分，第5.6节校正比较和第7节限制。",
+    "reading_minutes": 6,
+    "quality_score": 7.9,
+    "relevance_score": 8.7,
+    "innovation_score": 7.9,
+    "reviewer_notes": "topic: computer_agent_supervision_resumption\npeer_review_status: peer_reviewed\nnovelty_verdict: substantive\nnovelty_evidence: 既有外围显示/回放→覆盖持续GUI agent后台、恢复、前台的同步多模态监督；真实agent30人对照在填表错误和次任务成绩支持新增能力，整体成绩对聊天不显著。\nOfficial UIST DOI matches authorv1Jul20; Crossref byline Ding Li differs arxiv Dingzeyu Li alias, preserve formal byline and note identity. Main1–8 and final demographic appendix inspected, no central technical supplement omitted. Crossref0citations retrieved2026-11-26.\nPrimary Chronicle https://www.research.autodesk.com/projects/chronicle/ checked, prior workflow recording/playback capability."
+  }
+]

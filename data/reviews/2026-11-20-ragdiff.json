@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_3d096ef1f2598463",
+  "full_text_read": true,
+  "full_text_url": "https://www.roboticsproceedings.org/rss22/p011.pdf",
+  "access_method": "open_access",
+  "read_at": "2026-11-20T07:53:46.342647+00:00",
+  "plain_language_takeaway": "护理机器人不用重新训练整套动作模型，也能利用过去的动作片段和当前要求，把擦洗动作调轻、绕开不想被碰的部位。",
+  "problem": "已经学好的机器人动作如何在执行时适应不断改变的力度、位置与用户要求？",
+  "method": "PrefMem存视觉上下文、动作片段和约束；检索片段作为额外注意力上下文，结合可微约束梯度引导冻结扩散策略。仿真、多任务假人实机和11人擦洗研究。",
+  "contributions": [
+    "把检索到的例子直接注入冻结去噪器，而非只用来初始化采样。",
+    "结合例子引导与明确约束梯度，区分动作完成和偏好满足。"
+  ],
+  "delta": "已有微调、采样排序与梯度引导 → 新偏好适应成本或约束折损 → 检索动作上下文加软约束引导 → 假人擦洗7/10对基础5/10，更多满足偏好 → 检索错误和超参数仍可能导致违规，非硬安全保证。",
+  "evidence": "假人四任务各10次，RAG-Diff7/8/8/7次成功，基础5/6/6/4。11人研究舒适度4.42对3.09/5、适应感4.29对1.82；同一参与者多轮比较却用Mann–Whitney U，配对与层级处理不清楚，p<.005不宜当决定性证据。9名年轻人绑限制带加2名老年人，非临床障碍人群。",
+  "limitations": "动态研究基线分类器不能更新且用统一10N阈值，个性化信息与适应能力不完全匹配。视觉相近不保证偏好相同，检索失配会错。语言测试仅5次两种饮品。缺少硬约束、临床长期验证和可靠端到端时延；文中引用的效率附录未包含于11页文档，不采用相关主张。",
+  "why_read": "这是2026年7月13–17日RSS会议论文的较早回看。与人机协作直接有关，也呼应把生成过程定向推向用户需要的结果；应重点检查给不同方法的信息和更新权限是否公平。",
+  "sections_to_read": "IV-B两种引导、TableII、V-D用户实验、VI局限。",
+  "reading_minutes": 6,
+  "quality_score": 7.2,
+  "relevance_score": 8.5,
+  "innovation_score": 7.8,
+  "reviewer_notes": "topic: runtime_caregiving_preference_guidance\npeer_review_status: peer_reviewed\nFull official11page main methods/results/discussion read remotely; no PDF saved. Missing referenced efficiency appendix excluded from claims. RSS2026 July13–17 older-edition fallback. Crossref complete9authors verified2026-11-20 cited-by0. Main contribution robot policy adaptation routes adjacent, not new interaction design or frontier. No optical focus."
+}

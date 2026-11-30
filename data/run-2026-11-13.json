@@ -1,0 +1,396 @@
+{
+  "date": "2026-11-13",
+  "started_at": "2026-11-13T07:35:12Z",
+  "thread_title": {
+    "status": "renamed",
+    "thread_id": "01a1d3d4-dd52-72c2-87a5-f6054cbac2c7"
+  },
+  "applied_preference_ids": [],
+  "node": "/Users/changliu/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node",
+  "stages": {
+    "discovery_started_at": "2026-11-13T07:36:54.343325+00:00",
+    "full_text_started_at": "2026-11-13T07:38:00+00:00",
+    "full_text_completed_at": "2026-11-13T08:01:16.828Z",
+    "writing_started_at": "2026-11-13T08:01:16.833Z",
+    "committed_exported_worker_validated_at": "2026-11-13T08:04:48.447033+00:00",
+    "source_pushed_packaged_at": "2026-11-13T08:05:59.817167+00:00",
+    "completed_at": "2026-11-13T08:06:48.271635+00:00",
+    "publication_succeeded_at": "2026-11-13T08:05:45.118070+00:00"
+  },
+  "discovery_skill": ".agents/skills/literature-discovery/SKILL.md",
+  "site_source": {
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "checkout_path": "/private/tmp/rd-site-20261113/.sites-checkout",
+    "commit_sha": "c98d03a87a3ba999fa89713e23c276d21c724986"
+  },
+  "site_access": {
+    "role": "owner",
+    "audience": "owner_only",
+    "preserved": true
+  },
+  "network_notes": [
+    "Initial sandboxed Git clone failed DNS; repeated in same empty scratch directory with authorized network access; source opened successfully."
+  ],
+  "feedback": {
+    "retrieved_ids": [
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "fully_read_new_notes": [
+      12,
+      11,
+      10,
+      9,
+      8
+    ],
+    "retained_explicit_request_ids": [
+      1
+    ],
+    "older_notes_context": "IDs1–7 interpreted in preceding run; reuse original summaries, never pasted assistant claims as scientific evidence.",
+    "stored_signal_ignored": true,
+    "signals": [
+      {
+        "id": 12,
+        "interpretation": "没看懂；价值暂不确定，询问空间建模机制与已有研究；不把好像厉害当稳定喜好。"
+      },
+      {
+        "id": 11,
+        "interpretation": "明确觉得视角有意思但没懂；要求形成机制、适用条件和反例。不沿用粘贴回答关于所有模型必然不可复现的断言。"
+      },
+      {
+        "id": 10,
+        "interpretation": "对评测视角正向但需要人话、例子和门槛解释；关心评分定义、奖励投机、迁移成本与旧方法差异。"
+      },
+      {
+        "id": 9,
+        "interpretation": "明确喜欢Sonic Stage并曾想到类似idea；关心生成质量、暂停时长和总时长的实证解释。"
+      },
+      {
+        "id": 8,
+        "interpretation": "温和正向评价传统HCI独特性，同时追问与模板及AI编码的具体差异；不推断排斥传统HCI。"
+      },
+      {
+        "id": 1,
+        "interpretation": "明确要求重量级只找Nature/Science及子刊，本次符合。"
+      }
+    ],
+    "influence": "具体机制、准确delta、对照公平、评分含义和通俗表达；不改变科学证据等级。"
+  },
+  "recent_editions_checked": [
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12"
+  ],
+  "rotation_decision": "Only3 prior editions exist within7-day window. Rotate blood-pressure/wearables toward evidence inspection, printed deformation sensing and creative retrieval; adjacent contact control plus vision; independent ecology and archaeology.",
+  "discovery": {
+    "initial_batch_size": 24,
+    "unique_scientific_candidates_screened": 31,
+    "new_scientific_candidates": 25,
+    "reused_candidates": 6,
+    "handoff": "data/discovery/2026-11-13-handoff.json",
+    "exploration_basis": "CVPRfirst8 directory order plus environmental, archaeological and physical-science samples; no fixed daily keyword collection.",
+    "source_rotation": {
+      "primary": [
+        "Nature",
+        "Nature Biomedical Engineering",
+        "Nature Sensors",
+        "Nature Machine Intelligence"
+      ],
+      "supplementary": [
+        "Nature independent archaeology gap candidate"
+      ],
+      "unavailable": [
+        "Science official currentTOC403"
+      ]
+    },
+    "ai_frontier": {
+      "inspected_window": [
+        "2026-10-14",
+        "2026-11-13"
+      ],
+      "fallback_window": [
+        "2026-08-15",
+        "2026-11-13"
+      ],
+      "fallback_used": false,
+      "window_exhausted": false,
+      "scope": "cs.AI recent2026-11-11 first4; acceptedfirst2 routed to established research; latest eligible screened itemReTrace v1Nov10."
+    },
+    "counts_by_category": {
+      "core": {
+        "candidates": 4,
+        "fresh_access_attempted": 4,
+        "complete_new_reviews": 3,
+        "access_blocked": 1,
+        "scientific_rejections": 0,
+        "deferred": 0
+      },
+      "adjacent": {
+        "candidates": 12,
+        "fresh_access_attempted": 3,
+        "complete_new_reviews": 2,
+        "access_blocked": 0,
+        "partial_deferred": 1,
+        "scientific_rejections": 0,
+        "deferred": 9
+      },
+      "heavyweight": {
+        "candidates": 10,
+        "fresh_access_attempted": 2,
+        "complete_new_reviews": 1,
+        "reused_full_reviews": 1,
+        "access_blocked": 1,
+        "supplement_access_failures": 1,
+        "scientific_rejections": 0,
+        "deferred": 7
+      },
+      "serendipity": {
+        "candidates": 3,
+        "fresh_access_attempted": 1,
+        "complete_new_reviews": 1,
+        "access_blocked": 0,
+        "scientific_rejections": 0,
+        "deferred": 2
+      },
+      "ai_frontier": {
+        "candidates": 2,
+        "fresh_access_attempted": 1,
+        "complete_new_reviews": 1,
+        "access_blocked": 0,
+        "scientific_rejections": 0,
+        "deferred": 1
+      }
+    },
+    "access_limits": {
+      "OATs": "AuthorPDF22MB reader limit plusACM fullHTML unavailable; replaced without review.",
+      "TeCoBot": "Subscription preview; authorHTML404/PDFreader14MB limit; one paper-specific institutional question pending; no review.",
+      "CompBench": "Main inspected; critical data-curation/human-evaluation supplement not located, author-list discrepancy; deferred without review.",
+      "bloodflow": "Entire main/Methods read; supplemental PDFreader inaccessible, no supplemental stability/generalization claims accepted. Narrow empirical feasibility review discloses limit."
+    },
+    "heavyweight_domain_fallback": {
+      "preferred": [
+        "ai_robotics",
+        "hci_ubicomp_health"
+      ],
+      "selected": [
+        "hci_ubicomp_health",
+        "environment"
+      ],
+      "reason": "AI/Robotics lacks an eligible completed full-text review in inspected pool; retained distinct domains, disclosed in health item."
+    }
+  },
+  "immutable_before": {
+    "briefs/2026-11-10.md": "9be715477cdc7d759377032472c8f85488c7b5dfc1fa7b2a27a1a1baff0321e4",
+    "briefs/2026-11-11.md": "9d98f5c4c8610cc0274ab54988a8c4c5d84aa7ca183da1b27512b97e85d79131",
+    "briefs/2026-11-12.md": "bc81d431509b10c5664aea07ec6878f10a21b42e06c2682a74925a8a3f166c8d",
+    "sites/research-daily/site/archive/2026-11-10/index.html": "55cf70ef1ab8399c64b5d7eeffb9dfd63d7a151078a1eb7ece09b4604afe62c2",
+    "sites/research-daily/site/archive/2026-11-11/index.html": "08dcab74c0caf0449133a0f97597d03a0612416f0cc93e1f94c3924970c2651d",
+    "sites/research-daily/site/archive/2026-11-12/index.html": "42c2b68e8a0fc69bb0cf0f55abec5a3a6243ecb7bab5b93f74d96cc20a6c82f3"
+  },
+  "site_protected_before": {
+    "drizzle/meta/_journal.json": "5c40bbbf4ac6ef1c16531edfcbbe1a9c73ce55e2e52a7a32cc513968d9370e48",
+    "drizzle/0000_feedback.sql": "74695ea072cf0d3534852fd8c1f4e16e91b982aa7c4575a614f5b759e2badf57"
+  },
+  "immutable_history_check": "passed",
+  "edition": {
+    "items": 9,
+    "counts": {
+      "core": 3,
+      "adjacent": 2,
+      "heavyweight": 2,
+      "serendipity": 1,
+      "ai_frontier": 1
+    },
+    "original_quota_shortfalls": {},
+    "estimated_reader_minutes": 52,
+    "advisory_reader_target_minutes": 30,
+    "generation_target_minutes": 45,
+    "new_full_reviews": 8,
+    "reused_full_reviews": 1,
+    "committed": true,
+    "selected": [
+      {
+        "paper_id": "p_5d65f89d41e872ea",
+        "section": "core"
+      },
+      {
+        "paper_id": "p_e09c140238f7452c",
+        "section": "core"
+      },
+      {
+        "paper_id": "p_03676bb2caa6d0da",
+        "section": "core"
+      },
+      {
+        "paper_id": "p_c88238c269b788da",
+        "section": "adjacent"
+      },
+      {
+        "paper_id": "p_5ef67373ef225458",
+        "section": "adjacent"
+      },
+      {
+        "paper_id": "p_71d2443c4f0bbd58",
+        "section": "heavyweight"
+      },
+      {
+        "paper_id": "p_b7b95f7b5d1d193f",
+        "section": "heavyweight"
+      },
+      {
+        "paper_id": "p_2b693ad1fae61390",
+        "section": "serendipity"
+      },
+      {
+        "paper_id": "p_a46368db9d6297e6",
+        "section": "ai_frontier"
+      }
+    ]
+  },
+  "local_worker_validation": "passed; missing-table message is intentional negative test",
+  "site_packaged": {
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "checkout_path": "/private/tmp/rd-site-20261113/.sites-checkout",
+    "commit_sha": "f0b0fecab7ee3acf24f4a1f8a6ca82687b412bf0",
+    "archive": "/private/tmp/rd-site-20261113/edition-2026-11-13.tar.gz"
+  },
+  "verification": {
+    "historical_editions_unchanged": true,
+    "migration_journal_and_sql_preserved": true,
+    "scratch_archive_matches_workspace": true,
+    "visible_sections": 5,
+    "unreviewed_ai_status_visible": true,
+    "worker_local_and_checkout": "passed",
+    "generator_retry_reused_existing_edition": true,
+    "temporary_fulltext_extractions_removed": true
+  },
+  "publication": {
+    "id": "appgdep_6af6c4d18bdc819189d7d5a897f4c0e3",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "title": "Research Daily · 学术早报",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_cc9386a6c0e081918442a32f850c26b7",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site",
+    "has_mcp": true,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6af30d47f760819190d37611f66f6371",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-11-13T08:05:45.118070+00:00"
+  },
+  "feedback_verification": {
+    "status": "healthy",
+    "ids": [
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "count": 12
+  },
+  "ledger_totals": {
+    "full_reviews": 23,
+    "recommendations": 23
+  },
+  "elapsed_wall_clock_minutes": 31.6,
+  "post_publication_followups": [
+    {
+      "completed_at": "2026-11-13T11:04:59.555203+00:00",
+      "paper_id": "p_61c548600a5cf211",
+      "authorization_received": true,
+      "result": "Main institutional access confirmed; critical supplementary and complete paragraph access still blocked, no full review.",
+      "audit": "data/access/2026-11-13-tecobot-authorized.json"
+    }
+  ],
+  "editorial_amendment": {
+    "requested_by_user": true,
+    "started_at": "2026-11-13T11:07:05+00:00",
+    "notes_completed_at": "2026-11-13T11:15:21.357589+00:00",
+    "paper_id": "p_61c548600a5cf211",
+    "metadata": "data/edition-supplements/2026-11-13-tecobot.json",
+    "source_result": {
+      "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+      "checkout_path": "/private/tmp/rd-site-20261113/.sites-checkout",
+      "commit_sha": "f0b0fecab7ee3acf24f4a1f8a6ca82687b412bf0"
+    },
+    "original_snapshot": "data/edition-revisions/2026-11-13/before-tecobot-supplement",
+    "formal_selected_count": 9,
+    "supplement_count": 1,
+    "formal_reader_minutes": 52,
+    "supplement_minutes": 5,
+    "new_full_reviews": 0,
+    "new_recommendations": 0,
+    "reading_preferences": [],
+    "checks": {
+      "five_sections_retained": true,
+      "original_snapshot_hashes_verified": true,
+      "earlier_dated_editions_unchanged": true,
+      "protected_site_code_and_migrations_unchanged": true,
+      "worker_validation": "passed locally and checkout",
+      "browser_layout": "verified; status callout and reading notes readable",
+      "pending_evidence_labeled": true,
+      "idempotent_generate_and_export_preserve_amendment": true,
+      "temporary_reader_extracts_removed": true
+    },
+    "publication": {
+      "id": "appgdep_6af6f1605e1081919995873d5c8ea295",
+      "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+      "title": "Research Daily · 学术早报",
+      "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_488c14a4cc548191b02e554fce77811e",
+      "type": "publish",
+      "status": "succeeded",
+      "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site",
+      "has_mcp": true,
+      "screenshot_asset_pointer": null,
+      "provider_deployment_id": "site---6af30d47f760819190d37611f66f6371",
+      "failure_message": null,
+      "env_set_revision": 0,
+      "updated_at": "2026-11-13T11:15:51.679697+00:00"
+    },
+    "published_source": {
+      "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+      "checkout_path": "/private/tmp/rd-site-20261113/.sites-checkout",
+      "commit_sha": "4f04d2e66c68fdbc173edb648551ec4f20fd9c4e",
+      "archive": "/private/tmp/rd-site-20261113/tecobot-supplement.tar.gz"
+    },
+    "post_publication_feedback": {
+      "healthy": true,
+      "ids": [
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "count": 12
+    },
+    "completed_at": "2026-11-13T11:16:45.104048+00:00",
+    "elapsed_minutes": 9.67
+  }
+}

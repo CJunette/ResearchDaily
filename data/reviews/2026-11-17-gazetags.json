@@ -1,0 +1,24 @@
+{
+  "paper_id": "p_7a34272ae6a01d4f",
+  "full_text_read": true,
+  "full_text_url": "https://arxiv.org/html/2611.02599v1",
+  "access_method": "author_copy",
+  "read_at": "2026-11-17T07:52:00+00:00",
+  "plain_language_takeaway": "眼镜向前发一束红外光，物品上的小标签就报出身份；不用拍摄房间，但只能知道头朝哪里，不能精确知道眼睛盯着谁。",
+  "problem": "持续拍摄并识别眼前物品耗电，也会记录旁人和私密空间。能否用便宜、少维护的标签，持续提供头朝向范围内的物品身份与状态？",
+  "method": "头戴设备定期发出窄角红外唤醒信号；物品标签低占空比监听，返回身份和可选传感器读数。用随机重发及载波侦听减少多个标签同时回复的冲突。",
+  "contributions": [
+    "把已有头向红外选物路线做成低成本、可返回状态的低功耗标签系统。",
+    "分别测量发射方向、标签接收方向及多标签往返通信可靠性。"
+  ],
+  "delta": "HOBS、InSight已用头戴红外选择贴标物品；本文增量在标签成本、监听功耗和多标签回复协议，而非首次无相机选物。10K采购量下材料约2.20美元，电流测量推算最长约1.4年寿命；没有持续一年部署实验。",
+  "evidence": "两组方向扫描各8,670次，另测2—6个标签、4/6/8米，每组合100次。最多5个标签时4和6米平均检出率均99.75%，8米96%；6个标签时分别92%、77%、41%。指标是3.5秒内收到全部标签回复，不是用户注视识别准确率。",
+  "limitations": "必须预先贴标并保持视线无遮挡；只转眼不转头会漏检。通常每3秒唤醒，不能当即时精细选择。未做人类任务收益或室外可靠性实验；标签寿命是容量估算。固定身份码不能防重放，图像隐私改善不代表状态隐私已解决。",
+  "why_read": "适合思考环境感知的取舍：用环境改造和较粗的头朝向，换取持续运行的低计算成本。具体技术收益与交互收益分开看。",
+  "sections_to_read": "图5通信时序、表1成本、图8—9方向与多标签结果，以及第3.4节前作比较和第7节限制。",
+  "reading_minutes": 5,
+  "quality_score": 7.6,
+  "relevance_score": 9.2,
+  "innovation_score": 7.4,
+  "reviewer_notes": "topic: head_directed_tagged_object_awareness\npeer_review_status: peer_reviewed\nversion: UIST2026 accepted author manuscript arXiv2611.02599v1 2026-11-02\nRead complete main sections1–8, figures/tables and limitations; no appendix. Prior head-IR selection acknowledged by read paper; primary HOBS author excerpt checked, full predecessor reader unavailable; predecessor full text not read. Crossref complete authors and DOI checked2026-11-17; cited-by0 is Crossref index count, not views or absence of influence. No PDF downloaded. No optical focus bonus: head-oriented object identity is not validated health or human motion measurement. Core interaction/sensing, not AI frontier."
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "title": "TransfHAR: Self-Supervised Wrist Representations for On-Demand Activity Recognition",
+    "authors": [
+      "Aidan Bradshaw",
+      "Riku Arakawa",
+      "Xin Liu",
+      "Karan Ahuja"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-02",
+    "venue": "UIST 2026",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830553",
+    "arxiv_id": "2608.15861",
+    "source_url": "https://doi.org/10.1145/3830398.3830553",
+    "source_name": "Official conference catalog and Crossref",
+    "track": "hci_ubicomp_sensing",
+    "citations": 0,
+    "citation_source": "Crossref DOI cited-by",
+    "citation_checked_at": "2026-11-17",
+    "is_retracted": false
+  },
+  {
+    "title": "Memory Retrieval in Visuomotor Policies for Long-Horizon Robot Control",
+    "authors": [
+      "Rutav Shah",
+      "Yisu Li",
+      "Femi Bello",
+      "Yuke Zhu",
+      "Roberto Martín-Martín"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-07-13",
+    "venue": "RSS 2026",
+    "work_type": "proceedings-article",
+    "doi": "10.15607/rss.2026.xxii.010",
+    "arxiv_id": "2606.25136",
+    "source_url": "https://doi.org/10.15607/rss.2026.xxii.010",
+    "source_name": "Official conference catalog and Crossref",
+    "track": "robotics_hri",
+    "citations": 0,
+    "citation_source": "Crossref DOI cited-by",
+    "citation_checked_at": "2026-11-17",
+    "is_retracted": false
+  }
+]

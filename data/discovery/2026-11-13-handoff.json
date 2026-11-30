@@ -1,0 +1,307 @@
+{
+  "sources": [
+    {
+      "source_key": "nbe:2026-11-13:homepage-sample",
+      "url": "https://www.nature.com/natbiomedeng/",
+      "cursor": "Continue beyond this run’s recorded sampled IDs; listing scope not exhausted",
+      "complete": false,
+      "notes": "Bounded title/abstract screening only. 4 independent latest research directions sampled; not a full issue census."
+    },
+    {
+      "source_key": "natsensors:2026-11-13:homepage-sample",
+      "url": "https://www.nature.com/natsensors/",
+      "cursor": "Continue beyond this run’s recorded sampled IDs; listing scope not exhausted",
+      "complete": false,
+      "notes": "Bounded title/abstract screening only. 4 independent latest research directions sampled; not a full issue census."
+    },
+    {
+      "source_key": "nmi:2026-11-12:homepage-sample",
+      "url": "https://www.nature.com/natmachintell/",
+      "cursor": "Continue beyond this run’s recorded sampled IDs; listing scope not exhausted",
+      "complete": false,
+      "notes": "Bounded title/abstract screening only. 4 independent latest research directions sampled; not a full issue census."
+    },
+    {
+      "source_key": "cvpr:2026:catalog-first8",
+      "url": "https://openaccess.thecvf.com/CVPR2026?day=all",
+      "cursor": "Continue beyond this run’s recorded sampled IDs; listing scope not exhausted",
+      "complete": false,
+      "notes": "Bounded title/abstract screening only. First 8 directory entries; June 2026 edition, 180-day fallback."
+    },
+    {
+      "source_key": "arxiv:cs.AI:2026-11-11:first4",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "cursor": "Continue beyond this run’s recorded sampled IDs; listing scope not exhausted",
+      "complete": false,
+      "notes": "Bounded title/abstract screening only. First4 recent cs.AI entries; accepted first2 excluded from frontier; window2026-10-14–2026-11-13."
+    },
+    {
+      "source_key": "uist:2026:official-awards-sample",
+      "url": "https://uist.acm.org/2026/awards/",
+      "cursor": "Continue unscreened awards and full program; prior12 samples plus canonical mappings retained",
+      "complete": false,
+      "notes": "Reused prior screening; read three distinct papers: evidence inspection, fabrication sensing, creative exploration. OATs replaced after two access routes failed."
+    },
+    {
+      "source_key": "rss:2026:catalog-sample",
+      "url": "https://roboticsproceedings.org/rss22/",
+      "cursor": "Continue beyond two prior samples; p060 identity verified",
+      "complete": false,
+      "notes": "Catalog root timed out in web; primary indexed p060 accessible. TACTIC read with full appendices, July13 edition fallback."
+    },
+    {
+      "source_key": "nature:2026-11-13:archaeology-gap",
+      "url": "https://www.nature.com/articles/s41586-026-11180-5",
+      "cursor": "One independent-domain candidate inspected; journal directory not exhausted",
+      "complete": false,
+      "notes": "Nature primary research from older cached homepage listing, published2026-10-28; independent archaeology route for other-field gap."
+    }
+  ],
+  "decisions": [
+    {
+      "paper_id": "p_5f12e917edbc0d81",
+      "source_key": "nbe:2026-11-13:homepage-sample",
+      "topic": "oral_neuromodulation",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_04aa817eb3c8b54d",
+      "source_key": "nbe:2026-11-13:homepage-sample",
+      "topic": "retinal_mortality_prediction",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_08fa419deaf19dd1",
+      "source_key": "nbe:2026-11-13:homepage-sample",
+      "topic": "fistula_repair",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_71d2443c4f0bbd58",
+      "source_key": "nbe:2026-11-13:homepage-sample",
+      "topic": "spinal_perfusion_control",
+      "status": "shortlist",
+      "reason": "HCI/UbiComp/Health重量级通道：正文Methods与动物证据已读；补充PDF未取到，不采信未核验的稳定性与扩展声明。"
+    },
+    {
+      "paper_id": "p_de6e194988b9a49a",
+      "source_key": "natsensors:2026-11-13:homepage-sample",
+      "topic": "rapid_olfaction",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_fcf48b425e47cb1e",
+      "source_key": "natsensors:2026-11-13:homepage-sample",
+      "topic": "magnetic_neuromuscular_sensing",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_1f4470281f559085",
+      "source_key": "natsensors:2026-11-13:homepage-sample",
+      "topic": "event_vision_devices",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_a0f05d1a85814e99",
+      "source_key": "natsensors:2026-11-13:homepage-sample",
+      "topic": "battery_dendrite_detection",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_61c548600a5cf211",
+      "source_key": "nmi:2026-11-12:homepage-sample",
+      "topic": "modular_compliant_robots",
+      "status": "access_blocked",
+      "reason": "User supplied local16-page PDF. Full main13 pages and Reporting Summary3 pages read; central Supplementary Notes1–11/Tables1–3/Figs1–29 still unavailable. Integrated a clearly labeled post-publication editorial supplement at user request; NOT a complete full-text review or formal recommendation. See data/edition-supplements/2026-11-13-tecobot.json."
+    },
+    {
+      "paper_id": "p_79546eabda1a4316",
+      "source_key": "nmi:2026-11-12:homepage-sample",
+      "topic": "multimodal_cell_synergy",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_e1047f8f1f7421be",
+      "source_key": "nmi:2026-11-12:homepage-sample",
+      "topic": "particle_foundation_models",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_6b6913dc80780786",
+      "source_key": "nmi:2026-11-12:homepage-sample",
+      "topic": "charge_density_models",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_071ea94769b081a2",
+      "source_key": "cvpr:2026:catalog-first8",
+      "topic": "category_object_tracking",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_5ef67373ef225458",
+      "source_key": "cvpr:2026:catalog-first8",
+      "topic": "native_fisheye_reconstruction",
+      "status": "shortlist",
+      "reason": "原生鱼眼输入与跨视角优化；独立视觉方向，进入全文审阅，六月会议回退。"
+    },
+    {
+      "paper_id": "p_ef21d445e8fb7455",
+      "source_key": "cvpr:2026:catalog-first8",
+      "topic": "complex_image_editing_evaluation",
+      "status": "defer",
+      "reason": "正文已检查；人评细则及数据构造关键补充材料尚未找到，且正式目录与作者稿作者名单有差异；不记录全文审阅。"
+    },
+    {
+      "paper_id": "p_2651ba09eca4c963",
+      "source_key": "cvpr:2026:catalog-first8",
+      "topic": "dynamic_scene_choreography",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_ae5bb7ae1eb0a5a1",
+      "source_key": "cvpr:2026:catalog-first8",
+      "topic": "spike_video_reconstruction",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_0df2db3fcf948975",
+      "source_key": "cvpr:2026:catalog-first8",
+      "topic": "continual_distillation",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_fa42b30c1982218b",
+      "source_key": "cvpr:2026:catalog-first8",
+      "topic": "video_reward_models",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_4550b7f7994ca579",
+      "source_key": "cvpr:2026:catalog-first8",
+      "topic": "distributed_image_learning",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_93808d426006bb55",
+      "source_key": "arxiv:cs.AI:2026-11-11:first4",
+      "topic": "scientific_competing_explanations",
+      "status": "defer",
+      "reason": "官方arXiv目录声明已获NeurIPS/KDD录用，不能作为未审稿AI新动向；保留已审稿邻近方向待核验。"
+    },
+    {
+      "paper_id": "p_fd331f7bc06f76ad",
+      "source_key": "arxiv:cs.AI:2026-11-11:first4",
+      "topic": "enterprise_agent_evaluation",
+      "status": "defer",
+      "reason": "官方arXiv目录声明已获NeurIPS/KDD录用，不能作为未审稿AI新动向；保留已审稿邻近方向待核验。"
+    },
+    {
+      "paper_id": "p_a46368db9d6297e6",
+      "source_key": "arxiv:cs.AI:2026-11-11:first4",
+      "topic": "compiled_agent_workflows",
+      "status": "shortlist",
+      "reason": "本次最新未审稿候选；把重复agent流程编译成代码，先核验完整实验和限制。"
+    },
+    {
+      "paper_id": "p_bffc9e680a7a40b8",
+      "source_key": "arxiv:cs.AI:2026-11-11:first4",
+      "topic": "questioning_based_ideation",
+      "status": "defer",
+      "reason": "目录初筛：独立问题方向，保留后续全文审阅；本次优先填补不同类别的缺口。"
+    },
+    {
+      "paper_id": "p_5d65f89d41e872ea",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "citation_inspection",
+      "status": "shortlist",
+      "reason": "Reused catalog sample, resolved canonical DOI identity, genuine full-text review saved."
+    },
+    {
+      "paper_id": "p_e09c140238f7452c",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "printed_multiaxis_sensing",
+      "status": "shortlist",
+      "reason": "Reused catalog sample, resolved canonical DOI identity, genuine full-text review saved."
+    },
+    {
+      "paper_id": "p_03676bb2caa6d0da",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "creative_asset_exploration",
+      "status": "shortlist",
+      "reason": "Reused catalog sample, resolved canonical DOI identity, genuine full-text review saved."
+    },
+    {
+      "paper_id": "p_b11e0ebf7f439814",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "citation_inspection",
+      "status": "reject",
+      "reason": "Duplicate placeholder identity; use canonical p_5d65f89d41e872ea. This is deduplication, not a scientific rejection."
+    },
+    {
+      "paper_id": "p_1b5e3f2fe6baf712",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "mechanical_sensing",
+      "status": "reject",
+      "reason": "Duplicate placeholder identity; use canonical p_e09c140238f7452c. This is deduplication, not a scientific rejection."
+    },
+    {
+      "paper_id": "p_723ee941bbc0f5f7",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "creative_exploration",
+      "status": "reject",
+      "reason": "Duplicate placeholder identity; use canonical p_03676bb2caa6d0da. This is deduplication, not a scientific rejection."
+    },
+    {
+      "paper_id": "p_997ebc7c8b605585",
+      "source_key": "rss:2026:catalog-sample",
+      "topic": "whole_arm_control",
+      "status": "reject",
+      "reason": "Duplicate placeholder identity; use canonical p_c88238c269b788da. This is deduplication, not a scientific rejection."
+    },
+    {
+      "paper_id": "p_c88238c269b788da",
+      "source_key": "rss:2026:catalog-sample",
+      "topic": "whole_arm_contact_control",
+      "status": "shortlist",
+      "reason": "Genuine full-text review including appendices completed; official RSS identity verified."
+    },
+    {
+      "paper_id": "p_b7e8e84aed194015",
+      "source_key": "uist:2026:official-awards-sample",
+      "topic": "object_agents",
+      "status": "access_blocked",
+      "reason": "Author PDF reader rejected22MB; ACM full HTML unavailable. Replaced with accessible independent creative paper; no review."
+    },
+    {
+      "paper_id": "p_2b693ad1fae61390",
+      "source_key": "nature:2026-11-13:archaeology-gap",
+      "topic": "archaeological_resource_constraints",
+      "status": "shortlist",
+      "reason": "Full main/Methods and Extended Data1–5 read; independent archaeology question; original review saved."
+    },
+    {
+      "paper_id": "p_b7b95f7b5d1d193f",
+      "source_key": "nature:2026-11-11:homepage-research",
+      "topic": "climate_extremes_biodiversity",
+      "status": "shortlist",
+      "reason": "Reuse genuine authorized full-text review fromNov12, never recommended; added environment domain annotation, refreshed metrics."
+    }
+  ]
+}
