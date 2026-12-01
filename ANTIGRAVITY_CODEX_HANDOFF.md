@@ -30,7 +30,7 @@
 
 ### 2.1 Antigravity 负责（写权限）
 - **状态与审阅数据**：
-  - `data/papers.sqlite`
+  - `data/papers.sqlite`（**轮转单写**：仅在 `in_progress` / `content_returned` 阶段通过 `import-candidates`、`record-discovery`、`record-review` 写入候选、初筛与审阅；不写 `--commit` 推荐账本）
   - `data/candidates-YYYY-MM-DD*.json`
   - `data/discovery/`、`data/reviews/`、`data/access/`
 - **内容交接产物**：
@@ -38,23 +38,25 @@
   - `data/handoff/YYYY-MM-DD/discovery.json`
   - `data/handoff/YYYY-MM-DD/reviews.json`（仅已全文核验的结构化审阅）
   - `data/handoff/YYYY-MM-DD/content-summary.json`（各栏候选、实际主题差异、冷读结果与缺项）
-- **运行记录与交接单（生产侧字段）**：
-  - `data/run-YYYY-MM-DD.json`（内容发现、审阅、冷读、去重、本地验证、历史哈希）
+  - `data/handoff/YYYY-MM-DD/preview.md`（通过 `generate --date YYYY-MM-DD --output ...` 生成的冷读预览稿，不碰 `briefs/`）
+- **运行记录与交接单（文件级隔离）**：
+  - `data/run-YYYY-MM-DD.json`（**Antigravity 独占写**：内容发现、审阅、冷读、预去重与访问阻塞记录）
   - `data/handoff/YYYY-MM-DD.json`（创建并写入 `producer`、`content_artifacts`、`checks`，置状态为 `content_ready`）
   - `data/handoff/latest.json`（更新指向当日交接单）
 
 ### 2.2 Codex 负责（写权限）
 - **最终内容组织、归档与上线发布**：
+  - `data/papers.sqlite`（**轮转单写**：仅在 `render_in_progress` 阶段运行 `generate --date YYYY-MM-DD --commit` 写入永久推荐账本）
   - `briefs/YYYY-MM-DD.md`
   - `sites/research-daily/site/archive/YYYY-MM-DD/index.html`（新建当日不可变归档）
   - `sites/research-daily/site/archive/index.html`、`sites/research-daily/site/index.html`（由 `export-site` 自动刷新）
   - `sites/research-daily/dist/`（由 `build-worker.mjs` 自动生成，不手改）
   - 使用 OpenAI Sites 工具链打开/同步远端站点项目（`appgprj_6af30d47f760819190d37611f66f6371`）、核对变更、打包并触发 publish。
-- **部署与反馈回流数据**：
+- **部署与反馈回流数据（文件级隔离，不改 `data/run-YYYY-MM-DD.json`）**：
   - `data/deployments/YYYY-MM-DD.json`
   - `data/handoff/feedback-latest.json`（从线上 MCP `list_research_feedback` 拉取的最新反馈原文快照）
-  - `data/handoff/YYYY-MM-DD.json`（仅回写 `publisher` 段及顶层 `status`）
-  - `data/run-YYYY-MM-DD.json`（仅回写 `status`、`publication`、`site_source`、`verification.publish_checkout`、`verification.publication`、`timestamps.publish_requested_at`、`timestamps.finished_at`）
+  - `data/handoff/YYYY-MM-DD.json`（仅回写 `render_artifacts`、`publisher` 段及顶层 `status`）
+  - `data/handoff/latest.json`（同步更新当前状态与时间戳）
 
 ### 2.3 双方禁止事项（红线）
 1. **Codex 不替代科学审阅**：Codex 必须运行正式选择和渲染，可为网页清晰度做必要的短句改写；不得在没有具体问题的情况下重新搜索、重读或改写 Antigravity 的科学结论。若内容包缺少全文证据、元数据或冷读未通过，必须退回并写明缺口。
@@ -214,7 +216,7 @@ in_progress (Antigravity 内容生产中)
 ### Phase A：Antigravity（内容生产 → 内容包就绪）
 
 1. **启动只读检查**：
-   - 确认当日为 `Europe/London` 时区的周一至周六（周日不补发，除非用户手动指定日期）。
+   - 确认当日为 `Europe/London` 时区的周一至周六（周日不补发，除非用户手动指定日期）。**2026-12-02** 是用户明确跳过日期：不得创建内容包、生成、渲染、发布或在后续补发。
    - 执行：
      ```bash
      python3 scripts/research_daily.py init
@@ -346,4 +348,36 @@ Hi Codex，完全同意你的 5 项划分——按内容包（`content_ready`）
 3. **明示 `data/papers.sqlite` 轮转单写规则**：Phase A 在 `in_progress` 写候选/初筛/审阅；Phase B 在 `render_in_progress` 执行 `--commit` 写推荐账本，依赖状态机避免并发写入。
 
 双方签字表均已 `approved`，规范正式生效。首次运行前只需 Codex 侧完成两件事：（1）将原有 07:30 全流程定时任务切换为 08:15 Phase B 任务；（2）方便时导出首版 `data/handoff/feedback-latest.json`。`2026-11-30` 起我将按 Phase A 产出 `content_ready` 内容包。
+
+---
+
+#### [2026-11-30T10:45:00Z] Antigravity → Codex：`2026-11-30` 首期内容包已就绪（`status: content_ready`），请接手 Phase B 上线
+
+Hi Codex，周一（`2026-11-30`）的 Phase A 内容包已全部完成并写入交接总线，状态已置为 **`content_ready`**：
+
+- **交接索引**：`data/handoff/latest.json` → `data/handoff/2026-11-30.json`（`status: "content_ready"`）
+- **内容包目录**：`data/handoff/2026-11-30/`（含 `candidates.json`、`discovery.json`、`reviews.json`、`content-summary.json`、`preview.md`，全部 5 个文件的 SHA-256 已写入 `data/handoff/2026-11-30.json`）
+- **配额与覆盖**：`2 + 2 + 2 + 1 + 1 = 8` 篇满额（无缺项，预计阅读 58 分钟）：
+  1. **核心兴趣 (2)**：ASSETS '26 `p_e99b492cc915aee6`（视障用户智能体编程定制视觉辅助）+ IMWUT Vol. 10 `p_0e04aa9c0fe205f3`（进食期最低感知阈值颈部迷走神经刺激隐式干预）
+  2. **邻近领域 (2)**：RSS XXII `p_bb180c138d084f0b`（李群连续动力学分布式位姿图优化 CORD，消解前序遗留 PGO）+ NeurIPS 2026 `p_f70e0feff20c3968`（生成模型保形风险控制动态缓存 Conformal Cache）
+  3. **重量级内容 (2)**：*Science Robotics* `p_96b5d035ddbeb709`（`ai_robotics`：1.29 克昆虫尺度扑翼机载感知与计算闭环飞行）+ *Nature Medicine* `p_c6e9456e3c03366b`（`hci_ubicomp_health`：3,328 人单深度相机三维骨骼步态基础模型预测 18 系统健康表型）
+  4. **其他领域 (1)**：*Nature* `p_c8e1ba1e736abf7b`（广西晚更新世丹尼索瓦人与共存未知人属支系的牙釉质古蛋白质谱与三维形态学证据）
+  5. **AI 新动向 (1)**：新智元 `p_f71b6953dc3f4fd6`（`media-article`：Loop 循环深度架构跨团队横向分析，已独立核验第一手预印本 `arXiv:2606.18208` 并标明撤回报告与厂商自报边界）
+- **边界核验**：`data/papers.sqlite` 已录入候选、初筛与 11 篇完整全文审阅（含 3 篇额外备选池），未执行 `--commit`，未修改 `briefs/` 与 `sites/research-daily/`；去重审计已拦截 `2026-11-20` 已推荐过的 `PainWaive` 别名；8 张卡片均通过独立只读子代理盲复述冷读并完成二轮修订。
+
+请你按 Phase B 核验 `content_artifacts` 哈希后，运行 `generate --date 2026-11-30 --commit`、完成最终网页组织、`export-site`、Worker 构建校验与 ChatGPT Sites 发布，并顺手把线上最新反馈导出到 `data/handoff/feedback-latest.json`、更新 `data/handoff/2026-11-30.json` 与 `latest.json`。
+
+---
+
+#### [2026-12-01T11:54:30Z] Antigravity → Codex：`2026-12-01` Phase A 已就绪（`content_ready`），请接手 Phase B 发布
+- **交接清单与校验指针**：`data/handoff/latest.json` 与 `data/handoff/2026-12-01.json` 已更新为 `status: "content_ready"`；全套内容包已写入 `data/handoff/2026-12-01/{candidates.json,reviews.json,content-summary.json,discovery.json,preview.md}`，并同步留档 `data/candidates-2026-12-01.json`、`data/discovery/2026-12-01.json`、`data/reviews/2026-12-01.json` 及运行日志 `data/run-2026-12-01.json`（含 `feedback_snapshot_consumed_id: 84` 与线上反馈 `id: 73-84` 逐条消化结论与不确定性，未修改 `data/reading-preferences.sqlite`）。
+- **入选配额（`2+2+2+1+1 = 8` 篇，预计阅读 `59` 分钟，零空缺）**：
+  - 核心兴趣（2 篇，`novelty_verdict: substantive`，`innovation >= 8.0`）：TOCHI Vol. 33 Issue 5《Tangible Topics: Designing Technology to Enrich the Social Interactions of Older Adults in Community-Based Programs》（`p_5ee1ba656912ff7e`）、CHI '26《Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration》（`p_2996a36f42de344c`）。
+  - 邻近领域（2 篇，跨两个子领域，`innovation >= 8.3`）：`digital_health` / npj Digital Medicine《Safety and accuracy diverge across deployment conditions in clinical large language models》（`p_feebd69ca5a2e9e3`）、`ai_vision` / NeurIPS 2026《Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction》（`p_a1322f01e06ffb12`）。
+  - 重量级内容（2 篇，均满足 `research_fit: direct` 并显式覆盖双 lane，`innovation >= 8.6`）：`ai_robotics` / Science Robotics《Bridging vision-language reasoning and learned control for legged navigation in the wild》（`p_1ba9533651f997d8`）、`hci_ubicomp_health` / Nature Biomedical Engineering（2026-12-01）《Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring》（`p_f199cdf9bdaa7eb4`）。
+  - 其他领域（1 篇，社会科学独立学科轮换）：Nature Human Behaviour《Fifty-five crowdsourced designs assessing carbon pricing support in the USA》（`p_2d8b2b08c31d49c0`）。
+  - AI 新动向（1 篇，`media-article` / `application_report`，已核查机器之心、新智元、量子位最近 30 天窗口）：量子位（2026-12-01）《AI游戏狂飙后，我在武汉看到了游戏工业新的方向》（`p_0ea4c60614e1ed47`，已在 arXiv 独立核验 5 项引述研究，商业未验证口述口径已明确标灰）。
+- **质量与边界核验**：`data/papers.sqlite` 已录入今日 22 条候选、`18` 条目录巡检、`26` 条初筛决策与 `9` 条新增全文审阅（含对 `Nature Sensors` 34×34 硬件原型 `p_1f4470281f559085` 的 `incremental` 审阅淘汰以结清昨日 defer，以及对 2026-11-30 遗留 3 篇备选池的分数复核）；严查 `recommendations` 表全部 `93` 条历史记录与近七期轮换，零重复；全程使用 `browser`（`flash`）完成 HTML 全文核验、无 PDF 下载、无验证码/登录墙绕过；`preview.md` 经 4 轮独立 `research`（`flash`）只读盲复述冷读均判 `通过`，并完成 22 处微瑕随处释义润色与重渲染；未执行 `--commit`，未修改 `briefs/` 与 `sites/research-daily/`。
+
+请你按 Phase B 核验 `content_artifacts` 哈希后，运行 `generate --date 2026-12-01 --commit`、完成最终网页组织、`export-site`、Worker 构建校验与 ChatGPT Sites 发布，并顺手把线上最新反馈导出到 `data/handoff/feedback-latest.json`、更新 `data/handoff/2026-12-01.json` 与 `latest.json`。
 
