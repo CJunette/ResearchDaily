@@ -1,0 +1,41 @@
+{
+  "edition_date": "2026-12-04",
+  "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+  "site_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/",
+  "source_commit": "ac6b10f6c007d885f2626f30f73213c5435ffd6e",
+  "source_opening": {
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "checkout_path": "/private/tmp/rd-site-dec4/.sites-checkout",
+    "commit_sha": "8abc0e93326cf39841ab114c60a0fc6de7957706"
+  },
+  "source_package": {
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "checkout_path": "/private/tmp/rd-site-dec4/.sites-checkout",
+    "commit_sha": "ac6b10f6c007d885f2626f30f73213c5435ffd6e",
+    "archive": "/private/tmp/rd-site-dec4/deployment.tar.gz"
+  },
+  "deployment_id": "appgdep_6b1334b8849081918aab267eacdebae8",
+  "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_0edb73e786848191837fdb67e9dca804",
+  "status": "succeeded",
+  "publish_requested_at": "2026-12-04T21:46:32.779020+00:00",
+  "source_git_authorization": "User explicitly allowed isolated Sites source commit/push only for Dec4–5",
+  "publication_result": {
+    "id": "appgdep_6b1334b8849081918aab267eacdebae8",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "title": "Research Daily · 学术早报",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_0edb73e786848191837fdb67e9dca804",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/",
+    "has_mcp": true,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": null,
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-04T21:46:32.779020+00:00"
+  },
+  "publication_stage": "ready",
+  "published_confirmed_at": "2026-12-04T21:47:22.551173+00:00",
+  "feedback_synced_at": "2026-12-04T21:47:22.307Z",
+  "feedback_latest_id": 100
+}

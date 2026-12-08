@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-08",
+  "timezone": "Europe/London",
+  "generated_at": "2026-12-08T12:42:30Z",
+  "preview_file": "data/handoff/2026-12-08/preview.md",
+  "advisory_reading_minutes": 58,
+  "target_counts": {
+    "core": 2,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "serendipity": 1,
+    "ai_frontier": 1
+  },
+  "actual_counts": {
+    "core": 2,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "serendipity": 1,
+    "ai_frontier": 1
+  },
+  "shortages": [],
+  "suggested_selection_by_section": {
+    "core": [
+      {
+        "rank": 1,
+        "paper_id": "p_f4fa6a7b932524c5",
+        "title": "MaskTag: A Self-Referenced Passive Interface for Respiratory Humidity Tracking on Face-Mask Valves under Dynamic Wear",
+        "venue": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT)",
+        "arxiv_id": "2612.08917",
+        "topic": "passive_rf_mask_humidity_sensing",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.6,
+          "relevance": 9.3,
+          "innovation": 8.5,
+          "candidate_score": 8.005
+        },
+        "reading_minutes": 8
+      },
+      {
+        "rank": 2,
+        "paper_id": "p_41f8ea74469caa9a",
+        "title": "NASA-Task Load Index in CHI: A Comprehensive Review and Subscale Meta-Analysis with Implementation Guidelines",
+        "venue": "ACM Transactions on Computer-Human Interaction (TOCHI)",
+        "doi": "10.1145/3837858",
+        "topic": "nasa_tlx_chi_psychometric_meta_analysis",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.8,
+          "relevance": 9.1,
+          "innovation": 8.1,
+          "candidate_score": 7.905
+        },
+        "reading_minutes": 8
+      }
+    ],
+    "adjacent": [
+      {
+        "rank": 1,
+        "paper_id": "p_f8e09a6a5f06e090",
+        "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+        "venue": "NeurIPS 2026",
+        "arxiv_id": "2612.11710",
+        "subfield": "ai_vision",
+        "topic": "visual_generation_test_time_scaling",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.6,
+          "relevance": 8.6,
+          "innovation": 8.4,
+          "candidate_score": 7.74
+        },
+        "reading_minutes": 8
+      },
+      {
+        "rank": 2,
+        "paper_id": "p_01491b5db195334d",
+        "title": "Alzheimer’s disease drug repurposing using decentralised electronic health records: a one-shot lossless algorithm for federated target trial emulation (LATTE) and a multisite observational study",
+        "venue": "The Lancet Digital Health",
+        "doi": "10.1016/j.landig.2026.101034",
+        "subfield": "digital_health",
+        "topic": "one_shot_lossless_federated_trial_emulation",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.8,
+          "relevance": 8.7,
+          "innovation": 8.4,
+          "candidate_score": 7.625
+        },
+        "reading_minutes": 8
+      }
+    ],
+    "heavyweight": [
+      {
+        "rank": 1,
+        "paper_id": "p_a1a75e329fe9108e",
+        "title": "Simple three-dimensional pose features support human and machine social scene understanding",
+        "venue": "Nature Machine Intelligence",
+        "doi": "10.1038/s42256-026-01347-0",
+        "lane": "ai_robotics",
+        "research_fit": "direct",
+        "topic": "explicit_3d_pose_social_scene_understanding",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.7,
+          "relevance": 8.9,
+          "innovation": 8.5,
+          "candidate_score": 7.89
+        },
+        "reading_minutes": 7
+      },
+      {
+        "rank": 2,
+        "paper_id": "p_327d14fa684c6142",
+        "title": "Multidimensional motor unit control after paralysing spinal cord injury using non-invasive recordings",
+        "venue": "Nature Human Behaviour",
+        "doi": "10.1038/s41562-026-02626-x",
+        "lane": "hci_ubicomp_health",
+        "research_fit": "direct",
+        "topic": "noninvasive_motor_unit_sci_interface",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.7,
+          "relevance": 9.1,
+          "innovation": 8.6,
+          "candidate_score": 7.98
+        },
+        "reading_minutes": 8
+      }
+    ],
+    "serendipity": [
+      {
+        "rank": 1,
+        "paper_id": "p_4e13c50f3b20deda",
+        "title": "Generation and measurement of rarefaction shock waves in dense vapours",
+        "venue": "Nature",
+        "doi": "10.1038/s41586-026-11310-z",
+        "topic": "dense_vapour_rarefaction_shocks",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.9,
+          "relevance": 7.7,
+          "innovation": 8.7,
+          "candidate_score": 7.56
+        },
+        "reading_minutes": 6
+      }
+    ],
+    "ai_frontier": [
+      {
+        "rank": 1,
+        "paper_id": "p_6ce12ed1cddabded",
+        "title": "北大校友翁荔回归OpenAI后罕见长谈：RSI炒过头了！新人还要手写Transformer",
+        "venue": "新智元",
+        "work_type": "media-article",
+        "media_category": "interview",
+        "topic": "frontier_lab_rsi_and_agentic_coding_shift",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.2,
+          "relevance": 8.8,
+          "innovation": 8.0,
+          "candidate_score": 7.13
+        },
+        "reading_minutes": 5,
+        "verification_note": "Complete article read on aiera.com.cn (SGLang Summit ~30-min fireside conversation between OpenAI RSI lead Lilian Weng and Stanford Prof. Christos Kozyrakis); career milestones cross-checked and unlinked oral claims regarding internal OpenAI workflow and RSI team engineering explicitly bounded as single-party interviewee statements."
+      }
+    ]
+  },
+  "topic_diversity_vs_recent_7_editions": {
+    "checked_dates": [
+      "2026-12-04",
+      "2026-12-01",
+      "2026-11-30",
+      "2026-11-28",
+      "2026-11-26",
+      "2026-11-24",
+      "2026-11-20"
+    ],
+    "today_distinct_topics_count": 8,
+    "overlap_with_recent_7_editions": false,
+    "rotation_notes": [
+      "Core pairs meter-scale battery-free 5 GHz dual-resonance passive RF mask humidity sensing (ACM IMWUT MaskTag) with a 19-year 522-paper, 683-task psychometric meta-analysis of NASA-TLX workload subscales in CHI (ACM TOCHI), distinct from 2026-12-04 (smartphone internal 4G/5G RFFE near-field contact sensing & stated vs revealed LLM preferences) and 2026-12-01 (older-adult tangible tokens & robot failure consistency).",
+      "Adjacent spans two separate subfields: ai_vision (NeurIPS 2026 multi-axis test-time compute scaling for compositional image generation) and digital_health (The Lancet Digital Health LATTE one-shot lossless federated target trial emulation across 116,686 MCI patients), rotating digital_health back in after 2026-12-04 (robotics VLA + Transformer mechanistic probing).",
+      "Heavyweight covers both required direct lanes across two primary Nature research journals: ai_robotics via Dec 7 Nature Machine Intelligence (12D explicit metric 3D pose features beating >98.6% of 351 vision/video DNNs on human social scene judgements) and hci_ubicomp_health via Nature Human Behaviour (non-invasive 192-channel forearm HDsEMG motor-unit neural interface filtering out spastic tonic units for day-1 2D/3D assistive control in cervical SCI tetraplegia).",
+      "Serendipity rotates into classical fluid dynamics & thermodynamics via Nature flagship (first experimental generation and measurement of supersonic rarefaction shock waves in negative-Gamma dense siloxane D6 vapour), distinct from 2026-12-04 cephalopod neurobiology, 2026-12-01 carbon-pricing social science, 2026-11-30 Denisovan palaeoproteomics, and 2026-11-28 stellar astronomy.",
+      "AI 新动向 inspects all 3 configured Chinese AI media outlets (机器之心, 量子位, 新智元) in the rolling 30-day window, rotating outlet away from two consecutive 量子位 editions (2026-12-01 & 2026-12-04) to a 新智元 fireside interview report with OpenAI RSI lead Lilian Weng on coding-agent workflow stratification, junior skill atrophy, and verifier/reward-hacking limits of automated AI research."
+    ]
+  },
+  "reviewed_unrecommended_pool": {
+    "eligible_carryover_shortlisted_below_today_selections": [
+      {
+        "paper_id": "p_30491fbd9b2efd4f",
+        "title": "MBits: Multi-modality 3D-printed objects via resonance-tunable spring-mass units",
+        "venue": "UIST '26",
+        "track": "hci_ubicomp_sensing",
+        "candidate_score": 7.56,
+        "note": "Re-verified on ACM DL today; retained in Core backup pool behind higher-scoring ACM IMWUT MaskTag (8.005) and ACM TOCHI NASA-TLX Meta-Analysis (7.905)."
+      },
+      {
+        "paper_id": "p_93808d426006bb55",
+        "title": "Contrastive Discovery: Open-Ended Scientific Discovery over Competing Explanations",
+        "venue": "NeurIPS 2026",
+        "track": "ai_vision",
+        "candidate_score": 7.41,
+        "note": "Prior-run NeurIPS 2026 reviewed paper; retained behind today NeurIPS 2026 Visual Test-Time Scaling (7.74) and The Lancet Digital Health LATTE (7.625)."
+      },
+      {
+        "paper_id": "p_5f12e917edbc0d81",
+        "title": "Non-invasive oral magnetoelectric vagus nerve neuromodulation for Parkinson’s disease therapy",
+        "venue": "Nature Biomedical Engineering",
+        "track": "broad_impact",
+        "candidate_score": 7.03,
+        "note": "Prior-run indirect-fit life-sciences paper (routed to serendipity pool); retained behind today Nature rarefaction shock waves in dense vapours (7.56)."
+      }
+    ]
+  },
+  "cold_read_verification": {
+    "verifier_agent_type": "research",
+    "verifier_model": "flash",
+    "isolated_single_file_only": true,
+    "target_file": "data/handoff/2026-12-08/preview.md",
+    "passes": [
+      {
+        "pass": 1,
+        "subagent_id": "9388d7a3-7e22-407d-8084-18648fd5020f",
+        "outcome": "PASS_WITH_REVISIONS",
+        "summary": "Read all 279 lines of preview.md in isolation and provided blind paraphrases plus 24 card-level nitpicks: inline definitions for joint success rate, dual-polarized SDR/FPGA, EFA/RMSEA/TLI/ecological fallacy, active comparator (fixing 'positive control' mistranslation), log-aRR scale, 4 single-axis + 5th hybrid strategy count alignment, 240-prompt vs 800-prompt GenEval2 subset note, overhead metric depth & single-object DNN scene-openness mean caveat, de-whitened spatial filter & manual raster screening transparency, Test 5/6-8 numbering & near-critical sound-speed drop explanation, and Lilian Weng wet-lab biology contrast + 8-step AI research chain."
+      },
+      {
+        "pass": 2,
+        "subagent_id": "079b92a6-28b0-4877-90f5-89fb55ae65b5",
+        "outcome": "PASS",
+        "summary": "Fresh-context subagent read revised 279-line preview.md in isolation, verified 58-minute sum and top-two lead consistency, paraphrased all 8 cards accurately, and confirmed zero blocking defects, zero unglossed critical terms, zero clashing numbers, and clear separation of proven findings vs unverified inferences/opinions."
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "sources": [
+    {
+      "source_key": "assets:2026:proceedings-sample",
+      "url": "https://dl.acm.org/doi/10.1145/3797867.3828973",
+      "cursor": "Continue beyond Article 3 in ASSETS '26 proceedings",
+      "complete": false,
+      "notes": "Official ACM DL metadata and open-access arXiv HTML (2607.21760) inspected; complete main text and Appendices A-E read for Bespoke Visual Assistance."
+    },
+    {
+      "source_key": "imwut:2026:vol10-issue3-sample",
+      "url": "https://dl.acm.org/journal/imwut",
+      "cursor": "Continue beyond Article 101 in IMWUT Vol. 10 Issue 3",
+      "complete": false,
+      "notes": "IMWUT Vol. 10 Issue 3 (UbiComp '26 track) sampled; AppetiteCheck (10.1145/3831630) complete author HTML + Appendix A read."
+    },
+    {
+      "source_key": "uist:2026:program-fabrication",
+      "url": "https://programs.sigchi.org/uist/2026/program/all",
+      "cursor": "Continue unscreened sessions beyond Fabrication and Mechanical Sensing track",
+      "complete": false,
+      "notes": "Full Tuesday-Thursday 5-track session structure recorded. MBits (10.1145/3830398.3830641) complete ACM Open HTML + Appendix A read; retained in reviewed pool to rotate Core venues today."
+    },
+    {
+      "source_key": "iswc:2026:proceedings-sample",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3830727.3834814",
+      "cursor": "Continue beyond pp. 67-70 in ISWC '26 proceedings",
+      "complete": false,
+      "notes": "CapWear brief-report abstract page inspected; ACM DL provides PDF/eReader only without HTML full text, not downloaded per policy."
+    },
+    {
+      "source_key": "rss:2026:catalog-p032-p089",
+      "url": "https://www.roboticsproceedings.org/rss22/",
+      "cursor": "Continue unscreened RSS XXII papers beyond p032, p036, p037, p086, p087, p089",
+      "complete": false,
+      "notes": "Official catalog entries p032, p036, p037, p086, p087, p089 inspected. Carryover p032 (CORD) promoted and complete main text + Appendices I-III read via arXiv HTML."
+    },
+    {
+      "source_key": "cvpr:2026:beyond-euclidean-gossip",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Beyond_Euclidean_Gossip_KL-Barycentric_Consensus_on_Heterogeneous_and_Imbalanced_Images_CVPR_2026_paper.html",
+      "cursor": "Continue deferred CVPR 2026 entries with accessible HTML manuscripts",
+      "complete": false,
+      "notes": "CVF page HTTP 200 verified metadata and abstract; full text available only as PDF download, not downloaded per policy."
+    },
+    {
+      "source_key": "arxiv:cs.CV:2026-11-30:accepted-scan",
+      "url": "https://arxiv.org/list/cs.CV/recent",
+      "cursor": "Continue beyond entry #50 of 410 on 2026-11-30 cs.CV recent listing",
+      "complete": false,
+      "notes": "Entries #1-#50 scanned for formal conference acceptance comments. Conformal Cache (2611.37574, NeurIPS 2026) and deferred Contrastive Discovery (2611.14514, NeurIPS 2026) both read in complete HTML including all appendices."
+    },
+    {
+      "source_key": "scirobotics:2026-11:vol11-issue120",
+      "url": "https://www.science.org/doi/10.1126/scirobotics.aeg6618",
+      "cursor": "Continue remaining Science Robotics Vol. 11 Issue 120 research articles",
+      "complete": false,
+      "notes": "Complete published HTML + Materials and Methods read via institutional access on science.org and cross-checked against arXiv 2602.08328."
+    },
+    {
+      "source_key": "nm:2026-11-30:research-articles",
+      "url": "https://www.nature.com/nm/research-articles",
+      "cursor": "Continue beyond latest 6 November 2026 Nature Medicine research articles",
+      "complete": false,
+      "notes": "Latest visible Nov 2026 research titles separated from Matters Arising. Gait foundation model (10.1038/s41591-026-04724-9) complete HTML + Methods + Extended Data Tables 1-3 read via institutional access."
+    },
+    {
+      "source_key": "npjdigitalmed:2026-11-30:browse",
+      "url": "https://www.nature.com/npjdigitalmed/",
+      "cursor": "Continue beyond latest 9 browse items (Nov 25-29, 2026)",
+      "complete": false,
+      "notes": "Latest 8 research articles + 1 comment inspected. Several Nov 25-29 accepted manuscripts are early-access abstract-only HTML; PainWaive (s41746-026-03424-5) excluded at dedup audit as canonical alias of 2026-11-20 served p_d80e6b39eb21ef34."
+    },
+    {
+      "source_key": "nbe:2026-11-30:parkinsons-revisit",
+      "url": "https://www.nature.com/articles/s41551-026-01829-x",
+      "cursor": "Deferred candidate revisited and full review completed",
+      "complete": false,
+      "notes": "Complete Nature Biomedical Engineering HTML + Methods read via institutional access; assessed as preclinical mouse nanomedicine (research_fit: indirect)."
+    },
+    {
+      "source_key": "nature:2026-11-25:palaeoproteomics",
+      "url": "https://www.nature.com/articles/s41586-026-11341-6",
+      "cursor": "Continue unscreened late-Nov 2026 Nature research articles across other disciplines",
+      "complete": false,
+      "notes": "Open-access Nature research article (25 Nov 2026) complete main text + Methods + Table 1 read for independent other-field rotation; stem-tetrapod article (s41586-026-11090-6) noted as Sept 30 publication."
+    },
+    {
+      "source_key": "aiera:2026-11-30:media-30d",
+      "url": "https://aiera.com.cn/asi-articles.html",
+      "cursor": "Continue beyond 45 visible Nov 26-30 feed items and 30-day top list",
+      "complete": false,
+      "notes": "45 feed items in 30-day window inspected; complete original architecture analysis on Loop Transformers (id=125434, 2026-11-27) read in full and cross-checked against primary arXiv 2606.18208."
+    },
+    {
+      "source_key": "jiqizhixin:2026-11-30:media-30d",
+      "url": "https://www.jiqizhixin.com/articles",
+      "cursor": "20 latest Nov 29-30 headlines and 8 open-source items inspected; full article bodies gated",
+      "complete": false,
+      "notes": "Article library full text blocked by mandatory WeChat QR login / paid subscription wall (member_info HTTP 401); not bypassed."
+    },
+    {
+      "source_key": "qbitai:2026-11-30:media-30d",
+      "url": "https://www.qbitai.com/",
+      "cursor": "24 visible Nov 23-30 feed items inspected",
+      "complete": false,
+      "notes": "Inspected 30-day feed including WorkBuddy and Aschenbrenner memo reports; host recorded origin block during sub-navigation on qbitai.com, so clean host-verified aiera.com.cn analysis selected for fifth section."
+    }
+  ],
+  "decisions": [
+    {
+      "paper_id": "p_e99b492cc915aee6",
+      "source_key": "assets:2026:proceedings-sample",
+      "topic": "agentic_bespoke_visual_accessibility",
+      "status": "shortlist",
+      "reason": "ASSETS '26 longitudinal co-design of BLV agentic programming for bespoke visual tools; full HTML read.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_0e04aa9c0fe205f3",
+      "source_key": "imwut:2026:vol10-issue3-sample",
+      "topic": "momentary_vns_implicit_eating_intervention",
+      "status": "shortlist",
+      "reason": "IMWUT Vol. 10 Issue 3 controlled study on momentary cervical VNS during distracted eating; full HTML read.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_30491fbd9b2efd4f",
+      "source_key": "uist:2026:program-fabrication",
+      "topic": "passive_resonant_mechanical_demultiplexing",
+      "status": "shortlist",
+      "reason": "UIST '26 passive 3D-printed spring-mass demultiplexer; full ACM Open HTML read and added to reviewed pool.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_1cb1be91d095939b",
+      "source_key": "iswc:2026:proceedings-sample",
+      "topic": "plantar_capillary_refill_footwear",
+      "status": "access_blocked",
+      "reason": "ACM DL hosts PDF/eReader only without HTML full text; no open HTML copy found; not scientifically rejected.",
+      "retry_after": "2026-12-14"
+    },
+    {
+      "paper_id": "p_bb180c138d084f0b",
+      "source_key": "rss:2026:catalog-p032-p089",
+      "topic": "riemannian_dynamics_distributed_pgo",
+      "status": "shortlist",
+      "reason": "Carryover RSS XXII p032 (CORD) promoted and read in full including Appendices I-III.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_c58b703546ac0b2a",
+      "source_key": "rss:2026:catalog-p032-p089",
+      "topic": "closed_loop_multirobot_manipulation",
+      "status": "defer",
+      "reason": "Distinct RSS XXII multi-robot manipulation direction; deferred in queue after p032 filled today's robotics slot.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_98349f197bb64118",
+      "source_key": "rss:2026:catalog-p032-p089",
+      "topic": "continual_vla_reinforcement_finetuning",
+      "status": "defer",
+      "reason": "Distinct RSS XXII continual VLA direction; preserved in queue for future adjacent rotation.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_4550b7f7994ca579",
+      "source_key": "cvpr:2026:beyond-euclidean-gossip",
+      "topic": "distributed_image_learning",
+      "status": "access_blocked",
+      "reason": "CVF page provides abstract and PDF link only without HTML full text; not downloaded per no-PDF policy.",
+      "retry_after": "2026-12-14"
+    },
+    {
+      "paper_id": "p_f70e0feff20c3968",
+      "source_key": "arxiv:cs.CV:2026-11-30:accepted-scan",
+      "topic": "conformal_risk_generative_caching",
+      "status": "shortlist",
+      "reason": "NeurIPS 2026 accepted generative vision acceleration via conformal discrepancy risk control; full HTML read.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_93808d426006bb55",
+      "source_key": "arxiv:cs.CV:2026-11-30:accepted-scan",
+      "topic": "scientific_competing_explanations",
+      "status": "shortlist",
+      "reason": "NeurIPS 2026 accepted contrastive hypothesis resolution; full HTML + Appendices A-R read and saved to reviewed pool.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_96b5d035ddbeb709",
+      "source_key": "scirobotics:2026-11:vol11-issue120",
+      "topic": "onboard_sensing_compute_insect_flight",
+      "status": "shortlist",
+      "reason": "Science Robotics Nov 18 autonomous sensing+compute 1.29-g flapping-wing robot; full HTML + Methods read.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_c6e9456e3c03366b",
+      "source_key": "nm:2026-11-30:research-articles",
+      "topic": "skeletal_gait_multisystem_phenotyping",
+      "status": "shortlist",
+      "reason": "Nature Medicine Nov 6 3D skeletal gait foundation model across 18 body systems; full HTML + Methods read.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_09be8cfe5be96716",
+      "source_key": "nm:2026-11-30:research-articles",
+      "topic": "intracortical_bci_20yr_longevity",
+      "status": "defer",
+      "reason": "Strong invasive BCI longevity paper in Nature Medicine (26 Nov 2026); verify full consortium author list upon full-text promotion.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_40d77daf48e69a02",
+      "source_key": "npjdigitalmed:2026-11-30:browse",
+      "topic": "ecg_foundation_model_benchmark",
+      "status": "access_blocked",
+      "reason": "Nature early-access accepted manuscript provides abstract-only HTML and PDF download; retry when full HTML publishes.",
+      "retry_after": "2026-12-14"
+    },
+    {
+      "paper_id": "p_5f12e917edbc0d81",
+      "source_key": "nbe:2026-11-30:parkinsons-revisit",
+      "topic": "oral_magnetoelectric_vagal_nanotherapy",
+      "status": "shortlist",
+      "reason": "Promoted from deferred queue and read in full; full text establishes preclinical mouse nanomedicine (indirect research fit).",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_c8e1ba1e736abf7b",
+      "source_key": "nature:2026-11-25:palaeoproteomics",
+      "topic": "subtropical_denisovan_archaic_homo_proteomics",
+      "status": "shortlist",
+      "reason": "Nature Nov 25 open-access palaeoproteomics and 3D dental morphometrics of southern China hominins; full HTML + Methods read.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_f71b6953dc3f4fd6",
+      "source_key": "aiera:2026-11-30:media-30d",
+      "topic": "looped_transformer_latent_depth_scaling",
+      "status": "shortlist",
+      "reason": "Original Chinese AI architecture analysis on recurrent/looped Transformers; full article and primary arXiv 2606.18208 verified.",
+      "retry_after": null
+    }
+  ]
+}

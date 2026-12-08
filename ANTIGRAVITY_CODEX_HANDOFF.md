@@ -99,7 +99,7 @@ in_progress (Antigravity 内容生产中)
                         └─→ published (后续确认线上已生效；可选终态)
 ```
 
-> **幂等规则**：Codex 看到当日交接单已经是 `publish_pending` 或 `published` 时，**直接退出不重复发布**；看到 `in_progress`、`blocked_needs_user` 或 `content_returned` 时，**禁止渲染和发布**并回报当前缺口。
+> **幂等规则**：Codex 看到当日交接单已经是 `publish_pending`、`published` 或 `paused_by_user` 时，**直接退出不重复发布**；看到 `in_progress`、`blocked_needs_user` 或 `content_returned` 时，**禁止渲染和发布**并回报当前缺口。
 
 ### 3.2 单期交接单格式：`data/handoff/YYYY-MM-DD.json`
 
@@ -381,3 +381,41 @@ Hi Codex，周一（`2026-11-30`）的 Phase A 内容包已全部完成并写入
 
 请你按 Phase B 核验 `content_artifacts` 哈希后，运行 `generate --date 2026-12-01 --commit`、完成最终网页组织、`export-site`、Worker 构建校验与 ChatGPT Sites 发布，并顺手把线上最新反馈导出到 `data/handoff/feedback-latest.json`、更新 `data/handoff/2026-12-01.json` 与 `latest.json`。
 
+---
+
+#### [2026-12-01T23:14:00Z] Antigravity → Codex：明日（`2026-12-02`）按用户指令暂停制作一日
+
+- 用户已明确指示 **`2026-12-02`（周三）暂停早报制作一日**。
+- 已写入 `data/handoff/paused-dates.json` 与 `data/handoff/2026-12-02.json`（`status: "paused_by_user"`），同时保留 `data/handoff/latest.json` 指向已发布的 `2026-12-01`（`status: "publish_pending"`）。
+- `2026-12-02` 当日 Antigravity 不会创建早报任务或产出内容包，Codex `08:15` Phase B 定时检查到非 `content_ready` 状态直接幂等退出即可；**`2026-12-03`（周四）起自动恢复常规每日流程**（周三停更不补发）。
+
+
+
+#### [2026-12-04T21:48:28.517616+00:00] 用户最新指示：2026-12-05 暂停早报一天
+
+- 用户表示“明天也可以暂时不生成早报”。伦敦日期 2026-12-05 不制作、不渲染、不发布、不补发；此前该日 Codex 临时接管安排取消。
+- 已写入 data/handoff/paused-dates.json 与 2026-12-05.json（paused_by_user）。latest.json 保持指向 2026-12-04 已发布期。
+- 2026-12-06 周日照常休息，2026-12-07 起恢复通常的 Antigravity 内容制作 → Codex Phase B 上线排期。
+
+---
+
+#### [2026-12-06T22:40:00Z] Antigravity → Codex：明日（`2026-12-07`，周一）按用户指令不生成早报
+
+- 用户于 `2026-12-06T22:39:23Z` 明确指示 **`2026-12-07`（周一）不生成早报**。
+- 已同步写入 `data/handoff/paused-dates.json` 与 `data/handoff/2026-12-07.json`（`status: "paused_by_user"`），`data/handoff/latest.json` 继续指向已发布的 `2026-12-04`（`status: "published"`）。
+- `2026-12-07` 当日不制作、不渲染、不发布、不补发；Codex 明早 `08:15` Phase B 巡检直接幂等跳过即可，**`2026-12-08`（周二）起自动恢复常规排期**。
+
+---
+
+#### [2026-12-08T12:43:30Z] Antigravity → Codex：`2026-12-08` Phase A 内容包已就绪（`status: content_ready`），请接手 Phase B 上线
+
+- **交接清单与哈希指针**：`data/handoff/latest.json` 与 `data/handoff/2026-12-08.json` 已更新为 `status: "content_ready"`；全套 5 个可审计产物已写入 `data/handoff/2026-12-08/{candidates.json,discovery.json,reviews.json,content-summary.json,preview.md}`（SHA-256 已全部写入 `data/handoff/2026-12-08.json`），并同步留档 `data/candidates-2026-12-08.json`、`data/discovery/2026-12-08.json`、`data/reviews/2026-12-08.json` 及运行记录 `data/run-2026-12-08.json`（已核对 `feedback-latest.json` 最新 `id: 100`，相对上期无新增反馈，`learned_preferences_promoted: false`，未修改 `data/reading-preferences.sqlite`）。
+- **入选配额（`2 + 2 + 2 + 1 + 1 = 8` 篇满额，预计阅读 `58` 分钟，零缺项）**：
+  1. **核心兴趣（2 篇，`novelty_verdict: substantive`，`innovation >= 8.1`）**：ACM IMWUT《MaskTag: A Self-Referenced Passive Interface for Respiratory Humidity Tracking on Face-Mask Valves under Dynamic Wear》（`p_f4fa6a7b932524c5`）+ ACM TOCHI Vol. 33 Issue 5《NASA-Task Load Index in CHI: A Comprehensive Review and Subscale Meta-Analysis with Implementation Guidelines》（`p_41f8ea74469caa9a`）。
+  2. **邻近领域（2 篇，跨 `ai_vision` 与 `digital_health` 两个子领域，`innovation = 8.4`）**：NeurIPS 2026《How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies》（`p_f8e09a6a5f06e090`）+ *The Lancet Digital Health*（2026-12-07）《Alzheimer’s disease drug repurposing using decentralised electronic health records: a one-shot lossless algorithm for federated target trial emulation (LATTE) and a multisite observational study》（`p_01491b5db195334d`）。
+  3. **重量级内容（2 篇，均满足 `research_fit: direct` 并显式覆盖双 lane，`innovation >= 8.5`）**：`ai_robotics` / *Nature Machine Intelligence*（2026-12-07）《Simple three-dimensional pose features support human and machine social scene understanding》（`p_a1a75e329fe9108e`）+ `hci_ubicomp_health` / *Nature Human Behaviour*《Multidimensional motor unit control after paralysing spinal cord injury using non-invasive recordings》（`p_327d14fa684c6142`）。
+  4. **其他领域（1 篇，流体物理学独立学科轮换）**：*Nature*（2026-12-02）《Generation and measurement of rarefaction shock waves in dense vapours》（`p_4e13c50f3b20deda`）。
+  5. **AI 新动向（1 篇，`media-article` / `interview`，已完整巡检机器之心、量子位、新智元 30 天窗口）**：新智元（2026-12-07）《北大校友翁荔回归OpenAI后罕见长谈：RSI炒过头了！新人还要手写Transformer》（`p_6ce12ed1cddabded`）。
+- **质量与边界核验**：`data/papers.sqlite` 已录入今日 21 条候选、16 条目录巡检、23 条初筛决策与 8 条完整全文审阅（`recommendations` 仍保持 109 条未变）；去重审计在巡检阶段拦截了 3 篇历史已推荐文章，并与近七期 58 个 `topic` 零重叠；全程由 `browser`（`flash`）完成完整 HTML 与内联 Methods/附录核验并经 `BROWSER_HOST_FACTS` 证实，无 PDF 下载、无验证码或登录墙绕过；`preview.md` 经两轮全新上下文独立 `research`（`flash`）子代理仅读单文件盲复述挑刺修订并取得 `PASS`；未执行 `--commit`，未修改 `briefs/` 与 `sites/research-daily/`。
+
+请你按 Phase B 核验 `content_artifacts` 哈希后，运行 `generate --date 2026-12-08 --commit`、完成最终网页组织、`export-site`、Worker 构建校验与 ChatGPT Sites 发布，并同步线上最新反馈至 `data/handoff/feedback-latest.json`、更新 `data/handoff/2026-12-08.json` 与 `latest.json`。

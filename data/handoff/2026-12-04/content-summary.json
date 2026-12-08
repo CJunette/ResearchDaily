@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-04",
+  "timezone": "Europe/London",
+  "generated_at": "2026-12-04T21:36:15Z",
+  "preview_file": "data/handoff/2026-12-04/preview.md",
+  "advisory_reading_minutes": 59,
+  "target_counts": {
+    "core": 2,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "serendipity": 1,
+    "ai_frontier": 1
+  },
+  "actual_counts": {
+    "core": 2,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "serendipity": 1,
+    "ai_frontier": 1
+  },
+  "shortages": [],
+  "suggested_selection_by_section": {
+    "core": [
+      {
+        "rank": 1,
+        "paper_id": "p_c7b849d211ffbfe3",
+        "title": "Co-opting Mobile Device Cellular RF Front Ends for HCI Sensing",
+        "venue": "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (UIST '26)",
+        "doi": "10.1145/3830398.3830594",
+        "topic": "cellular_rffe_impedance_sensing",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.5,
+          "relevance": 9.2,
+          "innovation": 8.6,
+          "candidate_score": 7.965
+        },
+        "reading_minutes": 7
+      },
+      {
+        "rank": 2,
+        "paper_id": "p_c7d3bb12ed985e97",
+        "title": "Does Eliciting Preferences Personalize? Stated vs. Revealed LLM Attribute Priorities in Human–LLM Interaction",
+        "venue": "Proceedings of the 32nd International Conference on Intelligent User Interfaces (IUI '27)",
+        "doi": "10.1145/3817122.3872779",
+        "arxiv_id": "2612.01609",
+        "topic": "stated_vs_revealed_llm_preferences",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.6,
+          "relevance": 9.0,
+          "innovation": 8.3,
+          "candidate_score": 7.86
+        },
+        "reading_minutes": 7
+      }
+    ],
+    "adjacent": [
+      {
+        "rank": 1,
+        "paper_id": "p_ca1f7a1fb4abe86f",
+        "title": "PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation",
+        "venue": "NeurIPS 2026",
+        "arxiv_id": "2612.04051",
+        "subfield": "robotics_hri",
+        "topic": "vla_internalized_progress_conditioning",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.8,
+          "relevance": 8.8,
+          "innovation": 8.5,
+          "candidate_score": 7.88
+        },
+        "reading_minutes": 8
+      },
+      {
+        "rank": 2,
+        "paper_id": "p_a096d79d01710c9a",
+        "title": "Knowing Without Saying: How Contextual Evidence Survives but Fails to Surface in Transformers",
+        "venue": "NeurIPS 2026",
+        "arxiv_id": "2612.00761",
+        "subfield": "ai_vision",
+        "topic": "transformer_context_prior_orthogonality",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.7,
+          "relevance": 8.7,
+          "innovation": 8.6,
+          "candidate_score": 7.84
+        },
+        "reading_minutes": 8
+      }
+    ],
+    "heavyweight": [
+      {
+        "rank": 1,
+        "paper_id": "p_c80863a937000f24",
+        "title": "Multi-large language model systems exhibit robust semantic collapse",
+        "venue": "Nature Machine Intelligence",
+        "doi": "10.1038/s42256-026-01345-2",
+        "lane": "ai_robotics",
+        "research_fit": "direct",
+        "topic": "multi_llm_inference_semantic_collapse",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.8,
+          "relevance": 8.9,
+          "innovation": 8.6,
+          "candidate_score": 7.935
+        },
+        "reading_minutes": 8
+      },
+      {
+        "rank": 2,
+        "paper_id": "p_58e61b9423b969b5",
+        "title": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care",
+        "venue": "Nature Biomedical Engineering",
+        "doi": "10.1038/s41551-026-01847-9",
+        "lane": "hci_ubicomp_health",
+        "research_fit": "direct",
+        "topic": "intraoperative_counterfactual_physiology_model",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 9.0,
+          "relevance": 9.1,
+          "innovation": 8.7,
+          "candidate_score": 8.075
+        },
+        "reading_minutes": 8
+      }
+    ],
+    "serendipity": [
+      {
+        "rank": 1,
+        "paper_id": "p_7fcf16d49ccdfa90",
+        "title": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system",
+        "venue": "Science",
+        "doi": "10.1126/science.aee8374",
+        "topic": "cephalopod_extra_cns_neurogenesis",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 9.1,
+          "relevance": 8.0,
+          "innovation": 9.0,
+          "candidate_score": 7.775
+        },
+        "reading_minutes": 7
+      }
+    ],
+    "ai_frontier": [
+      {
+        "rank": 1,
+        "paper_id": "p_a0eb63b89211575f",
+        "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+        "venue": "量子位",
+        "work_type": "media-article",
+        "media_category": "analysis",
+        "topic": "formal_verified_ai_lattice_cryptography",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.4,
+          "relevance": 8.5,
+          "innovation": 8.3,
+          "candidate_score": 7.135
+        },
+        "reading_minutes": 6,
+        "verification_note": "Full article read on qbitai.com; primary sources independently verified on github.com/anthropics/formal-math/tree/main/lattices (4 lattice cryptography papers, 132+190+63=385 Comparator-checked Lean 4 theorems) and cirg.org/statements/1/ (21-cryptographer incident review statement); executive pretraining timeline quote explicitly marked subjective."
+      }
+    ]
+  },
+  "topic_diversity_vs_recent_7_editions": {
+    "checked_dates": [
+      "2026-12-01",
+      "2026-11-30",
+      "2026-11-28",
+      "2026-11-26",
+      "2026-11-24",
+      "2026-11-20",
+      "2026-11-17"
+    ],
+    "today_distinct_topics_count": 8,
+    "overlap_with_recent_7_editions": false,
+    "rotation_notes": [
+      "Core pairs unmodified-smartphone 4G/5G RFFE S11 hardware sensing (UIST '26) with a 1,330-participant empirical evaluation of stated vs revealed LLM preference elicitation (ACM IUI '27), distinct from 2026-12-01 (older-adult tangible tokens & physical HRI failures) and 2026-11-30 (visual accessibility & VNS eating).",
+      "Adjacent spans two separate subfields (robotics_hri closed-loop VLA progress conditioning PACE + ai_vision Transformer orthogonal context-vs-output mechanistic probing), distinct from 2026-12-01 (clinical LLM safety eval & SfM 3D reconstruction).",
+      "Heavyweight covers both required direct lanes across fresh Dec 1-2 Nature research journals: ai_robotics via Nature Machine Intelligence (multi-LLM inference semantic collapse across 10 models & 13 interventions, rotating away from two consecutive Science Robotics Issue 120 picks) and hci_ubicomp_health via Nature Biomedical Engineering (ORacle continuous intraoperative physiological + pharmacologic foundation model across 252k surgeries vs 25 anaesthesiologists).",
+      "Serendipity rotates into evolutionary/developmental neurobiology via Science flagship (2026-12-03, extra-CNS periocular neurogenic organs in squid), distinct from 2026-12-01 behavioural carbon policy, 2026-11-30 Denisovan palaeoproteomics, and 2026-11-28 superfluid physics.",
+      "AI 新动向 inspects all 3 configured Chinese AI media outlets (机器之心, 量子位, 新智元) in the 30-day window, filtering out single-paper/single-benchmark summaries and selecting a multi-source analysis on AI-discovered lattice cryptography + 385 Lean 4 machine-verified theorems + CIRG assessment."
+    ]
+  },
+  "reviewed_unrecommended_pool": {
+    "eligible_carryover_shortlisted_below_today_selections": [
+      {
+        "paper_id": "p_30491fbd9b2efd4f",
+        "title": "MBits: Multi-modality 3D-printed objects via resonance-tunable spring-mass units",
+        "venue": "UIST '26",
+        "track": "hci_ubicomp_sensing",
+        "candidate_score": 7.56,
+        "note": "Prior-run UIST '26 reviewed paper; retained behind higher-scoring today UIST '26 Cellular RFFE Sensing (7.965) and ACM IUI '27 Stated vs. Revealed Preferences (7.860)."
+      },
+      {
+        "paper_id": "p_93808d426006bb55",
+        "title": "Contrastive Discovery: Open-Ended Scientific Discovery over Competing Explanations",
+        "venue": "NeurIPS 2026",
+        "track": "ai_vision",
+        "candidate_score": 7.41,
+        "note": "Prior-run NeurIPS 2026 reviewed paper; retained behind today NeurIPS 2026 PACE (7.880) and Knowing Without Saying (7.840)."
+      },
+      {
+        "paper_id": "p_5f12e917edbc0d81",
+        "title": "Non-invasive oral magnetoelectric vagus nerve neuromodulation for Parkinson's disease therapy",
+        "venue": "Nature Biomedical Engineering",
+        "track": "broad_impact",
+        "candidate_score": 7.03,
+        "note": "Prior-run indirect-fit life-sciences paper (routed to serendipity pool); retained behind today Science cephalopod neurogenesis (7.775)."
+      }
+    ],
+    "reviewed_today_and_rejected_by_quality_gate": [
+      {
+        "paper_id": "p_e737c855db55bdb8",
+        "title": "Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception",
+        "venue": "IEEE Robotics and Automation Letters (RA-L)",
+        "novelty_verdict": "incremental",
+        "innovation_score": 7.1,
+        "reason": "Complete HTML reviewed and recorded in data/reviews/2026-12-04.json: 4-stage pipeline incurs 46.63s hosted VLM API latency per grasp while zero-VLM vertical-lift heuristic achieves identical 96.2% simulation success rate, with only 10 single-trial real-world scenes, failing the >= 7.5 substantive innovation threshold."
+      }
+    ]
+  },
+  "cold_read_verification": {
+    "verifier_agent_type": "research",
+    "verifier_model": "flash",
+    "isolated_single_file_only": true,
+    "target_file": "data/handoff/2026-12-04/preview.md",
+    "passes": [
+      {
+        "pass": 1,
+        "subagent_id": "452b85ec-f9bf-4770-82b5-f0273aa8b131",
+        "outcome": "revisions_requested",
+        "summary": "Flagged typos (百年制->百分制, 毫微秒级->毫秒级), SimplerEnv missing number, sign-flip vs P(b)>P(a) clarity, 60-min vs 5-min clinician window, surgical sample counts, cryptography term glosses, and backend HTML/PDF remarks."
+      },
+      {
+        "pass": 2,
+        "subagent_id": "bebd39a5-74e2-4522-9ac0-e51b287e0292",
+        "outcome": "4_passed_4_minor_glosses",
+        "summary": "Top-two summary + Cards #1, #3, #8 passed; flagged verbatim p<0.066 typo clarification on Card #7 plus statistical test glosses (F-test, Wilcoxon, Wald, autoregressive) on Cards #2, #4, #5, #6, #7."
+      },
+      {
+        "pass": 3,
+        "subagent_id": "d979f34b-f5ae-470a-89a7-9f5c76b52e6a",
+        "outcome": "7_of_8_passed_card4_denominator_refined",
+        "summary": "Top-two summary + 7 cards (#1, #2, #3, #5, #6, #7, #8) passed; flagged Card #4 sign-flip denominator (360-pair base: 8.7% + 52.7% = 61.4% and 8.7% + 88.2% = 96.9%) and 229/8-cell subset origins, plus minor optional polish items."
+      },
+      {
+        "pass": 4,
+        "subagent_id": "5f9d98a5-c35d-4c51-9889-18f4f40684ac",
+        "outcome": "all_passed",
+        "summary": "Top-two summary and all 8 cards rated 通过 (100% pass) with accurate blind paraphrases, zero unglossed blocking terms, zero denominator/number clashes, and zero raw Markdown leaks."
+      }
+    ]
+  },
+  "codex_cold_read": {
+    "mode": "independent_subagent",
+    "agent": "/root/cold_read_dec4",
+    "rounds": 2,
+    "passed": true,
+    "final_literal_corrections_verified_by": "parent",
+    "checked_at": "2026-12-04T21:43:33.049224+00:00",
+    "note": "Replaced unsupported p-value typo claim, overstated statistical nulls, intervention generalizations and formal-proof certainty. Main claims and candidate selection preserved."
+  }
+}

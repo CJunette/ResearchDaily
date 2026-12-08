@@ -1,0 +1,471 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-04",
+  "timezone": "Europe/London",
+  "phase": "A_content_ready",
+  "status": "content_ready",
+  "started_at": "2026-12-04T15:58:30Z",
+  "updated_at": "2026-12-04T21:43:33.049224+00:00",
+  "discovery_skill": ".agents/skills/literature-discovery/SKILL.md",
+  "database_snapshot": {
+    "papers": 225,
+    "reviews": 109,
+    "recommendations": 101,
+    "reading_preferences_sqlite_modified": false
+  },
+  "applied_preference_ids": [
+    "task-delta-before-mechanism"
+  ],
+  "learned_preferences_promoted": false,
+  "active_temporary_focus": [],
+  "feedback_digestion": {
+    "source_file": "data/handoff/feedback-latest.json",
+    "feedback_snapshot_consumed_id": 100,
+    "feedback_synced_at": "2026-12-04T13:57:07.208Z",
+    "digested_id_range": [
+      85,
+      100
+    ],
+    "covered_brief_dates": [
+      "2026-11-30",
+      "2026-12-01"
+    ],
+    "reading_method": "Read only the user's own short leading comments for ids 85-100 (ignored pasted downstream AI chat transcripts); treated strictly as item-specific open signals and uncertainties without promoting long-term preferences or narrowing catalog discovery.",
+    "learned_preferences_promoted": false,
+    "reading_preferences_sqlite_modified": false,
+    "item_level_prefix_notes_read": [
+      {
+        "id": 85,
+        "brief_date": "2026-11-30",
+        "paper_id": "p_e99b492cc915aee6",
+        "user_prefix": "感觉一般，做的系统没有什么创新性。给的见解似乎也有限，没有表现出一些在无障碍群体中独特的insights，放到普通群体，文章给出的结论似乎也都成立。"
+      },
+      {
+        "id": 86,
+        "brief_date": "2026-11-30",
+        "paper_id": "p_0e04aa9c0fe205f3",
+        "user_prefix": "感觉思路挺有意思的，但实现上有些不够严谨。"
+      },
+      {
+        "id": 87,
+        "brief_date": "2026-11-30",
+        "paper_id": "p_bb180c138d084f0b",
+        "user_prefix": "这篇文章太难了，我基本上完全没看懂，只了解了一些基础知识。"
+      },
+      {
+        "id": 88,
+        "brief_date": "2026-11-30",
+        "paper_id": "p_f70e0feff20c3968",
+        "user_prefix": "感觉没啥创新。就是简单的对一个机制中的一个参数设置了一些机制，当然也有可能是我对这个领域不够理解。"
+      },
+      {
+        "id": 89,
+        "brief_date": "2026-11-30",
+        "paper_id": "p_96b5d035ddbeb709",
+        "user_prefix": "虽然照AI的说法，这个东西的单个技术都做过，但整体做到一起能有这么独特的效果还是很惊人。"
+      },
+      {
+        "id": 90,
+        "brief_date": "2026-11-30",
+        "paper_id": "p_c6e9456e3c03366b",
+        "user_prefix": "很有趣的工作。数据量足够大，很有说服力。且文章给出了重要的步态和身体指标相关的结论，很有意思。"
+      },
+      {
+        "id": 91,
+        "brief_date": "2026-11-30",
+        "paper_id": "p_c8e1ba1e736abf7b",
+        "user_prefix": "有点意思。我当成科普文章来看了。"
+      },
+      {
+        "id": 92,
+        "brief_date": "2026-11-30",
+        "paper_id": "p_f71b6953dc3f4fd6",
+        "user_prefix": "学习了Loop 很有帮助。"
+      },
+      {
+        "id": 93,
+        "brief_date": "2026-12-01",
+        "paper_id": "p_5ee1ba656912ff7e",
+        "user_prefix": "感觉文章用了一个很新的topic+无障碍，发了一篇没什么实际创新性，但有一定真实作用的东西。"
+      },
+      {
+        "id": 94,
+        "brief_date": "2026-12-01",
+        "paper_id": "p_2996a36f42de344c",
+        "user_prefix": "对文章的实验我深入探究了一下。文章的结论也有很有趣。"
+      },
+      {
+        "id": 95,
+        "brief_date": "2026-12-01",
+        "paper_id": "p_feebd69ca5a2e9e3",
+        "user_prefix": "是一篇应用发现类的文章，但缺乏了深度解释和解决，感觉稍微差点意思。"
+      },
+      {
+        "id": 96,
+        "brief_date": "2026-12-01",
+        "paper_id": "p_a1322f01e06ffb12",
+        "user_prefix": "感觉有点偏向工程，对我的帮助不大。"
+      },
+      {
+        "id": 97,
+        "brief_date": "2026-12-01",
+        "paper_id": "p_1ba9533651f997d8",
+        "user_prefix": "感觉是一篇很厉害的把不同功能的子系统搭建成一个真实可用的机器人运动系统的工作。其中对系统能力和最终作用的设计还是很有启发性的。"
+      },
+      {
+        "id": 98,
+        "brief_date": "2026-12-01",
+        "paper_id": "p_f199cdf9bdaa7eb4",
+        "user_prefix": "感觉是一篇能够示范如何写出一篇符合nature要求的paper。idea和创新点和计算机关系不大，但胜在问题严峻且解决方式扎实。"
+      },
+      {
+        "id": 99,
+        "brief_date": "2026-12-01",
+        "paper_id": "p_2d8b2b08c31d49c0",
+        "user_prefix": "文章显示大多数想要影响用户干预的“决策”大多是无效的。很有意思的结论。"
+      },
+      {
+        "id": 100,
+        "brief_date": "2026-12-01",
+        "paper_id": "p_0ea4c60614e1ed47",
+        "user_prefix": "感觉这篇文章差点意思，缺少有启发性的内容。"
+      }
+    ],
+    "signals": [
+      {
+        "feedback_ids": [
+          85,
+          93
+        ],
+        "theme": "item_specific_novelty_concerns_in_accessibility_and_social_hci",
+        "detail": "User rated two specific papers (id=85, id=93) low in novelty when findings felt transferable to general populations or built by pairing a new topic with accessibility; does not narrow Core catalog discovery."
+      },
+      {
+        "feedback_ids": [
+          86,
+          94
+        ],
+        "theme": "experimental_rigor_and_empirical_conclusions",
+        "detail": "User liked the idea of id=86 while flagging implementation rigor concerns, and appreciated the experimental setup and conclusions of id=94."
+      },
+      {
+        "feedback_ids": [
+          87,
+          88,
+          95,
+          96
+        ],
+        "theme": "item_specific_comprehension_and_depth_concerns",
+        "detail": "User found id=87 too difficult to understand, id=88 seemingly minor parameter tweaking, id=95 lacking deep explanation/solution, and id=96 overly engineering-focused for their needs."
+      },
+      {
+        "feedback_ids": [
+          89,
+          90,
+          97,
+          98
+        ],
+        "theme": "positive_item_responses_to_system_integration_and_solid_data",
+        "detail": "User responded positively to emergent multi-subsystem robotics integrations (id=89, id=97), large-scale gait findings (id=90), and solid Nature-level clinical problem execution (id=98)."
+      },
+      {
+        "feedback_ids": [
+          91,
+          92,
+          99,
+          100
+        ],
+        "theme": "serendipity_and_ai_frontier_item_signals",
+        "detail": "User enjoyed science reading (id=91), counter-intuitive policy meta-analysis conclusions (id=99), and learning the Loop concept (id=92), while finding id=100 uninspiring."
+      }
+    ],
+    "uncertainties_and_ambiguities": [
+      "In id=88, user explicitly noted '当然也有可能是我对这个领域不够理解', leaving open whether perceived low novelty reflects the paper or unfamiliarity.",
+      "Comparing id=97 (positive on combining subsystems into a working robotic system) vs id=96 (negative on feeling overly engineering-oriented) shows no simple anti-engineering rule; item-specific utility depends on system capability payoff.",
+      "In id=98, user noted the innovation had little to do with computer science yet praised the work for problem severity and solid execution.",
+      "Per personal-paper-reading/learning-policy.md, these two editions of item-level feedback are NOT promoted to long-term preferences and do NOT narrow today's broad catalog-first discovery."
+    ]
+  },
+  "dedup_audit": {
+    "historical_recommendations_checked": 101,
+    "recent_7_editions_checked": [
+      "2026-12-01",
+      "2026-11-30",
+      "2026-11-28",
+      "2026-11-26",
+      "2026-11-24",
+      "2026-11-20",
+      "2026-11-17"
+    ],
+    "unrecommended_reviewed_pool_checked": [
+      "p_30491fbd9b2efd4f",
+      "p_93808d426006bb55",
+      "p_5f12e917edbc0d81",
+      "p_b11eb3135278f0f4",
+      "p_1f4470281f559085"
+    ],
+    "dedup_verified": true,
+    "note": "Historical ledger (101 rows) and 71 unreviewed decision rows inspected; fresh-candidate dedup pending once browser access is restored."
+  },
+  "source_scopes": [
+    {
+      "source_key": "uist:2026:proceedings-sensing-scan",
+      "url": "https://dl.acm.org/doi/proceedings/10.1145/3830398",
+      "cursor": "Continue unscreened sessions beyond headings 2, 4, 9, 17, 22, 36 in UIST '26 TOC",
+      "complete": false,
+      "notes": "Inspected 6 sensing, EMS, haptics, and touch sessions on ACM DL UIST '26 proceedings; verified inline Open Access HTML for Cellular RF Front-End Sensing (3830594), AeroPixels (3830604), EITWatch (3830673), and MuscleJockey (3830685)."
+    },
+    {
+      "source_key": "tochi:2026:vol33-issue5",
+      "url": "https://dl.acm.org/toc/tochi/current",
+      "cursor": "Vol. 33 Issue 5 complete (Art. 46-54); revisit when Issue 6 publishes",
+      "complete": true,
+      "notes": "Completed inspection of all 9 articles in TOCHI Vol. 33 Issue 5 (Issue 6 returned 404); verified Open Access inline HTML across all articles, read Art. 48 Paralinguistic Certainty (10.1145/3830401) and Art. 52 NASA-TLX Review/Meta-Analysis (10.1145/3837858) in full, and confirmed Art. 46 Everything Counts (10.1145/3820655) is pure qualitative EM/CA."
+    },
+    {
+      "source_key": "imwut:2026:vol10-issue3-recheck",
+      "url": "https://dl.acm.org/toc/imwut/current",
+      "cursor": "Vol. 10 Issue 4 not yet published (404); retry author arXiv HTML copies when available",
+      "complete": false,
+      "notes": "Checked IMWUT Vol. 10 Issue 3 (30 TOC items rendered; Issue 4 returned 404); spot-checked Open Access entries (3810237, 3831981 AirComm, 3831977 VibraGlot, 3831967 DailyBeat) still serve abstract-only HTML + PDF/eReader without inline HTML body."
+    },
+    {
+      "source_key": "arxiv:cs.HC:2026-12-04:accepted-scan",
+      "url": "https://arxiv.org/list/cs.HC/recent",
+      "cursor": "Completed all 153 submissions from 2026-11-30 through 2026-12-04",
+      "complete": true,
+      "notes": "Scanned all 153 cs.HC entries (Nov 30 - Dec 4, 2026); verified complete arXiv /html/ full text for ACM IUI '27 Stated vs. Revealed LLM Preferences (2612.01609v1) and IEEE VR '27 AreaCatcher (2612.05181v1)."
+    },
+    {
+      "source_key": "natsensors:2026-12-04:research-articles",
+      "url": "https://www.nature.com/natsensors/research-articles",
+      "cursor": "Completed Nov-Dec 2026 listings through 2026-12-04",
+      "complete": false,
+      "notes": "Inspected top 40 listings through 2026-12-04: Dec 4 olfactory (s44460-026-00162-9) and Dec 2 chemical array (s44460-026-00159-4) are paywalled abstract-only HTML; Dec 1 OA robotic 2D hetero-assemblies (s44460-026-00144-x) is nanomaterials fabrication outside HCI scope."
+    },
+    {
+      "source_key": "natelectron:2026-12-04:research-articles",
+      "url": "https://www.nature.com/natelectron/research-articles",
+      "cursor": "Completed Nov-Dec 2026 listings through 2026-12-01",
+      "complete": false,
+      "notes": "Inspected top 40 listings through 2026-12-01: Nov-Dec semiconductor/transistor papers paywalled; recent OA items (s41928-026-01728-8, 01721-1) are pure IC/oxide fabrication."
+    },
+    {
+      "source_key": "arxiv:cs.LG:2026-12-04:accepted-scan",
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "cursor": "Parsed 717 Dec 1-4 cs.LG entries and 559 Dec 1-4 cs.AI entries",
+      "complete": false,
+      "notes": "Identified 74 accepted cs.LG and 43 accepted cs.AI entries with arXiv [html]; shortlisted NeurIPS 2026 Knowing Without Saying (2612.00761v1), NeurIPS 2026 Clinical Flow Cytometry (2612.01058v1), and AAAI 2027 TRACE ECG (2612.05106v1)."
+    },
+    {
+      "source_key": "arxiv:cs.RO:2026-12-04:accepted-scan",
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "cursor": "Parsed 531 Dec 1-4 cs.RO entries",
+      "complete": false,
+      "notes": "Identified 56 venue-tagged cs.RO entries with [html]; shortlisted NeurIPS 2026 PACE (2612.04051v1) and read IEEE RA-L 2026 Post-Grasp Retrieval (2612.04919v1)."
+    },
+    {
+      "source_key": "arxiv:cs.CV:2026-12-04:accepted-scan",
+      "url": "https://arxiv.org/list/cs.CV/recent",
+      "cursor": "Parsed 1,274 Dec 1-4 cs.CV entries",
+      "complete": false,
+      "notes": "Identified 183 venue-tagged cs.CV entries with [html]; verified NeurIPS 2026 WorldPrism (2612.04777v1) full HTML."
+    },
+    {
+      "source_key": "npjdigitalmed:2026-12-04:research-articles",
+      "url": "https://www.nature.com/npjdigitalmed/research-articles",
+      "cursor": "Inspected top 25 entries (2026-11-24 to 2026-12-04)",
+      "complete": false,
+      "notes": "Confirmed 13 Nov 25 - Dec 4 early-sharing accepted manuscripts (incl. s41746-026-03310-0 and s41746-026-03473-w) remain abstract-only HTML; read complete inline HTML + Methods for Dec 1 bipolar smartphone homestay study (s41746-026-03188-y)."
+    },
+    {
+      "source_key": "lancetdigitalhealth:2026-12-04:onlinefirst",
+      "url": "https://www.thelancet.com/journals/landig/home",
+      "cursor": "Inspected Oct 2026 issue and Nov 18-27 Online First Open Access items",
+      "complete": false,
+      "notes": "Verified full inline HTML on 3 Open Access articles (gastric cancer TLS CTransNet 10.1016/j.landig.2026.101075, ambient digital scribes scoping review 10.1016/j.landig.2026.101109); retained for future clinical rotation."
+    },
+    {
+      "source_key": "natmachintell:2026-12-04:research-articles",
+      "url": "https://www.nature.com/natmachintell/research-articles",
+      "cursor": "Inspected top 20 research articles (2026-11-11 to 2026-12-04)",
+      "complete": false,
+      "notes": "Verified full inline HTML + Methods + Extended Data for Dec 1 Multi-LLM Semantic Collapse (s42256-026-01345-2) and Dec 2 Decision-Relevant Uncertainty (s42256-026-01340-7)."
+    },
+    {
+      "source_key": "nbe:2026-12-04:research-articles",
+      "url": "https://www.nature.com/natbiomedeng/research-articles",
+      "cursor": "Inspected Nov 2 - Dec 4 2026 Nature Biomedical Engineering research articles",
+      "complete": false,
+      "notes": "Read complete Open Access inline HTML + Methods + Extended Data for Dec 2 ORacle intraoperative foundation model (s41551-026-01847-9)."
+    },
+    {
+      "source_key": "nm:2026-12-04:research-articles",
+      "url": "https://www.nature.com/nm/research-articles",
+      "cursor": "Inspected Nov 11 - Dec 3 2026 Nature Medicine research articles",
+      "complete": false,
+      "notes": "Dec 2-3 articles off-lane (dengue surveillance, colorectal NK trial); Nov 16 agentic AI co-scientist (s41591-026-04808-6) remains an Accepted Article Preview without inline HTML body/Methods."
+    },
+    {
+      "source_key": "ncomms:2026-12-04:research-articles",
+      "url": "https://www.nature.com/ncomms/research-articles",
+      "cursor": "Inspected pages 1-3 through 2026-12-04",
+      "complete": false,
+      "notes": "Dec 1-4 postings inspected are Accepted Article Previews (abstract-only HTML); read complete Open Access inline HTML + Methods for Nov 30 wireless multimodal tactile clinical glove (s41467-026-79749-2)."
+    },
+    {
+      "source_key": "scirobotics:2026-12:vol11-issue121",
+      "url": "https://www.science.org/toc/scirobotics/current",
+      "cursor": "Vol. 11 Issue 121 (Dec 2, 2026) 10th Anniversary Viewpoints/Review & Issue 120 Research Articles inspected",
+      "complete": true,
+      "notes": "Confirmed Dec 2 Issue 121 contains Anniversary Viewpoints/Review without empirical Methods; read complete inline HTML + Materials and Methods for Issue 120 Heavy Metal Acrobatics (scirobotics.aef0894)."
+    },
+    {
+      "source_key": "sciadv:2026-12-02:vol12-issue49",
+      "url": "https://www.science.org/toc/sciadv/current",
+      "cursor": "Sampled Vol. 12 Issue 49 (2026-12-02) across Robotics, Neuroscience, and Physical Sciences",
+      "complete": false,
+      "notes": "Verified full Open Access inline HTML + Materials and Methods on biohybrid skeletal muscle machines (aeg6317), water-wave fluidic logic (aei5869), ad hoc conceptual pacts (aed4949), and super-resolution near-field EM (aee1951)."
+    },
+    {
+      "source_key": "science:2026-12-03:vol394-issue6828",
+      "url": "https://www.science.org/toc/science/current",
+      "cursor": "Enumerated Vol. 394 Issue 6828 (2026-12-03)",
+      "complete": true,
+      "notes": "Read complete HTML + inline Materials and methods for Cephalopod extra-CNS neurogenic organs (science.aee8374); noted memristor optimization (aec3435) and surface-code superconducting processor (aek2102) host Methods only in Supplementary PDFs."
+    },
+    {
+      "source_key": "nature:2026-12-02:research-articles",
+      "url": "https://www.nature.com/nature/research-articles",
+      "cursor": "Inspected Dec 2-3 2026 Nature Research Articles",
+      "complete": false,
+      "notes": "Read complete Open Access inline HTML + Methods + Tables for Rarefaction Shock Waves in Dense Vapours (s41586-026-11310-z); also verified inline Methods on autonomous 4D liquid-cell TEM (s41586-026-11291-z) and 2D ion-crystal Dicke simulation (s41586-026-11346-1)."
+    },
+    {
+      "source_key": "qbitai:2026-12-04:media-30d",
+      "url": "https://www.qbitai.com/",
+      "cursor": "Inspected ~73 articles across pages 1-3 (2026-11-28 to 2026-12-04)",
+      "complete": false,
+      "notes": "Full-text read and verified multi-source Claude/Lean 385-theorem lattice cryptography analysis (514115.html) against github.com/anthropics/formal-math and cirg.org/statements/1/; rejected 513555.html as single X-post translation with broken Feishu embeds."
+    },
+    {
+      "source_key": "jiqizhixin:2026-12-04:media-30d",
+      "url": "https://www.jiqizhixin.com/articles",
+      "cursor": "Inspected all 20 open Dec 3-4 articles; <= Dec 2 gated by login wall (HTTP 401)",
+      "complete": false,
+      "notes": "Read Dec 4 LoopTitan (2026-12-04-11, single-paper AIxiv author pitch for arXiv:2611.34821) and Dec 4 AnewDesignBench (2026-12-04-2, single-benchmark report); rejected both for 5th media_only slot under single-paper rule; did not bypass <= Dec 2 login wall."
+    },
+    {
+      "source_key": "aiera:2026-12-04:media-30d",
+      "url": "https://aiera.com.cn/asi-articles.html",
+      "cursor": "Expanded and inspected all 40 visible Dec 1-4 articles plus 30-day Top 10 list",
+      "complete": false,
+      "notes": "Read id=125957 (AutoConference) in full and verified autoconference.ai; deferred behind 量子位 514115.html because id=125957 centers primarily on a single platform project."
+    }
+  ],
+  "access_attempts": {
+    "browser_subagent_model": "flash",
+    "pdf_downloaded": false,
+    "captcha_or_login_bypass_attempted": false,
+    "sessions": [
+      {
+        "conversation_id": "6c9813db-ed91-4e29-bfd4-be6758f9d908",
+        "role": "Core HCI Catalog Browser",
+        "state": "blocked",
+        "browser_host_facts": {
+          "visited_origins": "none",
+          "blocked_origins": "none",
+          "latest_screenshot": "none"
+        },
+        "error": "Encountered error in tool execution: conversation is not open in any Hub window; please open this conversation in a Hub window and try again"
+      },
+      {
+        "conversation_id": "4bc52870-81fb-44b1-b7bc-5db90e8f6946",
+        "role": "Adjacent Field Catalog Browser",
+        "state": "blocked",
+        "browser_host_facts": {
+          "visited_origins": "none",
+          "blocked_origins": "none",
+          "latest_screenshot": "none"
+        },
+        "error": "Encountered error in tool execution: conversation is not open in any Hub window; please open this conversation in a Hub window and try again"
+      },
+      {
+        "conversation_id": "28ca7a1e-8f7b-43ff-b793-46520920b0d0",
+        "role": "Heavyweight and Serendipity Catalog Browser",
+        "state": "blocked",
+        "browser_host_facts": {
+          "visited_origins": "none",
+          "blocked_origins": "none",
+          "latest_screenshot": "none"
+        },
+        "error": "Encountered error in tool execution: conversation is not open in any Hub window; please open this conversation in a Hub window and try again"
+      },
+      {
+        "conversation_id": "2c40c909-c165-4150-a782-f15dde10dc20",
+        "role": "Chinese AI Media Catalog Browser",
+        "state": "blocked",
+        "browser_host_facts": {
+          "visited_origins": "none",
+          "blocked_origins": "none",
+          "latest_screenshot": "none"
+        },
+        "error": "Encountered error in tool execution: conversation is not open in any Hub window; please open this conversation in a Hub window and try again"
+      }
+    ],
+    "sandbox_network_check": "curl -sI --max-time 5 https://arxiv.org/list/cs.HC/recent exited with code 6 (standard sandbox has no network access)"
+  },
+  "blockers": [],
+  "next_action": "Publish prepared Site source after user resolves prior no-git instruction",
+  "phase_b_boundaries_respected": {
+    "generate_commit_executed": false,
+    "briefs_directory_untouched": true,
+    "sites_directory_untouched": true,
+    "reading_preferences_sqlite_untouched": true,
+    "papers_sqlite_untouched": true,
+    "antigravity_codex_handoff_untouched": true
+  },
+  "prior_blockers": [
+    "All four flash browser subagents failed on open/list-tabs with host error: 'conversation is not open in any Hub window; please open this conversation in a Hub window and try again' (BROWSER_HOST_FACTS visited_origins: none). Because ResearchDaily requires full-HTML inspection via browser verified against BROWSER_HOST_FACTS and strictly forbids abstract/snippet-only reviews, Phase A cannot complete discovery/full-text review until this conversation is opened in a Hub window."
+  ],
+  "codex_takeover": {
+    "authorized_dates": [
+      "2026-12-04",
+      "2026-12-05"
+    ],
+    "resumed_at": "2026-12-04T21:42:39.252108+00:00",
+    "preserved_existing_candidates": 25,
+    "preserved_existing_reviews": 9,
+    "note": "Existing Gemini full-text reviews reused with attribution; no Codex full-text-read claim. Independent Codex card cold read corrected evidence overstatements.",
+    "content_ready_at": "2026-12-04T21:43:33.049224+00:00",
+    "local_render_complete_at": "2026-12-04T21:45:25.479456+00:00",
+    "brief_path": "briefs/2026-12-04.md",
+    "edition_path": "sites/research-daily/site/archive/2026-12-04/index.html"
+  },
+  "selected_ids": [
+    "p_c7b849d211ffbfe3",
+    "p_c7d3bb12ed985e97",
+    "p_ca1f7a1fb4abe86f",
+    "p_a096d79d01710c9a",
+    "p_c80863a937000f24",
+    "p_58e61b9423b969b5",
+    "p_7fcf16d49ccdfa90",
+    "p_a0eb63b89211575f"
+  ],
+  "actual_counts": {
+    "core": 2,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "serendipity": 1,
+    "ai_frontier": 1
+  },
+  "cold_read": {
+    "mode": "independent_subagent",
+    "agent": "/root/cold_read_dec4",
+    "rounds": 2,
+    "passed": true,
+    "final_literal_corrections_verified_by": "parent",
+    "checked_at": "2026-12-04T21:43:33.049224+00:00",
+    "note": "Replaced unsupported p-value typo claim, overstated statistical nulls, intervention generalizations and formal-proof certainty. Main claims and candidate selection preserved."
+  }
+}

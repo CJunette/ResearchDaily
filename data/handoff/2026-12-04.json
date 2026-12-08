@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-04",
+  "timezone": "Europe/London",
+  "status": "published",
+  "producer": {
+    "agent": "antigravity",
+    "started_at": "2026-12-04T15:58:30Z",
+    "content_ready_at": "2026-12-04T21:43:33.049224+00:00",
+    "run_log_path": "data/run-2026-12-04.json",
+    "applied_preference_ids": [
+      "task-delta-before-mechanism"
+    ],
+    "active_temporary_focus": [],
+    "feedback_snapshot_consumed_id": 100,
+    "target_counts": {
+      "core": 2,
+      "adjacent": 2,
+      "heavyweight": 2,
+      "serendipity": 1,
+      "ai_frontier": 1
+    },
+    "actual_counts": {
+      "core": 2,
+      "adjacent": 2,
+      "heavyweight": 2,
+      "serendipity": 1,
+      "ai_frontier": 1
+    },
+    "shortages": [],
+    "selected_ids": [
+      "p_c7b849d211ffbfe3",
+      "p_c7d3bb12ed985e97",
+      "p_ca1f7a1fb4abe86f",
+      "p_a096d79d01710c9a",
+      "p_c80863a937000f24",
+      "p_58e61b9423b969b5",
+      "p_7fcf16d49ccdfa90",
+      "p_a0eb63b89211575f"
+    ],
+    "advisory_reading_minutes": 59,
+    "resumed_by": "codex",
+    "resumed_at": "2026-12-04T21:42:39.252108+00:00",
+    "takeover_authorization": "User: Gemini token exhausted; Codex takes over Dec4-5"
+  },
+  "content_artifacts": {
+    "candidates": {
+      "path": "data/handoff/2026-12-04/candidates.json",
+      "sha256": "a2774872716a8a2cdcebb713a19ce938b9751db1398f4dedc216d07e35b91a8b"
+    },
+    "discovery": {
+      "path": "data/handoff/2026-12-04/discovery.json",
+      "sha256": "9bd886277c934e7ab9776f194d88b5ef35a45c61806cda3b3c5475e3a8e41307"
+    },
+    "reviews": {
+      "path": "data/handoff/2026-12-04/reviews.json",
+      "sha256": "cdbd3ac9580a78750c6b27e1f421c66a10ddf70e641d395384d41427c9d628a9"
+    },
+    "content_summary": {
+      "path": "data/handoff/2026-12-04/content-summary.json",
+      "sha256": "340b70f042a2bc04fd9693b82ace994d30a8ce1370c4edd60731bccf0e6285e7"
+    },
+    "preview_markdown": {
+      "path": "data/handoff/2026-12-04/preview.md",
+      "sha256": "34a6ec0f00c79d5c0d7821b6f25b5d66c9c5264dc14fea7dfa2e4657eff021a9"
+    }
+  },
+  "checks": {
+    "cold_read_passed": true,
+    "cold_read_mode": "independent_subagent",
+    "dedup_verified": true,
+    "pdf_downloaded": false,
+    "unit_tests_run": false,
+    "notes": "Codex user-authorized temporary producer takeover. Existing 25 candidates/9 full-text reviews reused; 8 selected with complete authors and links; title/DOI/arXiv dedup against 101 prior recommendations passed; independent card cold-read corrections completed. Original browser blocker no longer applies to handoff completion."
+  },
+  "render_artifacts": {
+    "briefs/2026-12-04.md": "34a6ec0f00c79d5c0d7821b6f25b5d66c9c5264dc14fea7dfa2e4657eff021a9",
+    "sites/research-daily/site/archive/2026-12-04/index.html": "07f01a8a5b423252e61b49fd49f6988005cca410de3e218ba315cba3bd9adc5e",
+    "sites/research-daily/site/archive/index.html": "311164abd18e4a4ef2dcaff40e32a8dbe0136fb639dc804161756ddcaeaa85b2",
+    "sites/research-daily/site/index.html": "1f55bbbdf60b6f9cde098bf8a7695f13d4d587a7b8a3b04550bf396ca7342928",
+    "sites/research-daily/dist/server/index.js": "308f8e8364be3aaa5fe7455da3f55a5ed2d2311975b7da3272b14f70584fe6da",
+    "sites/research-daily/worker/index.js": "d7f0a694e2d2152277c7bc6fa2bd011d8928844bbdc1671f3c4f6b68762bc55d",
+    "sites/research-daily/.openai/hosting.json": "55e6815c38ceeccaf40b0487588db686be8d9769cb4433b8233ddb721cdd4d8f",
+    "sites/research-daily/migrations/0000_feedback.sql": "19d340d86a1f0b24fcbcd0f0eb247416a19b1645ab6ab23077df56126f243c71",
+    "sites/research-daily/drizzle/meta/_journal.json": "5c40bbbf4ac6ef1c16531edfcbbe1a9c73ce55e2e52a7a32cc513968d9370e48"
+  },
+  "publisher": {
+    "agent": "codex",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "site_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/",
+    "started_at": "2026-12-04T21:43:33.049224+00:00",
+    "publish_requested_at": "2026-12-04T21:46:32.779020+00:00",
+    "deployment_record_path": "data/deployments/2026-12-04.json",
+    "deployment_id": "appgdep_6b1334b8849081918aab267eacdebae8",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_0edb73e786848191837fdb67e9dca804",
+    "publication_stage": "ready",
+    "feedback_synced_at": "2026-12-04T21:47:22.307Z",
+    "feedback_latest_id": 100,
+    "failure_reason": null,
+    "local_validated_at": "2026-12-04T21:45:25.479456+00:00",
+    "site_source_checkout": "/private/tmp/rd-site-dec4/.sites-checkout",
+    "source_git_authorization": {
+      "authorized_at": "2026-12-04T21:46:09.474950+00:00",
+      "dates": [
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "scope": "Sites isolated checkout source commit/push only; no root repository commit/push"
+    },
+    "source_commit": "ac6b10f6c007d885f2626f30f73213c5435ffd6e",
+    "published_confirmed_at": "2026-12-04T21:47:22.551173+00:00"
+  }
+}

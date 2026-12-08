@@ -1,0 +1,183 @@
+{
+  "edition_date": "2026-12-08",
+  "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+  "site_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/",
+  "status": "succeeded",
+  "local_ready_at": "2026-12-08T12:51:18.080861+00:00",
+  "publish_requested_at": "2026-12-08T12:57:08.330206+00:00",
+  "deployment_id": "appgdep_6b17feaca5848191bbe307a93affa7ac",
+  "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_8e65c80adff88191b8618b331367e5fa",
+  "failure_reason": null,
+  "verification": {
+    "worker_build": true,
+    "worker_feedback_mcp_validation": true,
+    "cards": 8,
+    "unique_feedback_bindings": 8,
+    "public_novelty_judgments": 8,
+    "section_counts": {
+      "core": 2,
+      "adjacent": 2,
+      "heavyweight": 2,
+      "serendipity": 1,
+      "ai_frontier": 1
+    },
+    "protected_artifacts_unchanged": 29,
+    "content_hashes_unchanged": true,
+    "browser_visual_qa": false,
+    "git_commit_or_push": "isolated Sites source only"
+  },
+  "render_artifacts": {
+    "briefs/2026-12-08.md": {
+      "path": "briefs/2026-12-08.md",
+      "sha256": "bb4b0b9a88e560beaa0f2acc2dce9e3a04e40cb9709ae2a658b8c98a14c27a81"
+    },
+    "sites/research-daily/.openai/hosting.json": {
+      "path": "sites/research-daily/.openai/hosting.json",
+      "sha256": "55e6815c38ceeccaf40b0487588db686be8d9769cb4433b8233ddb721cdd4d8f"
+    },
+    "sites/research-daily/dist/server/index.js": {
+      "path": "sites/research-daily/dist/server/index.js",
+      "sha256": "c1c97ac315d7fec0250cba1ae791f20737d7ea1d826b4532c89c2d1b0ab01c02"
+    },
+    "sites/research-daily/drizzle/0000_feedback.sql": {
+      "path": "sites/research-daily/drizzle/0000_feedback.sql",
+      "sha256": "74695ea072cf0d3534852fd8c1f4e16e91b982aa7c4575a614f5b759e2badf57"
+    },
+    "sites/research-daily/drizzle/meta/_journal.json": {
+      "path": "sites/research-daily/drizzle/meta/_journal.json",
+      "sha256": "5c40bbbf4ac6ef1c16531edfcbbe1a9c73ce55e2e52a7a32cc513968d9370e48"
+    },
+    "sites/research-daily/migrations/0000_feedback.sql": {
+      "path": "sites/research-daily/migrations/0000_feedback.sql",
+      "sha256": "19d340d86a1f0b24fcbcd0f0eb247416a19b1645ab6ab23077df56126f243c71"
+    },
+    "sites/research-daily/scripts/build-worker.mjs": {
+      "path": "sites/research-daily/scripts/build-worker.mjs",
+      "sha256": "6f972c46a168df96443d1d58fff48dcf5c6a30f01c62b7a85f903f7cb31948ac"
+    },
+    "sites/research-daily/scripts/preview-worker.mjs": {
+      "path": "sites/research-daily/scripts/preview-worker.mjs",
+      "sha256": "4fbeec54e2bd0018c4845ffea2154ac99e1d7b41ad2f41fb89d336b5e53886ec"
+    },
+    "sites/research-daily/scripts/validate-worker.mjs": {
+      "path": "sites/research-daily/scripts/validate-worker.mjs",
+      "sha256": "eff0debd496aad0aa2ae4a4c8fb4b87e9e1412e6e623aae0e71050711dffcd3e"
+    },
+    "sites/research-daily/site/app.js": {
+      "path": "sites/research-daily/site/app.js",
+      "sha256": "31e6c473ac396b23a4608a3eff6b9dd49ae0fa50175cf8c593e5c78757c20546"
+    },
+    "sites/research-daily/site/archive/2026-11-10/index.html": {
+      "path": "sites/research-daily/site/archive/2026-11-10/index.html",
+      "sha256": "55cf70ef1ab8399c64b5d7eeffb9dfd63d7a151078a1eb7ece09b4604afe62c2"
+    },
+    "sites/research-daily/site/archive/2026-11-11/index.html": {
+      "path": "sites/research-daily/site/archive/2026-11-11/index.html",
+      "sha256": "08dcab74c0caf0449133a0f97597d03a0612416f0cc93e1f94c3924970c2651d"
+    },
+    "sites/research-daily/site/archive/2026-11-12/index.html": {
+      "path": "sites/research-daily/site/archive/2026-11-12/index.html",
+      "sha256": "42c2b68e8a0fc69bb0cf0f55abec5a3a6243ecb7bab5b93f74d96cc20a6c82f3"
+    },
+    "sites/research-daily/site/archive/2026-11-13/index.html": {
+      "path": "sites/research-daily/site/archive/2026-11-13/index.html",
+      "sha256": "5c33be6799c0ec6c7762e987ff6bbdb6a1bf9b402cc4bad30bc2b94bed0957b1"
+    },
+    "sites/research-daily/site/archive/2026-11-14/index.html": {
+      "path": "sites/research-daily/site/archive/2026-11-14/index.html",
+      "sha256": "dc1a5259f8dbd238840ad75438e13bd917223ce736b57fd567fec635ef776c3b"
+    },
+    "sites/research-daily/site/archive/2026-11-16/index.html": {
+      "path": "sites/research-daily/site/archive/2026-11-16/index.html",
+      "sha256": "ae37bc840bcf37dc7e652a8ddd2361b1e132d2a54b3ca20c59470afd37929c65"
+    },
+    "sites/research-daily/site/archive/2026-11-17/index.html": {
+      "path": "sites/research-daily/site/archive/2026-11-17/index.html",
+      "sha256": "5536cf2f458992a205d851b1816d530b703af245e97aef01309a32d7c2fcfe01"
+    },
+    "sites/research-daily/site/archive/2026-11-20/index.html": {
+      "path": "sites/research-daily/site/archive/2026-11-20/index.html",
+      "sha256": "3eb2fa88df6e378579466854f76462a0b683cb6b5582dad63194a0d912e594c2"
+    },
+    "sites/research-daily/site/archive/2026-11-24/index.html": {
+      "path": "sites/research-daily/site/archive/2026-11-24/index.html",
+      "sha256": "6656e54d7412b2826208abff84a9a50e94759b876d96e7e46ee57b99c0f344ec"
+    },
+    "sites/research-daily/site/archive/2026-11-26/index.html": {
+      "path": "sites/research-daily/site/archive/2026-11-26/index.html",
+      "sha256": "e60cb6fbe1c68f84272cbe0970ba7da4311006f773edcd22617c59bcaf3f1e13"
+    },
+    "sites/research-daily/site/archive/2026-11-28/index.html": {
+      "path": "sites/research-daily/site/archive/2026-11-28/index.html",
+      "sha256": "32436504c8decf560ea4899a741f2487ea420632203b61dc157e34c3967c2964"
+    },
+    "sites/research-daily/site/archive/2026-11-30/index.html": {
+      "path": "sites/research-daily/site/archive/2026-11-30/index.html",
+      "sha256": "36e26efb3331f45c028fd8d1f2986a0a832d350e46fdf4032f78fd5e0c9bfa97"
+    },
+    "sites/research-daily/site/archive/2026-12-01/index.html": {
+      "path": "sites/research-daily/site/archive/2026-12-01/index.html",
+      "sha256": "837d718b95e142d9b7c44a67cdb3454da6a872801a9521ae3152c4a85111e5e5"
+    },
+    "sites/research-daily/site/archive/2026-12-04/index.html": {
+      "path": "sites/research-daily/site/archive/2026-12-04/index.html",
+      "sha256": "07f01a8a5b423252e61b49fd49f6988005cca410de3e218ba315cba3bd9adc5e"
+    },
+    "sites/research-daily/site/archive/2026-12-08/index.html": {
+      "path": "sites/research-daily/site/archive/2026-12-08/index.html",
+      "sha256": "b9a4da4ee8182bc8a872a1d907b0867cda272bca06d2b1dda4a45a5c73c1bafd"
+    },
+    "sites/research-daily/site/archive/index.html": {
+      "path": "sites/research-daily/site/archive/index.html",
+      "sha256": "d623dd6f19876c54242793e0b88bb5c408ba968269156dff5bf65cb10665da2f"
+    },
+    "sites/research-daily/site/feedback.js": {
+      "path": "sites/research-daily/site/feedback.js",
+      "sha256": "fe81de896d9817df9c511bb9af5ec066875008dc9c4ede0aec03ca235f31bb38"
+    },
+    "sites/research-daily/site/index.html": {
+      "path": "sites/research-daily/site/index.html",
+      "sha256": "1f55bbbdf60b6f9cde098bf8a7695f13d4d587a7b8a3b04550bf396ca7342928"
+    },
+    "sites/research-daily/site/review-data.js": {
+      "path": "sites/research-daily/site/review-data.js",
+      "sha256": "6452d8567f48c12367a4564a83950976847d3fbb6f5aaad600745188c86b8993"
+    },
+    "sites/research-daily/site/styles.css": {
+      "path": "sites/research-daily/site/styles.css",
+      "sha256": "017b98794d8d6079b4365840ae8699495e9f424cfdf5f77b92f56848c9412ffe"
+    },
+    "sites/research-daily/worker/index.js": {
+      "path": "sites/research-daily/worker/index.js",
+      "sha256": "d7f0a694e2d2152277c7bc6fa2bd011d8928844bbdc1671f3c4f6b68762bc55d"
+    }
+  },
+  "feedback_synced_at": "2026-12-08T12:57:53.252Z",
+  "feedback_count": 108,
+  "feedback_latest_id": 108,
+  "source_package": {
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "checkout_path": "/private/tmp/rd-site-dec8/.sites-checkout",
+    "commit_sha": "5cd9bd52cad7797ad9d4b5ac675db796988292ea",
+    "archive": "/private/tmp/rd-site-dec8/deployment.tar.gz"
+  },
+  "source_commit": "5cd9bd52cad7797ad9d4b5ac675db796988292ea",
+  "publication_stage": "ready",
+  "publication_result": {
+    "id": "appgdep_6b17feaca5848191bbe307a93affa7ac",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "title": "Research Daily · 学术早报",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_8e65c80adff88191b8618b331367e5fa",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://research-daily-brief.dynamiclatte1.chatgpt.site",
+    "has_mcp": true,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6af30d47f760819190d37611f66f6371",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-08T12:57:25.603312+00:00"
+  },
+  "published_confirmed_at": "2026-12-08T12:57:54.312259+00:00",
+  "source_git_authorization": "User authorized same publishing method as before; isolated Sites source commit/push for Dec8 only. Root repository not committed or pushed."
+}

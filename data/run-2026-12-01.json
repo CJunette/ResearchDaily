@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-01",
+  "timezone": "Europe/London",
+  "phase": "A_content_ready",
+  "started_at": "2026-12-01T10:42:30Z",
+  "completed_at": "2026-12-01T11:53:30Z",
+  "database_snapshot_before_commit": {
+    "papers": 225,
+    "reviews": 109,
+    "recommendations_unchanged": 93,
+    "discovery_sources": 120
+  },
+  "feedback_digestion": {
+    "source_file": "data/handoff/feedback-latest.json",
+    "feedback_snapshot_consumed_id": 84,
+    "feedback_synced_at": "2026-11-30T10:54:36.672Z",
+    "digested_id_range": [
+      73,
+      84
+    ],
+    "reading_preferences_sqlite_modified": false,
+    "applied_preference_ids": [
+      "task-delta-before-mechanism"
+    ],
+    "active_temporary_focus": [],
+    "signals": [
+      {
+        "feedback_ids": [
+          73,
+          76,
+          79,
+          81
+        ],
+        "theme": "anti_hype_and_substantive_novelty_bar",
+        "detail": "User strongly rejected small-data / old-task / unvalidated or component-assembly works even in Nature Machine Intelligence (ID 73 SimpleQA confidence NMI, ID 81 eBert NMI) and agent-flow/module-stitching papers (ID 76 KBGD, ID 79 Choreographing Dynamic Objects). Applied today by enforcing novelty_verdict=substantive and innovation_score >= 7.5 across Top 3 sections, rejecting PULSE and Nature Sensors 34x34 prototype."
+      },
+      {
+        "feedback_ids": [
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          84
+        ],
+        "theme": "zero_tolerance_for_unglossed_terms",
+        "detail": "User's repeated system prompt inside 11 reader chats explicitly refuses reading further if an unglossed technical term or acronym appears without immediate plain-language explanation, and stresses zero hallucination plus explicit metaphors. Enforced across top two picks and all 8 cards via 4 blind cold-read passes plus final micro-gloss pass."
+      },
+      {
+        "feedback_ids": [
+          77
+        ],
+        "theme": "crystal_clear_experimental_protocol",
+        "detail": "User struggled to understand how TherMosaic tested participants and compared conditions. Enforced explicit participant counts, group splits, baselines, denominators, and control/ablation setups in every selected card."
+      },
+      {
+        "feedback_ids": [
+          74,
+          75,
+          78,
+          80,
+          82,
+          83
+        ],
+        "theme": "appreciated_directions",
+        "detail": "Positive signals for grounded physical/physiological sensing ideas (ID 74 wireless magnetic implant, ID 78 InvisiSpeech, ID 80 TactAlign despite minor critique), high-stakes clinical bias measurement (ID 82 skin-colour confounding in photoacoustic imaging), and compelling natural-science serendipity (ID 75 binary inspiral, ID 83 non-metaphorical superfluid explanation)."
+      }
+    ],
+    "uncertainties_and_ambiguities": [
+      "In ID 73 and ID 77, user explicitly noted uncertainty whether incomprehension came from the paper itself or the user's downstream LLM chat quality; kept conservative by auditing both paper clarity and card self-contained readability without mutating long-term preferences.",
+      "Tension between ID 82 (accepting small experiment & modest methodological novelty when the clinical problem is high-stakes) and ID 73/81 (rejecting small experiments/unvalidated ideas in prestigious journals); handled by reserving innovation_score >= 7.5 + real external/ablation evidence while still valuing high-stakes safety/clinical relevance when validated cleanly (e.g., npj Digital Medicine 34 LLMs x 6 conditions, Nature BME 20,013 participants).",
+      "ID 80 praised TactAlign overall while flagging tactile free-exploration realism caveats; mirrors today's emphasis on surfacing method assumptions honestly in limitations."
+    ]
+  },
+  "dedup_audit": {
+    "historical_recommendations_checked": 93,
+    "historical_dates_checked_inclusively_through": "2026-11-30",
+    "checks_performed": [
+      "DOI exact match",
+      "arXiv ID exact match",
+      "Normalized lowercase title alias match",
+      "7-edition topic/venue diversity check (2026-11-16 through 2026-11-30)"
+    ],
+    "known_history_duplicates_skipped_during_browse": [
+      "s42256-026-01320-x",
+      "s42256-026-01328-3",
+      "s42256-026-01336-3",
+      "s42256-026-01325-6",
+      "s44460-026-00157-6"
+    ],
+    "newly_imported_candidates_count": 22,
+    "duplicates_with_93_recommendations": 0
+  },
+  "source_scopes": [
+    {
+      "source_key": "arxiv:cs.HC:2026-12-01:accepted-scan",
+      "url": "https://arxiv.org/list/cs.HC/recent",
+      "complete": false,
+      "outcome": "found_selected_core_and_scientific_reject",
+      "notes": "Scanned top 100 entries on cs.HC/recent; identified CHI '26 Oops, I Did It Again (2611.40473) and PULSE (2611.39720, rejected after full HTML)."
+    },
+    {
+      "source_key": "tochi:2026:vol33-issue5",
+      "url": "https://dl.acm.org/toc/tochi/current",
+      "complete": false,
+      "outcome": "found_selected_core",
+      "notes": "Open Access inline full HTML verified; Tangible Topics (10.1145/3828654) selected for Core #1; Art. 47 Voice Agents held in queue."
+    },
+    {
+      "source_key": "imwut:2026:vol10-issue3-sample",
+      "url": "https://dl.acm.org/toc/imwut/current",
+      "complete": false,
+      "outcome": "access_blocked_abstract_only_html",
+      "notes": "DailyBeat and Hearing Your Calories serve abstract-only HTML on ACM DL with PDF/eReader behind links; left access_blocked without PDF download."
+    },
+    {
+      "source_key": "mobisys:2026:fblayout-arxiv",
+      "url": "https://arxiv.org/abs/2607.21624",
+      "complete": false,
+      "outcome": "defer_reviewed_elsewhere",
+      "notes": "FBLayout complete HTML inspected; deferred behind CHI '26 and TOCHI core picks."
+    },
+    {
+      "source_key": "arxiv:cs.CV:2026-12-01:accepted-scan",
+      "url": "https://arxiv.org/list/cs.CV/recent",
+      "complete": false,
+      "outcome": "found_selected_adjacent",
+      "notes": "Scanned cs.CV and cs.RO recent listings; selected NeurIPS 2026 Scaffold3D (2611.41905) after complete HTML read."
+    },
+    {
+      "source_key": "rss:2026:vol22-issue-scan",
+      "url": "https://www.roboticsproceedings.org/rss22/",
+      "complete": false,
+      "outcome": "access_blocked_pdf_only",
+      "notes": "Proceedings pages including p036, p086, p005 host abstract-only HTML + PDF without full HTML or open arXiv HTML match; flagged access_blocked."
+    },
+    {
+      "source_key": "npjdigitalmed:2026-12-01:browse",
+      "url": "https://www.nature.com/npjdigitalmed/",
+      "complete": false,
+      "outcome": "found_selected_adjacent_plus_access_blocked_early_access",
+      "notes": "Selected s41746-026-03455-y (complete inline HTML) for Adjacent #1; 11 Nov 25-30 early-access manuscripts lacked full inline HTML and stayed access_blocked."
+    },
+    {
+      "source_key": "scirobotics:2026-11:vol11-issue120",
+      "url": "https://www.science.org/toc/scirobotics/current",
+      "complete": true,
+      "outcome": "found_selected_heavyweight_ai_robotics",
+      "notes": "Enumerated Vol. 11 Issue 120; ROAM (scirobotics.aee1549) full HTML + Materials & Methods read and selected for Heavyweight #2 (ai_robotics, direct)."
+    },
+    {
+      "source_key": "nbe:2026-12-01:research-articles",
+      "url": "https://www.nature.com/natbiomedeng/research-articles",
+      "complete": false,
+      "outcome": "found_selected_heavyweight_hci_ubicomp_health",
+      "notes": "Antidepressant respiration biomarker (s41551-026-01830-4, published 2026-12-01) Open Access complete HTML + Methods read; selected for Heavyweight #1 (hci_ubicomp_health, direct)."
+    },
+    {
+      "source_key": "nm:2026-12-01:research-articles",
+      "url": "https://www.nature.com/nm/research-articles",
+      "complete": false,
+      "outcome": "access_blocked_methods_in_pdf",
+      "notes": "Re-inspected deferred 20-year BrainGate BCI paper (s41591-026-04530-3); core Methods/data reside in linked Supplementary PDF so kept access_blocked."
+    },
+    {
+      "source_key": "natsensors:2026-12-01:research-articles",
+      "url": "https://www.nature.com/natsensors/research-articles",
+      "complete": false,
+      "outcome": "resolved_defer_with_scientific_reject",
+      "notes": "Full HTML read of s44460-026-00146-9 (34x34 array + SLM replay); recorded incremental review and scientifically rejected below 7.5 innovation bar."
+    },
+    {
+      "source_key": "natmachintell:2026-12-01:research-articles",
+      "url": "https://www.nature.com/natmachintell/research-articles",
+      "complete": false,
+      "outcome": "dedup_skipped_known_recommendations",
+      "notes": "Checked top 8 Oct-Nov research articles; overlapping items already present in recommendations table."
+    },
+    {
+      "source_key": "nathumbehav:2026-12-01:research-articles",
+      "url": "https://www.nature.com/nathumbehav/research-articles",
+      "complete": false,
+      "outcome": "found_selected_serendipity",
+      "notes": "Selected Open Access 55 crowdsourced carbon-pricing designs (s41562-026-02629-8, 113 verified authors) after complete HTML + inline Methods read."
+    },
+    {
+      "source_key": "nature:2026-12-01:research-articles",
+      "url": "https://www.nature.com/nature/research-articles",
+      "complete": false,
+      "outcome": "defer_full_html_backup",
+      "notes": "Read complete HTML + Methods for microwave carbon plasma cement synthesis (s41586-026-11313-w); deferred behind Nature Human Behaviour serendipity pick."
+    },
+    {
+      "source_key": "science:2026-12-01:vol394-issue6827",
+      "url": "https://www.science.org/toc/science/current",
+      "complete": false,
+      "outcome": "access_blocked_methods_in_pdf",
+      "notes": "Sampled Vol. 394 Issue 6827 (aei2575, aei5852); main HTML read, but full Materials & Methods live in linked Supplementary PDFs, so flagged access_blocked."
+    },
+    {
+      "source_key": "qbitai:2026-12-01:media-30d",
+      "url": "https://www.qbitai.com/",
+      "complete": false,
+      "outcome": "found_selected_ai_frontier",
+      "notes": "Audited 60 items across pages 1-3 (Nov 25 - Dec 1); selected signed Dec 1 Wuhan game-AI industrial engineering report (514008.html) after full read and arXiv primary-paper checks."
+    },
+    {
+      "source_key": "aiera:2026-12-01:media-30d",
+      "url": "https://aiera.com.cn/asi-articles.html",
+      "complete": false,
+      "outcome": "defer_already_used_yesterday",
+      "notes": "Audited Nov 27 - Dec 1 articles; id=125805 verified with arXiv:2306.11644 and anthropic.com/news/claude-new-constitution (docs.justia.com returned HTTP 403 Cloudflare, not bypassed); held behind 量子位 for source rotation."
+    },
+    {
+      "source_key": "jiqizhixin:2026-12-01:media-30d",
+      "url": "https://www.jiqizhixin.com/articles",
+      "complete": false,
+      "outcome": "reject_single_report_plus_login_wall_archive",
+      "notes": "Top 12 same-day open articles checked (InfiX-V1 2026-12-01-7 rejected as single-report summary); archive <= Nov 30 opens WeChat QR login modal and was not bypassed."
+    }
+  ],
+  "access_attempts": {
+    "browser_subagent_model": "flash",
+    "pdf_downloaded": false,
+    "captcha_or_login_bypass_attempted": false,
+    "blocked_origins_observed_on_host": "none across all browser sessions (docs.justia.com HTTP 403 and jiqizhixin WeChat QR modal respected immediately without bypass)",
+    "sessions": [
+      "1224c2a0-9334-4221-8d4a-35c8b629b874 (nature.com, science.org catalogs)",
+      "92a31f81-4dd6-4195-98f4-9fd0930c9c46 (arxiv.org, roboticsproceedings.org, nature.com, dl.acm.org catalogs)",
+      "f9e159f5-379c-445c-bab7-21974bfd8181 (jiqizhixin.com, qbitai.com 30-day feeds)",
+      "ffa0eb5c-40b0-4c54-b980-d2d9c67749e7 (aiera.com.cn, qbitai.com, arxiv.org, anthropic.com, docs.justia.com verification)",
+      "27c2d9a1-1096-4089-a43f-70db4a0c74e2 (CHI '26, TOCHI, npj Digital Medicine, Scaffold3D, FBLayout, PULSE full HTML)",
+      "ea2e5f2e-6d70-4d45-a3fe-8b5e72394ba5 (Science Robotics ROAM, Nature BME antidepressant biomarker, Nature cement, Nature Medicine BCI, Science streamflow/oocyte HTML)",
+      "7ec3a6d2-9cfe-4111-aa23-ee613da4416c (Nature Human Behaviour 113 authors + inline Methods, Nature Sensors TransMIS HTML, qbitai 5 arXiv preprints)"
+    ]
+  },
+  "scientific_rejections_today": [
+    {
+      "paper_id": "p_8c0e65b991ae0d85",
+      "title": "PULSE / Multimodal Sensorimotor Dataset (arXiv:2611.39720)",
+      "reason": "Full HTML read revealed post-hoc software resampling without hardware sync, 1-second annotation granularity, only 20 participants, and missing baseline comparisons."
+    },
+    {
+      "paper_id": "p_1f4470281f559085",
+      "title": "Augmented vision sensors for data-efficient and precise spatiotemporal perception (Nature Sensors)",
+      "reason": "Complete HTML read and recorded incremental review (innovation_score 7.1 < 7.5): 34x34 array evaluated mostly via simulated/SLM-replayed stimuli rather than unconstrained real-world field generalization."
+    },
+    {
+      "paper_id": "p_455b20100388d497",
+      "title": "机器之心 2026-12-01-7 InfiX-V1 预训练技术报告报道",
+      "reason": "Single-technical-report summary rather than original multi-source industrial reporting or depth interview required for AI 新动向."
+    }
+  ],
+  "unfinished_not_rejected": [
+    "IMWUT Vol 10 Issue 3 (DailyBeat p_8624066a1f4ca636, Hearing Your Calories p_cc7af6b761929637): ACM DL serves abstract-only HTML; retry only if author HTML/arXiv HTML becomes available.",
+    "RSS XXII (p005/p_76b22acbf2db640c, p036/p_c58b703546ac0b2a, p086/p_98349f197bb64118): proceedings page hosts abstract-only HTML + PDF without arXiv HTML match.",
+    "npj Digital Medicine (11 Nov 25-30 early-access articles incl. p_0890034bff65c24a, p_4fd18b38cd590adb): abstract-only HTML pending full-issue HTML publication.",
+    "Nature Medicine (p_09be8cfe5be96716 BrainGate 20-yr) & Science (p_dcbff9791aa10fde, p_c6455599c5a78ade): core Materials & Methods remain in linked Supplementary PDFs.",
+    "机器之心 archive <= 2026-11-30: behind WeChat QR login wall (not bypassed).",
+    "Prior-run carryovers: Sleep-risk, LingBotMapv2, Treellis, CapWear, Beyond Euclidean Gossip; plus today full-HTML defer queue (p_8890afd68b1bab95 FBLayout, p_90d2f8de3a7f23a1 TOCHI Voice Agents, p_2f6d36bcac80288b Nature Cement, p_9ced859459b619f5 WorkBuddy, p_31c9d80d3dbf9801 新智元 book-scanning)."
+  ],
+  "cold_read": {
+    "isolated_research_subagent_model": "flash",
+    "file_scope": [
+      "data/handoff/2026-12-01/preview.md"
+    ],
+    "passes": [
+      {
+        "pass": 1,
+        "subagent_id": "4383b53d-79c6-4428-bc11-83a922994850",
+        "result": "revisions_requested"
+      },
+      {
+        "pass": 2,
+        "subagent_id": "ed7a6708-a49e-4bd7-8a0b-afe05dd8cc00",
+        "result": "revisions_requested"
+      },
+      {
+        "pass": 3,
+        "subagent_id": "e96ef629-9c12-4c89-81c0-f3d3a6e15278",
+        "result": "3_cards_passed_5_polished"
+      },
+      {
+        "pass": 4,
+        "subagent_id": "dcee5e77-6da2-4f48-832c-12c9ace5ecd5",
+        "result": "all_8_cards_passed_plus_22_micro_glosses_applied"
+      }
+    ]
+  },
+  "phase_b_boundaries_respected": {
+    "generate_commit_executed": false,
+    "briefs_directory_untouched": true,
+    "sites_directory_untouched": true,
+    "reading_preferences_sqlite_untouched": true
+  }
+}

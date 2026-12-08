@@ -1,0 +1,421 @@
+[
+  {
+    "title": "MaskTag: A Self-Referenced Passive Interface for Respiratory Humidity Tracking on Face-Mask Valves under Dynamic Wear",
+    "authors": [
+      "Yongzhi Huang",
+      "Jiayi Zhao",
+      "Wenyu Wang",
+      "Kaishun Wu"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-08",
+    "venue": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT)",
+    "work_type": "journal-article",
+    "arxiv_id": "2612.08917",
+    "source_url": "https://arxiv.org/abs/2612.08917",
+    "source_name": "arXiv cs.HC / ACM IMWUT",
+    "track": "hci_ubicomp_sensing"
+  },
+  {
+    "title": "NASA-Task Load Index in CHI: A Comprehensive Review and Subscale Meta-Analysis with Implementation Guidelines",
+    "authors": [
+      "Juyoung Lee",
+      "Thad Starner",
+      "Kai Kunze",
+      "Thomas Kosch",
+      "Maria Pospelova",
+      "Woontack Woo"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-10-07",
+    "venue": "ACM Transactions on Computer-Human Interaction (TOCHI)",
+    "work_type": "journal-article",
+    "doi": "10.1145/3837858",
+    "source_url": "https://dl.acm.org/doi/10.1145/3837858",
+    "source_name": "ACM Digital Library / TOCHI Vol. 33 Issue 5",
+    "track": "hci_ubicomp_sensing"
+  },
+  {
+    "title": "Sighted by Default: Addressing Implicit Vision Assumptions in Real-Time VLM Assistance for BLV Users",
+    "authors": [
+      "Yi Zhao",
+      "Siqi Wang",
+      "Qiqun Geng",
+      "Erxin Yu",
+      "Jing Li"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-01",
+    "venue": "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (UIST '26)",
+    "work_type": "proceedings-article",
+    "doi": "10.1145/3830398.3830496",
+    "source_url": "https://dl.acm.org/doi/10.1145/3830398.3830496",
+    "source_name": "ACM Digital Library / UIST '26",
+    "track": "hci_ubicomp_sensing"
+  },
+  {
+    "title": "From Push to Pull: Rethinking Explanation Delivery in Automated Driving",
+    "authors": [
+      "Jan Hilbert",
+      "Celine Conzen",
+      "Philipp Wintersberger",
+      "Patrick Ebel"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-08",
+    "venue": "Proceedings of the 32nd International Conference on Intelligent User Interfaces (IUI '27, conditionally accepted)",
+    "work_type": "preprint",
+    "arxiv_id": "2612.10842",
+    "source_url": "https://arxiv.org/abs/2612.10842",
+    "source_name": "arXiv cs.HC / ACM IUI '27",
+    "track": "hci_ubicomp_sensing"
+  },
+  {
+    "title": "“The Robot Was Listening to Me”: Exploring Neurodivergent Users as Teachers in LLM-Powered Human–Robot Collaboration",
+    "authors": [
+      "Seungwan Jin",
+      "Rachel Lowy",
+      "Yeonsoo Chang",
+      "Dongyeop Kang",
+      "Jeyoun Dong",
+      "Sehoon Ha",
+      "Jennifer G Kim"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-08",
+    "venue": "ACM Transactions on Human-Robot Interaction (THRI)",
+    "work_type": "journal-article",
+    "arxiv_id": "2612.09151",
+    "source_url": "https://arxiv.org/abs/2612.09151",
+    "source_name": "arXiv cs.HC / ACM THRI",
+    "track": "hci_ubicomp_sensing"
+  },
+  {
+    "title": "Alzheimer’s disease drug repurposing using decentralised electronic health records: a one-shot lossless algorithm for federated target trial emulation (LATTE) and a multisite observational study",
+    "authors": [
+      "Lu Li",
+      "Qiong Wu",
+      "Yiwen Lu",
+      "Kyra S O’Brien",
+      "Bingyu Zhang",
+      "Ting Zhou",
+      "Jiayi Tong",
+      "Dazheng Zhang",
+      "Yuqing Lei",
+      "Huilin Tang",
+      "Haoyang Li",
+      "Zhenxing Xu",
+      "Yu Huang",
+      "Yu Hu",
+      "Yujia Zhou",
+      "Fongci Lin",
+      "Na Hong",
+      "Ying Jiang",
+      "Fei Wang",
+      "Jiang Bian",
+      "Hua Xu",
+      "Yong Chen",
+      "Jeff D Williamson",
+      "David A Wolk",
+      "Yun Lu",
+      "David A Asch",
+      "Yong Chen"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-07",
+    "venue": "The Lancet Digital Health",
+    "work_type": "journal-article",
+    "doi": "10.1016/j.landig.2026.101034",
+    "source_url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00057-9/fulltext",
+    "source_name": "The Lancet Digital Health Online First",
+    "track": "digital_health"
+  },
+  {
+    "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+    "authors": [
+      "Shantanu Jaiswal",
+      "Mihir Prabhudesai",
+      "Nikash Bhardwaj",
+      "Zheyang Qin",
+      "Amir Zadeh",
+      "Chuan Li",
+      "Katerina Fragkiadaki",
+      "Deepak Pathak"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-07",
+    "venue": "NeurIPS 2026",
+    "work_type": "proceedings-article",
+    "arxiv_id": "2612.11710",
+    "source_url": "https://arxiv.org/abs/2612.11710",
+    "source_name": "arXiv cs.CV / NeurIPS 2026",
+    "track": "ai_vision"
+  },
+  {
+    "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
+    "authors": [
+      "Guangdao Zhu",
+      "Xu Chen",
+      "Shuhong Hou",
+      "Weili Guan",
+      "Bin Chen",
+      "Yaowei Wang",
+      "Xiang Deng"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-07",
+    "venue": "NeurIPS 2026",
+    "work_type": "proceedings-article",
+    "arxiv_id": "2612.11683",
+    "source_url": "https://arxiv.org/abs/2612.11683",
+    "source_name": "arXiv cs.RO / NeurIPS 2026",
+    "track": "robotics_hri"
+  },
+  {
+    "title": "TRACE: Continual Learning for Pretrained ECG Foundation Models",
+    "authors": [
+      "Wenhao Zhao",
+      "Kanglei Zhou",
+      "Yuyang Miao",
+      "Liyuan Wang"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-03",
+    "venue": "AAAI Conference on Artificial Intelligence (AAAI 2027)",
+    "work_type": "proceedings-article",
+    "arxiv_id": "2612.05106",
+    "source_url": "https://arxiv.org/abs/2612.05106",
+    "source_name": "arXiv cs.LG / AAAI 2027",
+    "track": "digital_health"
+  },
+  {
+    "title": "Simple three-dimensional pose features support human and machine social scene understanding",
+    "authors": [
+      "Wenshuo Qin",
+      "Leyla Isik"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-07",
+    "venue": "Nature Machine Intelligence",
+    "work_type": "journal-article",
+    "doi": "10.1038/s42256-026-01347-0",
+    "source_url": "https://www.nature.com/articles/s42256-026-01347-0",
+    "source_name": "Nature Machine Intelligence",
+    "track": "broad_impact"
+  },
+  {
+    "title": "Multidimensional motor unit control after paralysing spinal cord injury using non-invasive recordings",
+    "authors": [
+      "Xingchen Yang",
+      "Vishal Rawji",
+      "Ciara Gibbs",
+      "Tianyu Jia",
+      "Lara Gouveia Vila",
+      "Agnese Grison",
+      "Ajoy Nair",
+      "Dario Farina",
+      "Juan Alvaro Gallego"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-25",
+    "venue": "Nature Human Behaviour",
+    "work_type": "journal-article",
+    "doi": "10.1038/s41562-026-02626-x",
+    "source_url": "https://www.nature.com/articles/s41562-026-02626-x",
+    "source_name": "Nature Human Behaviour",
+    "track": "broad_impact"
+  },
+  {
+    "title": "Interpretable attribution of decision-relevant uncertainty in AI",
+    "authors": [
+      "Ramón Nartallo-Kaluarachchi",
+      "Shashanka Ubaru",
+      "Małgorzata J. Zimon",
+      "Dongsung Huh",
+      "Robert Manson-Sawko",
+      "Lior Horesh",
+      "Yoshua Bengio"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-02",
+    "venue": "Nature Machine Intelligence",
+    "work_type": "journal-article",
+    "doi": "10.1038/s42256-026-01340-7",
+    "source_url": "https://www.nature.com/articles/s42256-026-01340-7",
+    "source_name": "Nature Machine Intelligence",
+    "track": "broad_impact"
+  },
+  {
+    "title": "Digitizing force-assisted clinical manipulation and procedure via a wireless, multimodal tactile glove",
+    "authors": [
+      "Yaozheng Wang",
+      "Wen Fan",
+      "Yiran Wang",
+      "Jingyan Zhang",
+      "Jie Xu",
+      "Pengcheng Zhao",
+      "Zehua Xiang",
+      "Xiaowen Zhang",
+      "Shaotong Zhang",
+      "Ruyue Zhong",
+      "Xiang Lin",
+      "Zhongyi Nie",
+      "Yuefang Zhao",
+      "Kedong Wu",
+      "Denghua Wu",
+      "Chong Zhang",
+      "Yipeng Lu",
+      "Guoqing Cui",
+      "Mengdi Han"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-30",
+    "venue": "Nature Communications",
+    "work_type": "journal-article",
+    "doi": "10.1038/s41467-026-79749-2",
+    "source_url": "https://www.nature.com/articles/s41467-026-79749-2",
+    "source_name": "Nature Communications",
+    "track": "broad_impact"
+  },
+  {
+    "title": "Generation and measurement of rarefaction shock waves in dense vapours",
+    "authors": [
+      "Piero Colonna",
+      "Chandrasekhar Medipati",
+      "Bertrand Mercier"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-02",
+    "venue": "Nature",
+    "work_type": "journal-article",
+    "doi": "10.1038/s41586-026-11310-z",
+    "source_url": "https://www.nature.com/articles/s41586-026-11310-z",
+    "source_name": "Nature",
+    "track": "serendipity"
+  },
+  {
+    "title": "Wind-driven abiotic piezocatalytic CO2 conversion on desert sands",
+    "authors": [
+      "Jiaqing He",
+      "Feng Gao",
+      "Wanting Bu",
+      "Xiaoci Liang",
+      "Mingge Jin",
+      "Chunzhen Yang",
+      "Chuan Liu",
+      "Yang Chai",
+      "Mengye Wang"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-04",
+    "venue": "Science Advances",
+    "work_type": "journal-article",
+    "doi": "10.1126/sciadv.aem1977",
+    "source_url": "https://www.science.org/doi/10.1126/sciadv.aem1977",
+    "source_name": "Science Advances",
+    "track": "serendipity"
+  },
+  {
+    "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
+    "authors": [
+      "Lillian Thiel",
+      "Boqiang Shen",
+      "Jasper R. Venneberg",
+      "Melissa A. Guidry",
+      "Nic Arnaud",
+      "Adam Slater",
+      "Lucas Wang",
+      "Xuefeng Li",
+      "Joshua E. Castro",
+      "Yiming Pang",
+      "Max Meunier",
+      "Sahil D. Patel",
+      "Yang Shen",
+      "Theodore Morin",
+      "Igor Kudelin",
+      "Bowen Song",
+      "Kaustubh Asawa",
+      "John E. Bowers",
+      "Kerry Vahala",
+      "Nergis Mavalvala",
+      "Xinghui Yin",
+      "Steven M. Bowers",
+      "Minh A. Tran",
+      "Tin Komljenovic",
+      "Galan Moody"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-02",
+    "venue": "Nature",
+    "work_type": "journal-article",
+    "doi": "10.1038/s41586-026-11355-0",
+    "source_url": "https://www.nature.com/articles/s41586-026-11355-0",
+    "source_name": "Nature",
+    "track": "serendipity"
+  },
+  {
+    "title": "北大校友翁荔回归OpenAI后罕见长谈：RSI炒过头了！新人还要手写Transformer",
+    "authors": [
+      "新智元（编辑：摩西）"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-07",
+    "venue": "新智元",
+    "work_type": "media-article",
+    "source_url": "https://aiera.com.cn/asi-post.html?id=126914",
+    "source_name": "新智元官方同文网站",
+    "track": "ai_frontier"
+  },
+  {
+    "title": "AI 向晶圆厂核心环节渗透：半导体智能制造加速工程化",
+    "authors": [
+      "科城变量（编辑：王露微）"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-08",
+    "venue": "机器之心",
+    "work_type": "media-article",
+    "source_url": "https://www.jiqizhixin.com/articles/2026-12-08-6",
+    "source_name": "机器之心官方同文网站",
+    "track": "ai_frontier"
+  },
+  {
+    "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+    "authors": [
+      "田晏林"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-05",
+    "venue": "量子位",
+    "work_type": "media-article",
+    "source_url": "https://www.qbitai.com/2026/12/515122.html",
+    "source_name": "量子位官方同文网站",
+    "track": "ai_frontier"
+  },
+  {
+    "title": "中国AI被美国榜单坑惨了！换张中国考卷，千问、Kimi排名当场反转",
+    "authors": [
+      "新智元（编辑：所罗门）"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-08",
+    "venue": "新智元",
+    "work_type": "media-article",
+    "source_url": "https://aiera.com.cn/asi-post.html?id=127066",
+    "source_name": "新智元官方同文网站",
+    "track": "ai_frontier"
+  },
+  {
+    "title": "Anthropic甩出重磅报告！用了Claude半年，有人觉得自己变傻了？",
+    "authors": [
+      "新智元（编辑：Aeneas、摩西）"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-05",
+    "venue": "新智元",
+    "work_type": "media-article",
+    "source_url": "https://aiera.com.cn/asi-post.html?id=126712",
+    "source_name": "新智元官方同文网站",
+    "track": "ai_frontier"
+  }
+]

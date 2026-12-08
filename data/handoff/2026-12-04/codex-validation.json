@@ -1,0 +1,103 @@
+{
+  "checked_at": "2026-12-04T21:42:39.252108+00:00",
+  "selected_metadata": [
+    {
+      "id": "p_c7b849d211ffbfe3",
+      "title": "Co-opting Mobile Device Cellular RF Front Ends for HCI Sensing",
+      "authors_count": 2,
+      "full_text_review_valid": true,
+      "unserved": true
+    },
+    {
+      "id": "p_c7d3bb12ed985e97",
+      "title": "Does Eliciting Preferences Personalize? Stated vs. Revealed LLM Attribute Priorities in Human–LLM Interaction",
+      "authors_count": 1,
+      "full_text_review_valid": true,
+      "unserved": true
+    },
+    {
+      "id": "p_ca1f7a1fb4abe86f",
+      "title": "PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation",
+      "authors_count": 9,
+      "full_text_review_valid": true,
+      "unserved": true
+    },
+    {
+      "id": "p_a096d79d01710c9a",
+      "title": "Knowing Without Saying: How Contextual Evidence Survives but Fails to Surface in Transformers",
+      "authors_count": 8,
+      "full_text_review_valid": true,
+      "unserved": true
+    },
+    {
+      "id": "p_c80863a937000f24",
+      "title": "Multi-large language model systems exhibit robust semantic collapse",
+      "authors_count": 4,
+      "full_text_review_valid": true,
+      "unserved": true
+    },
+    {
+      "id": "p_58e61b9423b969b5",
+      "title": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care",
+      "authors_count": 41,
+      "full_text_review_valid": true,
+      "unserved": true
+    },
+    {
+      "id": "p_7fcf16d49ccdfa90",
+      "title": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system",
+      "authors_count": 9,
+      "full_text_review_valid": true,
+      "unserved": true
+    },
+    {
+      "id": "p_a0eb63b89211575f",
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "authors_count": 1,
+      "full_text_review_valid": true,
+      "unserved": true
+    }
+  ],
+  "historical_hashes": {
+    "briefs/2026-12-01.md": "9d897c33278d5b008ae21e31f8b53505d485c11ef8d5c43935f7652aaba3b876",
+    "briefs/2026-11-30.md": "785ac025ec6a873d9a51a036b788f60811208b471ccf924d20677dc53e66534b",
+    "briefs/2026-11-20.md": "2e5be1bd526807ce37fd7118c12aeebef05e0b12e48b9f1bd1c57341f5e9fce1",
+    "briefs/2026-11-14.md": "3954a5db2559636797a6a8554e186c115234f0e7544c2cfe8dc401b0a74c77f7",
+    "briefs/2026-11-10.md": "9be715477cdc7d759377032472c8f85488c7b5dfc1fa7b2a27a1a1baff0321e4",
+    "briefs/2026-11-24.md": "569854fef0e60816e68c77cc6db967dca2a437d548449c2dea3508459c33c740",
+    "briefs/2026-11-11.md": "9d98f5c4c8610cc0274ab54988a8c4c5d84aa7ca183da1b27512b97e85d79131",
+    "briefs/2026-11-12.md": "bc81d431509b10c5664aea07ec6878f10a21b42e06c2682a74925a8a3f166c8d",
+    "briefs/2026-11-26.md": "ad23ca522ca92925ed2f24e21cffcf7df46115b8068d5ce14af282f7dd8b1f95",
+    "briefs/2026-11-16.md": "0f60bf1cc24dc2dae4a38adf79d39ffcc435a62630b7ae0e4f4d49b208c26d51",
+    "briefs/2026-11-17.md": "67ae176e11057827bcba9ba21df953071c85574d0807d2273b390560cc748541",
+    "briefs/2026-11-13.md": "a25d271ab6d438b26896418b1160266665a281c6119477e655b1b77f166c2fe9",
+    "briefs/2026-11-28.md": "3cd9b47112d9b03ff5afc332d2faf71dda60fdfff5696c6c03cd0ff4d132c51a",
+    "sites/research-daily/site/archive/2026-11-10/index.html": "55cf70ef1ab8399c64b5d7eeffb9dfd63d7a151078a1eb7ece09b4604afe62c2",
+    "sites/research-daily/site/archive/2026-11-17/index.html": "5536cf2f458992a205d851b1816d530b703af245e97aef01309a32d7c2fcfe01",
+    "sites/research-daily/site/archive/2026-11-28/index.html": "32436504c8decf560ea4899a741f2487ea420632203b61dc157e34c3967c2964",
+    "sites/research-daily/site/archive/2026-12-01/index.html": "837d718b95e142d9b7c44a67cdb3454da6a872801a9521ae3152c4a85111e5e5",
+    "sites/research-daily/site/archive/2026-11-26/index.html": "e60cb6fbe1c68f84272cbe0970ba7da4311006f773edcd22617c59bcaf3f1e13",
+    "sites/research-daily/site/archive/2026-11-20/index.html": "3eb2fa88df6e378579466854f76462a0b683cb6b5582dad63194a0d912e594c2",
+    "sites/research-daily/site/archive/2026-11-16/index.html": "ae37bc840bcf37dc7e652a8ddd2361b1e132d2a54b3ca20c59470afd37929c65",
+    "sites/research-daily/site/archive/2026-11-11/index.html": "08dcab74c0caf0449133a0f97597d03a0612416f0cc93e1f94c3924970c2651d",
+    "sites/research-daily/site/archive/2026-11-14/index.html": "dc1a5259f8dbd238840ad75438e13bd917223ce736b57fd567fec635ef776c3b",
+    "sites/research-daily/site/archive/2026-11-13/index.html": "5c33be6799c0ec6c7762e987ff6bbdb6a1bf9b402cc4bad30bc2b94bed0957b1",
+    "sites/research-daily/site/archive/2026-11-24/index.html": "6656e54d7412b2826208abff84a9a50e94759b876d96e7e46ee57b99c0f344ec",
+    "sites/research-daily/site/archive/2026-11-12/index.html": "42c2b68e8a0fc69bb0cf0f55abec5a3a6243ecb7bab5b93f74d96cc20a6c82f3",
+    "sites/research-daily/site/archive/2026-11-30/index.html": "36e26efb3331f45c028fd8d1f2986a0a832d350e46fdf4032f78fd5e0c9bfa97"
+  },
+  "local_build_passed": true,
+  "worker_validation_passed": true,
+  "card_count": 8,
+  "unique_card_ids": [
+    "paper-p_c7b849d211ffbfe3",
+    "paper-p_c7d3bb12ed985e97",
+    "paper-p_ca1f7a1fb4abe86f",
+    "paper-p_a096d79d01710c9a",
+    "paper-p_c80863a937000f24",
+    "paper-p_58e61b9423b969b5",
+    "paper-p_7fcf16d49ccdfa90",
+    "paper-p_a0eb63b89211575f"
+  ],
+  "historical_archives_unchanged": true
+}

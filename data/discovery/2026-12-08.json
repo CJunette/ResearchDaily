@@ -1,0 +1,302 @@
+{
+  "sources": [
+    {
+      "source_key": "arxiv:cs.HC:2026-12-08:accepted-scan",
+      "url": "https://arxiv.org/list/cs.HC/recent",
+      "cursor": "Inspected top 100 entries (all 86 submissions from 2026-12-07 to 2026-12-08 plus 14 from 2026-12-04)",
+      "complete": true,
+      "notes": "Scanned all 86 Dec 7-8 cs.HC entries (75 with [html]); verified complete arXiv HTML for ACM IMWUT MaskTag (2612.08917v1), ACM IUI '27 conditionally accepted From Push to Pull (2612.10842v1), and ACM THRI neurodivergent HRI study (2612.09151v1)."
+    },
+    {
+      "source_key": "uist:2026:proceedings-session24",
+      "url": "https://dl.acm.org/doi/proceedings/10.1145/3830398",
+      "cursor": "Completed Session 24 (Vision Accessibility and Spatial Audio, 6 research articles); remaining unscreened sessions beyond headings 2, 4, 9, 17, 22, 24, 36",
+      "complete": false,
+      "notes": "Inspected Session 24 on ACM DL UIST '26 proceedings; read full Open Access inline HTML of Sighted by Default (10.1145/3830398.3830496) and re-verified MBits (10.1145/3830398.3830641) tables."
+    },
+    {
+      "source_key": "tochi:2026:vol33-issue5-recheck",
+      "url": "https://dl.acm.org/toc/tochi/current",
+      "cursor": "Vol. 33 Issue 5 complete (9 articles); Vol. 33 Issue 6 not yet published as of 2026-12-08",
+      "complete": true,
+      "notes": "Confirmed TOCHI remains at Vol. 33 Issue 5; promoted deferred Art. 52 NASA-TLX Review & Subscale Meta-Analysis (10.1145/3837858) and verified complete Open Access inline HTML."
+    },
+    {
+      "source_key": "imwut:2026:vol10-issue3-dec8-recheck",
+      "url": "https://dl.acm.org/toc/imwut/current",
+      "cursor": "Vol. 10 Issue 3 (121 items, 0 /doi/fullHtml/ links); Vol. 10 Issue 4 not yet published as of 2026-12-08",
+      "complete": false,
+      "notes": "Checked IMWUT current TOC on 2026-12-08: Issue 4 not yet published; ACM DL Vol. 10 Issue 3 still serves PDF/eReader without inline fullHtml, while newly accepted IMWUT author manuscript MaskTag (2612.08917v1) is accessible in full arXiv HTML."
+    },
+    {
+      "source_key": "lancetdigitalhealth:2026-12-08:onlinefirst",
+      "url": "https://www.thelancet.com/journals/landig/home",
+      "cursor": "Inspected all Dec 7 2026 Online First Open Access entries",
+      "complete": false,
+      "notes": "Inspected 3 new Dec 7 2026 Online First items (1 original Article, 1 Viewpoint, 1 Comment); verified complete Open Access inline HTML (51,564 chars) for LATTE one-shot lossless federated target trial emulation (10.1016/j.landig.2026.101034)."
+    },
+    {
+      "source_key": "npjdigitalmed:2026-12-08:research-articles",
+      "url": "https://www.nature.com/npjdigitalmed/research-articles",
+      "cursor": "Inspected top 20 entries (2026-11-30 to 2026-12-08)",
+      "complete": false,
+      "notes": "Checked Dec 4-8 new postings (incl. Dec 8 s41746-026-03395-7 and Dec 7 s41746-026-03486-5) plus Nov 30 deferred s41746-026-03310-0 and s41746-026-03473-w: all remain Accelerated Article Previews with abstract-only HTML (no inline Methods/Results)."
+    },
+    {
+      "source_key": "arxiv:cs.CV:2026-12-08:accepted-scan",
+      "url": "https://arxiv.org/list/cs.CV/recent",
+      "cursor": "Inspected first 50 of 540 Tue 8 Dec 2026 cs.CV entries",
+      "complete": false,
+      "notes": "Identified 11 peer-reviewed venue matches with [html] in first 50 entries; read complete HTML + Appendices of NeurIPS 2026 visual generation test-time scaling paper (2612.11710v1)."
+    },
+    {
+      "source_key": "arxiv:cs.RO:2026-12-08:accepted-scan",
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "cursor": "Inspected first 50 of 253 Tue 8 Dec 2026 cs.RO entries",
+      "complete": false,
+      "notes": "Identified 10 venue/workshop matches with [html] in first 50 entries; read complete HTML of NeurIPS 2026 STEMFly UAV-VLN (2612.11683v1)."
+    },
+    {
+      "source_key": "arxiv:cs.LG_AI:2026-12-08:accepted-scan",
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "cursor": "Inspected first 50 of 562 cs.LG and first 50 of 551 cs.AI Tue 8 Dec 2026 entries",
+      "complete": false,
+      "notes": "Identified 20 venue/workshop matches with [html] across top 50 cs.LG and cs.AI entries; also verified full HTML (119,774 chars) of deferred AAAI 2027 TRACE continual ECG foundation learning (2612.05106v1)."
+    },
+    {
+      "source_key": "natmachintell:2026-12-08:research-articles",
+      "url": "https://www.nature.com/natmachintell/research-articles",
+      "cursor": "Inspected research articles from 2026-11-26 through 2026-12-07",
+      "complete": false,
+      "notes": "Verified full Open Access inline HTML + Methods for Dec 7 3D pose social scene understanding (s42256-026-01347-0) and Dec 2 decision-relevant uncertainty attribution (s42256-026-01340-7); Dec 7 ViSNet-PIMA (01367-w) and Dec 4 MLLM emotion (01338-1) paywalled."
+    },
+    {
+      "source_key": "nathumbehav:2026-12-08:research-articles",
+      "url": "https://www.nature.com/nathumbehav/research-articles",
+      "cursor": "Inspected research articles from 2026-11-04 through 2026-12-08 (latest published 2026-11-25)",
+      "complete": false,
+      "notes": "Read complete Open Access inline HTML + Methods + Table 1 for Nov 25 non-invasive multidimensional motor unit control after paralysing spinal cord injury (s41562-026-02626-x)."
+    },
+    {
+      "source_key": "nbe_nm_ncs_natsensors:2026-12-08:research-articles",
+      "url": "https://www.nature.com/natbiomedeng/research-articles",
+      "cursor": "Checked NBE (through Dec 8), NM (through Dec 7), NCS (through Dec 7), Nature Sensors (through Dec 7), Nature Electronics (through Dec 1), and NComms (pages 1-3 through Dec 8)",
+      "complete": false,
+      "notes": "NBE Dec 8 mRNA nanocages paywalled and Dec 4 OA items wet-lab imaging; NM Nov 16 AI co-scientist (s41591-026-04808-6) and NComms Dec 7-8 OA postings remain abstract-only Accelerated Article Previews; NComms Nov 30 tactile clinical glove (s41467-026-79749-2) full HTML verified in reserve."
+    },
+    {
+      "source_key": "nature_science_family:2026-12-08:serendipity-scan",
+      "url": "https://www.nature.com/nature/research-articles",
+      "cursor": "Checked Nature (Dec 2-7), Science Vol. 394 Issue 6828 & First Release (through Dec 3), Science Robotics Vol. 11 Issue 121 (Dec 2), and Science Advances Vol. 12 Issue 49 (Dec 2-4)",
+      "complete": false,
+      "notes": "Nature Dec 7 items paywalled; read full OA HTML + inline Methods for Nature Dec 2 rarefaction shock waves in dense vapours (s41586-026-11310-z), Nature Dec 2 wafer-scale III-V-on-SiN quantum photonics (s41586-026-11355-0), and Science Advances Dec 4 wind-driven desert sand piezocatalytic CO2 conversion (sciadv.aem1977)."
+    },
+    {
+      "source_key": "aiera:2026-12-08:media-30d",
+      "url": "https://aiera.com.cn/asi-articles.html",
+      "cursor": "Expanded and inspected all 40 ASI 启示录 articles (2026-12-05 to 2026-12-08), 30-day Top 10 list, and 60 homepage 秒追 items",
+      "complete": false,
+      "notes": "Read complete article HTML for Dec 7 Lilian Weng SGLang Summit fireside talk on RSI & coding agents (id=126914), Dec 8 US vs China enterprise AI benchmark rank reversal (id=127066), and Dec 5 Anthropic 6-month user well-being & skill atrophy report analysis (id=126712)."
+    },
+    {
+      "source_key": "jiqizhixin:2026-12-08:media-30d",
+      "url": "https://www.jiqizhixin.com/",
+      "cursor": "Inspected all 12 open Dec 8 homepage articles; /articles archive gated by HTTP 401 login wall",
+      "complete": false,
+      "notes": "Confirmed /articles returns HTTP 401 member_info.json login wall (not bypassed); read complete open article HTML for Dec 8 wafer-fab semiconductor smart manufacturing report (2026-12-08-6) and Dec 8 Meta IRL product analysis (2026-12-08-14)."
+    },
+    {
+      "source_key": "qbitai:2026-12-08:media-30d",
+      "url": "https://www.qbitai.com/",
+      "cursor": "Inspected 60 feed articles across pages 1-3 plus 3 featured items (2026-12-02 to 2026-12-08)",
+      "complete": false,
+      "notes": "Read complete article HTML for Dec 5 LimX Dynamics RNV hourly-wage & skill-factory analysis (515122.html) and Dec 6 Nvidia governance & Jensen Huang 3.58% equity structure analysis (515585.html)."
+    }
+  ],
+  "decisions": [
+    {
+      "paper_id": "p_f4fa6a7b932524c5",
+      "source_key": "arxiv:cs.HC:2026-12-08:accepted-scan",
+      "topic": "passive_rf_mask_humidity_sensing",
+      "status": "shortlist",
+      "reason": "Accepted ACM IMWUT paper with complete arXiv HTML; introduces dual-resonance common-path frequency-difference passive 5 GHz mask valve humidity tag + Lock-and-Thread PEDOT:PSS validated on N=15 3-hour wear and 10 concurrent wearers.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_41f8ea74469caa9a",
+      "source_key": "tochi:2026:vol33-issue5-recheck",
+      "topic": "nasa_tlx_chi_psychometric_meta_analysis",
+      "status": "shortlist",
+      "reason": "Promoted TOCHI Vol. 33 Issue 5 Open Access meta-analysis (522 CHI papers, 683 task comparisons) exposing how 5/7-point Likert compression and Performance reverse-scoring distort NASA-TLX factor structure.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_d4e9c4f4dd156b30",
+      "source_key": "uist:2026:proceedings-session24",
+      "topic": "blv_streaming_vlm_calibrated_conciseness",
+      "status": "defer",
+      "reason": "UIST '26 Open Access full HTML read (N=9 BLV users, 243 trials on streaming VLM conciseness and 3-tier confidence); deferred behind MaskTag and TOCHI NASA-TLX meta-analysis which exhibit stronger physical/methodological novelty.",
+      "retry_after": "2026-12-11"
+    },
+    {
+      "paper_id": "p_893ae0d78f360ea4",
+      "source_key": "arxiv:cs.HC:2026-12-08:accepted-scan",
+      "topic": "user_pulled_vs_pushed_av_explanations",
+      "status": "defer",
+      "reason": "Preregistered N=29 mixed-reality SAE L5 explanation study read in full arXiv HTML; manuscript currently notes 'conditionally accepted to ACM IUI 27', so deferred until final camera-ready acceptance to avoid mislabeling peer-review finality.",
+      "retry_after": "2026-12-15"
+    },
+    {
+      "paper_id": "p_a9509783b789637c",
+      "source_key": "arxiv:cs.HC:2026-12-08:accepted-scan",
+      "topic": "neurodivergent_teaching_llm_hri",
+      "status": "defer",
+      "reason": "Accepted ACM THRI study (n=10 ND vs n=11 NT teaching Unitree Go2 via GPT-4o) read in full arXiv HTML; held in reserve for future HRI/accessibility rotation.",
+      "retry_after": "2026-12-11"
+    },
+    {
+      "paper_id": "p_01491b5db195334d",
+      "source_key": "lancetdigitalhealth:2026-12-08:onlinefirst",
+      "topic": "one_shot_lossless_federated_trial_emulation",
+      "status": "shortlist",
+      "reason": "Dec 7 Lancet Digital Health Open Access full HTML read: one-shot mathematically lossless federated target trial emulation via 2x2 propensity-stratified contingency tables + 24 NCO bias calibration across 116,686 MCI patients in 4 US health systems.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_f8e09a6a5f06e090",
+      "source_key": "arxiv:cs.CV:2026-12-08:accepted-scan",
+      "topic": "visual_generation_test_time_scaling",
+      "status": "shortlist",
+      "reason": "NeurIPS 2026 full HTML + appendices read: multi-axis test-time scaling analysis explaining why naive step-by-step visual CoT locks layout/FOV and showing P-SS-IR lifts an 8-step open Turbo model from 9.1 to 82.5 on GenEval2 at 35%-71% lower cost than frontier proprietary APIs.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_d85b270d66b667a8",
+      "source_key": "arxiv:cs.RO:2026-12-08:accepted-scan",
+      "topic": "uav_vln_prompt_memory_filtering",
+      "status": "defer",
+      "reason": "NeurIPS 2026 full HTML read (training-free depth/altitude prompt warning + frame similarity threshold + Grounding DINO memory check in AirSim); deferred behind higher-rigor LATTE and visual test-time scaling because evaluation is AirSim-only without real-drone validation.",
+      "retry_after": "2026-12-12"
+    },
+    {
+      "paper_id": "p_8815bd80ac23c7e8",
+      "source_key": "arxiv:cs.LG_AI:2026-12-08:accepted-scan",
+      "topic": "ecg_foundation_continual_learning",
+      "status": "defer",
+      "reason": "AAAI 2027 full HTML read (replay-free continual learning across PTB-XL, Georgia, and ECG-Arrhythmia on HuBERT-ECG and ECG-FM); retained in digital_health backup pool behind Lancet Digital Health LATTE.",
+      "retry_after": "2026-12-10"
+    },
+    {
+      "paper_id": "p_0890034bff65c24a",
+      "source_key": "npjdigitalmed:2026-12-08:research-articles",
+      "topic": "wearable_stethoscope_asthma_rct",
+      "status": "access_blocked",
+      "reason": "Re-checked 2026-12-08 on nature.com: remains an Accelerated Article Preview with abstract-only HTML (5.9-9.0 KB) and no inline Methods/Results.",
+      "retry_after": "2026-12-15"
+    },
+    {
+      "paper_id": "p_4fd18b38cd590adb",
+      "source_key": "npjdigitalmed:2026-12-08:research-articles",
+      "topic": "wearable_biophysics_sweat_rate",
+      "status": "access_blocked",
+      "reason": "Re-checked 2026-12-08 on nature.com: remains an Accelerated Article Preview with abstract-only HTML and no inline Methods/Results.",
+      "retry_after": "2026-12-15"
+    },
+    {
+      "paper_id": "p_a1a75e329fe9108e",
+      "source_key": "natmachintell:2026-12-08:research-articles",
+      "topic": "explicit_3d_pose_social_scene_understanding",
+      "status": "shortlist",
+      "reason": "Dec 7 Nature Machine Intelligence Open Access full HTML + inline Methods read: shows a 12D explicit 3D eye-position + facing vector beats 98.6%-98.9% of 351 vision/video/multimodal DNNs on social facing/interaction judgements and boosts 87.2%-99.7% of DNNs when fused (ai_robotics lane, research_fit: direct).",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_327d14fa684c6142",
+      "source_key": "nathumbehav:2026-12-08:research-articles",
+      "topic": "noninvasive_motor_unit_sci_interface",
+      "status": "shortlist",
+      "reason": "Nature Human Behaviour Open Access full HTML + inline Methods + Table 1 read: non-invasive 192-channel forearm HDsEMG real-time motor-unit decomposition excluding involuntary tonic spastic units enables day-1 1D/2D/3D cursor, game, and virtual wheelchair control in N=3 cervical SCI patients incl. ASIA A (hci_ubicomp_health lane, research_fit: direct).",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_2742fbf3ffe63a8b",
+      "source_key": "natmachintell:2026-12-08:research-articles",
+      "topic": "decision_relevant_uncertainty_attribution",
+      "status": "defer",
+      "reason": "Dec 2 Nature Machine Intelligence Open Access full HTML + inline Methods read and all 7 authors verified (Lean 4 checked sparse polynomial-chaos attribution showing 93% of RLHF reward variance is decision-invariant offset); held in ai_robotics reserve behind newer Dec 7 NMI social 3D pose study.",
+      "retry_after": "2026-12-10"
+    },
+    {
+      "paper_id": "p_02c3684cda934061",
+      "source_key": "nbe_nm_ncs_natsensors:2026-12-08:research-articles",
+      "topic": "wireless_multimodal_clinical_tactile_glove",
+      "status": "defer",
+      "reason": "Nature Communications Nov 30 Open Access full HTML + inline Methods verified (5-modality zero-gap magnetic tactile glove on n=10 rotator-cuff patients and rat aorta puncture); preserved as hci_ubicomp_health reserve behind primary-journal Nature Human Behaviour non-invasive SCI motor-unit interface.",
+      "retry_after": "2026-12-10"
+    },
+    {
+      "paper_id": "p_4e13c50f3b20deda",
+      "source_key": "nature_science_family:2026-12-08:serendipity-scan",
+      "topic": "dense_vapour_rarefaction_shocks",
+      "status": "shortlist",
+      "reason": "Nature Dec 2 Open Access full HTML + inline Methods + Tables 1-2 + Extended Data read: first direct experimental observation of supersonic discontinuous rarefaction shock waves (Mach 1.08-1.20) in negative-Gamma dense siloxane D6 vapour, resolving an 80-year fluid-physics prediction.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_3be588965a0547c9",
+      "source_key": "nature_science_family:2026-12-08:serendipity-scan",
+      "topic": "desert_quartz_piezocatalytic_co2_reduction",
+      "status": "defer",
+      "reason": "Science Advances Dec 4 Gold Open Access full HTML + inline Methods read (wind-driven α-quartz sand piezocatalytic CO2 reduction to CH4/CO across 6 deserts vs zero on amorphous silica); strong geochemistry Serendipity reserve.",
+      "retry_after": "2026-12-10"
+    },
+    {
+      "paper_id": "p_9a2d09fa105efa2b",
+      "source_key": "nature_science_family:2026-12-08:serendipity-scan",
+      "topic": "wafer_scale_iiiv_sin_quantum_photonics",
+      "status": "defer",
+      "reason": "Nature Dec 2 Open Access full HTML + inline Methods read (200-mm CMOS-foundry III-V-on-SiN quantum photonic platform with <25 mdB coupling loss and 99.7% two-photon entanglement fidelity); held for future quantum-optics Serendipity rotation.",
+      "retry_after": "2026-12-11"
+    },
+    {
+      "paper_id": "p_6ce12ed1cddabded",
+      "source_key": "aiera:2026-12-08:media-30d",
+      "topic": "frontier_lab_rsi_and_agentic_coding_shift",
+      "status": "shortlist",
+      "reason": "Complete article read on aiera.com.cn: Lilian Weng & Stanford Prof. Christos Kozyrakis SGLang Summit fireside dialogue dissecting frontier-lab coding-agent workflows ('IC to TL'), junior skill atrophy ('hand-write a Transformer'), RSI engineering reality vs weight-rewriting hype, and GPU experiment reward-hacking boundaries.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_94ffa3c9a394bab5",
+      "source_key": "jiqizhixin:2026-12-08:media-30d",
+      "topic": "wafer_fab_mechanism_constrained_ai_agents",
+      "status": "defer",
+      "reason": "Complete open homepage article read on jiqizhixin.com (Dec 8 Hefei 12-inch wafer fab Nexchip/IKAS application report with sober caveats on unverified vendor metrics); preserved in ai_frontier reserve behind Lilian Weng RSI/coding-agent interview.",
+      "retry_after": "2026-12-10"
+    },
+    {
+      "paper_id": "p_851690730dde0042",
+      "source_key": "qbitai:2026-12-08:media-30d",
+      "topic": "humanoid_robot_net_value_skill_factory",
+      "status": "defer",
+      "reason": "Complete article read on qbitai.com (LimX Dynamics RNV hourly-wage minus human-chaperone equation & skill-factory framing); deferred to rotate outlet away from two consecutive 量子位 editions (Dec 1 & Dec 4) and because piece centers on single-company LIMX DAY.",
+      "retry_after": "2026-12-11"
+    },
+    {
+      "paper_id": "p_07927eb403866541",
+      "source_key": "aiera:2026-12-08:media-30d",
+      "topic": "enterprise_ai_benchmark_jurisdiction_bias",
+      "status": "defer",
+      "reason": "Complete article read on aiera.com.cn (Vals Index vs CKII enterprise benchmark rank reversal and 0/6 insurance solvency Rubric R6 failure autopsy); deferred because CKII carries commercial partnership solicitation at end.",
+      "retry_after": "2026-12-11"
+    },
+    {
+      "paper_id": "p_ef88d6d9fb67d7db",
+      "source_key": "aiera:2026-12-08:media-30d",
+      "topic": "longitudinal_llm_use_competence_atrophy",
+      "status": "defer",
+      "reason": "Complete article read on aiera.com.cn (Anthropic 6-month N=624 longitudinal user well-being & 18-24 age-group skill atrophy analysis); deferred behind id=126914 because single-report commentary is closer to report summarization.",
+      "retry_after": "2026-12-12"
+    }
+  ]
+}

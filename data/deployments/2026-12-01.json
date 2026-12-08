@@ -1,0 +1,14 @@
+{
+  "edition_date": "2026-12-01",
+  "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+  "site_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/",
+  "source_commit": "8abc0e93326cf39841ab114c60a0fc6de7957706",
+  "deployment_id": "appgdep_6b0ecb1e1b6881919b3862b687acfad5",
+  "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_54bfd8db20f0819193349c5bc3aa3386",
+  "status": "succeeded",
+  "publish_requested_at": "2026-12-01T13:26:54.393454+00:00",
+  "feedback_synced_at": "2026-12-04T13:57:07.208Z",
+  "feedback_latest_id": 100,
+  "publication_stage": "ready",
+  "published_confirmed_at": "2026-12-04T13:57:07.410417+00:00"
+}

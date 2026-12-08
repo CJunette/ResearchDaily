@@ -1,0 +1,44 @@
+{
+  "reason": "User-authorized temporary producer takeover; independent cold-read corrections",
+  "changed_fields": {
+    "p_c7b849d211ffbfe3": [
+      "plain_language_takeaway",
+      "delta",
+      "why_read"
+    ],
+    "p_c7d3bb12ed985e97": [
+      "plain_language_takeaway",
+      "contributions",
+      "evidence",
+      "why_read",
+      "reviewer_notes"
+    ],
+    "p_a096d79d01710c9a": [
+      "plain_language_takeaway"
+    ],
+    "p_ca1f7a1fb4abe86f": [
+      "evidence",
+      "limitations"
+    ],
+    "p_c80863a937000f24": [
+      "evidence",
+      "why_read",
+      "reviewer_notes"
+    ],
+    "p_58e61b9423b969b5": [
+      "method",
+      "limitations"
+    ],
+    "p_7fcf16d49ccdfa90": [
+      "contributions",
+      "why_read"
+    ],
+    "p_a0eb63b89211575f": [
+      "plain_language_takeaway",
+      "delta",
+      "evidence",
+      "limitations"
+    ],
+    "p_e737c855db55bdb8": []
+  }
+}

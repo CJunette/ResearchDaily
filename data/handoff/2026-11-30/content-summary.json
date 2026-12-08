@@ -1,0 +1,147 @@
+{
+  "edition_date": "2026-11-30",
+  "timezone": "Europe/London",
+  "target_counts": {
+    "core": 2,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "serendipity": 1,
+    "ai_frontier": 1
+  },
+  "recommended_counts": {
+    "core": 2,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "serendipity": 1,
+    "ai_frontier": 1
+  },
+  "advisory_reading_minutes": 58,
+  "shortages": [],
+  "sections": {
+    "core": [
+      {
+        "paper_id": "p_e99b492cc915aee6",
+        "title": "Bespoke Visual Assistance: What and How do Blind and Low-Vision People Create with Agentic Programming?",
+        "venue": "Proceedings of the 28th International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS '26)",
+        "topic": "agentic_bespoke_visual_accessibility",
+        "novelty_verdict": "substantive",
+        "quality_score": 8.3,
+        "innovation_score": 8.2
+      },
+      {
+        "paper_id": "p_0e04aa9c0fe205f3",
+        "title": "AppetiteCheck: Feasibility of Momentary Vagus Nerve Stimulation as an Implicit Intervention for Eating Behavior",
+        "venue": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT)",
+        "topic": "momentary_vns_implicit_eating_intervention",
+        "novelty_verdict": "substantive",
+        "quality_score": 8.2,
+        "innovation_score": 8.0
+      }
+    ],
+    "adjacent": [
+      {
+        "paper_id": "p_bb180c138d084f0b",
+        "title": "Distributed Pose Graph Optimization via Continuous Riemannian Dynamics",
+        "venue": "Proceedings of Robotics: Science and Systems XXII (RSS 2026)",
+        "topic": "riemannian_dynamics_distributed_pgo",
+        "novelty_verdict": "substantive",
+        "quality_score": 8.6,
+        "innovation_score": 8.3
+      },
+      {
+        "paper_id": "p_f70e0feff20c3968",
+        "title": "Conformal Cache: Reliable Proxy-Discrepancy Caching for Fast Generative Inference",
+        "venue": "NeurIPS 2026",
+        "topic": "conformal_risk_generative_caching",
+        "novelty_verdict": "substantive",
+        "quality_score": 8.4,
+        "innovation_score": 8.1
+      }
+    ],
+    "heavyweight": [
+      {
+        "paper_id": "p_96b5d035ddbeb709",
+        "title": "Controlled flight of an insect-scale flapping-wing robot via integrated onboard sensing and computation",
+        "venue": "Science Robotics",
+        "domain": "ai_robotics",
+        "research_fit": "direct",
+        "topic": "onboard_sensing_compute_insect_flight",
+        "novelty_verdict": "substantive",
+        "quality_score": 9.0,
+        "innovation_score": 8.8
+      },
+      {
+        "paper_id": "p_c6e9456e3c03366b",
+        "title": "A gait foundation model for prediction of multisystem health phenotypes from 3D skeletal motion",
+        "venue": "Nature Medicine",
+        "domain": "hci_ubicomp_health",
+        "research_fit": "direct",
+        "topic": "skeletal_gait_multisystem_phenotyping",
+        "novelty_verdict": "substantive",
+        "quality_score": 8.6,
+        "innovation_score": 8.3
+      }
+    ],
+    "serendipity": [
+      {
+        "paper_id": "p_c8e1ba1e736abf7b",
+        "title": "Middle–Late Pleistocene Denisovans and unresolved Homo in southern China",
+        "venue": "Nature",
+        "topic": "subtropical_denisovan_archaic_homo_proteomics",
+        "novelty_verdict": "substantive",
+        "quality_score": 8.8,
+        "innovation_score": 8.4
+      }
+    ],
+    "ai_frontier": [
+      {
+        "paper_id": "p_f71b6953dc3f4fd6",
+        "title": "Loop大爆发！中国团队打响AI架构翻身仗",
+        "venue": "新智元",
+        "work_type": "media-article",
+        "article_type": "analysis",
+        "primary_contribution": "ai_method",
+        "topic": "looped_transformer_latent_depth_scaling",
+        "novelty_verdict": "substantive",
+        "quality_score": 7.8,
+        "innovation_score": 7.8
+      }
+    ]
+  },
+  "extra_reviewed_unserved_pool": [
+    {
+      "paper_id": "p_30491fbd9b2efd4f",
+      "title": "MBits: Multi-modality 3D-printed objects via resonance-tunable spring-mass units",
+      "venue": "UIST '26",
+      "note": "Full text reviewed and eligible; held in pool so Core rotates away from recent UIST concentration toward ASSETS + IMWUT."
+    },
+    {
+      "paper_id": "p_93808d426006bb55",
+      "title": "Contrastive Discovery: Open-Ended Scientific Discovery over Competing Explanations",
+      "venue": "NeurIPS 2026",
+      "note": "Full text reviewed and eligible; held in pool while Conformal Cache provides computer-vision balance opposite RSS robotics."
+    },
+    {
+      "paper_id": "p_5f12e917edbc0d81",
+      "title": "Non-invasive oral magnetoelectric vagus nerve neuromodulation for Parkinson’s disease therapy",
+      "venue": "Nature Biomedical Engineering",
+      "note": "Full text reviewed; research_fit assessed as indirect (preclinical mouse nanomedicine), routed to serendipity pool behind Nature Denisovan palaeoproteomics."
+    }
+  ],
+  "topic_diversity_summary": "8 distinct topics across 8 distinct venues (ASSETS '26, IMWUT, RSS XXII, NeurIPS 2026, Science Robotics, Nature Medicine, Nature, 新智元); zero overlap with past 7 editions; PainWaive canonical alias intercepted and excluded before review persistence.",
+  "cold_read_summary": {
+    "mode": "independent_subagent",
+    "subagent_conversation_id": "b75ad1fc-a2ce-4f75-a6d8-d2c5642a9a1c",
+    "input": "data/handoff/2026-11-30/preview.md only (zero private notes or source papers)",
+    "revisions_applied": [
+      "Card 1: unified 2-phase 2-month 37-tool / 31-category count; defined YOLOWorld open-vocabulary, dev/prod merge, A11yExtensions, spec drift, and voice-dictation/Braille failure causes",
+      "Card 2: disambiguated 'during first 20 min after starting to eat' vs pre-meal; reported null eating-impulsivity interaction; defined SSpoon, 500-ohm load, lnRMSSD/lnHF, and 21/48 clean-plate ceiling",
+      "Card 3: clarified centralized GTSAM/SE-Sync ground-truth role; defined geodesic/chordal distance, overdamped limit, Hessian curvature, Rim SLAM benchmark, and optimality residual gap",
+      "Card 4: defined PSNR, SSIM, HPSv3, VMBench on first mention; clarified alpha relaxation/tightening direction, zero-overhead refresh-anchor error readout, and OOD VBench 61.18 vs 61.20 context",
+      "Card 5: distinguished 2D lateral RMS (2.17 cm) from 3D overall RMS (2.19 cm / 2.28 cm); noted joystick high-level waypoint guidance in plain-language summary; clarified 244-mg total PCB+sensor mass",
+      "Card 6: noted female renal system as the 1/18 exception; defined Delta-r and clarified both gait (+0.07) and serum liver panel (+0.06) increments are beyond age+BMI; clarified dual-stream space/time encoder and linear/LightGBM head",
+      "Card 7: explained 3 sampled teeth out of 4 specimens (1 paired Chuanshandong premolar preserved intact); defined deamidation, AMBN/AMELY male marker, geometric registration, and incomplete lineage sorting",
+      "Card 8: completed 16-metric breakdown (7 wins, 3 slight trails, 5 lags, 1 tie); introduced LoopWM 100x claim upfront; tied Loop3 explicitly to retracted General Looped Model report; glossed Universal Transformer/ALBERT"
+    ]
+  }
+}

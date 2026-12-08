@@ -1,0 +1,340 @@
+{
+  "sources": [
+    {
+      "source_key": "arxiv:cs.HC:2026-12-01:accepted-scan",
+      "url": "https://arxiv.org/list/cs.HC/recent",
+      "cursor": "Continue beyond top 100 entries on 2026-12-01 cs.HC recent listing",
+      "complete": false,
+      "notes": "Inspected entries #1-#100 on 2026-12-01 cs.HC listing for formal conference acceptance with arXiv HTML full text; shortlisted CHI '26 Oops I Did It Again (2611.40473v1) and noted NeurIPS 2026 Datasets Spotlight PULSE (2611.39720v1)."
+    },
+    {
+      "source_key": "tochi:2026:vol33-issue5",
+      "url": "https://dl.acm.org/toc/tochi/current",
+      "cursor": "Continue beyond Art. 46 and Art. 47 in TOCHI Vol. 33 Issue 5",
+      "complete": false,
+      "notes": "Verified ACM Open inline full HTML on canonical DOI pages for Art. 46 (10.1145/3820655) and Art. 47 Tangible Topics (10.1145/3828654)."
+    },
+    {
+      "source_key": "imwut:2026:vol10-issue3-sample",
+      "url": "https://dl.acm.org/toc/imwut/current",
+      "cursor": "Inspect remaining IMWUT Vol. 10 Issue 3 entries or check author arXiv copies",
+      "complete": false,
+      "notes": "Sampled 7 additional Vol. 10 Issue 3 Open Access articles (Art. 65, 80-85); ACM DL /doi/ pages show abstract-only HTML + PDF/eReader/XML without inline HTML full text."
+    },
+    {
+      "source_key": "mobisys:2026:fblayout-arxiv",
+      "url": "https://arxiv.org/abs/2607.21624",
+      "cursor": "FBLayout complete HTML inspected; full MobiSys '26 proceedings catalog remains unenumerated",
+      "complete": false,
+      "notes": "Read complete HTML of ACM MobiSys '26 FBLayout (2607.21624v1); retained in reviewed/deferred mobile-systems pool while rotating Core toward CHI '26 + TOCHI HCI studies."
+    },
+    {
+      "source_key": "arxiv:cs.CV:2026-12-01:accepted-scan",
+      "url": "https://arxiv.org/list/cs.CV/recent",
+      "cursor": "Continue beyond top 50 entries on 2026-12-01 cs.CV and cs.RO recent listings",
+      "complete": false,
+      "notes": "Scanned top 50 entries each on cs.CV and cs.RO; shortlisted NeurIPS 2026 Scaffold3D (2611.41905v1) with 103k-char HTML."
+    },
+    {
+      "source_key": "rss:2026:vol22-issue-scan",
+      "url": "https://www.roboticsproceedings.org/rss22/",
+      "cursor": "Continue beyond p002, p005, p006, p010, p021, p032, p036, p037, p086, p087, p089",
+      "complete": false,
+      "notes": "Checked deferred p036, p086 and 5 additional RSS XXII papers (p002, p005, p006, p010, p021); RSS proceedings pages host abstract-only HTML + PDF without full HTML or linked arXiv HTML."
+    },
+    {
+      "source_key": "npjdigitalmed:2026-12-01:browse",
+      "url": "https://www.nature.com/npjdigitalmed/",
+      "cursor": "Continue beyond 12 late-Nov 2026 research articles (Nov 25-30)",
+      "complete": false,
+      "notes": "Inspected 12 recent research articles (excluding PainWaive canonical alias); 11/12 are early-access abstract-only HTML, while 10.1038/s41746-026-03455-y (SaFE-Scale) provides complete inline HTML."
+    },
+    {
+      "source_key": "scirobotics:2026-11:vol11-issue120",
+      "url": "https://www.science.org/toc/scirobotics/current",
+      "cursor": "Vol. 11 Issue 120 research articles enumerated beyond aeg6618; earlier issues remain",
+      "complete": true,
+      "notes": "Enumerated all 6 remaining Vol. 11 Issue 120 research articles (aef1928, aeh7974, aee1549 ROAM, aei1264, ady5784 Autane, aef0894); full HTML including Materials & Methods verified for ROAM (aee1549)."
+    },
+    {
+      "source_key": "nbe:2026-12-01:research-articles",
+      "url": "https://www.nature.com/natbiomedeng/research-articles",
+      "cursor": "Continue beyond top 4 Nov-Dec 2026 Nature Biomedical Engineering research articles",
+      "complete": false,
+      "notes": "Inspected top 4 research articles; shortlisted 2026-12-01 Open Access article 10.1038/s41551-026-01830-4 (antidepressant sleep RF/wearable biomarker) with complete inline HTML + Methods."
+    },
+    {
+      "source_key": "nm:2026-12-01:research-articles",
+      "url": "https://www.nature.com/nm/research-articles",
+      "cursor": "Continue beyond top 6 Nov 2026 Nature Medicine research articles",
+      "complete": false,
+      "notes": "Re-inspected deferred 20-year BrainGate BCI paper (10.1038/s41591-026-04530-3) plus 5 Nov 2026 articles; main HTML readable, detailed Methods hosted in Supplementary PDF (not downloaded)."
+    },
+    {
+      "source_key": "natsensors:2026-12-01:research-articles",
+      "url": "https://www.nature.com/natsensors/research-articles",
+      "cursor": "Continue beyond top 4 Oct-Nov 2026 Nature Sensors research articles",
+      "complete": false,
+      "notes": "Full HTML read for deferred 10.1038/s44460-026-00146-9 (Augmented vision sensors); assessed as 34x34 hardware proof-of-concept using frame-camera binary playback onto SLM without real-world embodied evaluation."
+    },
+    {
+      "source_key": "natmachintell:2026-12-01:research-articles",
+      "url": "https://www.nature.com/natmachintell/research-articles",
+      "cursor": "Continue beyond top 8 Oct-Nov 2026 Nature Machine Intelligence research articles",
+      "complete": false,
+      "notes": "Top 8 checked; 4 already recommended (s42256-026-01320-x, -01328-3, -01336-3, -01325-6), 3 compbio/materials, 1 continuum robot (s42256-026-01335-4, prior supplement blocker)."
+    },
+    {
+      "source_key": "nathumbehav:2026-12-01:research-articles",
+      "url": "https://www.nature.com/nathumbehav/research-articles",
+      "cursor": "Continue beyond top 4 Nov 2026 Nature Human Behaviour research articles",
+      "complete": false,
+      "notes": "Inspected top 4 Nov 2026 articles; shortlisted Open Access 10.1038/s41562-026-02629-8 (55 crowdsourced carbon pricing designs, N=19,558) with complete inline Methods for Serendipity rotation."
+    },
+    {
+      "source_key": "nature:2026-12-01:research-articles",
+      "url": "https://www.nature.com/nature/research-articles",
+      "cursor": "Continue beyond sampled Nov 25 2026 Nature research articles",
+      "complete": false,
+      "notes": "Inspected independent-discipline Nature articles (s41586-026-11313-w cement, s41586-026-11339-0 peatlands, s41586-026-11287-9 CAST, s41586-026-11309-6 Kitaev); read complete inline HTML + Methods for sustainable cement (11313-w)."
+    },
+    {
+      "source_key": "science:2026-12-01:vol394-issue6827",
+      "url": "https://www.science.org/toc/science/current",
+      "cursor": "Continue beyond sampled Vol. 394 Issue 6827 research articles",
+      "complete": false,
+      "notes": "Read on-page HTML for aei2575 (surface water), aei5852 (aged eggs), and aei0507 (earthquake fiber-optic); detailed Materials & Methods live in linked Supplementary PDFs (not downloaded)."
+    },
+    {
+      "source_key": "qbitai:2026-12-01:media-30d",
+      "url": "https://www.qbitai.com/",
+      "cursor": "Pages 1-3 (60 articles, 2026-11-25 to 2026-12-01) inspected in 30-day window",
+      "complete": false,
+      "notes": "30-day window open with no blocks; read 514008.html (AI game industry Wuhan report) and 513721.html (WorkBuddy analysis) in full; independently verified 5 cited arXiv works for 514008.html."
+    },
+    {
+      "source_key": "aiera:2026-12-01:media-30d",
+      "url": "https://aiera.com.cn/asi-articles.html",
+      "cursor": "Continue beyond 40 visible Nov 27 - Dec 1 items on asi-articles.html",
+      "complete": false,
+      "notes": "Inspected 30-day feed skipping Loop id=125434; read id=125805 (Anthropic physical book scanning vs synthetic data) in full and verified arXiv:2306.11644 and anthropic.com/news/claude-new-constitution (Justia filing 403 Cloudflare)."
+    },
+    {
+      "source_key": "jiqizhixin:2026-12-01:media-30d",
+      "url": "https://www.jiqizhixin.com/articles",
+      "cursor": "Top 12 same-day 2026-12-01 items and 8 Nov 30 items inspected; archive <= Nov 30 login-gated",
+      "complete": false,
+      "notes": "Same-day 2026-12-01 items open (mostly single-report/single-post summaries such as InfiX-V1 2026-12-01-7); <= Nov 30 archive items trigger WeChat QR / password login wall."
+    }
+  ],
+  "decisions": [
+    {
+      "paper_id": "p_2996a36f42de344c",
+      "source_key": "arxiv:cs.HC:2026-12-01:accepted-scan",
+      "topic": "robot_failure_consistency_awareness",
+      "status": "shortlist",
+      "reason": "CHI '26 full paper (N=54 physical HRI Tangram study) with complete 112k-char arXiv HTML; tests homogeneous vs heterogeneous failure sequences and graduated awareness.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_5ee1ba656912ff7e",
+      "source_key": "tochi:2026:vol33-issue5",
+      "topic": "tangible_community_social_interaction",
+      "status": "shortlist",
+      "reason": "TOCHI Vol. 33 Issue 5 Open Access inline full HTML; 2-year PAR + Arduino/RFID/Unity NFC Topic Tokens deployed in Melbourne older-adult community programs.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_8890afd68b1bab95",
+      "source_key": "mobisys:2026:fblayout-arxiv",
+      "topic": "mobile_gpu_tensor_layout_finetuning",
+      "status": "defer",
+      "reason": "MobiSys '26 full HTML read (3.9-5.7x LLM finetuning speedup on mobile GPUs); held in pool because Core rotates toward CHI + TOCHI HCI studies and FBLayout omitted training convergence curves.",
+      "retry_after": "2026-12-03"
+    },
+    {
+      "paper_id": "p_90d2f8de3a7f23a1",
+      "source_key": "tochi:2026:vol33-issue5",
+      "topic": "voice_agent_turn_taking_omnirelevance",
+      "status": "defer",
+      "reason": "TOCHI Vol. 33 Issue 5 inline full HTML available; held in queue behind Tangible Topics to preserve Core topic diversity.",
+      "retry_after": "2026-12-03"
+    },
+    {
+      "paper_id": "p_8624066a1f4ca636",
+      "source_key": "imwut:2026:vol10-issue3-sample",
+      "topic": "mmwave_dynamic_cardiac_sensing",
+      "status": "access_blocked",
+      "reason": "ACM DL /doi/ page provides abstract-only HTML + PDF/eReader/XML without inline HTML full text; no open HTML copy retrieved.",
+      "retry_after": "2026-12-05"
+    },
+    {
+      "paper_id": "p_cc7af6b761929637",
+      "source_key": "imwut:2026:vol10-issue3-sample",
+      "topic": "earable_respiratory_energy_expenditure",
+      "status": "access_blocked",
+      "reason": "ACM DL /doi/ page provides abstract-only HTML + PDF/eReader/XML without inline HTML full text.",
+      "retry_after": "2026-12-05"
+    },
+    {
+      "paper_id": "p_8c0e65b991ae0d85",
+      "source_key": "arxiv:cs.HC:2026-12-01:accepted-scan",
+      "topic": "multimodal_sensorimotor_dataset",
+      "status": "reject",
+      "reason": "Full HTML read: relies on post-hoc software resampling without hardware sync, 1s action resolution, and proposed SyncFuse/DAF gains over CTR-GCN/HandFormer are non-significant (p>=0.84).",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_a1322f01e06ffb12",
+      "source_key": "arxiv:cs.CV:2026-12-01:accepted-scan",
+      "topic": "sfm_conditioned_pointmap_reconstruction",
+      "status": "shortlist",
+      "reason": "Accepted NeurIPS 2026 (Pollefeys/Tang) with 103k-char HTML; injects patch-aligned SfM tokens into pointmap decoder + sparse-graph scaling with thorough ablations and failure limits.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_feebd69ca5a2e9e3",
+      "source_key": "npjdigitalmed:2026-12-01:browse",
+      "topic": "clinical_llm_safety_accuracy_divergence",
+      "status": "shortlist",
+      "reason": "npj Digital Medicine (27 Nov 2026) Open Access complete HTML; audits 34 LLMs x 6 deployment conditions showing agentic RAG raises accuracy yet worsens dangerous overconfidence.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_0890034bff65c24a",
+      "source_key": "npjdigitalmed:2026-12-01:browse",
+      "topic": "wearable_stethoscope_asthma_rct",
+      "status": "access_blocked",
+      "reason": "Early-access accepted manuscript on Nature Portfolio provides abstract-only HTML and reference PDF without inline HTML body.",
+      "retry_after": "2026-12-07"
+    },
+    {
+      "paper_id": "p_4fd18b38cd590adb",
+      "source_key": "npjdigitalmed:2026-12-01:browse",
+      "topic": "wearable_biophysics_sweat_rate",
+      "status": "access_blocked",
+      "reason": "Early-access accepted manuscript on Nature Portfolio provides abstract-only HTML and reference PDF without inline HTML body.",
+      "retry_after": "2026-12-07"
+    },
+    {
+      "paper_id": "p_76b22acbf2db640c",
+      "source_key": "rss:2026:vol22-issue-scan",
+      "topic": "visuotactile_contact_grounded_policy",
+      "status": "access_blocked",
+      "reason": "RSS XXII page hosts abstract-only HTML + PDF without full HTML or linked arXiv HTML.",
+      "retry_after": "2026-12-07"
+    },
+    {
+      "paper_id": "p_c58b703546ac0b2a",
+      "source_key": "rss:2026:vol22-issue-scan",
+      "topic": "closed_loop_multirobot_manipulation",
+      "status": "access_blocked",
+      "reason": "Deferred RSS XXII p036 re-checked: proceedings page provides abstract-only HTML + PDF with no HTML full text or arXiv HTML link.",
+      "retry_after": "2026-12-07"
+    },
+    {
+      "paper_id": "p_98349f197bb64118",
+      "source_key": "rss:2026:vol22-issue-scan",
+      "topic": "continual_vla_reinforcement_finetuning",
+      "status": "access_blocked",
+      "reason": "Deferred RSS XXII p086 re-checked: proceedings page provides abstract-only HTML + PDF with no HTML full text or arXiv HTML link.",
+      "retry_after": "2026-12-07"
+    },
+    {
+      "paper_id": "p_1ba9533651f997d8",
+      "source_key": "scirobotics:2026-11:vol11-issue120",
+      "topic": "vlm_semantic_abstraction_legged_navigation",
+      "status": "shortlist",
+      "reason": "Science Robotics Vol. 11 Issue 120 complete HTML + Materials & Methods (ROAM); substantive semantic-abstraction decoupling validated on 10.1 km Alpine hike + controlled ViNT/geometric comparisons + 27-scene VLM benchmark.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_f199cdf9bdaa7eb4",
+      "source_key": "nbe:2026-12-01:research-articles",
+      "topic": "nocturnal_respiration_antidepressant_biomarker",
+      "status": "shortlist",
+      "reason": "Nature Biomedical Engineering (2026-12-01) Open Access complete HTML + Methods; cross-modal respiration->EEG pretraining validated over 62,606 nights incl. contactless RF radar & external WSC cohort.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_09be8cfe5be96716",
+      "source_key": "nm:2026-12-01:research-articles",
+      "topic": "intracortical_bci_20yr_longevity",
+      "status": "access_blocked",
+      "reason": "Re-inspected deferred Nature Medicine 20-year BrainGate BCI paper; main HTML readable, but detailed Methods reside in Supplementary Methods PDF (not downloaded per no-PDF policy); superseded today by full-HTML NBE 10.1038/s41551-026-01830-4.",
+      "retry_after": "2026-12-07"
+    },
+    {
+      "paper_id": "p_1f4470281f559085",
+      "source_key": "natsensors:2026-12-01:research-articles",
+      "topic": "event_vision_devices",
+      "status": "reject",
+      "reason": "Full HTML inspected: novel TransMIS optoelectronic pixel physics, but prototype is 34x34 and system-level evaluation plays binarized frame-camera clips via SLM to a custom binary CNN without real-world embodied benchmarks.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_2d8b2b08c31d49c0",
+      "source_key": "nathumbehav:2026-12-01:research-articles",
+      "topic": "crowdsourced_carbon_pricing_interventions",
+      "status": "shortlist",
+      "reason": "Nature Human Behaviour (25 Nov 2026) Open Access complete HTML + inline Methods; 55 crowdsourced RCTs (N=19,558) rotating Serendipity to behavioral economics / meta-science.",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_2f6d36bcac80288b",
+      "source_key": "nature:2026-12-01:research-articles",
+      "topic": "microwave_carbon_plasma_cement_synthesis",
+      "status": "defer",
+      "reason": "Nature (25 Nov 2026) full HTML + inline Methods read (20s microwave plasma liquid-phase clinker); held in pool for future materials-science Serendipity rotation.",
+      "retry_after": "2026-12-03"
+    },
+    {
+      "paper_id": "p_dcbff9791aa10fde",
+      "source_key": "science:2026-12-01:vol394-issue6827",
+      "topic": "global_streamflow_warming_decline",
+      "status": "access_blocked",
+      "reason": "Science on-page HTML read in full, but detailed Materials & Methods live in linked Supplementary PDF (not downloaded per no-PDF policy).",
+      "retry_after": "2026-12-07"
+    },
+    {
+      "paper_id": "p_c6455599c5a78ade",
+      "source_key": "science:2026-12-01:vol394-issue6827",
+      "topic": "engineered_oocyte_chromosome_cohesion",
+      "status": "access_blocked",
+      "reason": "Science on-page HTML read in full, but detailed Materials & Methods live in linked Supplementary PDF (not downloaded per no-PDF policy).",
+      "retry_after": "2026-12-07"
+    },
+    {
+      "paper_id": "p_0ea4c60614e1ed47",
+      "source_key": "qbitai:2026-12-01:media-30d",
+      "topic": "game_ai_deterministic_control_shift",
+      "status": "shortlist",
+      "reason": "量子位 (2026-12-01) signed on-site application report read in full; covers deterministic-vs-probabilistic game AI shift with 5 independently verified arXiv works (ASIWorld, 3A-VLA, WorldCrafter, VerseCrafter, WorldClaw).",
+      "retry_after": null
+    },
+    {
+      "paper_id": "p_9ced859459b619f5",
+      "source_key": "qbitai:2026-12-01:media-30d",
+      "topic": "tencent_workbuddy_ai_product_competition",
+      "status": "defer",
+      "reason": "量子位 (2026-11-29) WorkBuddy strategy analysis read in full; held behind 514008.html which offers deeper technical/architectural substance.",
+      "retry_after": "2026-12-03"
+    },
+    {
+      "paper_id": "p_31c9d80d3dbf9801",
+      "source_key": "aiera:2026-12-01:media-30d",
+      "topic": "physical_book_scanning_vs_synthetic_data",
+      "status": "defer",
+      "reason": "新智元 (2026-11-30) analysis read in full with arXiv:2306.11644 and anthropic.com/news/claude-new-constitution verified (Justia court link 403 Cloudflare); rotated out today because 2026-11-30 already featured 新智元.",
+      "retry_after": "2026-12-03"
+    },
+    {
+      "paper_id": "p_455b20100388d497",
+      "source_key": "jiqizhixin:2026-12-01:media-30d",
+      "topic": "infix_v1_pretraining_report_summary",
+      "status": "reject",
+      "reason": "Same-day 机器之心 open article is a single technical-report summary of InfiX-V1 rather than an original interview, cross-team analysis, or application report under media_only mode.",
+      "retry_after": null
+    }
+  ]
+}

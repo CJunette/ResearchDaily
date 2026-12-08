@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-05",
+  "timezone": "Europe/London",
+  "producer": {
+    "agent": "codex",
+    "started_at": null,
+    "content_ready_at": null,
+    "notes": "用户于2026-12-04表示明天暂不生成早报；取消该日Codex临时全流程接管，不生成、不渲染、不发布、不补发。12月6日周日休息，12月7日恢复原排期。"
+  },
+  "content_artifacts": null,
+  "checks": null,
+  "render_artifacts": null,
+  "publisher": {
+    "agent": "codex",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "site_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/",
+    "notes": "暂停当天制作与Phase B发布；不补发。"
+  },
+  "status": "paused_by_user",
+  "paused_at": "2026-12-04T21:48:28.517616+00:00"
+}

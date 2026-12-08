@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research Daily · 2026-11-30</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700;900&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../styles.css"><style>.paper-section.ai-frontier{--accent:#126871}</style></head>
+<body><header class="masthead"><a class="brand" href="../"><span class="brand-mark">RD</span><span><strong>RESEARCH DAILY</strong><small>FULL-TEXT REVIEWED</small></span></a><div class="issue"><a class="archive-link" href="../">综合目录</a>&nbsp;&nbsp;·&nbsp;&nbsp;2026-11-30</div></header>
+<main><section class="hero archive-hero"><div class="hero-copy"><p class="eyebrow">PERMANENT DAILY EDITION</p><h1>2026-11-30<br><em>学术早报</em></h1><p class="dek">共 8 篇，建议阅读 58 分钟。此页面按日期永久保存，后续早报不会覆盖本期内容。</p><div class="hero-actions"><a class="primary" href="#core">开始阅读 <span>↓</span></a><a class="ghost archive-button" href="../">查看全部日期</a></div></div><aside class="reading-map"><div class="map-head"><span>ARCHIVED EDITION</span><strong>58<span>MIN</span></strong></div><p class="archive-count">8 篇全文核验论文<br>推荐记录已写入永久去重账本</p></aside></section>
+<section class="priority"><div class="priority-label"><span>IF YOU ONLY READ TWO</span><b>只读两篇</b></div><a href="#paper-p_96b5d035ddbeb709"><span>01</span><strong>这项工作研究仅重约一克多的昆虫尺度扑翼飞行机器人，如何摆脱外部动作捕捉相机，仅靠机身自带的微型传感器与芯片完成闭环悬停和轨迹跟踪。过去的克级扑翼飞行器因载重只有几百毫克且每秒扑翼 330 次带来剧烈机身震动，必须依赖房间里昂贵的外部光学动作捕捉系统实时算好姿态和位置；此前最小的自带感知与计算飞行器是重达 18 克的四旋翼。作者加长了电驱动人造肌肉（介电弹性体）扑翼模块以提升 46% 升力，设计出总重仅 244 毫克的三层防振电路板（集成惯性测量、激光测距、光流传感器与双核微控制器），并用避开高维矩阵求逆的三级低维解耦滤波算法在单核 25% 算力下实现 480 Hz 机载闭环控制。最终 1.29 克整机实现了完全机载感知与计算的稳定悬停和定点切换，并在动捕场地外配合人工摇杆航点指令完成了越障与向日葵降落；但高压动力供电仍需细导线连接。</strong><i>8 min ↗</i></a><a href="#paper-p_c6e9456e3c03366b"><span>02</span><strong>这项工作研究能否只用一台普通深度相机拍下人走路、起坐和闭眼站立的三维骨骼动作，就同时评估全身多个器官系统的健康指标。过去的步态分析主要依赖人工定义的步长、步频或起立耗时等少量指标，往往只盯住骨科或神经退行性疾病，对代谢、肝脏或心血管状态的分辨力很弱。作者在 3,328 名成年人完成 5 项标准动作（共 344 小时三维关节点轨迹）的数据上，用遮挡加噪自监督方法训练了时空步态基础模型，提取全身运动表征。嵌套交叉验证显示，该表征在扣除年龄、体重指数、内脏脂肪和身高后，仍在男性全部 18 个、女性 17 个身体系统（仅女性肾脏系统除外）中带来显著预测增益，显著改进的表型数量是传统步态特征的 3.4 至 4.4 倍；但目前仅为单一队列横断面关联且绑定特定深度相机骨骼格式，尚无外部队列验证。</strong><i>8 min ↗</i></a></section><section class="paper-section core" id="core"><header class="section-head"><div><span class="section-no">01</span><p>PRIMARY SIGNAL</p></div><h2>核心兴趣</h2><p>已收录 2 篇 / 目标 2–2 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_e99b492cc915aee6">
+          <div class="paper-index">01</div>
+          <div class="paper-main">
+            <div class="meta"><span>Proceedings of the 28th International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS &#x27;26) · 2026</span><span>8 MIN</span><span>ACM Digital Library 引用 0 · 2026-11-30</span></div>
+            <h3>Bespoke Visual Assistance: What and How do Blind and Low-Vision People Create with Agentic Programming?</h3>
+            <p class="authors">Ellie Seehorn、Gene S-H Kim、Aziz N. Zeidieh、Ather Jammoa、Kunyeul Lee、Aditi Shah、Jaylin Herskovitz、Anhong Guo、Venkatesh Potluri</p>
+            
+            <div class="plain"><small>说人话</small><p>这项工作研究盲人与低视力（BLV）用户如何用自然语言自动编写代码，为手机摄像头定制个人化的视觉辅助小工具。过去通用识图应用（如 SeeingAI、BeMyAI）在多步日常任务中需要频繁切换功能，且无法按个人标准判断妆容或信件分类；以往的无障碍端用户编程工具又局限于固定模板。作者搭建了开源研究工具 ProgramAT，把用户在手机上输入的自然语言需求自动转成结构化开发任务，交由代码智能体（GitHub Copilot）组装视觉模型与声音触觉反馈，让用户边测边改。5 名有技术背景的盲人与低视力共同设计者在为期两个月的两阶段研究中共做出了 37 个定制工具（累计迭代 68 次），但受试者均有较高技术素养且样本小，尚未验证普通非技术盲人用户能否独立使用。</p></div>
+            <p class="innovation-note"><strong>新意判断：有明确新意</strong> · 最接近的既有工作是 SeeingAI/BeMyAI 等通用视觉辅助工具及 Herskovitz 等人的模板化端用户无障碍定制系统；本文不再受限于预设模板，而是让视障用户通过自然语言驱动代码智能体按任务组合不同视觉模型与声触反馈并实机迭代，以两阶段两个月内 37 个真实自建工具与 68 次迭代记录验证了可行性与失效边界。</p>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>盲人与低视力用户在日常生活中需要识别网约车车牌、分拣信件、检查妆容或读取家电旋钮。现有通用视觉辅助应用按预设通用场景设计，面对连续多步或带有个人审美标准的任务容易偏离重点，且持续上传画面带来隐私顾虑；而既有端用户编程系统多采用受限的领域特定语言（预设指令模板），用户难以跨出预设类别去组合不同模型与反馈方式。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>作者开发了开源手机与云端联动平台 ProgramAT（iOS 客户端配合独立代码仓库与 Python 后端）。用户在手机端用自然语言描述想要的工具，系统先由大语言模型（Gemini-3-Flash-Preview）整理成结构化的需求单并在信息不足时追问，随后触发代码智能体（GitHub Copilot，一种自动读写仓库并提交代码拉取请求的编程助手）调用模块化组件：按任务选择目标检测模型（YOLO11 识别固定常见物体、YOLOWorld 按任意文字描述识别开放类别物体）、光学字符识别（Google Cloud Vision OCR）或多模态大模型，并输出统一的语音播报、高低音提示音（earcons，简短的非语音状态音效）与震动反馈；图像在处理后立即丢弃以保护隐私。研究分两阶段开展为期约两个月的纵向共同设计（第一阶段 2 人探索 4 周以打磨平台，第二阶段包含前两人在内的 5 名共同设计者使用 4 周），结合周度访谈、代码测试日记与人工加模型的代码规格核对。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>构建并开源了面向盲人与低视力用户的智能体编程实验平台 ProgramAT，打通手机端自然语言提需求、代码智能体按任务路由视觉模型、手机端临时测试（开发模式）与正式保存启用（生产合并）的闭环。</p></li><li><span>02</span><p>通过 5 名盲人与低视力共同设计者在两阶段两个月内的真实构建记录（共完成 37 个工具、归并为 31 类功能，累计 68 次修改迭代），揭示了需求从基础生活辅助向社交、娱乐与工作流原型扩展的轨迹，以及三种典型失败来源。</p></li><li><span>03</span><p>总结了无障碍智能体编程在多模态反馈规范、状态保持与跨用户工具复用（超过 20% 工具需求在不同参与者间自然重合）上的系统设计启示。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>既有通用视觉辅助应用和早期无障碍定制工具（如 Herskovitz 等人的模板化系统，以及需人工逐个改造网页无障碍插件的 A11yExtensions） → 要么固定了输入输出流程无法按个人标准组合逻辑，要么需要较高手工改造工作量 → 本文改用受仓库规范约束的代码智能体按自然语言需求直接生成独立的摄像头处理函数与声触反馈，并提供手机端开发模式即时验证 → 5 名参与者在两阶段研究中共自发构建 37 个工具，其中 32 个首版生成代码符合用户给定规格 → 代价是无状态丢弃画面的隐私设计导致需要跨帧记忆的任务（如走直线参照比对）失效，且多轮提速修改会诱发智能体擅自把高精度多模态模型替换成低精度检测器。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>作者主张智能体编程能让盲人与低视力用户定制长尾视觉辅助工具并充当需求探索试验场。实验直接证明：5 名具备较高技术背景的盲人与低视力共同设计者在两阶段两个月内完成了 37 个工具和 68 次迭代，人工与模型联合代码审查确认 37 个工具中有 32 个首版实现了用户描述的功能规格；同时完整记录了早期语音口述因转写误差与表述零散而 5 次全败（改用文本草稿后成功），以及代码仓库预设提示词冲突（如仓库全局指令默认限制钟面方位词，意外导致餐盘“几点钟方向”食物定位工具失效）等真实失效案例。尚未验证的推断包括：缺乏编程或版本控制经验的普通盲人群体能否顺利完成排错，以及脱离付费云端接口与研究团队维护后的长期可用性。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>全部 5 名参与者均为论文共同作者且具备计算机博士生、无障碍工程师或辅助技术讲师等高技术背景（技术熟练度自评 6 至 7 分/满分 7 分），结论不能外推至普通非技术视障人群；系统为保护隐私不保存历史帧，无法直接支持个人物品少样本教学或跨时刻画面比对；仅在手持手机上测试，未覆盖免手持智能眼镜场景；底层多模态模型仍存在盲文误读或触发安全策略拒答、门轴左右方向判断错误等不可靠风险。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>它把“端用户无障碍定制”从预设规则模板推进到了真实代码智能体工作流，不仅展示了视障用户真正想为自己造什么，还把智能体在多轮修改中偏离原需求（规格漂移）、预设提示词冲突和隐私无状态限制拆解得非常扎实。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>优先看第 3 节 ProgramAT 模块化模型路由与反馈接口、表 2 与表 3 归类后的 31 类自建工具清单（对应全部 37 个工具）、第 5.3 与 5.4 节关于迭代退化和三类失败来源的实证分析，以及第 6.4 节局限说明。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://dl.acm.org/doi/10.1145/3797867.3828973" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2607.21760" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>它把“端用户无障碍定制”从预设规则模板推进到了真实代码智能体工作流，不仅展示了视障用户真正想为自己造什么，还把智能体在多轮修改中偏离原需求（规格漂移）、预设提示词冲突和隐私无状态限制拆解得非常扎实。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_0e04aa9c0fe205f3">
+          <div class="paper-index">02</div>
+          <div class="paper-main">
+            <div class="meta"><span>Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT) · 2026</span><span>7 MIN</span><span>暂无可核验引用指标</span></div>
+            <h3>AppetiteCheck: Feasibility of Momentary Vagus Nerve Stimulation as an Implicit Intervention for Eating Behavior</h3>
+            <p class="authors">Tan Gemicioglu、Jas Brooks、Pedro Lopes、Tanzeem Choudhury</p>
+            
+            <div class="plain"><small>说人话</small><p>这项工作研究人在看视频分心吃零食时，能否用短暂、轻微的颈部迷走神经电刺激在不打断注意力的前提下减少进食量。过去的可穿戴饮食干预要么靠弹窗提醒消耗意志力，要么靠震动餐具提供感官提示；而此前唯一的非侵入式迷走神经进食实验是在开吃之前以极低电流刺激耳部，未能改变食量。作者改在进食进行过程中同步施加间歇式经皮颈部迷走神经刺激（tcVNS，贴在颈部皮肤表面的非侵入电刺激），并将电流调到“刚好能感觉到轻微麻刺感”的最低感知阈值。在 24 名健康成年人的单盲自身对照实验中，颈部刺激相比肩部假刺激使零食摄入量减少 9.6%、进食速度放慢 23.6%，且餐后饱腹感没有下降；但实验由研究人员手持电极在实验室内完成，尚未实现免手持日常穿戴验证。</p></div>
+            <p class="innovation-note"><strong>新意判断：有明确新意</strong> · 最接近的既有工作是开吃前极低电流耳部迷走神经刺激（Obst 等，未减少食量）以及依赖感官注意的智能震动勺 SSpoon 和视觉反馈餐盘 ViFeed；本文改在进食当下施加最低可感知强度的间歇式颈部迷走神经刺激，并用 24 人单盲肩部假刺激对照实测出进食速率降低 23.6%、摄入减少 9.6% 且饱腹感不降。</p>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>边看屏幕边吃东西等分心进食容易导致无意识过量摄入。现有智能餐具、耳戴提示或手机正念提醒依赖用户主动感知信号并调动自控力，在注意力被视频占据时效果受限；植入式迷走神经刺激或药物虽能直接调节肠脑饱腹通路，但有手术或副作用门槛；而非侵入式迷走神经刺激此前只在餐前低强度条件下测试过，未能在进食当下产生隐式（无需主动留意或刻意配合）的食量调节作用。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>研究采用经美国食品药品监督管理局（FDA）批准的手持电刺激器 Truvaga Plus（输出 25 Hz 节律的 5 kHz 双相正弦脉冲串），在 24 名禁食 3 小时的健康成年人（年龄 22 至 53 岁，同时按饮食冲动性量表评估冲动水平）中开展两次间隔不同日期的单盲、顺序平衡自身对照实验（每人分别完成真刺激与假刺激各 1 场，共 48 场）。受试者边用笔记本电脑自选视频观看 30 分钟，边进食同款高份量零食（薯片、葡萄干、巧克力豆或奥利奥）。在 30 分钟进食开始后的前 20 分钟内，按“刺激 2 分钟、暂停 2 分钟”循环最多 5 轮（累计约 9 至 10 分钟有效刺激），电流校准到每位受试者刚好察觉的最低皮肤感觉强度；真刺激贴于右侧颈部迷走神经走行区，对照假刺激以相同流程贴于肩部上方。全程用电子秤记录摄入比例与速率，用胸带心电（Polar H10）记录心率与心率变异性（HRV，相邻心跳间隔的波动程度，常用来反映自主神经活动），并采用线性混合效应模型分析差异。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>首次在进食过程中验证了最低感知阈值的间歇式经皮颈部迷走神经刺激作为隐式饮食干预的可行性，并用肩部同感官校准假刺激控制了单纯皮肤注意干扰。</p></li><li><span>02</span><p>在 24 人单盲自身对照实验中量化了行为与生理效应：真刺激使摄入量相对假刺激显著降低 9.6%、进食时长增加 2.79 分钟（+11.5%）、进食速率降低 23.6%、平均心率下降 5.16 次/分，同时餐后饱腹感、感知刺激强度和行为自主感与假刺激无显著差异，且效果在高低饮食冲动性人群间未见显著分化。</p></li><li><span>03</span><p>完成了 500 欧姆标准测试负载（模拟人体皮肤接触阻抗）下的功耗实测（刺激期平均 3.77 毫瓦，单次 10 分钟刺激仅耗电 0.628 毫瓦时），评估了未来颈戴式低功耗形态的续航边界。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>既有分心进食干预（如智能震动勺 SSpoon、视觉反馈餐盘 ViFeed，或开吃前 0.6 毫安耳部迷走神经刺激） → 要么依赖显式感官打断与认知自控，要么因刺激时机在开吃之前且剂量过低而未改变进食量 → 本文改为在 30 分钟进食过程开始后的前 20 分钟内同步施加 2 分钟开/2 分钟关的颈部迷走神经刺激，并把强度设在最低可感知水平 → 相比同强度肩部假刺激，食物摄入量下降 9.6%、进食速度减慢 23.6%，且受试者未感到饱腹感变差或失去自主控制 → 代价是实验需研究人员手持设备贴合颈部（部分受试者反映物理按压引起吞咽不适），且心率变异性指标未见显著组间差异，具体自主神经通路尚未直接证实。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>作者主张进食期低感知颈部迷走神经刺激可在不增加认知负担的情况下减缓进食并减少摄入。实验直接证明：在 24 名健康受试者的实验室零食任务中，真刺激相较肩部假刺激在摄入比例（p=0.016）、进食时长（p=0.029）、进食速率（p=0.017）和平均心率（p=0.005）上均有统计显著差异，主观感知强度（p=0.89）与餐后饱腹感提升幅度（p=0.443）无显著差异，饮食冲动性高低对进食速率与饱腹感也无显著交互影响。尚未验证的推断包括：反映副交感神经活动的心率变异性核心时频指标（lnRMSSD 与 lnHF）并未出现显著条件差异，因此“通过副交感/肠脑通路起效”仍是生理推论；此外尽管电刺激麻刺强度一致，颈部贴压位置提示与进食变慢体感仍使受试者事后更倾向判断颈部刺激影响了进食（p&lt;0.001），说明异位假刺激不能做到完全无察觉盲法。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>单次实验室单一零食场景，24 人共 48 场实验中有 21 场出现“吃光整盘”的天花板效应（盘中零食被全部吃完，可能掩盖了部分真实食量差异）；由实验人员手持刺激器贴压颈部或肩部，物理按压造成部分受试者吞咽不适，且 2 名肩部假刺激受试者出现疑似臂丛神经受激引起的手指麻刺感；样本均为非临床健康成年人且未采集体重指数（BMI），结论不能直接作为减重或临床代谢治疗证据；文中颈圈式穿戴设备仍停留在功耗测算与早期电路原型阶段。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>这篇 IMWUT 把人机交互里的“隐式行为干预”从视觉/触觉提示拓展到了低感知外周神经调控，实验对照（肩部同阈值假刺激）和功耗测算都很规范，同时对盲法局限和天花板效应交代得非常诚实。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>优先看表 1 对四类饮食干预的横向对比、第 4 节单盲自身对照与最低感知阈值校准流程、第 5.1 至 5.3 节进食率与生理统计结果，以及第 6.2 与 6.3 节可穿戴功耗测算和实验局限。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://doi.org/10.1145/3831630" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2609.09700" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>PRIMARY SIGNAL</span><p>这篇 IMWUT 把人机交互里的“隐式行为干预”从视觉/触觉提示拓展到了低感知外周神经调控，实验对照（肩部同阈值假刺激）和功耗测算都很规范，同时对盲法局限和天花板效应交代得非常诚实。</p></aside>
+        </article></section><section class="paper-section adjacent" id="adjacent"><header class="section-head"><div><span class="section-no">02</span><p>ADJACENT FIELD</p></div><h2>邻近领域</h2><p>已收录 2 篇 / 目标 2–2 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_bb180c138d084f0b">
+          <div class="paper-index">03</div>
+          <div class="paper-main">
+            <div class="meta"><span>Proceedings of Robotics: Science and Systems XXII (RSS 2026) · 2026</span><span>8 MIN</span><span>暂无可核验引用指标</span></div>
+            <h3>Distributed Pose Graph Optimization via Continuous Riemannian Dynamics</h3>
+            <p class="authors">Jaeho Shin、Maani Ghaffari、Yulun Tian</p>
+            
+            <div class="plain"><small>说人话</small><p>这项工作研究多台机器人在无线通信延迟和丢包环境下，如何分布式协同修正各自的移动轨迹与三维地图（分布式位姿图优化）。过去的分布式一阶算法（如 Distributed Jacobi、ASAPP）在邻居消息滞后时容易震荡甚至发散；现有加速方法 AMM-PGO 依赖同步通信与特定欧氏距离公式，而边同步方法 MESA 需要成对等待握手。作者提出 CORD，把每个待估计的机器人三维位姿（位置加朝向）看作带质量与阻尼的虚拟粒子，在旋转平移构成的几何流形曲面上按力学规律演化，并让机器人同时广播位姿与瞬时运动速度，使队友能在延迟期间沿曲面惯性外推邻居当前位置。在 7 个三维定位建图基准及最多 10 步随机延迟加 10% 丢包仿真中，CORD 的收敛速度与最终精度全面优于 Distributed Jacobi，并在更贴合真实三维旋转角度的测地距离下超过 MESA；但严格收敛性证明目前仅覆盖同步且恒定质量的简化条件。</p></div>
+            <p class="innovation-note"><strong>新意判断：有明确新意</strong> · 最接近的既有工作是分布式一阶法（ASAPP/Distributed Jacobi，遇延迟易慢或发散）、同步弦距离加速法 AMM-PGO 与边同步 MESA；本文把三维旋转平移位姿建模为带阻尼的李群力学粒子，直接复用动量速度做异步延迟下的曲面外推，在测地距离与延迟丢包条件下显著优于既有方法（7 步延迟下相对最优解残差差距缩小逾 5 倍）。</p>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>多机器人协同同步定位与建图（SLAM）需要在没有中心服务器的情况下，根据机器人内部里程计和跨机器人相对观测共同求解大规模三维位姿图优化（Pose Graph Optimization，简称 PGO，即寻找最符合所有相对测量约束的一组三维位置与姿态）。真实无线网络存在通信延迟与丢包：传统一阶梯度方法一旦用到过期的邻居位姿就会产生梯度失配，被迫大幅缩小步长；而现有二阶或加速分布式求解器要么绑定弦距离（把旋转矩阵直接当普通数字矩阵算欧氏直线差）与同步轮次，要么无法高效支持天然的流形测地距离（旋转矩阵群上的真实最短转角距离）。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>作者把所有位姿节点在特殊欧氏李群（SE(3)，描述三维刚体旋转与平移的光滑矩阵群）上的联合优化，建模为势能等于位姿图误差、带动能与线性阻尼的拉格朗日力学系统，推导出阻尼 Euler–Poincaré 连续动力学方程，并用半隐式几何欧拉积分器按时间步离散化（先更新六维刚体速度，再通过指数映射把速度折回合法的旋转平移矩阵，避免数值偏离旋转约束）。在多机器人实现中，作者利用反映各机器人本地误差曲面弯曲程度的近似海森矩阵来构造分块对角的质量矩阵与时变阻尼矩阵，使动力学天然按机器人并行解耦；每次通信除发送位姿外还附带六维速度向量，接收方直接沿曲面外推邻居在通信延迟期间的当前位姿。实验以集中式求解器 GTSAM/SE-Sync 的全局最优解为参考真值，在 7 个标准三维 SLAM 数据集（5 机器人划分）及 4 机器人三维网格蒙特卡洛延迟丢包仿真上对比了分布式基线 AMM-PGO、MESA 和 Distributed Jacobi。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>将李群上的位姿图优化统一改写为阻尼 Euler–Poincaré 连续动力学系统（CORD），证明其在过阻尼极限（阻尼极大、惯性可忽略的极限状态）下可自然退化为黎曼梯度下降或高斯-牛顿法，同时兼容弦距离与测地距离两种误差目标。</p></li><li><span>02</span><p>设计了基于本地曲率预条件分块质量矩阵的并行多机器人算法，并直接利用粒子动量中的六维速度做异步延迟与丢包下的邻居位姿测地外推。</p></li><li><span>03</span><p>建立了同步恒定质量条件下的离散总能量单调耗散与步长上界定理，并在 7 个三维 SLAM 基准及延迟/丢包仿真中验证了相比 Distributed Jacobi 和 MESA 的收敛速度与残差优势。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>既有分布式位姿图优化器（异步一阶法 Distributed Jacobi/ASAPP、同步弦距离加速法 AMM-PGO、基于交替方向乘子法的边同步算法 MESA） → 一阶法遇通信延迟易震荡发散，AMM-PGO 不适用于异步延迟与测地距离，MESA 受限于成对同步等待开销 → 本文引入带惯性与本地曲率阻尼的李群粒子动力学，并传输瞬时速度做延迟位姿测地外推 → 在同步弦距离下逼近 AMM-PGO（在标准三维 SLAM 测试集 Rim 上达到同等精度仅需 80 轮，而 Distributed Jacobi 需 924 轮），在同步与边通信测地距离下于 7 个数据集中的 6 个超越 MESA，在 7 步通信延迟消融中将距全局最优解的相对残差差距从无外推时的 1.61×10^-2 压低至 0.28×10^-2 → 代价是每包通信量从 3.2 KB 增至 5.9 KB，且随延迟增大仍需手动调小离散时间步长。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>作者主张连续黎曼动力学加粒子速度外推能同时兼顾快速局部曲率收敛与异步通信鲁棒性。实验直接证明：以集中式求解器最优值为参考，在 7 个公开三维 SLAM 数据集和 20 次随机种子蒙特卡洛仿真中，CORD 在同步弦距离、同步测地距离、固定 5 步延迟以及 1 至 10 步随机延迟加 10% 丢包条件下均稳定收敛且优于异步基线；消融实验直接证实去掉邻居速度外推会导致 7 步延迟下的相对最优性残差差距扩大逾 5 倍甚至发散。尚未验证的推断包括：理论收敛定理仅证明了同步通信与常数质量矩阵情形（状态相关质量矩阵仅靠极小值附近小于 0.1% 的相对变化率做经验近似），且所有多机器人网络延迟均在单机 CPU 仿真中注入，尚未在真实多机无线硬件平台上实测。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>作为只能收敛到局部极小值的求解器，无法自动验证所得结果是否为全局最优（恶劣初值下仍可能陷入局部次优解，需额外搭配外部全局认证方法）；收敛证明尚未覆盖异步延迟与动态质量矩阵；当通信延迟从 3 步增至 10 步时，最大稳定时间步长仍需从 0.12 手动缩减至 0.05；每轮需额外发送六维速度向量导致单包数据量接近翻倍。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>这篇 RSS 论文用非常干净的几何力学视角打通了“动量加速优化”和“通信延迟运动学外推”两件事——动量里的速度刚好就是预测滞后邻居位姿所需的切向量，数学结构与工程直觉高度统一。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>优先看第 IV 节阻尼 Euler–Poincaré 方程与算法 2 的延迟外推设计、第 V 节定理 1 的步长条件、第 VI 节表 I 至表 IV 的同步/异步与外推消融实验，以及第 VII 节对局部最优与步长受限的讨论。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://www.roboticsproceedings.org/rss22/p032.html" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2605.11210" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>ADJACENT FIELD</span><p>这篇 RSS 论文用非常干净的几何力学视角打通了“动量加速优化”和“通信延迟运动学外推”两件事——动量里的速度刚好就是预测滞后邻居位姿所需的切向量，数学结构与工程直觉高度统一。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_f70e0feff20c3968">
+          <div class="paper-index">04</div>
+          <div class="paper-main">
+            <div class="meta"><span>NeurIPS 2026 · 2026</span><span>7 MIN</span><span>暂无可核验引用指标</span></div>
+            <h3>Conformal Cache: Reliable Proxy-Discrepancy Caching for Fast Generative Inference</h3>
+            <p class="authors">Wenxiao Wu、Yukang Feng、Yachen Gao、Chengming Xu、Moran Li、Jingyu Li、Ming Xie、Xiaobin Hu、Xinwei Sun、Jing-Hao Xue、Nong Sang、Yanwei Fu</p>
+            
+            <div class="plain"><small>说人话</small><p>这项工作研究如何在不重新训练的前提下，安全地跳过图像和视频生成模型（扩散与流匹配模型）中的冗余计算步骤以加快生成速度。现有动态缓存加速方法（如 TeaCache、DiCache）靠轻量代理指标估算相邻去噪步的特征变化量，一旦低估真实变化就会错误复用过期缓存，导致画面结构崩坏或视频闪烁。作者提出 Conformal Cache，先在 100 条校准提示词上统计代理估算值相对真实特征变化的低估误差上分位数（保形预测校准，一种无需分布假设即可给出统计误差上界的方法），用该上界补足安全余量，再在每次真实重算时根据是否超限在线微调风险阈值。在 FLUX.1-dev 图像生成和 Wan2.1 视频生成测试中，该方法在约 2 至 3 倍同等加速比下显著减少了画质伪影并提升了人类偏好与运动指标，但跨模型或跨采样器时仍需重新校准。</p></div>
+            <p class="innovation-note"><strong>新意判断：有明确新意</strong> · 最接近的既有工作是 TeaCache 与 DiCache 等点估计代理缓存方法；本文针对代理低估引发的不安全复用，引入单侧分裂保形分位数补偿并利用每次真实重算节点做在线自适应风险调节，在 FLUX.1-dev 与 Wan2.1 同等 2-3 倍加速下显著降低失真（图像保真度 PSNR 从 20.11 升至 24.03，Wan2.1-14B 视频运动基准 VMBench 提升 2.32）。</p>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>大规模扩散与流生成模型（如 FLUX.1-dev 与 Wan2.1-14B）生成单张高清图或一段视频需要数十次完整骨干网络前向计算。免训练特征缓存通过判断当前步与上一步特征差异是否足够小来决定能否直接复用旧缓存，但轻量代理指标与真实全网输出差异之间存在系统性偏差：高估差异只会多算一次，而低估差异则会跳过本该重算的关键步，造成不可逆的几何畸变或时序跳变。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>作者把缓存刷新判定建模为单侧风险控制问题。离线阶段使用 100 条提示词同时记录真实输出变化量与轻量代理变化量，按时间步计算有符号低估残差的分裂保形上分位数（split conformal quantile，给定允许出错的风险上限 α 后，保证新样本低估幅度大概率不超过该补偿值），推理时将代理指标加上该时间步补偿量再与容忍阈值比较。为克服固定低风险上限带来的过度保守（频繁刷新拖慢速度），作者进一步利用每次触发真实重算的节点（直接比对相邻两次真实重算的骨干网络输出，即可零额外开销读出刚跳过的这段区间的真实累积误差），采用在线自适应保形推断动态更新风险上限 α：若真实区间误差未超标，则将 α 调大 0.01 以更大胆跳步；一旦超标则立刻将 α 调小 0.19 收紧余量。主实验在 8 张 H100 上基于 FLUX.1-dev（人类偏好评分基准 HPSv3 的 12,000 条提示词）和 Wan2.1-1.3B/14B（视频运动质量基准 VMBench）对比了 TeaCache、DiCache 与均匀缓存。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>揭示了生成模型代理缓存中“低估致崩坏、高估仅减速”的非对称误差机制，首次将分裂保形预测引入免训练扩散/流模型缓存刷新判定。</p></li><li><span>02</span><p>设计了利用真实重算节点零额外开销反馈的区间级在线自适应保形推断机制，在守住误差底线的同时消除固定分位数校准的速度损失。</p></li><li><span>03</span><p>在 FLUX.1-dev 与 Wan2.1（1.3B 和 14B）上验证了即插即用增益：同等约 2 至 3.4 倍加速下全面优于原版 TeaCache 与 DiCache，且仅需 25 至 100 条校准样本即可跨分辨率与分布外提示词迁移。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>既有动态代理缓存方法（TeaCache、DiCache） → 直接把点估计代理误差当作真实特征变化，遇到低估峰值即复用陈旧特征引发结构与运动崩坏 → 本文叠加离线单侧保形分位数安全余量与刷新点在线自适应风险上限调节 → 在 FLUX.1-dev 约 3 倍加速下将 TeaCache 的 HPSv3 人类偏好均分从 8.38 提升至 9.54，在 Wan2.1-14B 约 2.05 倍加速下将视频运动基准 VMBench 得分从 64.97 提升至 67.29，同时在线自适应将固定保守校准损失的加速比从 1.72 倍恢复至 2.07 倍 → 代价是每个模型需提前一次性跑约 100 条无缓存校准轨迹（作者另测 Wan2.1-1.3B 在 8 张 H200 上校准约耗时 20 分钟），且当底层代理本身相关性极差时补偿余量过大仍会拖累加速上限。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>作者主张保形误差上界与区间在线自适应能在保持加速比的同时抑制不安全缓存跳过。实验直接证明：在 12,000 条图像提示词与多尺度视频基准上，叠加 Conformal Cache 后在相近延迟下稳定提高了人类偏好分 HPSv3、图像保真指标峰值信噪比 PSNR（从 20.11 升至 24.03）、结构相似性 SSIM（从 0.7680 升至 0.8462）与视频基准 VMBench；消融实验证实 25 条校准样本已见明显增益，在 Wan2.1-1.3B 上用分布外 VBench 提示词校准也能取得几乎相同的 VMBench 得分（61.18 对分布内校准的 61.20），多分辨率零重校准迁移有效，且在线统计显示 93.70% 的缓存跳过区间满足误差阈值（逼近 95% 预设目标水平）。尚未验证的推断包括：理论覆盖保证仅针对单时间步边际分布，离线无缓存校准轨迹与在线带缓存轨迹之间仍存在轻微分布偏移，不能提供整条生成轨迹零伪影的严格数学下界。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>高度依赖底层代理指标本身的排序质量，若代理噪声过大则会迫使算法频繁刷新；统计可交换性假设限制了跨基座模型、跨采样器或不同去噪步数配置之间的直接复用（更换模型或调度器仍需重新跑校准集）；理论保证为单步边际风险控制而非全轨迹联合界。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>免训练缓存加速最头疼的就是“平时很快、偶尔一张图彻底崩掉”，这篇 NeurIPS 2026 论文没有再去凑新的启发式特征公式，而是用保形风险控制加真实重算节点的免费误差反馈把最坏低估兜住，思路干净且通用。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>优先看第 3.1 节非对称代理误差分析、第 3.2 与 3.3 节分裂保形校准与区间在线 α 更新公式、第 4 节表 1 至表 5 的图像/视频主实验与分布外校准消融，以及附录 A 的局限讨论。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2611.37574" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://arxiv.org/html/2611.37574" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>ADJACENT FIELD</span><p>免训练缓存加速最头疼的就是“平时很快、偶尔一张图彻底崩掉”，这篇 NeurIPS 2026 论文没有再去凑新的启发式特征公式，而是用保形风险控制加真实重算节点的免费误差反馈把最坏低估兜住，思路干净且通用。</p></aside>
+        </article></section><section class="paper-section landmark" id="heavyweight"><header class="section-head"><div><span class="section-no">03</span><p>LANDMARK READ</p></div><h2>重量级内容</h2><p>已收录 2 篇 / 目标 2–2 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_96b5d035ddbeb709">
+          <div class="paper-index">05</div>
+          <div class="paper-main">
+            <div class="meta"><span>Science Robotics · 2026</span><span>8 MIN</span><span>暂无可核验引用指标</span></div>
+            <h3>Controlled flight of an insect-scale flapping-wing robot via integrated onboard sensing and computation</h3>
+            <p class="authors">Yi-Hsuan Hsiao、Quang Phuc Kieu、Zhongtao Guan、Suhan Kim、Jiaze Cai、Owen Matteson、Jonathan P. How、E. Farrell Helbling、YuFeng Chen</p>
+            
+            <div class="plain"><small>说人话</small><p>这项工作研究仅重约一克多的昆虫尺度扑翼飞行机器人，如何摆脱外部动作捕捉相机，仅靠机身自带的微型传感器与芯片完成闭环悬停和轨迹跟踪。过去的克级扑翼飞行器因载重只有几百毫克且每秒扑翼 330 次带来剧烈机身震动，必须依赖房间里昂贵的外部光学动作捕捉系统实时算好姿态和位置；此前最小的自带感知与计算飞行器是重达 18 克的四旋翼。作者加长了电驱动人造肌肉（介电弹性体）扑翼模块以提升 46% 升力，设计出总重仅 244 毫克的三层防振电路板（集成惯性测量、激光测距、光流传感器与双核微控制器），并用避开高维矩阵求逆的三级低维解耦滤波算法在单核 25% 算力下实现 480 Hz 机载闭环控制。最终 1.29 克整机实现了完全机载感知与计算的稳定悬停和定点切换，并在动捕场地外配合人工摇杆航点指令完成了越障与向日葵降落；但高压动力供电仍需细导线连接。</p></div>
+            <p class="innovation-note"><strong>新意判断：有明确新意</strong> · 最接近的既有工作是依赖外部光学动捕相机的克级扑翼机以及重 18 克的最小自主四旋翼；本文通过高升力扑翼放大、244 毫克隔振航电与仅占单核 25% 算力的 480 Hz 三级低维解耦滤波，首次在 1.29 克扑翼机器人上跑通完全机载感知与机载计算闭环飞行及脱离动捕室的人工航点越障降落。</p>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>5 克以下的昆虫尺度扑翼微型飞行器（IMAV）在狭窄空间探测与人机共存环境中具有极高安全性，但十余年来始终困在装有外部动作捕捉相机的实验室小体积内。核心矛盾在于：扑翼机可用有效载荷极小（百毫克级），同时高频扑翼振动（330 Hz）会淹没机载惯性传感器信号，且微瓦/毫瓦级微型单片机难以在每秒数百次的控制频率下运行传统扩展卡尔曼滤波（EKF，需反复线性化并求高维矩阵逆的状态估计算法）。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>研究团队从执行器、航电硬件与估计算法三端协同设计：第一，将四个介电弹性体人造肌肉扑翼单元加长并调整传动比，使裸机重 1.05 克、最大升重比达 1.9；第二，利用 0.4 毫米玻璃纤维基板（兼顾隔振与散热）分三层组装含基板与连线总重仅 244 毫克、总功耗 120 毫瓦的航电包（其中核心器件包括顶层 14 毫克惯性测量单元 IMU、底层 13 毫克飞行时间激光测距 ToF 与 90 毫克微型光流相机、中层 7 毫克双核 Cortex-M4F 微控制器），整机总重 1.29 克；第三，设计三级低维级联解耦状态估计器——先用非线性互补滤波从 480 Hz 惯性数据估计姿态角，再用两个独立的二阶小矩阵卡尔曼滤波器分别融合激光测距算高度、融合光流算水平速度，在微控制器单核上以 480 Hz 运行且仅占 25% 算力。团队在动作捕捉真值下定量对比了机载感知加地面计算、完全机载感知加机载计算，以及离开动捕场地的摇杆高层航点指令越障与向日葵降落实验。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>实现了首个兼具机载全状态感知与机载实时闭环计算的昆虫尺度扑翼飞行机器人（整机重 1.29 克，比此前最小自主感知计算四旋翼轻一个数量级以上）。</p></li><li><span>02</span><p>研制出总重 244 毫克、功耗 120 毫瓦（仅占执行器悬停功耗 2.07 瓦的 6%）的三层玻纤隔振微型航电系统，并提出仅占用单核 25% 算力的 480 Hz 三级低维解耦滤波与控制流水线。</p></li><li><span>03</span><p>完成了多层次飞行实测：完全机载感知与机载计算下 10 秒悬停横向均方根误差为 2.17 厘米、高度误差 0.32 厘米（三维综合误差 2.19 厘米），30 厘米定点切换横向误差 2.21 厘米（三维综合误差 2.28 厘米）；并在无外部动捕条件下配合人工高层指令完成 30 秒越障与花朵表面 1 厘米停机降落。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>既有克级扑翼机器人（完全依赖外部 Vicon 动捕相机定位）与最小自主四旋翼（18 克级） → 克级扑翼机受限于载重、330 Hz 机身强振动和微处理器算力而无法上机闭环 → 本文通过提升单模块扑翼升力 46%、定制 244 毫克三层玻纤隔振航电板及三级低维解耦滤波控制 → 将全机载感知与计算飞行器的总质量压至 1.29 克，实现约 2.2 厘米三维误差的机载悬停与定点机动，并首次脱离动捕室完成人工航点引导下的避障落花 → 代价是仍需拖带高压供电细线（导线拉扯力最高占机身重量 34%、干扰力矩达控制力矩 90%），且无闭环偏航角控制、光流漂移随飞行高度增加。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>作者主张硬件隔振布局与轻量级联滤波足以在 1.29 克扑翼机上替代外部动捕完成稳定闭环飞行。实验直接证明：与 Vicon 动捕真值比对，机载感知加地面控制在 10 次悬停与 9 次轨迹（8 字、圆形、40 厘米切换）中稳定完成（悬停误差 3.46±0.89 厘米，对比完全依赖外部动捕闭环的基线 2.02±0.34 厘米）；完全机载感知加机载芯片计算成功完成 10 秒悬停（三维综合误差 2.19 厘米）与 7 秒 30 厘米阶跃机动（三维综合误差 2.28 厘米），并在动捕区外完成 3 次越障落花飞行。尚未验证的推断包括：完全机载计算模式下的定量悬停与阶跃各仅报告了 1 次完整真值轨迹记录，多次重复统计均在“机载感知+地面计算”模式下测得；离场越障降落仍由人工操纵摇杆给定高层位置目标而非机载视觉自主路径规划；要实现完全无线自带电池飞行，作者估算还需额外增加 1 至 1.5 克高压升压与电池载荷。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>尚未实现能源自主，仍通过细导线外部供给高压驱动电力（导线扰动本身占控制力矩近九成）；完全机载计算（传感器与控制全在机上）的定量真值轨迹样本量极小（悬停与定点切换各仅 1 次代表性记录，多次统计在机载感知加地面计算条件下完成）；缺少偏航角闭环控制，陀螺仪量程限制在 ±1000 度/秒以内，飞行速度低于 82 厘米/秒，且下视光流与激光测距在大倾角机动或无花纹纯色光滑地面上会明显退化。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>把姿态、高度、水平速度全塞进 244 毫克航电并在 330 Hz 剧烈扑翼震动下跑通 480 Hz 机载闭环，是微型机器人机载感知与边缘计算协同设计里程碑式的硬核工程与算法杰作。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>优先看 Results 中航电选型与三层隔振电路板设计（图 1 至图 3）、三级级联状态估计器结构、完全机载感知与计算飞行数据（图 6 与图 7A 统计对比），以及 Discussion 对无线供电增重 1 至 1.5 克的坦诚测算。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://www.science.org/doi/10.1126/scirobotics.aeg6618" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.science.org/doi/10.1126/scirobotics.aeg6618" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>LANDMARK READ</span><p>把姿态、高度、水平速度全塞进 244 毫克航电并在 330 Hz 剧烈扑翼震动下跑通 480 Hz 机载闭环，是微型机器人机载感知与边缘计算协同设计里程碑式的硬核工程与算法杰作。</p></aside>
+        </article>
+        <article class="paper" id="paper-p_c6e9456e3c03366b">
+          <div class="paper-index">06</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature Medicine · 2026</span><span>8 MIN</span><span>暂无可核验引用指标</span></div>
+            <h3>A gait foundation model for prediction of multisystem health phenotypes from 3D skeletal motion</h3>
+            <p class="authors">Adam Gabet、Sarah Kohn、Guy Lutsker、Shira Gelman、Anastasia Godneva、Gil Sasson、Arad Zulti、David Krongauz、Rotem Shaulitch、Assaf Rotem、Ohad Doron、Yuval Brodsky、Adina Weinberger、Eran Segal</p>
+            
+            <div class="plain"><small>说人话</small><p>这项工作研究能否只用一台普通深度相机拍下人走路、起坐和闭眼站立的三维骨骼动作，就同时评估全身多个器官系统的健康指标。过去的步态分析主要依赖人工定义的步长、步频或起立耗时等少量指标，往往只盯住骨科或神经退行性疾病，对代谢、肝脏或心血管状态的分辨力很弱。作者在 3,328 名成年人完成 5 项标准动作（共 344 小时三维关节点轨迹）的数据上，用遮挡加噪自监督方法训练了时空步态基础模型，提取全身运动表征。嵌套交叉验证显示，该表征在扣除年龄、体重指数、内脏脂肪和身高后，仍在男性全部 18 个、女性 17 个身体系统（仅女性肾脏系统除外）中带来显著预测增益，显著改进的表型数量是传统步态特征的 3.4 至 4.4 倍；但目前仅为单一队列横断面关联且绑定特定深度相机骨骼格式，尚无外部队列验证。</p></div>
+            <p class="innovation-note"><strong>新意判断：有明确新意</strong> · 最接近的既有工作是基于步速、步幅、摇摆面积等百余项手工运动学特征的临床步态评估；本文在 3,328 人多动作三维骨骼轨迹上训练自监督时空基础模型，在严格扣除年龄、BMI、内脏脂肪与身高后，显著改善的表型数量达到手工步态指标的 3.4 至 4.4 倍并覆盖男性全部 18 个、女性 17 个身体系统。</p>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>人体日常行走与平衡动作需要神经、肌肉骨骼、心肺和代谢系统协同配合，理应反映全身健康状态。然而传统临床与可穿戴运动评估只提取步速、步幅变异性或闭眼摇摆面积等百余个人工设计特征，丢失了跨关节的细微时序协调信息，导致一旦控制住年龄和肥胖程度等基础人口学变量，传统步态指标对大多数非运动系统健康表型的增量预测价值就十分有限。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>研究基于以色列人类表型计划（Human Phenotype Project）3,328 名 20 至 79 岁成年人的深度表型队列。每位受试者在单台商用深度相机（Azure Kinect，每秒 30 帧）前完成 5 项标准化动作：定速 3 公里/小时跑步机行走（3 分钟）、自选速度行走（1 分钟）、原地踏步（1 分钟）、30 秒坐姿起立和 30 秒闭眼站立平衡（Romberg 测试），提取 26 个三维关节点坐标与置信度。作者构建了同时建模单帧关节空间关系与跨帧时间演化的双流时空 Transformer 编码器，通过遮挡 4 至 6 个身体分区连续帧并叠加高斯噪声的自监督重建任务（同时约束位置误差与速度误差）预训练模型；随后冻结编码器，按头、躯干、双臂、双腿四大解剖分区聚合时间均值与 99 分位数形成每任务 1,024 维特征，再接正则化线性模型或梯度提升树预测下游指标。实验在男女合计 3,210 项按性别分层测试的临床检验、影像与生理表型（覆盖 18 个身体系统）以及 127 种疾病和 60 类用药上，与 139 项去重人工步态特征和年龄/BMI/内脏脂肪/身高基线进行重复嵌套五折交叉验证对比。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>在 3,328 人、344 小时标准化多任务三维骨骼运动与深度临床表型配对队列上训练并开源了时空步态基础模型 GaitPredict。</p></li><li><span>02</span><p>严格量化了扣除年龄、BMI、内脏脂肪面积与身高之后的净增量价值（以加入运动特征前后的相关系数提升量 Δr 衡量）：在男性 823 项、女性 723 项表型上取得统计显著提升（传统 139 项工程步态指标仅分别为 188 项和 213 项），覆盖男性 18/18、女性 17/18 个身体系统；同样在扣除年龄与 BMI 基线后，步态模型对肝脏弹性预测的相关系数净增量（男性 Δr=+0.07）与常规血清肝功能七项化验带来的净增量（Δr=+0.06）相当。</p></li><li><span>03</span><p>通过解剖分区遮挡、采样时长与非连续片段消融证明：下肢动力学主导代谢与衰弱预测、躯干编码睡眠与生活方式表型，且总时长相等的间歇短片段（如 6 段 5 秒）可达到与连续 30 秒录制同等的表征效果。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>既有临床与数字健康步态评估（139 项步频/步长/摇摆面积等手工运动学指标 + 人口学基线） → 手工汇总统计量抹平了多关节动态耦合，扣除年龄与体型后仅能在约 200 项表型上提供微弱增益 → 本文改用自监督遮挡去噪时空 Transformer 直接从 5 项动作的 26 关节三维轨迹学习解剖分区聚合表征 → 预测年龄相关系数从手工指标的约 0.46 跃升至 0.69，内脏脂肪相关系数从 0.42–0.49 升至 0.82，且在扣除年龄/BMI/内脏脂肪/身高后显著改善的表型数扩大至 3.4 到 4.4 倍 → 代价是模型强依赖 Azure Kinect 特定的 26 关节拓扑与噪声分布，目前缺少独立外部医院队列验证，且绝大多数单项临床表型的绝对增量相关系数仍属于人群筛查级弱到中等信号而非个体确诊工具。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>作者主张单深度相机捕获的全身三维动作可作为反映多器官系统健康状态的综合数字生命体征。实验直接证明：在 75 次重复嵌套交叉验证（按性别分层并做多重假设检验校正）中，模型表征对性别、年龄、BMI、内脏脂肪以及跨 18 个系统的数百项生化和器官指标稳定优于 139 项手工步态基线与单帧静态姿势关键点基线，且掩码加噪策略、解剖分区特征聚合方式（池化策略）和片段长度消融均完整一致。尚未验证的推断包括：全部结果均为同一时点的横断面关联而非未来发病风险的前瞻性预测；未在帕金森或脑卒中等重度运动障碍患者及非以色列人群中做外部泛化验证；将短片段等效性外推到居家无监督摄像头监测仍属未来设想。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>完全没有独立外部数据集验证（作者明确指出受限于 Azure Kinect 骨骼追踪 SDK 特有的关节点定义，无法直接零样本迁移到普通手机单目视频或其他传感器数据集）；队列以健康入组的欧洲裔犹太成年人为主，排除了严重活动性疾病患者；横断面研究设计无法证明运动模式改变先于器官病变发生；原始人体表型数据需经机构伦理审批申请访问。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>它用极其扎实的 3,210 项临床终点和严格的“扣除年龄/BMI/内脏脂肪后净增量”基准回答了泛在感知与健康 AI 最核心的一个问题：无接触骨骼运动到底比尺子和体重秤多装了多少全身健康信息。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>优先看图 1 与 Methods 中的五项动作协议与遮挡去噪预训练目标、图 3 与图 4 扣除年龄/BMI/内脏脂肪后的 18 系统增量对比（含肝脏弹性与血清化验对比）、扩展数据表 2 与表 3 的掩码和特征聚合消融，以及 Discussion 的跨传感器局限。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://www.nature.com/articles/s41591-026-04724-9" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s41591-026-04724-9" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>LANDMARK READ</span><p>它用极其扎实的 3,210 项临床终点和严格的“扣除年龄/BMI/内脏脂肪后净增量”基准回答了泛在感知与健康 AI 最核心的一个问题：无接触骨骼运动到底比尺子和体重秤多装了多少全身健康信息。</p></aside>
+        </article></section><section class="paper-section random" id="serendipity"><header class="section-head"><div><span class="section-no">04</span><p>SERENDIPITY</p></div><h2>其他领域</h2><p>已收录 1 篇 / 目标 1–1 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_c8e1ba1e736abf7b">
+          <div class="paper-index">07</div>
+          <div class="paper-main">
+            <div class="meta"><span>Nature · 2026</span><span>7 MIN</span><span>暂无可核验引用指标</span></div>
+            <h3>Middle–Late Pleistocene Denisovans and unresolved Homo in southern China</h3>
+            <p class="authors">Song Xing、Huiyun Rao、Guangmao Xie、Fan Bai、Junyi Ge、E. Andrew Bennett、Zhongyou Wu、Qingfeng Shao、Xianglei Li、Bence Viola、Qiyahui Sun、Kai Zhou、Zitao Li、Qigao Jiangzuo、Yuhao Zhao、Feng Liu、Yingjie Liu、Xiaotian Feng、Qiang Lin、Qiaomei Fu</p>
+            
+            <div class="plain"><small>说人话</small><p>这项工作研究距今约 10 万至 4 万年前的中国南方亚热带洞穴里究竟生活着哪些古人类支系。过去华南湿热环境几乎毁掉了距今数万年古人类化石中的古 DNA，单靠零散牙齿的外观测量又很难分清它们属于丹尼索瓦人、晚期直立人还是早期现代人。作者对广西鹿寨龙川洞（约 10.45 万至 4.26 万年前）和隆安穿山洞（早于 10.08 万年前）新出土的 4 颗古人类牙齿，联合开展了高分辨率三维釉质-牙本质交界面几何形态测量与牙釉质古蛋白质组质谱测序。结果直接证实龙川洞个体属于丹尼索瓦人支系，而时代相近的穿山洞个体却保留了此前仅见于东亚中更新世直立人和更古老祖先的独特氨基酸位点，揭示出晚更新世华南曾有两种截然不同的古老型人类共存；但牙釉质蛋白实测序列覆盖度仅约 15%，精细演化树位置仍待更完整分子证据确认。</p></div>
+            <p class="innovation-note"><strong>新意判断：有明确新意</strong> · 最接近的既有工作是老挝眼镜蛇洞形态学研究及北方夏河/哈尔滨古蛋白鉴定；本文通过三维釉质-牙本质交界面形态加三软件交叉验证的牙釉质古蛋白质谱，首次在华南亚热带腹地同时确证晚更新世丹尼索瓦人（龙川洞）与携带直立人及更古老祖征蛋白位点的共存未知人属支系（穿山洞）。</p>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>来自方法、结果、讨论与局限部分的全文核验，不是摘要改写。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>东亚中晚更新世古人类演化长期面临“形态高度混杂但分子身份缺失”的困局：北方高纬度或高海拔遗址（如夏河、哈尔滨）尚有古蛋白或沉积物 DNA 指向丹尼索瓦人，而华南亚热带地区发现了大量形态介于直立人与现代人之间的古人类化石，却因高温高湿酸性埋藏条件导致古 DNA 极难保存，学界一直无法确认丹尼索瓦人是否深入华南腹地、以及当地古老型人类是否与之一同延续到了晚更新世。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>方法与样本</h4><p>研究对象为广西鹿寨龙川洞出土的 1 颗上第四前臼齿和 1 颗上第二臼齿（铀系与光释光测年约束在距今约 10.45 万至 4.26 万年），以及隆安穿山洞出土的 1 对同个体左右下第三前臼齿（钙板铀系测年早于距今 10.08 万年），共计 4 颗牙齿。团队首先对全部牙齿做无损显微 CT 扫描，重建内部不易受咀嚼磨损破坏的釉质-牙本质交界面（EDJ，牙釉质下方的原始牙冠三维几何边界）和牙根三维形态做跨人群比对。随后对其中代表全部 3 个个体的 3 颗牙齿（穿山洞同个体成对牙齿仅对右侧 1 颗做微损取样）提取极耐降解的几毫克牙釉质内源蛋白质进行串联质谱测序；每个关键单氨基酸多态性位点（SAP，不同古人类人群遗传下来的特征性单个氨基酸差异）都必须同时通过 PEAKS、MaxQuant 与 pFind 三套独立软件检出、至少两条肽段支持，并具备脱酰胺老化特征（古老蛋白随埋藏年代自然发生的化学降解痕迹，用以排除现代污染），最后整合 6 种牙釉质蛋白共 4,108 个对齐位点重建贝叶斯演化树。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要贡献</h4><span>作者实际交付了什么</span></div><ol><li><span>01</span><p>结合三维内部牙冠形态与经三套质谱软件交叉核验的牙釉质古蛋白证据（检出成釉蛋白 AMBN 上的丹尼索瓦标志性变异 AMBN 273V 等），首次在华南大陆亚热带腹地确证了距今约 10 万至 4 万年前的丹尼索瓦人分布（龙川洞）。</p></li><li><span>02</span><p>在地理距离很近、时代部分重叠的广西穿山洞古人类牙齿中检出意料之外的古老蛋白组合——同时携带此前仅见于周口店、和县等东亚中更新世直立人的成釉蛋白变异 AMBN 253G，以及仅见于先驱人（Homo antecessor）和大型猿类的 Y 染色体釉原蛋白祖征位点 AMELY 179M。</p></li><li><span>03</span><p>直接证明中晚更新世之交的华南并非单一古人类演化走廊，而是至少同时容纳了南下的丹尼索瓦人与一支尚未被现行分类命名覆盖的更原始人属支系（或保留深度直立人基因流的庇护所人群）。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>既有东亚古人类鉴定路径（单凭外部牙冠形态归类，或依赖仅在寒冷环境幸存的古 DNA） → 湿热南方十万年尺度化石拿不到古 DNA，而单颗牙齿外部磨损易造成尼安德特人/丹尼索瓦人形态混淆 → 本文对同批华南洞穴牙齿并行实施三维釉质-牙本质交界面几何形态配准比对与三引擎严格质控的牙釉质古蛋白质谱分析 → 排除了龙川洞第二臼齿表面与尼安德特人的形态重叠假象（贝叶斯后验概率 100% 聚入丹尼索瓦分支），并将穿山洞个体定位在与“现代人+尼安德特人+丹尼索瓦人”这一演化枝并列且更早分出的姐妹分支 → 代价是牙釉质仅含 6 种低丰度结构蛋白（实测覆盖到的氨基酸序列占比仅 14.5% 至 16.7%），信息量远少于核基因组，无法单独区分“独立幸存的古老支系”与“晚期直立人杂交渗入”。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>作者主张晚更新世早期华南亚热带同时存在丹尼索瓦人与另一支更原始的未定名古人类。实验直接证明：全部 3 颗取样牙齿均检出超过 2,000 条具有古老脱酰胺特征的内源肽段及 Y 染色体釉原蛋白 AMELY 特异肽段（证实 3 个取样个体均为男性），关键分型位点（龙川洞 AMBN 273V 获 39 至 63 条肽段支持；穿山洞 AMBN 253G 与 AMELY 179M 均获三软件一致二级质谱碎片离子支持）与显微 CT 三维形态证据相互印证。尚未验证的推断包括：基于约六百余个实测氨基酸位点构建的演化树分支虽然统计后验高，但受限于短序列位点多态性（例如老挝丹尼索瓦牙齿在 273 位点仍保留祖先型 M），穿山洞人群究竟代表幸存的晚期直立人后裔、独立未知支系还是古老基因渗入，仍需未来更丰富骨骼化石或古核 DNA 才能定论。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>样本仅为两个洞穴的 4 颗游离牙齿（3 个取样个体），缺乏头骨与肢骨伴生材料；湿热环境导致未能提取到任何古 DNA；牙釉质蛋白质组实测序列覆盖率仅 14.51% 至 16.67%，少量单氨基酸位点在不同古人类亚群中存在多态性或不完全谱系分选（即祖先群体原本共存的遗传变异在物种分化时随机保留到不同后代支系中），因此对穿山洞支系的精确分类地位只能保持开放（unresolved Homo）。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>这是一篇非常精彩的跨学科侦探式研究：在 DNA 彻底降解的湿热华南溶洞里，靠几毫克牙釉质里的古蛋白残片加上牙齿内部三维几何，生生从两处邻近洞穴里拆出了两条演化深度差了几十万年的古人类支系。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>优先看表 1 的关键单氨基酸变异跨古人类人群对比、正文关于龙川洞与穿山洞三维釉质-牙本质交界面形态差异的图解，以及 Discussion 对穿山洞“未定人属支系”三种演化解释的权衡。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://www.nature.com/articles/s41586-026-11341-6" target="_blank" rel="noreferrer">论文页面 ↗</a><a href="https://www.nature.com/articles/s41586-026-11341-6" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>SERENDIPITY</span><p>这是一篇非常精彩的跨学科侦探式研究：在 DNA 彻底降解的湿热华南溶洞里，靠几毫克牙釉质里的古蛋白残片加上牙齿内部三维几何，生生从两处邻近洞穴里拆出了两条演化深度差了几十万年的古人类支系。</p></aside>
+        </article></section><section class="paper-section ai-frontier" id="ai_frontier"><header class="section-head"><div><span class="section-no">05</span><p>AI FRONTIER</p></div><h2>AI 新动向</h2><p>已收录 1 篇 / 目标 0–1 篇。本栏最低配额已满足。</p></header>
+        <article class="paper" id="paper-p_f71b6953dc3f4fd6">
+          <div class="paper-index">08</div>
+          <div class="paper-main">
+            <div class="meta"><span>新智元 · 2026</span><span>5 MIN</span><span>暂无可核验引用指标</span></div>
+            <h3>Loop大爆发！中国团队打响AI架构翻身仗</h3>
+            <p class="authors">新智元报道、马可、大卫</p>
+            <p class="access-note">媒体文章 · 非学术论文 · 同行评审不适用 · 已阅读全文 · 2026-11-27</p><p class="access-note">核验来源：已独立核验第一手预印本 https://arxiv.org/abs/2606.18208（Looped World Models）；文中提及的 General Looped Model 报告已撤回、智谱 GLM-5.4 指标属厂商自报、GPT-6 Astra 细节未公开，均未作既定科学事实采信。</p>
+            <div class="plain"><small>说人话</small><p>这篇中文媒体深度分析梳理了近期大模型领域从“单纯堆叠参数层数”转向“让同一组网络层反复循环计算”（Loop 架构，即参数共享的循环深度架构）的技术路线与算力账本。过去提升模型能力主要靠扩大总参数量，直接撞上高带宽显存（HBM）涨价与单卡容量瓶颈；而显式输出超长思维链又会拉高推理通信和缓存开销。文章横向对比了智谱 GLM-5.4、OpenAI GPT-6 Astra 等语言模型动向，以及国内初创团队脸谱心智（FaceMind）在世界模型与视频扩散上的实验，指出通过在隐空间（模型内部的连续向量表示空间，不先转成文字词元）重复迭代同一批权重层，可以用单次计算时间换取显存占用大幅下降。文中引述的脸谱心智早期世界模型论文可在 arXiv 核验，但该团队后续撤回的通用循环模型报告及各厂商自报基准尚未经独立第三方复现。</p></div>
+            <p class="innovation-note"><strong>新意判断：有明确新意</strong> · 不同于单篇论文编译或产品通稿，本文把智谱 GLM-5.4、LoopWM（已核验 arXiv:2606.18208）与视频生成显存并发账本放在同一“隐空间循环深度换显存”框架下做横向技术与成本分析，同时保留了部分指标落后与报告撤回的关键线索。</p>
+            <details><summary>展开完整精读笔记 <span>+</span></summary>
+              <div class="review-sheet">
+                <div class="review-kicker"><span>READING NOTES</span><p>已阅读全文；区分媒体观点、被报道者陈述与可核验事实。</p></div>
+                <div class="review-pair">
+                  <section class="review-block"><b>01</b><div><h4>研究问题</h4><p>随着大模型参数冲向数万亿级以及高带宽显存价格攀升，单纯靠增加物理网络层数和总参数量来换取能力提升面临越来越重的显存容量墙与并发服务成本；同时，靠在输出端拉长自然语言思维链词元（Chain-of-Thought tokens）来做慢思考，又受限于词表离散表达损耗与键值缓存（KV cache）膨胀。行业开始重新追问：能否固定参数规模，改在模型内部隐空间对同一批层做多次循环迭代来扩展有效计算深度。</p></div></section>
+                  <section class="review-block"><b>02</b><div><h4>文章内容与论证方式</h4><p>本文为新智元撰写的行业与技术路线综述分析（非学术论文）。文章以 2026 年下半年多起循环架构动态为主线展开对比论证：一是梳理智谱 11 月 23 日发布的 GLM-5.4（基于 7500 亿参数底座对其中 28 层做双次循环，并引述其前期 300 亿参数受控实验以约 10% 额外训练算力换取数理推理提升）；二是追踪国内初创公司脸谱心智从 2026 年 6 月公开预印本 LoopWM（声称通过自适应循环深度在世界模型任务上取得最高 100 倍参数效率），到其 10 月在短暂放出后自行撤回的《General Looped Model》报告中披露的 Loop3 视频扩散实验（在 128×128 分辨率下以 9400 万主模型参数对比 50 亿参数视频基线：主模型权重显存 0.188 GB 对比 10 GB，含外围编解码总显存 0.31 GB 对比 21.34 GB）；三是结合 TrendForce 对 2027 年高带宽显存均价上涨预期，讨论“用循环算力换显存空间”对显存受限团队的工程意义与训练稳定性难点。</p></div></section>
+                </div>
+                <section class="review-contributions"><div class="review-title"><b>03</b><h4>主要观点或新信息</h4><span>文章带来了什么值得思考的信息</span></div><ol><li><span>01</span><p>把近期分散在语言推理（智谱 GLM-5.4）、世界模型（LoopWM）与视频生成（Loop3）中的参数共享循环架构进展，串联成在“堆参数规模”与“拉长输出思维链”之外的“第三维扩展轴（隐空间循环深度）”技术脉络。</p></li><li><span>02</span><p>从推理部署经济学角度拆解了循环架构的核心工程账：通过权重复用大幅压缩模型权重显存占用，在同一 8 卡集群上换取更高并发流数，为高带宽显存受限场景提供替代路线。</p></li><li><span>03</span><p>同时点出了该路线尚未跨过的工程硬伤：多次循环带来的反向传播梯度不稳定、序列与层间并行效率下降，以及单请求端到端推理延迟上升。</p></li></ol></section>
+                <section class="review-delta"><div class="review-title"><b>04</b><h4>相较以往的 delta</h4><span>过去做法 → 本文改变 → 仍需付出的代价</span></div><p>熟悉的“预训练堆参数规模 + 后训练拉长文本思维链”两维叙事 → 前者卡在物理显存容量与带宽成本，后者把中间推理限制在离散自然语言词元上 → 本文聚焦“固定共享权重、在连续隐空间动态循环计算深度”的第三条工程路线，并对照多模态视频生成与语言模型的显存收益 → 给出了从最高 100 倍参数效率世界模型（已公开预印本）到小参数视频模型高并发显存压缩的具体案例 → 但文中后半部分关键性能数字来自厂商自报或已撤回的技术报告，尚缺乏统一同算力基线下的独立学术评测。</p></section>
+                <div class="review-pair judgement">
+                  <section class="review-block evidence"><b>05</b><div><h4>证据够不够</h4><p>媒体核心观点是“隐空间循环深度正在从边缘学术尝试演变为大模型厂商突破显存瓶颈的实用架构选项”。本次阅读已独立核验第一手来源 arXiv:2606.18208（香港中文大学与脸谱心智团队 2026 年 6 月提交的 Looped World Models 预印本），确认其确实使用参数共享 Transformer 块配合自适应循环深度研究世界模型参数效率；但必须明确区分：（1）脸谱心智后续《General Looped Model》报告已被团队自行撤回，文中引用的 9400 万参数视频模型 Loop3 在 16 项指标中赢下 7 项、微弱落后 3 项、明显落后 5 项、持平 1 项及并发流估算均出自撤回前材料，无法独立复核；（2）智谱 GLM-5.4“逼近 2 万亿至 3 万亿参数模型水平”与 OpenAI GPT-6 Astra 架构细节分别属于厂商自报口径与外部行业传闻，不能当作经同行评审证实的科学结论。</p></div></section>
+                  <section class="review-block limitations"><b>06</b><div><h4>局限与不可外推之处</h4><p>作为科技媒体行业报道，全文带有较强“架构翻身仗”的叙事倾向（文末“留给其他 AI 公司的时间不多了”属典型媒体渲染）；所引核心通用循环报告处于撤稿未公开状态，且未深入对比 Universal Transformer、ALBERT（2018 至 2019 年提出跨层权重共享与循环计算思想的经典 Transformer 变体）等早期工作在同等总浮点运算量（FLOPs）下的严格学术基线。</p></div></section>
+                </div>
+                <div class="review-bottom">
+                  <section><span>WHY READ</span><h4>为什么值得你读</h4><p>近期国内外多家实验室不约而同重拾“跨层循环共享权重”，这篇报道把零散模型发布背后的显存经济学动因讲得很清楚，配合我们核验后的事实边界看，能快速把握这一波 Loop 架构热潮的真进展与水分。</p></section>
+                  <section><span>READING PATH</span><h4>如果打开原文，优先看这里</h4><p>优先看文中对 GLM-5.4 双次循环层设计与脸谱心智显存占用账本（主模型 0.188 GB 对 10 GB）的拆解，以及关于训练稳定性与推理延迟代价的讨论；阅读时注意区分已公开的 LoopWM 预印本（arXiv:2606.18208）与已撤回报告中的自报数据。</p></section>
+                </div>
+              </div>
+            </details>
+            <div class="paper-links"><a href="https://aiera.com.cn/asi-post.html?id=125434" target="_blank" rel="noreferrer">文章页面 ↗</a><a href="https://aiera.com.cn/asi-post.html?id=125434" target="_blank" rel="noreferrer">阅读全文 ↗</a></div>
+          </div>
+          <aside class="why"><span>AI FRONTIER</span><p>近期国内外多家实验室不约而同重拾“跨层循环共享权重”，这篇报道把零散模型发布背后的显存经济学动因讲得很清楚，配合我们核验后的事实边界看，能快速把握这一波 Loop 架构热潮的真进展与水分。</p></aside>
+        </article></section></main>
+<footer><div><span class="brand-mark">RD</span><p><strong>Research Daily</strong><br>读全文，讲人话，不重复。</p></div><p>8 ITEMS · 58 MINUTES<br>ARCHIVED · 2026-11-30</p><a href="#top">BACK TO TOP ↑</a></footer><script src="../../app.js"></script><script src="../../feedback.js"></script></body></html>

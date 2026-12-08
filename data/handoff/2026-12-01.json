@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-01",
+  "timezone": "Europe/London",
+  "status": "published",
+  "producer": {
+    "agent": "antigravity",
+    "started_at": "2026-12-01T10:42:30Z",
+    "content_ready_at": "2026-12-01T11:54:30Z",
+    "run_log_path": "data/run-2026-12-01.json",
+    "applied_preference_ids": [
+      "task-delta-before-mechanism"
+    ],
+    "active_temporary_focus": [],
+    "feedback_snapshot_consumed_id": 84,
+    "target_counts": {
+      "core": 2,
+      "adjacent": 2,
+      "heavyweight": 2,
+      "serendipity": 1,
+      "ai_frontier": 1
+    },
+    "actual_counts": {
+      "core": 2,
+      "adjacent": 2,
+      "heavyweight": 2,
+      "serendipity": 1,
+      "ai_frontier": 1
+    },
+    "shortages": [],
+    "selected_ids": [
+      "p_5ee1ba656912ff7e",
+      "p_2996a36f42de344c",
+      "p_feebd69ca5a2e9e3",
+      "p_a1322f01e06ffb12",
+      "p_1ba9533651f997d8",
+      "p_f199cdf9bdaa7eb4",
+      "p_2d8b2b08c31d49c0",
+      "p_0ea4c60614e1ed47"
+    ],
+    "advisory_reading_minutes": 59
+  },
+  "content_artifacts": {
+    "candidates": {
+      "path": "data/handoff/2026-12-01/candidates.json",
+      "sha256": "b7af9731ed29cafb1a58c8efdb2b6d16833886ebc4fdc893beaacbfe4088119e"
+    },
+    "reviews": {
+      "path": "data/handoff/2026-12-01/reviews.json",
+      "sha256": "c87f8d721ac3185f927dc3146a3f4e4f9204b503065bac76347f6b0c33ecb3b8"
+    },
+    "content_summary": {
+      "path": "data/handoff/2026-12-01/content-summary.json",
+      "sha256": "abbd1afea4b210174b4ea5d61b36439179f4d46b59f17216a30d6425fc18f56a"
+    },
+    "discovery": {
+      "path": "data/handoff/2026-12-01/discovery.json",
+      "sha256": "dbe763c8fedefaa037af97790a87beb77dc25df6929947779f74a0286b888e76"
+    },
+    "preview_markdown": {
+      "path": "data/handoff/2026-12-01/preview.md",
+      "sha256": "9d897c33278d5b008ae21e31f8b53505d485c11ef8d5c43935f7652aaba3b876"
+    }
+  },
+  "checks": {
+    "cold_read_passed": true,
+    "cold_read_mode": "independent_subagent",
+    "dedup_verified": true,
+    "pdf_downloaded": false,
+    "unit_tests_run": false,
+    "notes": "已消化 feedback 73-84 并保留不确定性记录（未改动 reading-preferences.sqlite）；完成 5 栏增量发现（import-candidates=22、discovery=18 sources/26 decisions）、93 条历史去重与 8 篇正选+1 篇增量拒绝全文 HTML 审阅；4 轮独立只读盲复述冷读均通过后完成 22 处微瑕随处释义润色并重渲染 preview.md（279 行，预计 59 分钟）；未运行 --commit，未改动 briefs/ 与 sites/research-daily/。"
+  },
+  "render_artifacts": {
+    "briefs/2026-12-01.md": "9d897c33278d5b008ae21e31f8b53505d485c11ef8d5c43935f7652aaba3b876",
+    "sites/research-daily/site/archive/2026-12-01/index.html": "837d718b95e142d9b7c44a67cdb3454da6a872801a9521ae3152c4a85111e5e5",
+    "sites/research-daily/site/archive/index.html": "0ad8be1361c5ce16ac7ee9697d6d03baee999c031337518f516df231efb58050",
+    "sites/research-daily/site/index.html": "1f55bbbdf60b6f9cde098bf8a7695f13d4d587a7b8a3b04550bf396ca7342928",
+    "sites/research-daily/dist/server/index.js": "47bdcc7fa55e0339cebb0c4663f28f3c7b84b40764c728ada765eaa497372a5c",
+    "sites/research-daily/worker/index.js": "d7f0a694e2d2152277c7bc6fa2bd011d8928844bbdc1671f3c4f6b68762bc55d",
+    "sites/research-daily/.openai/hosting.json": "55e6815c38ceeccaf40b0487588db686be8d9769cb4433b8233ddb721cdd4d8f",
+    "sites/research-daily/migrations/0000_feedback.sql": "19d340d86a1f0b24fcbcd0f0eb247416a19b1645ab6ab23077df56126f243c71",
+    "sites/research-daily/drizzle/meta/_journal.json": "5c40bbbf4ac6ef1c16531edfcbbe1a9c73ce55e2e52a7a32cc513968d9370e48"
+  },
+  "publisher": {
+    "agent": "codex",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "site_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/",
+    "started_at": "2026-12-01T13:25:03.554486+00:00",
+    "publish_requested_at": "2026-12-01T13:26:54.393454+00:00",
+    "deployment_record_path": "data/deployments/2026-12-01.json",
+    "deployment_id": "appgdep_6b0ecb1e1b6881919b3862b687acfad5",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_54bfd8db20f0819193349c5bc3aa3386",
+    "publication_stage": "ready",
+    "feedback_synced_at": "2026-12-04T13:57:07.208Z",
+    "feedback_latest_id": 100,
+    "failure_reason": null,
+    "published_confirmed_at": "2026-12-04T13:57:07.410417+00:00"
+  }
+}

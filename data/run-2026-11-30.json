@@ -1,0 +1,206 @@
+{
+  "edition_date": "2026-11-30",
+  "started_at": "2026-11-30T00:14:30+00:00",
+  "timezone": "Europe/London",
+  "producer_agent": "antigravity",
+  "thread_rename": "skipped_manual_project_conversation",
+  "status": "content_ready",
+  "applied_preference_ids": [
+    "task-delta-before-mechanism"
+  ],
+  "active_temporary_focus": [],
+  "expired_focus_applied": [],
+  "feedback_snapshot_consumed_id": null,
+  "feedback_note": "data/handoff/feedback-latest.json not yet initialized prior to first Phase B run; Codex will sync baseline D1 feedback during 2026-11-30 Phase B.",
+  "target_counts": {
+    "core": 2,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "serendipity": 1,
+    "ai_frontier": 1
+  },
+  "actual_counts": {
+    "core": 2,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "serendipity": 1,
+    "ai_frontier": 1
+  },
+  "advisory_reading_minutes": 58,
+  "discovery_skill": ".agents/skills/literature-discovery/SKILL.md",
+  "selected_ids": [
+    "p_e99b492cc915aee6",
+    "p_0e04aa9c0fe205f3",
+    "p_bb180c138d084f0b",
+    "p_f70e0feff20c3968",
+    "p_96b5d035ddbeb709",
+    "p_c6e9456e3c03366b",
+    "p_c8e1ba1e736abf7b",
+    "p_f71b6953dc3f4fd6"
+  ],
+  "extra_reviewed_unserved_ids": [
+    "p_30491fbd9b2efd4f",
+    "p_93808d426006bb55",
+    "p_5f12e917edbc0d81"
+  ],
+  "pdf_downloaded": false,
+  "source_scopes": [
+    {
+      "source_key": "assets:2026:proceedings-sample",
+      "url": "https://dl.acm.org/doi/10.1145/3797867.3828973",
+      "cursor": "Continue beyond Article 3 in ASSETS '26 proceedings",
+      "complete": false,
+      "notes": "Official ACM DL metadata + arXiv 2607.21760 complete HTML and Appendices A-E read."
+    },
+    {
+      "source_key": "imwut:2026:vol10-issue3-sample",
+      "url": "https://dl.acm.org/journal/imwut",
+      "cursor": "Continue beyond Article 101 in IMWUT Vol. 10 Issue 3",
+      "complete": false,
+      "notes": "AppetiteCheck (10.1145/3831630) complete author HTML + Appendix A read."
+    },
+    {
+      "source_key": "uist:2026:program-fabrication",
+      "url": "https://programs.sigchi.org/uist/2026/program/all",
+      "cursor": "Continue unscreened sessions beyond Fabrication and Mechanical Sensing track",
+      "complete": false,
+      "notes": "Full Tuesday-Thursday 5-track schedule structure recorded; MBits (10.1145/3830398.3830641) complete ACM Open HTML read and banked in reviewed pool."
+    },
+    {
+      "source_key": "iswc:2026:proceedings-sample",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3830727.3834814",
+      "cursor": "Continue beyond pp. 67-70 in ISWC '26 proceedings",
+      "complete": false,
+      "notes": "CapWear brief-report provides PDF/eReader only without HTML full text; marked access_blocked."
+    },
+    {
+      "source_key": "rss:2026:catalog-p032-p089",
+      "url": "https://www.roboticsproceedings.org/rss22/",
+      "cursor": "Continue unscreened RSS XXII papers beyond p032, p036, p037, p086, p087, p089",
+      "complete": false,
+      "notes": "Carryover p032 (CORD) promoted and complete HTML + Appendices I-III read; p036 and p086 deferred."
+    },
+    {
+      "source_key": "cvpr:2026:beyond-euclidean-gossip",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Beyond_Euclidean_Gossip_KL-Barycentric_Consensus_on_Heterogeneous_and_Imbalanced_Images_CVPR_2026_paper.html",
+      "cursor": "Continue deferred CVPR 2026 entries with accessible HTML manuscripts",
+      "complete": false,
+      "notes": "CVF page HTTP 200 abstract-only HTML + PDF link; marked access_blocked per no-PDF policy."
+    },
+    {
+      "source_key": "arxiv:cs.CV:2026-11-30:accepted-scan",
+      "url": "https://arxiv.org/list/cs.CV/recent",
+      "cursor": "Continue beyond entry #50 of 410 on 2026-11-30 cs.CV recent listing",
+      "complete": false,
+      "notes": "Conformal Cache (2611.37574, NeurIPS 2026) and Contrastive Discovery (2611.14514, NeurIPS 2026) both read in complete HTML including all appendices."
+    },
+    {
+      "source_key": "scirobotics:2026-11:vol11-issue120",
+      "url": "https://www.science.org/doi/10.1126/scirobotics.aeg6618",
+      "cursor": "Continue remaining Science Robotics Vol. 11 Issue 120 research articles",
+      "complete": false,
+      "notes": "Complete Science Robotics HTML + Materials and Methods read via Cambridge institutional access and cross-checked with arXiv 2602.08328."
+    },
+    {
+      "source_key": "nm:2026-11-30:research-articles",
+      "url": "https://www.nature.com/nm/research-articles",
+      "cursor": "Continue beyond latest 6 November 2026 Nature Medicine research articles",
+      "complete": false,
+      "notes": "Gait foundation model (10.1038/s41591-026-04724-9) complete HTML + Methods + Extended Data Tables 1-3 read via Cambridge institutional access."
+    },
+    {
+      "source_key": "npjdigitalmed:2026-11-30:browse",
+      "url": "https://www.nature.com/npjdigitalmed/",
+      "cursor": "Continue beyond latest 9 browse items (Nov 25-29, 2026)",
+      "complete": false,
+      "notes": "PainWaive (s41746-026-03424-5) intercepted as canonical alias of 2026-11-20 served p_d80e6b39eb21ef34 and excluded; BenchECG early-access PDF-only."
+    },
+    {
+      "source_key": "nbe:2026-11-30:parkinsons-revisit",
+      "url": "https://www.nature.com/articles/s41551-026-01829-x",
+      "cursor": "Deferred candidate revisited and full review completed",
+      "complete": false,
+      "notes": "Complete Nature Biomedical Engineering HTML + Methods read; assessed as preclinical mouse nanomedicine (research_fit: indirect)."
+    },
+    {
+      "source_key": "nature:2026-11-25:palaeoproteomics",
+      "url": "https://www.nature.com/articles/s41586-026-11341-6",
+      "cursor": "Continue unscreened late-Nov 2026 Nature research articles across other disciplines",
+      "complete": false,
+      "notes": "Open-access Nature research article (25 Nov 2026) complete main text + Methods + Table 1 read."
+    },
+    {
+      "source_key": "aiera:2026-11-30:media-30d",
+      "url": "https://aiera.com.cn/asi-articles.html",
+      "cursor": "Continue beyond 45 visible Nov 26-30 feed items and 30-day top list",
+      "complete": false,
+      "notes": "Complete original architecture analysis on Loop Transformers (id=125434, 2026-11-27) read and cross-checked with primary arXiv 2606.18208."
+    },
+    {
+      "source_key": "jiqizhixin:2026-11-30:media-30d",
+      "url": "https://www.jiqizhixin.com/articles",
+      "cursor": "20 latest Nov 29-30 headlines and 8 open-source items inspected; full article bodies gated",
+      "complete": false,
+      "notes": "Article library full text blocked by mandatory WeChat QR login / subscription wall (HTTP 401)."
+    },
+    {
+      "source_key": "qbitai:2026-11-30:media-30d",
+      "url": "https://www.qbitai.com/",
+      "cursor": "24 visible Nov 23-30 feed items inspected",
+      "complete": false,
+      "notes": "30-day feed inspected; host recorded sub-navigation origin block on qbitai.com, so clean host-verified aiera.com.cn analysis chosen."
+    }
+  ],
+  "access_attempts": [
+    {
+      "candidate": "CapWear (ISWC '26, 10.1145/3830727.3834814)",
+      "routes": ["ACM DL fullHtml redirect to abs"],
+      "result": "PDF/eReader only, no HTML full text; not downloaded; marked access_blocked"
+    },
+    {
+      "candidate": "Beyond Euclidean Gossip (CVPR '26, p_4550b7f7994ca579)",
+      "routes": ["CVF Open Access HTML"],
+      "result": "Abstract + PDF link only; not downloaded; marked access_blocked"
+    },
+    {
+      "candidate": "BenchECG and xECG (npj Digital Medicine, 10.1038/s41746-026-03196-y)",
+      "routes": ["Nature article HTML"],
+      "result": "Early-access accepted manuscript with abstract-only HTML; marked access_blocked"
+    },
+    {
+      "candidate": "机器之心文章库 (jiqizhixin.com/articles)",
+      "routes": ["Public article library listing"],
+      "result": "Headlines visible; full article bodies gated behind WeChat login / subscription (HTTP 401)"
+    }
+  ],
+  "dedup_audit": {
+    "previously_served_aliases_excluded": [
+      "10.1038/s41746-026-03424-5 (PainWaive, already served 2026-11-20 under p_d80e6b39eb21ef34)"
+    ],
+    "selected_all_new": true
+  },
+  "cold_read": {
+    "independent_agent": "research subagent (b75ad1fc-a2ce-4f75-a6d8-d2c5642a9a1c)",
+    "input": "data/handoff/2026-11-30/preview.md only",
+    "passes": 2,
+    "all_cards_verified": true
+  },
+  "unfinished_not_rejected": [
+    "Sleep-risk SI and external validation unresolved (carried over)",
+    "LingBotMapv2/Navi technical report access blocked (carried over)",
+    "Treellis fulltext blocked (carried over)",
+    "CapWear ISWC '26 PDF-only on ACM DL",
+    "Beyond Euclidean Gossip CVPR '26 PDF-only on CVF",
+    "BenchECG and Sweat-rate npj Digital Medicine early-access abstract-only HTML"
+  ],
+  "resolved_carryovers_today": [
+    "PGO (RSS XXII p032, CORD) promoted and full text + Appendices I-III reviewed"
+  ],
+  "scientific_rejections_today": 0,
+  "timestamps": {
+    "discovery_and_reading_completed_at": "2026-11-30T10:28:06+00:00",
+    "initial_preview_rendered_at": "2026-11-30T10:35:14+00:00",
+    "cold_read_completed_at": "2026-11-30T10:38:10+00:00",
+    "content_ready_at": "2026-11-30T10:45:00+00:00"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-11-30",
+  "timezone": "Europe/London",
+  "status": "publish_pending",
+  "producer": {
+    "agent": "antigravity",
+    "started_at": "2026-11-30T00:14:30Z",
+    "content_ready_at": "2026-11-30T10:45:00Z",
+    "run_log_path": "data/run-2026-11-30.json",
+    "applied_preference_ids": [
+      "task-delta-before-mechanism"
+    ],
+    "active_temporary_focus": [],
+    "feedback_snapshot_consumed_id": null,
+    "target_counts": {
+      "core": 2,
+      "adjacent": 2,
+      "heavyweight": 2,
+      "serendipity": 1,
+      "ai_frontier": 1
+    },
+    "actual_counts": {
+      "core": 2,
+      "adjacent": 2,
+      "heavyweight": 2,
+      "serendipity": 1,
+      "ai_frontier": 1
+    },
+    "shortages": [],
+    "selected_ids": [
+      "p_e99b492cc915aee6",
+      "p_0e04aa9c0fe205f3",
+      "p_bb180c138d084f0b",
+      "p_f70e0feff20c3968",
+      "p_96b5d035ddbeb709",
+      "p_c6e9456e3c03366b",
+      "p_c8e1ba1e736abf7b",
+      "p_f71b6953dc3f4fd6"
+    ],
+    "advisory_reading_minutes": 58
+  },
+  "content_artifacts": {
+    "candidates": {
+      "path": "data/handoff/2026-11-30/candidates.json",
+      "sha256": "033ed3d33427c0bd4e82dbd07c5292b5058438178507ce46853c4d328d7c004e"
+    },
+    "reviews": {
+      "path": "data/handoff/2026-11-30/reviews.json",
+      "sha256": "b16748e5a70483cd6750b8d544688f19e8681b0d79e9dad33db658d4a0230036"
+    },
+    "content_summary": {
+      "path": "data/handoff/2026-11-30/content-summary.json",
+      "sha256": "bc644ddb28cca5c182169201e0d4fda008cb64419962ffa55a4844534baf9532"
+    },
+    "discovery": {
+      "path": "data/handoff/2026-11-30/discovery.json",
+      "sha256": "64a3481d6c8ab614bae4d62671f7834011293cda9513daed1c78eacf733e510b"
+    },
+    "preview_markdown": {
+      "path": "data/handoff/2026-11-30/preview.md",
+      "sha256": "785ac025ec6a873d9a51a036b788f60811208b471ccf924d20677dc53e66534b"
+    }
+  },
+  "checks": {
+    "cold_read_passed": true,
+    "cold_read_mode": "independent_subagent",
+    "dedup_verified": true,
+    "pdf_downloaded": false,
+    "unit_tests_run": false,
+    "notes": "全部 8 篇（2+2+2+1+1）及额外 3 篇备选池均完成合法 HTML 全文核验与独立子代理盲复述冷读修订；未运行 --commit，未改动 briefs/ 与 sites/research-daily/。"
+  },
+  "render_artifacts": {
+    "briefs/2026-11-30.md": "785ac025ec6a873d9a51a036b788f60811208b471ccf924d20677dc53e66534b",
+    "sites/research-daily/site/archive/2026-11-30/index.html": "36e26efb3331f45c028fd8d1f2986a0a832d350e46fdf4032f78fd5e0c9bfa97",
+    "sites/research-daily/site/archive/index.html": "7c1617acf229dd50a9f042d5fb678d60ad18428cecbc7c7588bb17aad02b256d",
+    "sites/research-daily/site/index.html": "1f55bbbdf60b6f9cde098bf8a7695f13d4d587a7b8a3b04550bf396ca7342928",
+    "sites/research-daily/dist/server/index.js": "a3cfe5a8e9b82da463f447568e20c6ecc533c41fcfd6b381040cf94ed4357cfc",
+    "sites/research-daily/worker/index.js": "d7f0a694e2d2152277c7bc6fa2bd011d8928844bbdc1671f3c4f6b68762bc55d",
+    "sites/research-daily/.openai/hosting.json": "55e6815c38ceeccaf40b0487588db686be8d9769cb4433b8233ddb721cdd4d8f",
+    "sites/research-daily/migrations/0000_feedback.sql": "19d340d86a1f0b24fcbcd0f0eb247416a19b1645ab6ab23077df56126f243c71",
+    "sites/research-daily/drizzle/meta/_journal.json": "5c40bbbf4ac6ef1c16531edfcbbe1a9c73ce55e2e52a7a32cc513968d9370e48"
+  },
+  "publisher": {
+    "agent": "codex",
+    "project_id": "appgprj_6af30d47f760819190d37611f66f6371",
+    "site_url": "https://research-daily-brief.dynamiclatte1.chatgpt.site/",
+    "started_at": "2026-11-30T10:50:38.433419+00:00",
+    "publish_requested_at": "2026-11-30T10:53:59.080542+00:00",
+    "deployment_record_path": "data/deployments/2026-11-30.json",
+    "deployment_id": "appgprj_6af30d47f760819190d37611f66f6371~appgdep_2b3b19bf214881918f3d0fdbe97b403d",
+    "version_id": "appgprj_6af30d47f760819190d37611f66f6371~appgver_12b71a82f6c48191baf8cfae8925e028",
+    "publication_stage": "publishing",
+    "feedback_synced_at": "2026-11-30T10:54:46.787073+00:00",
+    "feedback_latest_id": 84,
+    "failure_reason": null
+  }
+}

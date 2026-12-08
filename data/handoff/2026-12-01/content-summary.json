@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-01",
+  "timezone": "Europe/London",
+  "generated_at": "2026-12-01T11:53:30Z",
+  "preview_file": "data/handoff/2026-12-01/preview.md",
+  "advisory_reading_minutes": 59,
+  "target_counts": {
+    "core": 2,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "serendipity": 1,
+    "ai_frontier": 1
+  },
+  "actual_counts": {
+    "core": 2,
+    "adjacent": 2,
+    "heavyweight": 2,
+    "serendipity": 1,
+    "ai_frontier": 1
+  },
+  "shortages": [],
+  "suggested_selection_by_section": {
+    "core": [
+      {
+        "rank": 1,
+        "paper_id": "p_5ee1ba656912ff7e",
+        "title": "Tangible Topics: Designing Technology to Enrich the Social Interactions of Older Adults in Community-Based Programs",
+        "venue": "ACM Transactions on Computer-Human Interaction (TOCHI)",
+        "doi": "10.1145/3828654",
+        "topic": "tangible_community_social_interaction",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.2,
+          "relevance": 9.1,
+          "innovation": 8.0,
+          "candidate_score": 7.8875
+        },
+        "reading_minutes": 7
+      },
+      {
+        "rank": 2,
+        "paper_id": "p_2996a36f42de344c",
+        "title": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+        "venue": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (CHI '26)",
+        "doi": "10.1145/3772318.3790336",
+        "arxiv_id": "2611.40473",
+        "topic": "robot_failure_consistency_awareness",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.4,
+          "relevance": 9.0,
+          "innovation": 8.2,
+          "candidate_score": 7.79
+        },
+        "reading_minutes": 7
+      }
+    ],
+    "adjacent": [
+      {
+        "rank": 1,
+        "paper_id": "p_feebd69ca5a2e9e3",
+        "title": "Safety and accuracy diverge across deployment conditions in clinical large language models",
+        "venue": "npj Digital Medicine",
+        "doi": "10.1038/s41746-026-03455-y",
+        "subfield": "digital_health",
+        "topic": "clinical_llm_safety_accuracy_divergence",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.7,
+          "relevance": 8.8,
+          "innovation": 8.3,
+          "candidate_score": 7.815
+        },
+        "reading_minutes": 8
+      },
+      {
+        "rank": 2,
+        "paper_id": "p_a1322f01e06ffb12",
+        "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+        "venue": "NeurIPS 2026",
+        "arxiv_id": "2611.41905",
+        "subfield": "ai_vision",
+        "topic": "sfm_conditioned_pointmap_reconstruction",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.7,
+          "relevance": 8.6,
+          "innovation": 8.5,
+          "candidate_score": 7.785
+        },
+        "reading_minutes": 8
+      }
+    ],
+    "heavyweight": [
+      {
+        "rank": 1,
+        "paper_id": "p_1ba9533651f997d8",
+        "title": "Bridging vision-language reasoning and learned control for legged navigation in the wild",
+        "venue": "Science Robotics",
+        "doi": "10.1126/scirobotics.aee1549",
+        "lane": "ai_robotics",
+        "research_fit": "direct",
+        "topic": "vlm_semantic_abstraction_legged_navigation",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.8,
+          "relevance": 8.9,
+          "innovation": 8.6,
+          "candidate_score": 7.935
+        },
+        "reading_minutes": 8
+      },
+      {
+        "rank": 2,
+        "paper_id": "p_f199cdf9bdaa7eb4",
+        "title": "Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring",
+        "venue": "Nature Biomedical Engineering",
+        "doi": "10.1038/s41551-026-01830-4",
+        "lane": "hci_ubicomp_health",
+        "research_fit": "direct",
+        "topic": "nocturnal_respiration_antidepressant_biomarker",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.9,
+          "relevance": 9.3,
+          "innovation": 8.7,
+          "candidate_score": 8.12
+        },
+        "reading_minutes": 8
+      }
+    ],
+    "serendipity": [
+      {
+        "rank": 1,
+        "paper_id": "p_2d8b2b08c31d49c0",
+        "title": "Fifty-five crowdsourced designs assessing carbon pricing support in the USA",
+        "venue": "Nature Human Behaviour",
+        "doi": "10.1038/s41562-026-02629-8",
+        "topic": "crowdsourced_carbon_pricing_interventions",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 8.8,
+          "relevance": 7.9,
+          "innovation": 8.4,
+          "candidate_score": 7.545
+        },
+        "reading_minutes": 7
+      }
+    ],
+    "ai_frontier": [
+      {
+        "rank": 1,
+        "paper_id": "p_0ea4c60614e1ed47",
+        "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+        "venue": "量子位",
+        "work_type": "media-article",
+        "media_category": "application_report",
+        "topic": "game_ai_deterministic_control_shift",
+        "novelty_verdict": "substantive",
+        "scores": {
+          "quality": 7.7,
+          "relevance": 8.3,
+          "innovation": 7.6,
+          "candidate_score": 6.75
+        },
+        "reading_minutes": 6,
+        "verification_note": "Full article read on qbitai.com; 5 referenced papers (arXiv:2610.14807, 2602.02212, 2609.24984, 2601.05138, 2608.05248) independently verified on arxiv.org; Tencent forum commercial GNPC metrics and platform stats explicitly labeled unverified self-reports."
+      }
+    ]
+  },
+  "topic_diversity_vs_recent_7_editions": {
+    "checked_dates": [
+      "2026-11-30",
+      "2026-11-28",
+      "2026-11-26",
+      "2026-11-24",
+      "2026-11-20",
+      "2026-11-17",
+      "2026-11-16"
+    ],
+    "today_venues_count": 8,
+    "today_distinct_topics_count": 8,
+    "overlap_with_recent_7_editions": false,
+    "rotation_notes": [
+      "Core rotates away from 2026-11-30 (ASSETS accessibility & IMWUT vagus-nerve eating) to TOCHI older-adult community tangible interaction and CHI '26 physical HRI failure-awareness experiments.",
+      "Adjacent spans two separate subfields (digital_health clinical LLM safety audit + ai_vision SfM-conditioned 3D pointmap reconstruction) distinct from 2026-11-30 (distributed PGO + conformal proxy caching).",
+      "Heavyweight covers both required direct lanes (hci_ubicomp_health via Nature Biomedical Engineering nocturnal respiration biomarker + ai_robotics via Science Robotics ROAM legged navigation).",
+      "Serendipity rotates away from 2026-11-30 palaeoproteomics and 2026-11-28 superfluid physics to crowdsourced behavioural/climate policy meta-science (19,558 participants, 55 pre-registered designs).",
+      "AI 新动向 rotates source from 新智元 (2026-11-30) to 量子位 (2026-12-01) original on-site engineering trend & world-model reporting."
+    ]
+  },
+  "reviewed_unrecommended_pool": {
+    "eligible_carryover_shortlisted_below_today_selections": [
+      {
+        "paper_id": "p_30491fbd9b2efd4f",
+        "title": "MBits: Multi-modality 3D-printed objects via resonance-tunable spring-mass units",
+        "venue": "UIST '26",
+        "track": "hci_ubicomp_sensing",
+        "candidate_score": 7.56,
+        "note": "Prior-run UIST '26 reviewed paper; retained in unrecommended pool behind higher-scoring today TOCHI (7.8875) and CHI '26 (7.7900) core picks."
+      },
+      {
+        "paper_id": "p_93808d426006bb55",
+        "title": "Contrastive Discovery: Open-Ended Scientific Discovery over Competing Explanations",
+        "venue": "NeurIPS 2026",
+        "track": "ai_vision",
+        "candidate_score": 7.41,
+        "note": "Prior-run NeurIPS '26 reviewed paper; retained in unrecommended pool behind today npj Digital Medicine (7.8150) and Scaffold3D (7.7850)."
+      },
+      {
+        "paper_id": "p_5f12e917edbc0d81",
+        "title": "Non-invasive oral magnetoelectric vagus nerve neuromodulation for Parkinson's disease therapy",
+        "venue": "Nature Biomedical Engineering",
+        "track": "broad_impact",
+        "candidate_score": 7.03,
+        "note": "Prior-run Nature BME reviewed paper; retained in unrecommended pool behind higher-scoring today Science Robotics (7.9350) and Nature BME (8.1200)."
+      }
+    ],
+    "reviewed_today_and_rejected_by_quality_gate": [
+      {
+        "paper_id": "p_1f4470281f559085",
+        "title": "Augmented vision sensors for data-efficient and precise spatiotemporal perception",
+        "venue": "Nature Sensors",
+        "novelty_verdict": "incremental",
+        "innovation_score": 7.1,
+        "reason": "Complete HTML reviewed and recorded in data/reviews/2026-12-01.json to resolve prior-run defer, but hardware array is limited to 34x34 pixels with simulated/SLM-replayed inputs rather than standalone field validation, failing the >= 7.5 innovation threshold."
+      }
+    ]
+  },
+  "cold_read_verification": {
+    "verifier_agent_type": "research",
+    "verifier_model": "flash",
+    "isolated_single_file_only": true,
+    "target_file": "data/handoff/2026-12-01/preview.md",
+    "passes": [
+      {
+        "pass": 1,
+        "subagent_id": "4383b53d-79c6-4428-bc11-83a922994850",
+        "outcome": "flagged_issues",
+        "summary": "Flagged jargon/acronym expansions, statistical phrasing, and experimental denominator clarity across cards."
+      },
+      {
+        "pass": 2,
+        "subagent_id": "ed7a6708-a49e-4bd7-8a0b-afe05dd8cc00",
+        "outcome": "flagged_issues",
+        "summary": "Verified major fixes; flagged remaining unglossed terms and minor comparison-group wording."
+      },
+      {
+        "pass": 3,
+        "subagent_id": "e96ef629-9c12-4c89-81c0-f3d3a6e15278",
+        "outcome": "partial_pass",
+        "summary": "Cards #1, #2, and #7 passed; remaining minor issues in top picks and cards #3-#6, #8 were fixed and re-rendered."
+      },
+      {
+        "pass": 4,
+        "subagent_id": "dcee5e77-6da2-4f48-832c-12c9ace5ecd5",
+        "outcome": "all_passed",
+        "summary": "All 8 cards rated 通过 (全部通过) with clean blind paraphrase; 22 tiny optional parenthetical gloss improvements also applied, re-recorded into SQLite, and re-rendered cleanly to preview.md (279 lines, 0 stray bold tags)."
+      }
+    ]
+  }
+}
